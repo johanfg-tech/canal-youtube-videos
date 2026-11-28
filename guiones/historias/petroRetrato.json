@@ -3,1081 +3,1081 @@
   {
    "texto": "Pagaron",
    "inicio": 0.0,
-   "fin": 0.63,
+   "fin": 0.57,
    "corte": false
   },
   {
    "texto": "75",
-   "inicio": 0.63,
-   "fin": 1.33,
+   "inicio": 0.57,
+   "fin": 1.2,
    "corte": false
   },
   {
    "texto": "millones",
-   "inicio": 1.33,
-   "fin": 2.03,
+   "inicio": 1.2,
+   "fin": 1.84,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 2.03,
-   "fin": 2.31,
+   "inicio": 1.84,
+   "fin": 2.09,
    "corte": false
   },
   {
    "texto": "pesos",
-   "inicio": 2.31,
-   "fin": 2.8,
+   "inicio": 2.09,
+   "fin": 2.53,
    "corte": false
   },
   {
    "texto": "por",
-   "inicio": 2.8,
-   "fin": 3.15,
+   "inicio": 2.53,
+   "fin": 2.85,
    "corte": false
   },
   {
    "texto": "un",
-   "inicio": 3.15,
-   "fin": 3.43,
+   "inicio": 2.85,
+   "fin": 3.1,
    "corte": false
   },
   {
    "texto": "cuadro.",
-   "inicio": 3.43,
-   "fin": 3.99,
+   "inicio": 3.1,
+   "fin": 3.61,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 4.45,
-   "fin": 4.65,
+   "inicio": 4.06,
+   "fin": 4.26,
    "corte": false
   },
   {
    "texto": "ahora",
-   "inicio": 4.65,
-   "fin": 5.13,
+   "inicio": 4.26,
+   "fin": 4.74,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 5.13,
-   "fin": 5.41,
+   "inicio": 4.75,
+   "fin": 5.02,
    "corte": false
   },
   {
    "texto": "cuadro",
-   "inicio": 5.41,
-   "fin": 5.96,
+   "inicio": 5.02,
+   "fin": 5.57,
    "corte": false
   },
   {
    "texto": "desapareció.",
-   "inicio": 5.96,
-   "fin": 6.85,
+   "inicio": 5.57,
+   "fin": 6.47,
    "corte": true
   },
   {
    "texto": "Es",
-   "inicio": 7.34,
-   "fin": 7.55,
+   "inicio": 7.02,
+   "fin": 7.2,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 7.55,
-   "fin": 7.76,
+   "inicio": 7.2,
+   "fin": 7.39,
    "corte": false
   },
   {
    "texto": "retrato",
-   "inicio": 7.76,
-   "fin": 8.23,
+   "inicio": 7.39,
+   "fin": 7.8,
    "corte": false
   },
   {
    "texto": "oficial",
-   "inicio": 8.23,
-   "fin": 8.7,
+   "inicio": 7.8,
+   "fin": 8.22,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 8.71,
-   "fin": 8.91,
+   "inicio": 8.22,
+   "fin": 8.4,
    "corte": false
   },
   {
    "texto": "Gustavo",
-   "inicio": 8.91,
-   "fin": 9.38,
+   "inicio": 8.4,
+   "fin": 8.81,
    "corte": false
   },
   {
    "texto": "Petro.",
-   "inicio": 9.39,
-   "fin": 9.75,
+   "inicio": 8.81,
+   "fin": 9.14,
    "corte": true
   },
   {
    "texto": "Lo",
-   "inicio": 10.18,
-   "fin": 10.41,
+   "inicio": 9.49,
+   "fin": 9.65,
    "corte": false
   },
   {
    "texto": "develaron",
-   "inicio": 10.41,
-   "fin": 11.05,
+   "inicio": 9.66,
+   "fin": 10.11,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 11.05,
-   "fin": 11.28,
+   "inicio": 10.11,
+   "fin": 10.27,
    "corte": false
   },
   {
    "texto": "3",
-   "inicio": 11.28,
-   "fin": 11.8,
+   "inicio": 10.28,
+   "fin": 10.65,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 11.8,
-   "fin": 12.03,
+   "inicio": 10.65,
+   "fin": 10.81,
    "corte": false
   },
   {
    "texto": "agosto,",
-   "inicio": 12.03,
-   "fin": 12.49,
+   "inicio": 10.81,
+   "fin": 11.44,
    "corte": false
   },
   {
    "texto": "cuatro",
-   "inicio": 12.49,
-   "fin": 12.96,
+   "inicio": 11.44,
+   "fin": 11.77,
    "corte": false
   },
   {
    "texto": "días",
-   "inicio": 12.96,
-   "fin": 13.3,
+   "inicio": 11.77,
+   "fin": 12.02,
    "corte": false
   },
   {
    "texto": "antes",
-   "inicio": 13.3,
-   "fin": 13.71,
+   "inicio": 12.02,
+   "fin": 12.31,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 13.71,
-   "fin": 14.29,
+   "inicio": 12.31,
+   "fin": 12.47,
    "corte": false
   },
   {
    "texto": "dejar",
-   "inicio": 14.29,
-   "fin": 14.69,
+   "inicio": 12.48,
+   "fin": 12.76,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 14.7,
-   "fin": 14.93,
+   "inicio": 12.76,
+   "fin": 12.93,
    "corte": false
   },
   {
    "texto": "presidencia.",
-   "inicio": 14.93,
-   "fin": 15.68,
+   "inicio": 12.93,
+   "fin": 13.47,
    "corte": true
   },
   {
    "texto": "Traje",
-   "inicio": 16.17,
-   "fin": 16.73,
+   "inicio": 13.89,
+   "fin": 14.33,
    "corte": false
   },
   {
    "texto": "blanco,",
-   "inicio": 16.73,
-   "fin": 17.37,
+   "inicio": 14.33,
+   "fin": 14.83,
    "corte": false
   },
   {
    "texto": "tenis",
-   "inicio": 17.37,
-   "fin": 17.93,
+   "inicio": 14.83,
+   "fin": 15.27,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 17.93,
-   "fin": 18.17,
+   "inicio": 15.27,
+   "fin": 15.46,
    "corte": false
   },
   {
    "texto": "mariposas",
-   "inicio": 18.17,
-   "fin": 19.04,
+   "inicio": 15.46,
+   "fin": 16.15,
    "corte": false
   },
   {
    "texto": "amarillas.",
-   "inicio": 19.05,
-   "fin": 19.92,
+   "inicio": 16.15,
+   "fin": 16.84,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 20.28,
-   "fin": 20.55,
+   "inicio": 17.24,
+   "fin": 17.38,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 20.55,
-   "fin": 20.9,
+   "inicio": 17.38,
+   "fin": 17.57,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 20.9,
-   "fin": 21.25,
+   "inicio": 17.57,
+   "fin": 17.76,
    "corte": false
   },
   {
    "texto": "retrato",
-   "inicio": 21.25,
-   "fin": 22.04,
+   "inicio": 17.76,
+   "fin": 18.18,
    "corte": false
   },
   {
    "texto": "más",
-   "inicio": 22.05,
-   "fin": 22.49,
+   "inicio": 18.18,
+   "fin": 18.42,
    "corte": false
   },
   {
    "texto": "caro",
-   "inicio": 22.49,
-   "fin": 23.01,
+   "inicio": 18.42,
+   "fin": 18.7,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 23.01,
-   "fin": 23.37,
+   "inicio": 18.7,
+   "fin": 18.89,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 23.37,
-   "fin": 23.72,
+   "inicio": 18.89,
+   "fin": 19.08,
    "corte": false
   },
   {
    "texto": "galería",
-   "inicio": 23.72,
-   "fin": 24.51,
+   "inicio": 19.08,
+   "fin": 19.5,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 24.51,
-   "fin": 24.86,
+   "inicio": 19.5,
+   "fin": 19.69,
    "corte": false
   },
   {
    "texto": "expresidentes.",
-   "inicio": 24.86,
-   "fin": 26.18,
+   "inicio": 19.69,
+   "fin": 20.4,
    "corte": true
   },
   {
    "texto": "El",
-   "inicio": 26.62,
-   "fin": 26.82,
+   "inicio": 20.71,
+   "fin": 20.89,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 26.82,
-   "fin": 27.01,
+   "inicio": 20.89,
+   "fin": 21.07,
    "corte": false
   },
   {
    "texto": "Uribe",
-   "inicio": 27.01,
-   "fin": 27.36,
+   "inicio": 21.08,
+   "fin": 21.4,
    "corte": false
   },
   {
    "texto": "costó",
-   "inicio": 27.36,
-   "fin": 27.7,
+   "inicio": 21.4,
+   "fin": 21.72,
    "corte": false
   },
   {
    "texto": "unos",
-   "inicio": 27.7,
-   "fin": 27.99,
+   "inicio": 21.72,
+   "fin": 22.0,
    "corte": false
   },
   {
    "texto": "18",
-   "inicio": 27.99,
-   "fin": 28.48,
+   "inicio": 22.0,
+   "fin": 22.46,
    "corte": false
   },
   {
    "texto": "millones.",
-   "inicio": 28.48,
-   "fin": 28.97,
+   "inicio": 22.46,
+   "fin": 22.92,
    "corte": true
   },
   {
    "texto": "El",
-   "inicio": 29.41,
-   "fin": 29.69,
+   "inicio": 23.18,
+   "fin": 23.41,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 29.69,
-   "fin": 29.97,
+   "inicio": 23.41,
+   "fin": 23.64,
    "corte": false
   },
   {
    "texto": "Santos,",
-   "inicio": 29.97,
-   "fin": 30.52,
+   "inicio": 23.65,
+   "fin": 24.11,
    "corte": false
   },
   {
    "texto": "23.",
-   "inicio": 30.52,
-   "fin": 31.22,
+   "inicio": 24.11,
+   "fin": 24.7,
    "corte": true
   },
   {
    "texto": "El",
-   "inicio": 31.69,
-   "fin": 31.85,
+   "inicio": 25.02,
+   "fin": 25.29,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 31.86,
-   "fin": 32.02,
+   "inicio": 25.29,
+   "fin": 25.55,
    "corte": false
   },
   {
    "texto": "Duque,",
-   "inicio": 32.02,
-   "fin": 32.3,
+   "inicio": 25.55,
+   "fin": 26.01,
    "corte": false
   },
   {
    "texto": "52.",
-   "inicio": 32.3,
-   "fin": 32.7,
+   "inicio": 26.01,
+   "fin": 26.67,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 33.13,
-   "fin": 33.25,
+   "inicio": 27.0,
+   "fin": 27.18,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 33.25,
-   "fin": 33.4,
+   "inicio": 27.18,
+   "fin": 27.41,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 33.4,
-   "fin": 33.55,
+   "inicio": 27.41,
+   "fin": 27.65,
    "corte": false
   },
   {
    "texto": "Petro,",
-   "inicio": 33.55,
-   "fin": 33.81,
+   "inicio": 27.65,
+   "fin": 28.06,
    "corte": false
   },
   {
    "texto": "75:",
-   "inicio": 33.81,
-   "fin": 34.45,
+   "inicio": 28.06,
+   "fin": 28.65,
    "corte": false
   },
   {
    "texto": "cuatro",
-   "inicio": 34.45,
-   "fin": 34.75,
+   "inicio": 28.65,
+   "fin": 29.53,
    "corte": false
   },
   {
    "texto": "veces",
-   "inicio": 34.75,
-   "fin": 35.01,
+   "inicio": 29.53,
+   "fin": 29.94,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 35.01,
-   "fin": 35.16,
+   "inicio": 29.94,
+   "fin": 30.17,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 35.16,
-   "fin": 35.31,
+   "inicio": 30.18,
+   "fin": 30.41,
    "corte": false
   },
   {
    "texto": "Uribe.",
-   "inicio": 35.31,
-   "fin": 35.57,
+   "inicio": 30.41,
+   "fin": 30.82,
    "corte": true
   },
   {
    "texto": "Pero",
-   "inicio": 35.98,
-   "fin": 36.33,
+   "inicio": 31.33,
+   "fin": 31.62,
    "corte": false
   },
   {
    "texto": "esta",
-   "inicio": 36.33,
-   "fin": 36.67,
+   "inicio": 31.62,
+   "fin": 31.91,
    "corte": false
   },
   {
    "texto": "semana,",
-   "inicio": 36.67,
-   "fin": 37.13,
+   "inicio": 31.91,
+   "fin": 32.3,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 37.13,
-   "fin": 37.36,
+   "inicio": 32.3,
+   "fin": 32.49,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 37.36,
-   "fin": 37.59,
+   "inicio": 32.49,
+   "fin": 32.68,
    "corte": false
   },
   {
    "texto": "Casa",
-   "inicio": 37.6,
-   "fin": 37.94,
+   "inicio": 32.68,
+   "fin": 32.97,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 37.94,
-   "fin": 38.17,
+   "inicio": 32.97,
+   "fin": 33.16,
    "corte": false
   },
   {
    "texto": "Nariño,",
-   "inicio": 38.17,
-   "fin": 38.63,
+   "inicio": 33.16,
+   "fin": 33.55,
    "corte": false
   },
   {
    "texto": "apareció",
-   "inicio": 38.63,
-   "fin": 39.21,
+   "inicio": 33.55,
+   "fin": 34.03,
    "corte": false
   },
   {
    "texto": "un",
-   "inicio": 39.21,
-   "fin": 39.44,
+   "inicio": 34.03,
+   "fin": 34.22,
    "corte": false
   },
   {
    "texto": "hueco",
-   "inicio": 39.44,
-   "fin": 39.84,
+   "inicio": 34.23,
+   "fin": 34.56,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 39.84,
-   "fin": 40.07,
+   "inicio": 34.56,
+   "fin": 34.75,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 40.07,
-   "fin": 40.3,
+   "inicio": 34.76,
+   "fin": 34.95,
    "corte": false
   },
   {
    "texto": "pared.",
-   "inicio": 40.3,
-   "fin": 40.7,
+   "inicio": 34.95,
+   "fin": 35.29,
    "corte": true
   },
   {
    "texto": "Petro",
-   "inicio": 41.16,
-   "fin": 41.49,
+   "inicio": 35.69,
+   "fin": 36.02,
    "corte": false
   },
   {
    "texto": "denunció",
-   "inicio": 41.49,
-   "fin": 41.96,
+   "inicio": 36.02,
+   "fin": 36.5,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 41.96,
-   "fin": 42.2,
+   "inicio": 36.5,
+   "fin": 36.73,
    "corte": false
   },
   {
    "texto": "también",
-   "inicio": 42.2,
-   "fin": 42.62,
+   "inicio": 36.73,
+   "fin": 37.16,
    "corte": false
   },
   {
    "texto": "desaparecieron",
-   "inicio": 42.62,
-   "fin": 43.66,
+   "inicio": 37.16,
+   "fin": 37.92,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 43.66,
-   "fin": 43.89,
+   "inicio": 37.92,
+   "fin": 38.16,
    "corte": false
   },
   {
    "texto": "retratos",
-   "inicio": 43.89,
-   "fin": 44.36,
+   "inicio": 38.16,
+   "fin": 38.63,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 44.36,
-   "fin": 44.55,
+   "inicio": 38.63,
+   "fin": 38.82,
    "corte": false
   },
   {
    "texto": "Juan",
-   "inicio": 44.55,
-   "fin": 44.84,
+   "inicio": 38.82,
+   "fin": 39.1,
    "corte": false
   },
   {
    "texto": "José",
-   "inicio": 44.84,
-   "fin": 45.12,
+   "inicio": 39.1,
+   "fin": 39.39,
    "corte": false
   },
   {
    "texto": "Nieto,",
-   "inicio": 45.12,
-   "fin": 45.45,
+   "inicio": 39.39,
+   "fin": 39.72,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 45.45,
-   "fin": 45.64,
+   "inicio": 39.72,
+   "fin": 39.91,
    "corte": false
   },
   {
    "texto": "primer",
-   "inicio": 45.64,
-   "fin": 46.01,
+   "inicio": 39.91,
+   "fin": 40.29,
    "corte": false
   },
   {
    "texto": "presidente",
-   "inicio": 46.02,
-   "fin": 47.01,
+   "inicio": 40.29,
+   "fin": 40.86,
    "corte": false
   },
   {
    "texto": "negro,",
-   "inicio": 47.01,
-   "fin": 47.34,
+   "inicio": 40.86,
+   "fin": 41.19,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 47.34,
-   "fin": 47.48,
+   "inicio": 41.19,
+   "fin": 41.33,
    "corte": false
   },
   {
    "texto": "del",
-   "inicio": 47.48,
-   "fin": 47.72,
+   "inicio": 41.33,
+   "fin": 41.57,
    "corte": false
   },
   {
    "texto": "general",
-   "inicio": 47.72,
-   "fin": 48.14,
+   "inicio": 41.57,
+   "fin": 42.0,
    "corte": false
   },
   {
    "texto": "Melo.",
-   "inicio": 48.14,
-   "fin": 48.42,
+   "inicio": 42.0,
+   "fin": 42.28,
    "corte": true
   },
   {
    "texto": "Según",
-   "inicio": 48.86,
-   "fin": 49.13,
+   "inicio": 42.68,
+   "fin": 43.03,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 49.13,
-   "fin": 49.28,
+   "inicio": 43.03,
+   "fin": 43.23,
    "corte": false
   },
   {
    "texto": "periodista",
-   "inicio": 49.28,
-   "fin": 49.74,
+   "inicio": 43.23,
+   "fin": 43.83,
    "corte": false
   },
   {
    "texto": "Jacobo",
-   "inicio": 49.75,
-   "fin": 50.05,
+   "inicio": 43.83,
+   "fin": 44.23,
    "corte": false
   },
   {
    "texto": "Solano,",
-   "inicio": 50.05,
-   "fin": 50.36,
+   "inicio": 44.23,
+   "fin": 44.63,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 50.36,
-   "fin": 50.51,
+   "inicio": 44.64,
+   "fin": 44.84,
    "corte": false
   },
   {
    "texto": "orden",
-   "inicio": 50.51,
-   "fin": 50.78,
+   "inicio": 44.84,
+   "fin": 45.19,
    "corte": false
   },
   {
    "texto": "habría",
-   "inicio": 50.78,
-   "fin": 51.09,
+   "inicio": 45.19,
+   "fin": 45.59,
    "corte": false
   },
   {
    "texto": "salido",
-   "inicio": 51.09,
-   "fin": 51.39,
+   "inicio": 45.59,
+   "fin": 45.99,
    "corte": false
   },
   {
    "texto": "del",
-   "inicio": 51.4,
-   "fin": 51.59,
+   "inicio": 45.99,
+   "fin": 46.24,
    "corte": false
   },
   {
    "texto": "Dapre.",
-   "inicio": 51.59,
-   "fin": 51.86,
+   "inicio": 46.24,
+   "fin": 46.59,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 52.21,
-   "fin": 52.29,
+   "inicio": 46.93,
+   "fin": 47.06,
    "corte": false
   },
   {
    "texto": "un",
-   "inicio": 52.29,
-   "fin": 52.39,
+   "inicio": 47.06,
+   "fin": 47.23,
    "corte": false
   },
   {
    "texto": "video",
-   "inicio": 52.39,
-   "fin": 52.58,
+   "inicio": 47.23,
+   "fin": 47.52,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 52.58,
-   "fin": 52.71,
+   "inicio": 47.52,
+   "fin": 47.73,
    "corte": false
   },
   {
    "texto": "compartió",
-   "inicio": 52.71,
-   "fin": 53.0,
+   "inicio": 47.73,
+   "fin": 48.19,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 53.0,
-   "fin": 53.1,
+   "inicio": 48.2,
+   "fin": 48.36,
    "corte": false
   },
   {
    "texto": "presidente",
-   "inicio": 53.1,
-   "fin": 53.42,
+   "inicio": 48.36,
+   "fin": 48.87,
    "corte": false
   },
   {
    "texto": "De",
-   "inicio": 53.42,
-   "fin": 53.52,
+   "inicio": 48.87,
+   "fin": 49.04,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 53.52,
-   "fin": 53.63,
+   "inicio": 49.04,
+   "fin": 49.2,
    "corte": false
   },
   {
    "texto": "Espriella",
-   "inicio": 53.63,
-   "fin": 53.91,
+   "inicio": 49.21,
+   "fin": 49.67,
    "corte": false
   },
   {
    "texto": "muestra",
-   "inicio": 53.91,
-   "fin": 54.15,
+   "inicio": 49.67,
+   "fin": 50.05,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 54.15,
-   "fin": 54.26,
+   "inicio": 50.05,
+   "fin": 50.21,
    "corte": false
   },
   {
    "texto": "pared",
-   "inicio": 54.26,
-   "fin": 54.44,
+   "inicio": 50.21,
+   "fin": 50.51,
    "corte": false
   },
   {
    "texto": "vacía.",
-   "inicio": 54.44,
-   "fin": 54.62,
+   "inicio": 50.51,
+   "fin": 50.8,
    "corte": true
   },
   {
    "texto": "Pero",
-   "inicio": 55.09,
-   "fin": 55.46,
+   "inicio": 51.2,
+   "fin": 51.49,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 55.46,
-   "fin": 55.72,
+   "inicio": 51.49,
+   "fin": 51.68,
    "corte": false
   },
   {
    "texto": "Presidencia",
-   "inicio": 55.72,
-   "fin": 56.54,
+   "inicio": 51.68,
+   "fin": 52.3,
    "corte": false
   },
   {
    "texto": "no",
-   "inicio": 56.54,
-   "fin": 56.79,
+   "inicio": 52.3,
+   "fin": 52.5,
    "corte": false
   },
   {
    "texto": "ha",
-   "inicio": 56.79,
-   "fin": 57.04,
+   "inicio": 52.5,
+   "fin": 52.69,
    "corte": false
   },
   {
    "texto": "explicado",
-   "inicio": 57.05,
-   "fin": 57.74,
+   "inicio": 52.69,
+   "fin": 53.22,
    "corte": false
   },
   {
    "texto": "si",
-   "inicio": 57.74,
-   "fin": 57.99,
+   "inicio": 53.22,
+   "fin": 53.41,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 57.99,
-   "fin": 58.31,
+   "inicio": 53.41,
+   "fin": 53.65,
    "corte": false
   },
   {
    "texto": "cuadros",
-   "inicio": 58.31,
-   "fin": 58.88,
+   "inicio": 53.65,
+   "fin": 54.08,
    "corte": false
   },
   {
    "texto": "fueron",
-   "inicio": 58.88,
-   "fin": 59.38,
+   "inicio": 54.08,
+   "fin": 54.47,
    "corte": false
   },
   {
    "texto": "guardados,",
-   "inicio": 59.39,
-   "fin": 60.08,
+   "inicio": 54.47,
+   "fin": 54.99,
    "corte": false
   },
   {
    "texto": "trasladados",
-   "inicio": 60.08,
-   "fin": 60.9,
+   "inicio": 55.0,
+   "fin": 55.62,
    "corte": false
   },
   {
    "texto": "o",
-   "inicio": 60.9,
-   "fin": 61.09,
+   "inicio": 55.62,
+   "fin": 55.76,
    "corte": false
   },
   {
    "texto": "retirados",
-   "inicio": 61.09,
-   "fin": 61.79,
+   "inicio": 55.76,
+   "fin": 56.29,
    "corte": false
   },
   {
    "texto": "para",
-   "inicio": 61.79,
-   "fin": 62.52,
+   "inicio": 56.29,
+   "fin": 56.58,
    "corte": false
   },
   {
    "texto": "siempre.",
-   "inicio": 62.52,
-   "fin": 63.09,
+   "inicio": 56.58,
+   "fin": 57.01,
    "corte": true
   },
   {
    "texto": "Una",
-   "inicio": 63.41,
-   "fin": 63.73,
+   "inicio": 57.4,
+   "fin": 57.62,
    "corte": false
   },
   {
    "texto": "congresista",
-   "inicio": 63.73,
-   "fin": 64.56,
+   "inicio": 57.62,
+   "fin": 58.19,
    "corte": false
   },
   {
    "texto": "ya",
-   "inicio": 64.56,
-   "fin": 64.81,
+   "inicio": 58.19,
+   "fin": 58.36,
    "corte": false
   },
   {
    "texto": "anunció",
-   "inicio": 64.81,
-   "fin": 65.39,
+   "inicio": 58.37,
+   "fin": 58.76,
    "corte": false
   },
   {
    "texto": "acciones",
-   "inicio": 65.39,
-   "fin": 66.32,
+   "inicio": 58.76,
+   "fin": 59.2,
    "corte": false
   },
   {
    "texto": "legales",
-   "inicio": 66.32,
-   "fin": 66.9,
+   "inicio": 59.2,
+   "fin": 59.59,
    "corte": false
   },
   {
    "texto": "para",
-   "inicio": 66.9,
-   "fin": 67.28,
+   "inicio": 59.59,
+   "fin": 59.85,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 67.28,
-   "fin": 67.6,
+   "inicio": 59.86,
+   "fin": 60.07,
    "corte": false
   },
   {
    "texto": "vuelvan.",
-   "inicio": 67.6,
-   "fin": 68.17,
+   "inicio": 60.07,
+   "fin": 60.47,
    "corte": true
   },
   {
    "texto": "¿Tú",
-   "inicio": 68.66,
-   "fin": 68.86,
+   "inicio": 60.97,
+   "fin": 61.16,
    "corte": false
   },
   {
    "texto": "qué",
-   "inicio": 68.87,
-   "fin": 69.12,
+   "inicio": 61.16,
+   "fin": 61.39,
    "corte": false
   },
   {
    "texto": "crees:",
-   "inicio": 69.12,
-   "fin": 69.48,
+   "inicio": 61.4,
+   "fin": 62.01,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 69.49,
-   "fin": 69.69,
+   "inicio": 62.01,
+   "fin": 62.2,
    "corte": false
   },
   {
    "texto": "cuadro",
-   "inicio": 69.69,
-   "fin": 70.11,
+   "inicio": 62.2,
+   "fin": 62.57,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 70.11,
-   "fin": 70.31,
+   "inicio": 62.57,
+   "fin": 62.76,
    "corte": false
   },
   {
    "texto": "75",
-   "inicio": 70.31,
-   "fin": 70.83,
+   "inicio": 62.76,
+   "fin": 63.23,
    "corte": false
   },
   {
    "texto": "millones",
-   "inicio": 70.83,
-   "fin": 71.35,
+   "inicio": 63.23,
+   "fin": 63.7,
    "corte": false
   },
   {
    "texto": "debe",
-   "inicio": 71.35,
-   "fin": 71.66,
+   "inicio": 63.7,
+   "fin": 63.98,
    "corte": false
   },
   {
    "texto": "volver",
-   "inicio": 71.66,
-   "fin": 72.07,
+   "inicio": 63.98,
+   "fin": 64.36,
    "corte": false
   },
   {
    "texto": "a",
-   "inicio": 72.07,
-   "fin": 72.23,
+   "inicio": 64.36,
+   "fin": 64.5,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 72.23,
-   "fin": 72.43,
+   "inicio": 64.5,
+   "fin": 64.69,
    "corte": false
   },
   {
    "texto": "pared?",
-   "inicio": 72.44,
-   "fin": 72.8,
+   "inicio": 64.69,
+   "fin": 65.02,
    "corte": true
   },
   {
    "texto": "Te",
-   "inicio": 73.28,
-   "fin": 73.42,
+   "inicio": 65.52,
+   "fin": 65.69,
    "corte": false
   },
   {
    "texto": "leo",
-   "inicio": 73.42,
-   "fin": 73.59,
+   "inicio": 65.69,
+   "fin": 65.91,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 73.59,
-   "fin": 73.73,
+   "inicio": 65.91,
+   "fin": 66.08,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 73.73,
-   "fin": 73.9,
+   "inicio": 66.08,
+   "fin": 66.3,
    "corte": false
   },
   {
    "texto": "comentarios,",
-   "inicio": 73.9,
-   "fin": 74.35,
+   "inicio": 66.3,
+   "fin": 67.12,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 74.35,
-   "fin": 74.45,
+   "inicio": 67.13,
+   "fin": 67.26,
    "corte": false
   },
   {
    "texto": "sígueme",
-   "inicio": 74.45,
-   "fin": 75.01,
+   "inicio": 67.26,
+   "fin": 67.65,
    "corte": false
   },
   {
    "texto": "para",
-   "inicio": 75.01,
-   "fin": 75.22,
+   "inicio": 67.65,
+   "fin": 67.91,
    "corte": false
   },
   {
    "texto": "más.",
-   "inicio": 75.22,
-   "fin": 75.39,
+   "inicio": 67.91,
+   "fin": 68.13,
    "corte": true
   }
  ],
@@ -1085,93 +1085,93 @@
   {
    "texto": "Pagaron 75 millones de pesos por un cuadro.",
    "inicio": 0.0,
-   "fin": 3.99
+   "fin": 3.61
   },
   {
    "texto": "Y ahora el cuadro desapareció.",
-   "inicio": 4.45,
-   "fin": 6.85
+   "inicio": 4.06,
+   "fin": 6.47
   },
   {
    "texto": "Es el retrato oficial de Gustavo Petro.",
-   "inicio": 7.34,
-   "fin": 9.75
+   "inicio": 7.02,
+   "fin": 9.14
   },
   {
    "texto": "Lo develaron el 3 de agosto, cuatro días antes de dejar la presidencia.",
-   "inicio": 10.18,
-   "fin": 15.68
+   "inicio": 9.49,
+   "fin": 13.47
   },
   {
    "texto": "Traje blanco, tenis y mariposas amarillas.",
-   "inicio": 16.17,
-   "fin": 19.92
+   "inicio": 13.89,
+   "fin": 16.84
   },
   {
    "texto": "Y es el retrato más caro de la galería de expresidentes.",
-   "inicio": 20.28,
-   "fin": 26.18
+   "inicio": 17.24,
+   "fin": 20.4
   },
   {
    "texto": "El de Uribe costó unos 18 millones.",
-   "inicio": 26.62,
-   "fin": 28.97
+   "inicio": 20.71,
+   "fin": 22.92
   },
   {
    "texto": "El de Santos, 23.",
-   "inicio": 29.41,
-   "fin": 31.22
+   "inicio": 23.18,
+   "fin": 24.7
   },
   {
    "texto": "El de Duque, 52.",
-   "inicio": 31.69,
-   "fin": 32.7
+   "inicio": 25.02,
+   "fin": 26.67
   },
   {
    "texto": "Y el de Petro, 75: cuatro veces el de Uribe.",
-   "inicio": 33.13,
-   "fin": 35.57
+   "inicio": 27.0,
+   "fin": 30.82
   },
   {
    "texto": "Pero esta semana, en la Casa de Nariño, apareció un hueco en la pared.",
-   "inicio": 35.98,
-   "fin": 40.7
+   "inicio": 31.33,
+   "fin": 35.29
   },
   {
    "texto": "Petro denunció que también desaparecieron los retratos de Juan José Nieto, el primer presidente negro, y del general Melo.",
-   "inicio": 41.16,
-   "fin": 48.42
+   "inicio": 35.69,
+   "fin": 42.28
   },
   {
    "texto": "Según el periodista Jacobo Solano, la orden habría salido del Dapre.",
-   "inicio": 48.86,
-   "fin": 51.86
+   "inicio": 42.68,
+   "fin": 46.59
   },
   {
    "texto": "Y un video que compartió el presidente De la Espriella muestra la pared vacía.",
-   "inicio": 52.21,
-   "fin": 54.62
+   "inicio": 46.93,
+   "fin": 50.8
   },
   {
    "texto": "Pero la Presidencia no ha explicado si los cuadros fueron guardados, trasladados o retirados para siempre.",
-   "inicio": 55.09,
-   "fin": 63.09
+   "inicio": 51.2,
+   "fin": 57.01
   },
   {
    "texto": "Una congresista ya anunció acciones legales para que vuelvan.",
-   "inicio": 63.41,
-   "fin": 68.17
+   "inicio": 57.4,
+   "fin": 60.47
   },
   {
    "texto": "¿Tú qué crees: el cuadro de 75 millones debe volver a la pared?",
-   "inicio": 68.66,
-   "fin": 72.8
+   "inicio": 60.97,
+   "fin": 65.02
   },
   {
    "texto": "Te leo en los comentarios, y sígueme para más.",
-   "inicio": 73.28,
-   "fin": 75.39
+   "inicio": 65.52,
+   "fin": 68.13
   }
  ],
- "duracion": 75.39
+ "duracion": 68.13
 }

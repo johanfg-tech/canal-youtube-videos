@@ -31,9 +31,10 @@ import { drakeTesoro } from "./drakeTesoro";
 import { poyais } from "./poyais";
 import { rockefeller } from "./rockefeller";
 import { petroRetrato } from "./petroRetrato";
+import { talibanes } from "./talibanes";
 
 export const HISTORIAS_FLOW: HistoriaFlow[] = [
   apple, torre, pepsiAvion, pepsiFlota, loteria, clipRojo, blockbuster,
   mansaMusa, huntPlata, nauru, errorDedo, mcdonalds, manhattan, bitcoinsBasura,
-  salvatorMundi, paseVuelos, fordCadena, enron, primerSms, panAm, leySeca, orangeCounty, apolo17, ibmLenovo, viruela, nobelDinamita, chinaOmc, monaLisa, drakeTesoro, poyais, rockefeller, petroRetrato,
+  salvatorMundi, paseVuelos, fordCadena, enron, primerSms, panAm, leySeca, orangeCounty, apolo17, ibmLenovo, viruela, nobelDinamita, chinaOmc, monaLisa, drakeTesoro, poyais, rockefeller, petroRetrato, talibanes,
 ];

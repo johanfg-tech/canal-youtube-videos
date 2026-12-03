@@ -1,0 +1,1108 @@
+{
+ "palabras": [
+  {
+   "texto": "Bienvenidos",
+   "inicio": 0.0,
+   "fin": 0.66,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 0.66,
+   "fin": 0.87,
+   "corte": false
+  },
+  {
+   "texto": "calendario",
+   "inicio": 0.87,
+   "fin": 1.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.48,
+   "fin": 1.68,
+   "corte": false
+  },
+  {
+   "texto": "historias",
+   "inicio": 1.68,
+   "fin": 2.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.25,
+   "fin": 2.45,
+   "corte": false
+  },
+  {
+   "texto": "Adviento:",
+   "inicio": 2.45,
+   "fin": 3.4,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 3.4,
+   "fin": 3.71,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 3.71,
+   "fin": 3.96,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.96,
+   "fin": 4.16,
+   "corte": false
+  },
+  {
+   "texto": "diciembre,",
+   "inicio": 4.17,
+   "fin": 4.73,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 4.73,
+   "fin": 4.98,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 4.98,
+   "fin": 5.49,
+   "corte": false
+  },
+  {
+   "texto": "real",
+   "inicio": 5.49,
+   "fin": 5.8,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 5.8,
+   "fin": 6.05,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 6.05,
+   "fin": 6.36,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 6.36,
+   "fin": 6.61,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 6.61,
+   "fin": 6.97,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 6.97,
+   "fin": 7.23,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 7.73,
+   "fin": 7.98,
+   "corte": false
+  },
+  {
+   "texto": "abrimos",
+   "inicio": 7.98,
+   "fin": 8.42,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 8.42,
+   "fin": 8.62,
+   "corte": false
+  },
+  {
+   "texto": "puerta",
+   "inicio": 8.62,
+   "fin": 9.01,
+   "corte": false
+  },
+  {
+   "texto": "15:",
+   "inicio": 9.02,
+   "fin": 9.51,
+   "corte": false
+  },
+  {
+   "texto": "Lo",
+   "inicio": 9.51,
+   "fin": 10.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 10.13,
+   "fin": 10.38,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 10.38,
+   "fin": 10.57,
+   "corte": false
+  },
+  {
+   "texto": "viento",
+   "inicio": 10.57,
+   "fin": 10.97,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 10.97,
+   "fin": 11.17,
+   "corte": false
+  },
+  {
+   "texto": "llevó.",
+   "inicio": 11.17,
+   "fin": 11.51,
+   "corte": true
+  },
+  {
+   "texto": "15",
+   "inicio": 12.15,
+   "fin": 12.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.82,
+   "fin": 13.09,
+   "corte": false
+  },
+  {
+   "texto": "diciembre",
+   "inicio": 13.09,
+   "fin": 13.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.82,
+   "fin": 14.09,
+   "corte": false
+  },
+  {
+   "texto": "1939.",
+   "inicio": 14.09,
+   "fin": 14.89,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 15.35,
+   "fin": 15.53,
+   "corte": false
+  },
+  {
+   "texto": "estrenó",
+   "inicio": 15.53,
+   "fin": 15.95,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.95,
+   "fin": 16.14,
+   "corte": false
+  },
+  {
+   "texto": "película",
+   "inicio": 16.14,
+   "fin": 16.61,
+   "corte": false
+  },
+  {
+   "texto": "que,",
+   "inicio": 16.61,
+   "fin": 16.84,
+   "corte": false
+  },
+  {
+   "texto": "ajustando",
+   "inicio": 16.84,
+   "fin": 17.35,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 17.36,
+   "fin": 17.54,
+   "corte": false
+  },
+  {
+   "texto": "inflación,",
+   "inicio": 17.54,
+   "fin": 18.06,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 18.06,
+   "fin": 18.29,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 18.29,
+   "fin": 18.66,
+   "corte": false
+  },
+  {
+   "texto": "ha",
+   "inicio": 18.66,
+   "fin": 18.85,
+   "corte": false
+  },
+  {
+   "texto": "ganado",
+   "inicio": 18.85,
+   "fin": 19.22,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 19.22,
+   "fin": 19.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.41,
+   "fin": 19.6,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 19.6,
+   "fin": 20.06,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 20.06,
+   "fin": 20.3,
+   "corte": false
+  },
+  {
+   "texto": "cine.",
+   "inicio": 20.3,
+   "fin": 20.58,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 20.96,
+   "fin": 21.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.14,
+   "fin": 21.36,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 21.36,
+   "fin": 21.54,
+   "corte": false
+  },
+  {
+   "texto": "viento",
+   "inicio": 21.54,
+   "fin": 21.9,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 21.9,
+   "fin": 22.08,
+   "corte": false
+  },
+  {
+   "texto": "llevó.",
+   "inicio": 22.08,
+   "fin": 22.39,
+   "corte": true
+  },
+  {
+   "texto": "Atlanta",
+   "inicio": 22.87,
+   "fin": 23.28,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 23.29,
+   "fin": 23.47,
+   "corte": false
+  },
+  {
+   "texto": "paralizó:",
+   "inicio": 23.47,
+   "fin": 23.94,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 23.94,
+   "fin": 24.12,
+   "corte": false
+  },
+  {
+   "texto": "millón",
+   "inicio": 24.13,
+   "fin": 24.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.95,
+   "fin": 25.13,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 25.13,
+   "fin": 25.6,
+   "corte": false
+  },
+  {
+   "texto": "llenaron",
+   "inicio": 25.6,
+   "fin": 26.07,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 26.07,
+   "fin": 26.3,
+   "corte": false
+  },
+  {
+   "texto": "calles",
+   "inicio": 26.3,
+   "fin": 26.67,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 26.68,
+   "fin": 26.95,
+   "corte": false
+  },
+  {
+   "texto": "ver",
+   "inicio": 26.96,
+   "fin": 27.19,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 27.19,
+   "fin": 27.33,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 27.33,
+   "fin": 27.56,
+   "corte": false
+  },
+  {
+   "texto": "estrellas.",
+   "inicio": 27.56,
+   "fin": 28.08,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 28.46,
+   "fin": 28.65,
+   "corte": false
+  },
+  {
+   "texto": "productor",
+   "inicio": 28.65,
+   "fin": 29.16,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 29.16,
+   "fin": 29.49,
+   "corte": false
+  },
+  {
+   "texto": "pagado",
+   "inicio": 29.49,
+   "fin": 29.86,
+   "corte": false
+  },
+  {
+   "texto": "50.000",
+   "inicio": 29.87,
+   "fin": 30.47,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 30.47,
+   "fin": 30.89,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 30.9,
+   "fin": 31.13,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 31.13,
+   "fin": 31.36,
+   "corte": false
+  },
+  {
+   "texto": "derechos",
+   "inicio": 31.36,
+   "fin": 31.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.83,
+   "fin": 32.02,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 32.02,
+   "fin": 32.2,
+   "corte": false
+  },
+  {
+   "texto": "novela,",
+   "inicio": 32.21,
+   "fin": 32.86,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 32.86,
+   "fin": 33.05,
+   "corte": false
+  },
+  {
+   "texto": "récord",
+   "inicio": 33.05,
+   "fin": 33.42,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.43,
+   "fin": 33.61,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 33.61,
+   "fin": 33.85,
+   "corte": false
+  },
+  {
+   "texto": "época.",
+   "inicio": 33.85,
+   "fin": 34.17,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 34.62,
+   "fin": 34.86,
+   "corte": false
+  },
+  {
+   "texto": "película",
+   "inicio": 34.86,
+   "fin": 35.46,
+   "corte": false
+  },
+  {
+   "texto": "costó",
+   "inicio": 35.46,
+   "fin": 35.88,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 35.88,
+   "fin": 36.25,
+   "corte": false
+  },
+  {
+   "texto": "4",
+   "inicio": 36.25,
+   "fin": 36.79,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 36.79,
+   "fin": 37.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.4,
+   "fin": 37.64,
+   "corte": false
+  },
+  {
+   "texto": "dólares,",
+   "inicio": 37.64,
+   "fin": 38.18,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 38.18,
+   "fin": 38.48,
+   "corte": false
+  },
+  {
+   "texto": "locura",
+   "inicio": 38.48,
+   "fin": 38.97,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 38.97,
+   "fin": 39.33,
+   "corte": false
+  },
+  {
+   "texto": "1939,",
+   "inicio": 39.33,
+   "fin": 40.05,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 40.05,
+   "fin": 40.52,
+   "corte": false
+  },
+  {
+   "texto": "duraba",
+   "inicio": 40.52,
+   "fin": 41.01,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 41.01,
+   "fin": 41.37,
+   "corte": false
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 41.37,
+   "fin": 41.85,
+   "corte": false
+  },
+  {
+   "texto": "horas.",
+   "inicio": 41.85,
+   "fin": 42.28,
+   "corte": true
+  },
+  {
+   "texto": "Muchos",
+   "inicio": 42.67,
+   "fin": 43.0,
+   "corte": false
+  },
+  {
+   "texto": "pensaron",
+   "inicio": 43.01,
+   "fin": 43.43,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.43,
+   "fin": 43.64,
+   "corte": false
+  },
+  {
+   "texto": "sería",
+   "inicio": 43.64,
+   "fin": 43.93,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 43.93,
+   "fin": 44.1,
+   "corte": false
+  },
+  {
+   "texto": "desastre.",
+   "inicio": 44.1,
+   "fin": 44.52,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 44.93,
+   "fin": 45.32,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 45.33,
+   "fin": 45.65,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 45.66,
+   "fin": 45.92,
+   "corte": false
+  },
+  {
+   "texto": "éxito",
+   "inicio": 45.92,
+   "fin": 46.38,
+   "corte": false
+  },
+  {
+   "texto": "enorme",
+   "inicio": 46.38,
+   "fin": 46.91,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 46.91,
+   "fin": 47.11,
+   "corte": false
+  },
+  {
+   "texto": "ganó",
+   "inicio": 47.11,
+   "fin": 47.5,
+   "corte": false
+  },
+  {
+   "texto": "ocho",
+   "inicio": 47.5,
+   "fin": 47.9,
+   "corte": false
+  },
+  {
+   "texto": "Óscar.",
+   "inicio": 47.9,
+   "fin": 48.36,
+   "corte": true
+  },
+  {
+   "texto": "Hattie",
+   "inicio": 48.8,
+   "fin": 49.14,
+   "corte": false
+  },
+  {
+   "texto": "McDaniel",
+   "inicio": 49.14,
+   "fin": 49.56,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 49.56,
+   "fin": 49.77,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 49.77,
+   "fin": 49.94,
+   "corte": false
+  },
+  {
+   "texto": "primera",
+   "inicio": 49.94,
+   "fin": 50.32,
+   "corte": false
+  },
+  {
+   "texto": "persona",
+   "inicio": 50.32,
+   "fin": 50.7,
+   "corte": false
+  },
+  {
+   "texto": "negra",
+   "inicio": 50.7,
+   "fin": 51.0,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 51.0,
+   "fin": 51.17,
+   "corte": false
+  },
+  {
+   "texto": "ganar",
+   "inicio": 51.17,
+   "fin": 51.46,
+   "corte": false
+  },
+  {
+   "texto": "uno,",
+   "inicio": 51.47,
+   "fin": 51.68,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 51.68,
+   "fin": 52.3,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 52.3,
+   "fin": 52.47,
+   "corte": false
+  },
+  {
+   "texto": "pudo",
+   "inicio": 52.47,
+   "fin": 52.72,
+   "corte": false
+  },
+  {
+   "texto": "ir",
+   "inicio": 52.72,
+   "fin": 52.89,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 52.89,
+   "fin": 53.06,
+   "corte": false
+  },
+  {
+   "texto": "estreno",
+   "inicio": 53.06,
+   "fin": 53.44,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 53.44,
+   "fin": 53.61,
+   "corte": false
+  },
+  {
+   "texto": "Atlanta",
+   "inicio": 53.61,
+   "fin": 53.99,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 53.99,
+   "fin": 54.2,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 54.2,
+   "fin": 54.37,
+   "corte": false
+  },
+  {
+   "texto": "segregación",
+   "inicio": 54.37,
+   "fin": 54.92,
+   "corte": false
+  },
+  {
+   "texto": "racial.",
+   "inicio": 54.92,
+   "fin": 55.26,
+   "corte": true
+  },
+  {
+   "texto": "Ajustando",
+   "inicio": 55.75,
+   "fin": 56.34,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 56.34,
+   "fin": 56.55,
+   "corte": false
+  },
+  {
+   "texto": "inflación,",
+   "inicio": 56.56,
+   "fin": 57.15,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 57.15,
+   "fin": 57.36,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 57.36,
+   "fin": 57.63,
+   "corte": false
+  },
+  {
+   "texto": "recaudó",
+   "inicio": 57.63,
+   "fin": 58.12,
+   "corte": false
+  },
+  {
+   "texto": "supera",
+   "inicio": 58.12,
+   "fin": 58.55,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 58.55,
+   "fin": 58.71,
+   "corte": false
+  },
+  {
+   "texto": "Avatar",
+   "inicio": 58.71,
+   "fin": 59.14,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 59.14,
+   "fin": 59.3,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 59.3,
+   "fin": 59.46,
+   "corte": false
+  },
+  {
+   "texto": "Titanic.",
+   "inicio": 59.47,
+   "fin": 59.95,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 60.4,
+   "fin": 60.53,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 60.53,
+   "fin": 60.65,
+   "corte": false
+  },
+  {
+   "texto": "has",
+   "inicio": 60.65,
+   "fin": 60.8,
+   "corte": false
+  },
+  {
+   "texto": "visto",
+   "inicio": 60.81,
+   "fin": 61.02,
+   "corte": false
+  },
+  {
+   "texto": "entera?",
+   "inicio": 61.02,
+   "fin": 61.27,
+   "corte": true
+  },
+  {
+   "texto": "Mañana",
+   "inicio": 61.69,
+   "fin": 62.1,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 62.1,
+   "fin": 62.31,
+   "corte": false
+  },
+  {
+   "texto": "abre",
+   "inicio": 62.31,
+   "fin": 62.62,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 62.62,
+   "fin": 62.82,
+   "corte": false
+  },
+  {
+   "texto": "puerta",
+   "inicio": 62.82,
+   "fin": 63.24,
+   "corte": false
+  },
+  {
+   "texto": "16.",
+   "inicio": 63.24,
+   "fin": 63.76,
+   "corte": true
+  },
+  {
+   "texto": "Sígueme",
+   "inicio": 64.06,
+   "fin": 64.52,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 64.52,
+   "fin": 64.83,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 64.83,
+   "fin": 65.03,
+   "corte": false
+  },
+  {
+   "texto": "perdértela.",
+   "inicio": 65.03,
+   "fin": 65.65,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Bienvenidos al calendario de historias de Adviento: cada día de diciembre, una historia real que pasó ese mismo día.",
+   "inicio": 0.0,
+   "fin": 7.23
+  },
+  {
+   "texto": "Hoy abrimos la puerta 15: Lo que el viento se llevó.",
+   "inicio": 7.73,
+   "fin": 11.51
+  },
+  {
+   "texto": "15 de diciembre de 1939.",
+   "inicio": 12.15,
+   "fin": 14.89
+  },
+  {
+   "texto": "Se estrenó la película que, ajustando la inflación, más dinero ha ganado en la historia del cine.",
+   "inicio": 15.35,
+   "fin": 20.58
+  },
+  {
+   "texto": "Lo que el viento se llevó.",
+   "inicio": 20.96,
+   "fin": 22.39
+  },
+  {
+   "texto": "Atlanta se paralizó: un millón de personas llenaron las calles para ver a las estrellas.",
+   "inicio": 22.87,
+   "fin": 28.08
+  },
+  {
+   "texto": "El productor había pagado 50.000 dólares por los derechos de la novela, un récord en esa época.",
+   "inicio": 28.46,
+   "fin": 34.17
+  },
+  {
+   "texto": "La película costó casi 4 millones de dólares, una locura para 1939, y duraba casi cuatro horas.",
+   "inicio": 34.62,
+   "fin": 42.28
+  },
+  {
+   "texto": "Muchos pensaron que sería un desastre.",
+   "inicio": 42.67,
+   "fin": 44.52
+  },
+  {
+   "texto": "Pero fue un éxito enorme y ganó ocho Óscar.",
+   "inicio": 44.93,
+   "fin": 48.36
+  },
+  {
+   "texto": "Hattie McDaniel fue la primera persona negra en ganar uno, aunque no pudo ir al estreno en Atlanta por la segregación racial.",
+   "inicio": 48.8,
+   "fin": 55.26
+  },
+  {
+   "texto": "Ajustando la inflación, lo que recaudó supera a Avatar y a Titanic.",
+   "inicio": 55.75,
+   "fin": 59.95
+  },
+  {
+   "texto": "¿Tú la has visto entera?",
+   "inicio": 60.4,
+   "fin": 61.27
+  },
+  {
+   "texto": "Mañana se abre la puerta 16.",
+   "inicio": 61.69,
+   "fin": 63.76
+  },
+  {
+   "texto": "Sígueme para no perdértela.",
+   "inicio": 64.06,
+   "fin": 65.65
+  }
+ ],
+ "duracion": 65.65
+}

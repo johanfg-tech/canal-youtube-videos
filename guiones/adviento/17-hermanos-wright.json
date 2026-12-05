@@ -1,0 +1,1114 @@
+{
+ "palabras": [
+  {
+   "texto": "Bienvenidos",
+   "inicio": 0.0,
+   "fin": 0.62,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 0.63,
+   "fin": 0.82,
+   "corte": false
+  },
+  {
+   "texto": "calendario",
+   "inicio": 0.82,
+   "fin": 1.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.4,
+   "fin": 1.59,
+   "corte": false
+  },
+  {
+   "texto": "historias",
+   "inicio": 1.59,
+   "fin": 2.12,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.12,
+   "fin": 2.31,
+   "corte": false
+  },
+  {
+   "texto": "Adviento:",
+   "inicio": 2.31,
+   "fin": 3.24,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 3.24,
+   "fin": 3.53,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 3.53,
+   "fin": 3.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.77,
+   "fin": 3.96,
+   "corte": false
+  },
+  {
+   "texto": "diciembre,",
+   "inicio": 3.96,
+   "fin": 4.49,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 4.49,
+   "fin": 4.73,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 4.73,
+   "fin": 5.21,
+   "corte": false
+  },
+  {
+   "texto": "real",
+   "inicio": 5.21,
+   "fin": 5.5,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 5.5,
+   "fin": 5.74,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 5.74,
+   "fin": 6.03,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 6.03,
+   "fin": 6.27,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 6.27,
+   "fin": 6.6,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 6.6,
+   "fin": 6.84,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 7.34,
+   "fin": 7.59,
+   "corte": false
+  },
+  {
+   "texto": "abrimos",
+   "inicio": 7.59,
+   "fin": 8.05,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 8.05,
+   "fin": 8.25,
+   "corte": false
+  },
+  {
+   "texto": "puerta",
+   "inicio": 8.25,
+   "fin": 8.65,
+   "corte": false
+  },
+  {
+   "texto": "17:",
+   "inicio": 8.66,
+   "fin": 9.16,
+   "corte": false
+  },
+  {
+   "texto": "El",
+   "inicio": 9.16,
+   "fin": 9.36,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 9.36,
+   "fin": 10.19,
+   "corte": false
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 10.19,
+   "fin": 10.54,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.55,
+   "fin": 10.75,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 10.75,
+   "fin": 11.0,
+   "corte": false
+  },
+  {
+   "texto": "Wright.",
+   "inicio": 11.0,
+   "fin": 11.4,
+   "corte": true
+  },
+  {
+   "texto": "17",
+   "inicio": 11.93,
+   "fin": 12.6,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.6,
+   "fin": 12.87,
+   "corte": false
+  },
+  {
+   "texto": "diciembre",
+   "inicio": 12.87,
+   "fin": 13.6,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.6,
+   "fin": 13.87,
+   "corte": false
+  },
+  {
+   "texto": "1903.",
+   "inicio": 13.87,
+   "fin": 14.67,
+   "corte": true
+  },
+  {
+   "texto": "Dos",
+   "inicio": 15.15,
+   "fin": 15.38,
+   "corte": false
+  },
+  {
+   "texto": "hermanos",
+   "inicio": 15.39,
+   "fin": 15.85,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 15.86,
+   "fin": 16.09,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 16.09,
+   "fin": 16.32,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 16.33,
+   "fin": 16.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.7,
+   "fin": 16.89,
+   "corte": false
+  },
+  {
+   "texto": "bicicletas",
+   "inicio": 16.89,
+   "fin": 17.45,
+   "corte": false
+  },
+  {
+   "texto": "lograron",
+   "inicio": 17.45,
+   "fin": 17.92,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 17.92,
+   "fin": 18.11,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 18.11,
+   "fin": 18.35,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 18.35,
+   "fin": 18.54,
+   "corte": false
+  },
+  {
+   "texto": "consiguió",
+   "inicio": 18.54,
+   "fin": 19.05,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 19.05,
+   "fin": 19.24,
+   "corte": false
+  },
+  {
+   "texto": "proyecto",
+   "inicio": 19.24,
+   "fin": 19.71,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 19.71,
+   "fin": 19.95,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 19.95,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 20.42,
+   "fin": 20.65,
+   "corte": false
+  },
+  {
+   "texto": "70",
+   "inicio": 20.65,
+   "fin": 21.12,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 21.12,
+   "fin": 21.45,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 21.45,
+   "fin": 21.69,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 21.69,
+   "fin": 22.06,
+   "corte": true
+  },
+  {
+   "texto": "Kitty",
+   "inicio": 22.59,
+   "fin": 22.96,
+   "corte": false
+  },
+  {
+   "texto": "Hawk,",
+   "inicio": 22.97,
+   "fin": 23.53,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 23.53,
+   "fin": 24.01,
+   "corte": false
+  },
+  {
+   "texto": "Unidos.",
+   "inicio": 24.01,
+   "fin": 24.43,
+   "corte": true
+  },
+  {
+   "texto": "Orville",
+   "inicio": 24.92,
+   "fin": 25.33,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.33,
+   "fin": 25.46,
+   "corte": false
+  },
+  {
+   "texto": "Wilbur",
+   "inicio": 25.47,
+   "fin": 25.83,
+   "corte": false
+  },
+  {
+   "texto": "Wright",
+   "inicio": 25.83,
+   "fin": 26.2,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 26.2,
+   "fin": 26.38,
+   "corte": false
+  },
+  {
+   "texto": "tienen",
+   "inicio": 26.38,
+   "fin": 26.75,
+   "corte": false
+  },
+  {
+   "texto": "título",
+   "inicio": 26.75,
+   "fin": 27.11,
+   "corte": false
+  },
+  {
+   "texto": "universitario",
+   "inicio": 27.11,
+   "fin": 27.8,
+   "corte": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 27.8,
+   "fin": 27.98,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 27.98,
+   "fin": 28.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.35,
+   "fin": 28.53,
+   "corte": false
+  },
+  {
+   "texto": "nadie:",
+   "inicio": 28.53,
+   "fin": 28.85,
+   "corte": false
+  },
+  {
+   "texto": "pagan",
+   "inicio": 28.86,
+   "fin": 29.56,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 29.56,
+   "fin": 29.83,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 29.83,
+   "fin": 30.06,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 30.06,
+   "fin": 30.24,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 30.24,
+   "fin": 30.47,
+   "corte": false
+  },
+  {
+   "texto": "ganan",
+   "inicio": 30.47,
+   "fin": 30.79,
+   "corte": false
+  },
+  {
+   "texto": "vendiendo",
+   "inicio": 30.79,
+   "fin": 31.3,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.3,
+   "fin": 31.43,
+   "corte": false
+  },
+  {
+   "texto": "arreglando",
+   "inicio": 31.43,
+   "fin": 31.98,
+   "corte": false
+  },
+  {
+   "texto": "bicicletas.",
+   "inicio": 31.98,
+   "fin": 32.53,
+   "corte": true
+  },
+  {
+   "texto": "Mientras",
+   "inicio": 33.0,
+   "fin": 33.53,
+   "corte": false
+  },
+  {
+   "texto": "tanto,",
+   "inicio": 33.53,
+   "fin": 33.9,
+   "corte": false
+  },
+  {
+   "texto": "Samuel",
+   "inicio": 33.9,
+   "fin": 34.32,
+   "corte": false
+  },
+  {
+   "texto": "Langley,",
+   "inicio": 34.32,
+   "fin": 34.79,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 34.79,
+   "fin": 35.01,
+   "corte": false
+  },
+  {
+   "texto": "científico",
+   "inicio": 35.01,
+   "fin": 35.64,
+   "corte": false
+  },
+  {
+   "texto": "famoso,",
+   "inicio": 35.64,
+   "fin": 36.06,
+   "corte": false
+  },
+  {
+   "texto": "recibe",
+   "inicio": 36.06,
+   "fin": 36.49,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 36.49,
+   "fin": 36.8,
+   "corte": false
+  },
+  {
+   "texto": "70.000",
+   "inicio": 36.8,
+   "fin": 37.49,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 37.49,
+   "fin": 37.97,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 37.97,
+   "fin": 38.23,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 38.23,
+   "fin": 38.76,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 38.76,
+   "fin": 38.92,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 38.92,
+   "fin": 39.18,
+   "corte": false
+  },
+  {
+   "texto": "Instituto",
+   "inicio": 39.18,
+   "fin": 39.76,
+   "corte": false
+  },
+  {
+   "texto": "Smithsonian",
+   "inicio": 39.76,
+   "fin": 40.45,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 40.45,
+   "fin": 40.77,
+   "corte": false
+  },
+  {
+   "texto": "construir",
+   "inicio": 40.77,
+   "fin": 41.35,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 41.35,
+   "fin": 41.61,
+   "corte": false
+  },
+  {
+   "texto": "máquina",
+   "inicio": 41.61,
+   "fin": 42.09,
+   "corte": false
+  },
+  {
+   "texto": "voladora.",
+   "inicio": 42.09,
+   "fin": 42.62,
+   "corte": true
+  },
+  {
+   "texto": "Nueve",
+   "inicio": 43.11,
+   "fin": 43.49,
+   "corte": false
+  },
+  {
+   "texto": "días",
+   "inicio": 43.49,
+   "fin": 43.81,
+   "corte": false
+  },
+  {
+   "texto": "antes,",
+   "inicio": 43.81,
+   "fin": 44.19,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 44.19,
+   "fin": 44.4,
+   "corte": false
+  },
+  {
+   "texto": "avión",
+   "inicio": 44.4,
+   "fin": 44.78,
+   "corte": false
+  },
+  {
+   "texto": "cae",
+   "inicio": 44.78,
+   "fin": 45.05,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 45.05,
+   "fin": 45.26,
+   "corte": false
+  },
+  {
+   "texto": "río",
+   "inicio": 45.27,
+   "fin": 45.53,
+   "corte": false
+  },
+  {
+   "texto": "nada",
+   "inicio": 45.53,
+   "fin": 45.86,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 45.86,
+   "fin": 46.13,
+   "corte": false
+  },
+  {
+   "texto": "despegar.",
+   "inicio": 46.13,
+   "fin": 46.66,
+   "corte": true
+  },
+  {
+   "texto": "Ese",
+   "inicio": 47.18,
+   "fin": 47.44,
+   "corte": false
+  },
+  {
+   "texto": "día,",
+   "inicio": 47.44,
+   "fin": 47.7,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 47.7,
+   "fin": 47.96,
+   "corte": false
+  },
+  {
+   "texto": "viento",
+   "inicio": 47.96,
+   "fin": 48.37,
+   "corte": false
+  },
+  {
+   "texto": "helado,",
+   "inicio": 48.38,
+   "fin": 49.08,
+   "corte": false
+  },
+  {
+   "texto": "Orville",
+   "inicio": 49.08,
+   "fin": 49.55,
+   "corte": false
+  },
+  {
+   "texto": "despega.",
+   "inicio": 49.55,
+   "fin": 50.01,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 50.48,
+   "fin": 50.7,
+   "corte": false
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 50.7,
+   "fin": 51.09,
+   "corte": false
+  },
+  {
+   "texto": "dura",
+   "inicio": 51.09,
+   "fin": 51.42,
+   "corte": false
+  },
+  {
+   "texto": "12",
+   "inicio": 51.42,
+   "fin": 51.97,
+   "corte": false
+  },
+  {
+   "texto": "segundos",
+   "inicio": 51.97,
+   "fin": 52.52,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 52.52,
+   "fin": 52.68,
+   "corte": false
+  },
+  {
+   "texto": "recorre",
+   "inicio": 52.68,
+   "fin": 53.18,
+   "corte": false
+  },
+  {
+   "texto": "37",
+   "inicio": 53.18,
+   "fin": 53.73,
+   "corte": false
+  },
+  {
+   "texto": "metros.",
+   "inicio": 53.73,
+   "fin": 54.17,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 54.57,
+   "fin": 54.84,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 54.84,
+   "fin": 55.03,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 55.03,
+   "fin": 55.21,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 55.22,
+   "fin": 55.59,
+   "corte": false
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 55.59,
+   "fin": 55.91,
+   "corte": false
+  },
+  {
+   "texto": "controlado",
+   "inicio": 55.91,
+   "fin": 56.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 56.47,
+   "fin": 56.65,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 56.65,
+   "fin": 56.84,
+   "corte": false
+  },
+  {
+   "texto": "avión",
+   "inicio": 56.84,
+   "fin": 57.16,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 57.17,
+   "fin": 57.4,
+   "corte": false
+  },
+  {
+   "texto": "motor.",
+   "inicio": 57.4,
+   "fin": 57.72,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 58.15,
+   "fin": 58.28,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 58.28,
+   "fin": 58.55,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 58.55,
+   "fin": 58.73,
+   "corte": false
+  },
+  {
+   "texto": "proyecto",
+   "inicio": 58.73,
+   "fin": 59.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 59.17,
+   "fin": 59.35,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 59.35,
+   "fin": 59.57,
+   "corte": false
+  },
+  {
+   "texto": "hermanos",
+   "inicio": 59.57,
+   "fin": 60.02,
+   "corte": false
+  },
+  {
+   "texto": "costó",
+   "inicio": 60.02,
+   "fin": 60.33,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 60.33,
+   "fin": 60.64,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 60.64,
+   "fin": 60.82,
+   "corte": false
+  },
+  {
+   "texto": "1.000",
+   "inicio": 60.82,
+   "fin": 61.35,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 61.35,
+   "fin": 61.75,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 62.31,
+   "fin": 62.51,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 62.52,
+   "fin": 62.77,
+   "corte": false
+  },
+  {
+   "texto": "prefieres:",
+   "inicio": 62.77,
+   "fin": 63.63,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 63.63,
+   "fin": 63.98,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 63.99,
+   "fin": 64.39,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 64.39,
+   "fin": 64.54,
+   "corte": false
+  },
+  {
+   "texto": "mucha",
+   "inicio": 64.54,
+   "fin": 64.89,
+   "corte": false
+  },
+  {
+   "texto": "paciencia?",
+   "inicio": 64.89,
+   "fin": 65.44,
+   "corte": true
+  },
+  {
+   "texto": "Mañana",
+   "inicio": 65.99,
+   "fin": 66.36,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 66.36,
+   "fin": 66.54,
+   "corte": false
+  },
+  {
+   "texto": "abre",
+   "inicio": 66.54,
+   "fin": 66.81,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 66.81,
+   "fin": 67.0,
+   "corte": false
+  },
+  {
+   "texto": "puerta",
+   "inicio": 67.0,
+   "fin": 67.36,
+   "corte": false
+  },
+  {
+   "texto": "18.",
+   "inicio": 67.36,
+   "fin": 67.82,
+   "corte": true
+  },
+  {
+   "texto": "Sígueme",
+   "inicio": 68.14,
+   "fin": 68.62,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 68.63,
+   "fin": 68.94,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 68.95,
+   "fin": 69.16,
+   "corte": false
+  },
+  {
+   "texto": "perdértela.",
+   "inicio": 69.16,
+   "fin": 69.8,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Bienvenidos al calendario de historias de Adviento: cada día de diciembre, una historia real que pasó ese mismo día.",
+   "inicio": 0.0,
+   "fin": 6.84
+  },
+  {
+   "texto": "Hoy abrimos la puerta 17: El primer vuelo de los Wright.",
+   "inicio": 7.34,
+   "fin": 11.4
+  },
+  {
+   "texto": "17 de diciembre de 1903.",
+   "inicio": 11.93,
+   "fin": 14.67
+  },
+  {
+   "texto": "Dos hermanos con una tienda de bicicletas lograron lo que no consiguió un proyecto del gobierno con 70 veces más dinero.",
+   "inicio": 15.15,
+   "fin": 22.06
+  },
+  {
+   "texto": "Kitty Hawk, Estados Unidos.",
+   "inicio": 22.59,
+   "fin": 24.43
+  },
+  {
+   "texto": "Orville y Wilbur Wright no tienen título universitario ni dinero de nadie: pagan todo con lo que ganan vendiendo y arreglando bicicletas.",
+   "inicio": 24.92,
+   "fin": 32.53
+  },
+  {
+   "texto": "Mientras tanto, Samuel Langley, un científico famoso, recibe unos 70.000 dólares del gobierno y del Instituto Smithsonian para construir una máquina voladora.",
+   "inicio": 33.0,
+   "fin": 42.62
+  },
+  {
+   "texto": "Nueve días antes, su avión cae al río nada más despegar.",
+   "inicio": 43.11,
+   "fin": 46.66
+  },
+  {
+   "texto": "Ese día, con viento helado, Orville despega.",
+   "inicio": 47.18,
+   "fin": 50.01
+  },
+  {
+   "texto": "El vuelo dura 12 segundos y recorre 37 metros.",
+   "inicio": 50.48,
+   "fin": 54.17
+  },
+  {
+   "texto": "Pero es el primer vuelo controlado de un avión con motor.",
+   "inicio": 54.57,
+   "fin": 57.72
+  },
+  {
+   "texto": "Y todo el proyecto de los hermanos costó menos de 1.000 dólares.",
+   "inicio": 58.15,
+   "fin": 61.75
+  },
+  {
+   "texto": "¿Tú qué prefieres: mucho dinero o mucha paciencia?",
+   "inicio": 62.31,
+   "fin": 65.44
+  },
+  {
+   "texto": "Mañana se abre la puerta 18.",
+   "inicio": 65.99,
+   "fin": 67.82
+  },
+  {
+   "texto": "Sígueme para no perdértela.",
+   "inicio": 68.14,
+   "fin": 69.8
+  }
+ ],
+ "duracion": 69.8
+}

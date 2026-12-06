@@ -1,0 +1,1025 @@
+{
+ "palabras": [
+  {
+   "texto": "Bienvenidos",
+   "inicio": 0.0,
+   "fin": 0.65,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 0.65,
+   "fin": 0.85,
+   "corte": false
+  },
+  {
+   "texto": "calendario",
+   "inicio": 0.85,
+   "fin": 1.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.45,
+   "fin": 1.64,
+   "corte": false
+  },
+  {
+   "texto": "historias",
+   "inicio": 1.65,
+   "fin": 2.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.19,
+   "fin": 2.39,
+   "corte": false
+  },
+  {
+   "texto": "Adviento:",
+   "inicio": 2.39,
+   "fin": 3.34,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 3.34,
+   "fin": 3.64,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 3.64,
+   "fin": 3.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.89,
+   "fin": 4.09,
+   "corte": false
+  },
+  {
+   "texto": "diciembre,",
+   "inicio": 4.09,
+   "fin": 4.64,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 4.64,
+   "fin": 4.89,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 4.89,
+   "fin": 5.39,
+   "corte": false
+  },
+  {
+   "texto": "real",
+   "inicio": 5.39,
+   "fin": 5.69,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 5.69,
+   "fin": 5.94,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 5.94,
+   "fin": 6.23,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 6.24,
+   "fin": 6.48,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 6.48,
+   "fin": 6.83,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 6.83,
+   "fin": 7.08,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 7.52,
+   "fin": 7.78,
+   "corte": false
+  },
+  {
+   "texto": "abrimos",
+   "inicio": 7.78,
+   "fin": 8.26,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 8.26,
+   "fin": 8.48,
+   "corte": false
+  },
+  {
+   "texto": "puerta",
+   "inicio": 8.48,
+   "fin": 8.9,
+   "corte": false
+  },
+  {
+   "texto": "18:",
+   "inicio": 8.91,
+   "fin": 9.8,
+   "corte": false
+  },
+  {
+   "texto": "Argentina",
+   "inicio": 9.8,
+   "fin": 10.38,
+   "corte": false
+  },
+  {
+   "texto": "campeona",
+   "inicio": 10.38,
+   "fin": 10.92,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 10.92,
+   "fin": 11.18,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 11.19,
+   "fin": 11.56,
+   "corte": true
+  },
+  {
+   "texto": "18",
+   "inicio": 12.17,
+   "fin": 12.76,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.76,
+   "fin": 13.0,
+   "corte": false
+  },
+  {
+   "texto": "diciembre",
+   "inicio": 13.0,
+   "fin": 13.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.65,
+   "fin": 13.89,
+   "corte": false
+  },
+  {
+   "texto": "2022.",
+   "inicio": 13.89,
+   "fin": 14.6,
+   "corte": true
+  },
+  {
+   "texto": "Argentina",
+   "inicio": 14.95,
+   "fin": 15.47,
+   "corte": false
+  },
+  {
+   "texto": "ganó",
+   "inicio": 15.47,
+   "fin": 15.75,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 15.75,
+   "fin": 15.94,
+   "corte": false
+  },
+  {
+   "texto": "Mundial",
+   "inicio": 15.94,
+   "fin": 16.37,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 16.37,
+   "fin": 16.6,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 16.61,
+   "fin": 16.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.89,
+   "fin": 17.08,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 17.08,
+   "fin": 17.27,
+   "corte": false
+  },
+  {
+   "texto": "historia.",
+   "inicio": 17.27,
+   "fin": 17.74,
+   "corte": true
+  },
+  {
+   "texto": "Catar.",
+   "inicio": 18.12,
+   "fin": 18.54,
+   "corte": true
+  },
+  {
+   "texto": "Final",
+   "inicio": 18.87,
+   "fin": 19.24,
+   "corte": false
+  },
+  {
+   "texto": "contra",
+   "inicio": 19.24,
+   "fin": 19.66,
+   "corte": false
+  },
+  {
+   "texto": "Francia.",
+   "inicio": 19.66,
+   "fin": 20.13,
+   "corte": true
+  },
+  {
+   "texto": "Tres",
+   "inicio": 20.53,
+   "fin": 20.8,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 20.8,
+   "fin": 20.94,
+   "corte": false
+  },
+  {
+   "texto": "tres",
+   "inicio": 20.94,
+   "fin": 21.22,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 21.22,
+   "fin": 21.63,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.63,
+   "fin": 21.81,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.81,
+   "fin": 22.0,
+   "corte": false
+  },
+  {
+   "texto": "prórroga",
+   "inicio": 22.0,
+   "fin": 22.46,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.46,
+   "fin": 22.6,
+   "corte": false
+  },
+  {
+   "texto": "gana",
+   "inicio": 22.6,
+   "fin": 22.87,
+   "corte": false
+  },
+  {
+   "texto": "Argentina",
+   "inicio": 22.87,
+   "fin": 23.38,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 23.38,
+   "fin": 23.56,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 23.56,
+   "fin": 23.79,
+   "corte": false
+  },
+  {
+   "texto": "penaltis.",
+   "inicio": 23.79,
+   "fin": 24.25,
+   "corte": true
+  },
+  {
+   "texto": "Messi",
+   "inicio": 24.59,
+   "fin": 25.0,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 25.0,
+   "fin": 25.29,
+   "corte": false
+  },
+  {
+   "texto": "fin",
+   "inicio": 25.29,
+   "fin": 25.58,
+   "corte": false
+  },
+  {
+   "texto": "levanta",
+   "inicio": 25.58,
+   "fin": 26.11,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.11,
+   "fin": 26.35,
+   "corte": false
+  },
+  {
+   "texto": "copa.",
+   "inicio": 26.35,
+   "fin": 26.7,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 27.1,
+   "fin": 27.4,
+   "corte": false
+  },
+  {
+   "texto": "detrás",
+   "inicio": 27.4,
+   "fin": 27.81,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 27.81,
+   "fin": 28.07,
+   "corte": false
+  },
+  {
+   "texto": "partido",
+   "inicio": 28.07,
+   "fin": 28.53,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 28.53,
+   "fin": 28.88,
+   "corte": false
+  },
+  {
+   "texto": "cifras",
+   "inicio": 28.89,
+   "fin": 29.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.29,
+   "fin": 29.5,
+   "corte": false
+  },
+  {
+   "texto": "locura.",
+   "inicio": 29.5,
+   "fin": 29.91,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 30.28,
+   "fin": 30.52,
+   "corte": false
+  },
+  {
+   "texto": "calcula",
+   "inicio": 30.52,
+   "fin": 31.05,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 31.05,
+   "fin": 31.34,
+   "corte": false
+  },
+  {
+   "texto": "Catar",
+   "inicio": 31.34,
+   "fin": 31.75,
+   "corte": false
+  },
+  {
+   "texto": "gastó",
+   "inicio": 31.75,
+   "fin": 32.16,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 32.16,
+   "fin": 32.51,
+   "corte": false
+  },
+  {
+   "texto": "220.000",
+   "inicio": 32.51,
+   "fin": 33.33,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 33.33,
+   "fin": 33.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.92,
+   "fin": 34.16,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 34.16,
+   "fin": 34.68,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 34.68,
+   "fin": 34.92,
+   "corte": false
+  },
+  {
+   "texto": "estadios,",
+   "inicio": 34.92,
+   "fin": 35.51,
+   "corte": false
+  },
+  {
+   "texto": "carreteras,",
+   "inicio": 35.51,
+   "fin": 36.21,
+   "corte": false
+  },
+  {
+   "texto": "metro",
+   "inicio": 36.21,
+   "fin": 36.62,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 36.62,
+   "fin": 36.8,
+   "corte": false
+  },
+  {
+   "texto": "hoteles.",
+   "inicio": 36.8,
+   "fin": 37.32,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 37.62,
+   "fin": 37.84,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 37.84,
+   "fin": 38.07,
+   "corte": false
+  },
+  {
+   "texto": "Mundial",
+   "inicio": 38.07,
+   "fin": 38.58,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 38.58,
+   "fin": 38.86,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 38.86,
+   "fin": 39.19,
+   "corte": false
+  },
+  {
+   "texto": "jamás",
+   "inicio": 39.2,
+   "fin": 39.59,
+   "corte": false
+  },
+  {
+   "texto": "organizado.",
+   "inicio": 39.59,
+   "fin": 40.26,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 40.66,
+   "fin": 40.9,
+   "corte": false
+  },
+  {
+   "texto": "FIFA",
+   "inicio": 40.9,
+   "fin": 41.27,
+   "corte": false
+  },
+  {
+   "texto": "repartió",
+   "inicio": 41.27,
+   "fin": 41.89,
+   "corte": false
+  },
+  {
+   "texto": "440",
+   "inicio": 41.89,
+   "fin": 42.57,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 42.57,
+   "fin": 43.18,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 43.18,
+   "fin": 43.43,
+   "corte": false
+  },
+  {
+   "texto": "premios.",
+   "inicio": 43.43,
+   "fin": 43.98,
+   "corte": true
+  },
+  {
+   "texto": "¿Y",
+   "inicio": 44.29,
+   "fin": 44.41,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 44.41,
+   "fin": 44.57,
+   "corte": false
+  },
+  {
+   "texto": "campeón?",
+   "inicio": 44.57,
+   "fin": 44.92,
+   "corte": true
+  },
+  {
+   "texto": "Argentina",
+   "inicio": 45.25,
+   "fin": 45.86,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 45.86,
+   "fin": 46.08,
+   "corte": false
+  },
+  {
+   "texto": "llevó",
+   "inicio": 46.08,
+   "fin": 46.46,
+   "corte": false
+  },
+  {
+   "texto": "42",
+   "inicio": 46.46,
+   "fin": 47.02,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 47.02,
+   "fin": 47.57,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 47.57,
+   "fin": 47.79,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 47.79,
+   "fin": 48.29,
+   "corte": true
+  },
+  {
+   "texto": "Mucho",
+   "inicio": 48.62,
+   "fin": 49.07,
+   "corte": false
+  },
+  {
+   "texto": "dinero,",
+   "inicio": 49.07,
+   "fin": 49.59,
+   "corte": false
+  },
+  {
+   "texto": "sí.",
+   "inicio": 49.59,
+   "fin": 49.85,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 50.2,
+   "fin": 50.47,
+   "corte": false
+  },
+  {
+   "texto": "apenas",
+   "inicio": 50.47,
+   "fin": 50.83,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 50.83,
+   "fin": 51.05,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 51.06,
+   "fin": 51.37,
+   "corte": false
+  },
+  {
+   "texto": "diminuta",
+   "inicio": 51.37,
+   "fin": 51.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 51.82,
+   "fin": 52.0,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 52.0,
+   "fin": 52.18,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 52.18,
+   "fin": 52.4,
+   "corte": false
+  },
+  {
+   "texto": "costó",
+   "inicio": 52.4,
+   "fin": 52.72,
+   "corte": false
+  },
+  {
+   "texto": "todo.",
+   "inicio": 52.72,
+   "fin": 52.99,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 53.34,
+   "fin": 53.51,
+   "corte": false
+  },
+  {
+   "texto": "aun",
+   "inicio": 53.51,
+   "fin": 53.8,
+   "corte": false
+  },
+  {
+   "texto": "así,",
+   "inicio": 53.8,
+   "fin": 54.08,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 54.08,
+   "fin": 54.42,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 54.42,
+   "fin": 54.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 54.99,
+   "fin": 55.22,
+   "corte": false
+  },
+  {
+   "texto": "argentinos,",
+   "inicio": 55.22,
+   "fin": 55.9,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 55.9,
+   "fin": 56.19,
+   "corte": false
+  },
+  {
+   "texto": "copa",
+   "inicio": 56.19,
+   "fin": 56.53,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 56.53,
+   "fin": 56.75,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 56.76,
+   "fin": 57.15,
+   "corte": false
+  },
+  {
+   "texto": "precio.",
+   "inicio": 57.15,
+   "fin": 57.61,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 58.15,
+   "fin": 58.31,
+   "corte": false
+  },
+  {
+   "texto": "dónde",
+   "inicio": 58.31,
+   "fin": 58.6,
+   "corte": false
+  },
+  {
+   "texto": "viste",
+   "inicio": 58.6,
+   "fin": 58.88,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 58.88,
+   "fin": 59.09,
+   "corte": false
+  },
+  {
+   "texto": "final?",
+   "inicio": 59.09,
+   "fin": 59.37,
+   "corte": true
+  },
+  {
+   "texto": "Mañana",
+   "inicio": 59.93,
+   "fin": 60.32,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 60.32,
+   "fin": 60.51,
+   "corte": false
+  },
+  {
+   "texto": "abre",
+   "inicio": 60.51,
+   "fin": 60.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 60.8,
+   "fin": 61.0,
+   "corte": false
+  },
+  {
+   "texto": "puerta",
+   "inicio": 61.0,
+   "fin": 61.38,
+   "corte": false
+  },
+  {
+   "texto": "19.",
+   "inicio": 61.38,
+   "fin": 61.87,
+   "corte": true
+  },
+  {
+   "texto": "Sígueme",
+   "inicio": 62.17,
+   "fin": 62.69,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 62.69,
+   "fin": 63.03,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 63.03,
+   "fin": 63.26,
+   "corte": false
+  },
+  {
+   "texto": "perdértela.",
+   "inicio": 63.26,
+   "fin": 63.95,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Bienvenidos al calendario de historias de Adviento: cada día de diciembre, una historia real que pasó ese mismo día.",
+   "inicio": 0.0,
+   "fin": 7.08
+  },
+  {
+   "texto": "Hoy abrimos la puerta 18: Argentina campeona del mundo.",
+   "inicio": 7.52,
+   "fin": 11.56
+  },
+  {
+   "texto": "18 de diciembre de 2022.",
+   "inicio": 12.17,
+   "fin": 14.6
+  },
+  {
+   "texto": "Argentina ganó el Mundial más caro de la historia.",
+   "inicio": 14.95,
+   "fin": 17.74
+  },
+  {
+   "texto": "Catar.",
+   "inicio": 18.12,
+   "fin": 18.54
+  },
+  {
+   "texto": "Final contra Francia.",
+   "inicio": 18.87,
+   "fin": 20.13
+  },
+  {
+   "texto": "Tres a tres después de la prórroga y gana Argentina en los penaltis.",
+   "inicio": 20.53,
+   "fin": 24.25
+  },
+  {
+   "texto": "Messi por fin levanta la copa.",
+   "inicio": 24.59,
+   "fin": 26.7
+  },
+  {
+   "texto": "Pero detrás del partido había cifras de locura.",
+   "inicio": 27.1,
+   "fin": 29.91
+  },
+  {
+   "texto": "Se calcula que Catar gastó unos 220.000 millones de dólares en estadios, carreteras, metro y hoteles.",
+   "inicio": 30.28,
+   "fin": 37.32
+  },
+  {
+   "texto": "Es el Mundial más caro jamás organizado.",
+   "inicio": 37.62,
+   "fin": 40.26
+  },
+  {
+   "texto": "La FIFA repartió 440 millones en premios.",
+   "inicio": 40.66,
+   "fin": 43.98
+  },
+  {
+   "texto": "¿Y el campeón?",
+   "inicio": 44.29,
+   "fin": 44.92
+  },
+  {
+   "texto": "Argentina se llevó 42 millones de dólares.",
+   "inicio": 45.25,
+   "fin": 48.29
+  },
+  {
+   "texto": "Mucho dinero, sí.",
+   "inicio": 48.62,
+   "fin": 49.85
+  },
+  {
+   "texto": "Pero apenas una parte diminuta de lo que costó todo.",
+   "inicio": 50.2,
+   "fin": 52.99
+  },
+  {
+   "texto": "Y aun así, para millones de argentinos, esa copa no tiene precio.",
+   "inicio": 53.34,
+   "fin": 57.61
+  },
+  {
+   "texto": "¿Tú dónde viste esa final?",
+   "inicio": 58.15,
+   "fin": 59.37
+  },
+  {
+   "texto": "Mañana se abre la puerta 19.",
+   "inicio": 59.93,
+   "fin": 61.87
+  },
+  {
+   "texto": "Sígueme para no perdértela.",
+   "inicio": 62.17,
+   "fin": 63.95
+  }
+ ],
+ "duracion": 63.95
+}

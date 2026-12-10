@@ -10,6 +10,7 @@ import {
   staticFile,
   useCurrentFrame,
 } from "remotion";
+import { Gif } from "@remotion/gif";
 import { theme } from "../theme";
 import { Subtitulos, Palabra } from "../components/datos/Subtitulos";
 import { AdvientoIntroFlow, ZOOM_ENTRADA, finIntroAdviento } from "../components/historia/AdvientoIntroFlow";
@@ -37,6 +38,9 @@ export type PlanoCfg = {
 
 export type EtiquetaCfg = { frase: number; texto: string; color?: Color; size?: number; parte?: number; hasta?: number; dura?: number };
 
+// Animación GIF gratuita (p. ej. emoji animado Noto) superpuesta: entra con un rebote y sale con fundido.
+export type GifCfg = { frase: number; parte?: number; src: string; x: number; y: number; size?: number; dura?: number; giro?: number };
+
 export type GraficoCfg = {
   desde: number; // frase inicial
   hasta: number; // frase final (incluida)
@@ -55,6 +59,7 @@ export type HistoriaFlow = {
   guion: { palabras: Palabra[]; frases: { texto: string; inicio: number; fin: number }[]; duracion: number };
   planos: PlanoCfg[];
   etiquetas: EtiquetaCfg[];
+  gifs?: GifCfg[];
   grafico?: GraficoCfg;
   remate: { frase: number; pregunta: string; fondo: string };
   // Calendario de adviento: frase 0 = bienvenida, frase 1 = "Hoy abrimos la puerta N.", frase 2 = fecha.
@@ -322,6 +327,16 @@ export const FlowHistoria: React.FC<{ h: HistoriaFlow }> = ({ h }) => {
         );
       })}
 
+      {(h.gifs ?? []).map((gc, i) => {
+        const ini = inicioDe(h, gc.frase, gc.parte ?? 0);
+        const fin = Math.min(ini + (gc.dura ?? 2.4), tRemate);
+        return (
+          <Sequence key={`g${i}`} from={f(ini)} durationInFrames={Math.max(1, f(fin) - f(ini))}>
+            <GifPop gc={gc} carpeta={h.carpeta} dur={fin - ini} />
+          </Sequence>
+        );
+      })}
+
       {h.comentario ? (
         <Sequence from={f(tComIni)} durationInFrames={f(tComFin - tComIni)}>
           <AbsoluteFill style={{ background: "rgba(8,10,14,0.35)" }} />
@@ -357,5 +372,31 @@ export const FlowHistoria: React.FC<{ h: HistoriaFlow }> = ({ h }) => {
         />
       ) : null}
     </AbsoluteFill>
+  );
+};
+
+const GifPop: React.FC<{ gc: GifCfg; carpeta: string; dur: number }> = ({ gc, carpeta, dur }) => {
+  const frame = useCurrentFrame();
+  const total = f(dur);
+  const size = gc.size ?? 260;
+  const escala = interpolate(frame, [0, 7, 12], [0.2, 1.15, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const opac = interpolate(frame, [0, 4, total - 8, total], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const flota = Math.sin(frame / 9) * 10;
+  const giro = (gc.giro ?? 0) + Math.sin(frame / 14) * 4;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: gc.x - size / 2,
+        top: gc.y - size / 2 + flota,
+        width: size,
+        height: size,
+        opacity: opac,
+        transform: `scale(${escala}) rotate(${giro}deg)`,
+        filter: "drop-shadow(0 10px 18px rgba(0,0,0,0.55))",
+      }}
+    >
+      <Gif src={staticFile(`${carpeta}/${gc.src}`)} width={size} height={size} fit="contain" />
+    </div>
   );
 };

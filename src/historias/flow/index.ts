@@ -35,10 +35,11 @@ import { hermanosWright } from "./hermanosWright";
 import { argentinaMundial } from "./argentinaMundial";
 import { cuentoNavidad } from "./cuentoNavidad";
 import { luisiana } from "./luisiana";
+import { blancanieves } from "./blancanieves";
 import { rockefeller } from "./rockefeller";
 
 export const HISTORIAS_FLOW: HistoriaFlow[] = [
   apple, torre, pepsiAvion, pepsiFlota, loteria, clipRojo, blockbuster,
   mansaMusa, huntPlata, nauru, errorDedo, mcdonalds, manhattan, bitcoinsBasura,
-  salvatorMundi, paseVuelos, fordCadena, enron, primerSms, panAm, leySeca, orangeCounty, apolo17, ibmLenovo, viruela, nobelDinamita, chinaOmc, monaLisa, drakeTesoro, poyais, loQueElViento, motinTe, hermanosWright, argentinaMundial, cuentoNavidad, luisiana, rockefeller,
+  salvatorMundi, paseVuelos, fordCadena, enron, primerSms, panAm, leySeca, orangeCounty, apolo17, ibmLenovo, viruela, nobelDinamita, chinaOmc, monaLisa, drakeTesoro, poyais, loQueElViento, motinTe, hermanosWright, argentinaMundial, cuentoNavidad, luisiana, blancanieves, rockefeller,
 ];

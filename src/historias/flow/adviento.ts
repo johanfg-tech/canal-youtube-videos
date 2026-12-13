@@ -24,7 +24,7 @@ export const PUERTAS_ADVIENTO: Record<number, { carpeta: string; portada: string
   21: { carpeta: "flow-blancanieves", portada: "i01.jpg", anio: "1937", titulo: "Blancanieves" },
   22: { carpeta: "flow-embargo", portada: "i01.jpg", anio: "1807", titulo: "El embargo de Jefferson" },
   23: { carpeta: "flow-reserva-federal", portada: "i01.jpg", anio: "1913", titulo: "Nace la Reserva Federal" },
-  24: { carpeta: "flow-tregua-navidad", portada: "i01.jpg", anio: "1914", titulo: "La tregua de Navidad" },
+  24: { carpeta: "flow-tregua-navidad", portada: "i01.jpg", anio: "1914", titulo: "La Navidad que cruzó las trincheras" },
 };
 
 // Puertas ya abiertas antes de la del día, con su imagen.

@@ -22,7 +22,7 @@ export const PUERTAS_ADVIENTO: Record<number, { carpeta: string; portada: string
   19: { carpeta: "flow-cuento-navidad", portada: "i01.jpg", anio: "1843", titulo: "Cuento de Navidad" },
   20: { carpeta: "flow-luisiana", portada: "i01.jpg", anio: "1803", titulo: "La compra de Luisiana" },
   21: { carpeta: "flow-blancanieves", portada: "i01.jpg", anio: "1937", titulo: "Blancanieves" },
-  22: { carpeta: "flow-el-gordo", portada: "i01.jpg", anio: "1812", titulo: "El Gordo de Navidad" },
+  22: { carpeta: "flow-embargo", portada: "i01.jpg", anio: "1807", titulo: "El embargo de Jefferson" },
   23: { carpeta: "flow-reserva-federal", portada: "i01.jpg", anio: "1913", titulo: "Nace la Reserva Federal" },
   24: { carpeta: "flow-tregua-navidad", portada: "i01.jpg", anio: "1914", titulo: "La tregua de Navidad" },
 };

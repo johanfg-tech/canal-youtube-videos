@@ -175,945 +175,1329 @@
    "corte": true
   },
   {
-   "texto": "¡Cabeza",
-   "inicio": 15.45,
-   "fin": 16.02,
-   "corte": false
-  },
-  {
-   "texto": "abajo,",
-   "inicio": 16.02,
-   "fin": 16.51,
-   "corte": false
-  },
-  {
-   "texto": "Tom!",
-   "inicio": 16.51,
-   "fin": 16.86,
-   "corte": false
-  },
-  {
-   "texto": "¡Abajo!",
-   "inicio": 16.86,
-   "fin": 17.43,
-   "corte": true
-  },
-  {
    "texto": "Querida",
-   "inicio": 23.05,
-   "fin": 23.53,
+   "inicio": 14.75,
+   "fin": 15.29,
    "corte": false
   },
   {
    "texto": "mamá:",
-   "inicio": 23.53,
-   "fin": 23.89,
+   "inicio": 15.29,
+   "fin": 15.69,
    "corte": false
   },
   {
-   "texto": "nos",
-   "inicio": 23.89,
-   "fin": 24.14,
+   "texto": "te",
+   "inicio": 15.69,
+   "fin": 15.89,
    "corte": false
   },
   {
-   "texto": "dijeron",
-   "inicio": 24.14,
-   "fin": 24.62,
+   "texto": "escribo",
+   "inicio": 15.89,
+   "fin": 16.43,
    "corte": false
   },
   {
-   "texto": "que",
-   "inicio": 24.62,
-   "fin": 24.86,
+   "texto": "desde",
+   "inicio": 16.43,
+   "fin": 16.84,
    "corte": false
   },
   {
-   "texto": "estaríamos",
-   "inicio": 24.86,
-   "fin": 25.52,
+   "texto": "una",
+   "inicio": 16.84,
+   "fin": 17.11,
+   "corte": false
+  },
+  {
+   "texto": "trinchera",
+   "inicio": 17.11,
+   "fin": 17.78,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 25.52,
-   "fin": 25.7,
+   "inicio": 17.78,
+   "fin": 17.98,
    "corte": false
   },
   {
-   "texto": "casa",
-   "inicio": 25.7,
-   "fin": 26.01,
+   "texto": "Flandes.",
+   "inicio": 17.98,
+   "fin": 18.59,
    "corte": false
   },
   {
-   "texto": "para",
-   "inicio": 26.01,
-   "fin": 26.31,
-   "corte": false
-  },
-  {
-   "texto": "Navidad.",
-   "inicio": 26.31,
-   "fin": 26.85,
-   "corte": true
-  },
-  {
-   "texto": "Hoy",
-   "inicio": 28.75,
-   "fin": 28.99,
-   "corte": false
-  },
-  {
-   "texto": "es",
-   "inicio": 28.99,
-   "fin": 29.17,
-   "corte": false
-  },
-  {
-   "texto": "Nochebuena.",
-   "inicio": 29.17,
-   "fin": 29.9,
-   "corte": false
-  },
-  {
-   "texto": "Hace",
-   "inicio": 29.9,
-   "fin": 30.2,
-   "corte": false
-  },
-  {
-   "texto": "tanto",
-   "inicio": 30.2,
-   "fin": 30.57,
-   "corte": false
-  },
-  {
-   "texto": "frío",
-   "inicio": 30.57,
-   "fin": 30.87,
-   "corte": false
-  },
-  {
-   "texto": "que",
-   "inicio": 30.87,
-   "fin": 31.11,
-   "corte": false
-  },
-  {
-   "texto": "el",
-   "inicio": 31.11,
-   "fin": 31.29,
-   "corte": false
-  },
-  {
-   "texto": "barro",
-   "inicio": 31.29,
-   "fin": 31.66,
-   "corte": false
-  },
-  {
-   "texto": "se",
-   "inicio": 31.66,
-   "fin": 31.84,
-   "corte": false
-  },
-  {
-   "texto": "ha",
-   "inicio": 31.84,
-   "fin": 32.02,
-   "corte": false
-  },
-  {
-   "texto": "vuelto",
-   "inicio": 32.02,
-   "fin": 32.45,
-   "corte": false
-  },
-  {
-   "texto": "piedra.",
-   "inicio": 32.45,
-   "fin": 32.93,
-   "corte": true
-  },
-  {
-   "texto": "Tom...",
-   "inicio": 35.75,
-   "fin": 36.36,
-   "corte": false
-  },
-  {
-   "texto": "¿qué",
-   "inicio": 36.36,
-   "fin": 36.79,
-   "corte": false
-  },
-  {
-   "texto": "es",
-   "inicio": 36.79,
-   "fin": 37.05,
-   "corte": false
-  },
-  {
-   "texto": "eso?",
-   "inicio": 37.05,
-   "fin": 37.48,
-   "corte": true
-  },
-  {
-   "texto": "Están",
-   "inicio": 55.75,
-   "fin": 56.21,
-   "corte": false
-  },
-  {
-   "texto": "cantando.",
-   "inicio": 56.21,
-   "fin": 56.98,
-   "corte": false
-  },
-  {
-   "texto": "Los",
-   "inicio": 56.98,
-   "fin": 57.29,
-   "corte": false
-  },
-  {
-   "texto": "alemanes",
-   "inicio": 57.29,
-   "fin": 57.98,
-   "corte": false
-  },
-  {
-   "texto": "están",
-   "inicio": 57.98,
-   "fin": 58.44,
-   "corte": false
-  },
-  {
-   "texto": "cantando.",
-   "inicio": 58.44,
-   "fin": 59.21,
-   "corte": true
-  },
-  {
-   "texto": "¡Ingleses!",
-   "inicio": 60.85,
-   "fin": 61.63,
-   "corte": false
-  },
-  {
-   "texto": "¡Feliz",
-   "inicio": 61.63,
-   "fin": 62.12,
-   "corte": false
-  },
-  {
-   "texto": "Navidad!",
-   "inicio": 62.12,
-   "fin": 62.75,
-   "corte": false
-  },
-  {
-   "texto": "¡Ustedes",
-   "inicio": 62.75,
-   "fin": 63.39,
-   "corte": false
-  },
-  {
-   "texto": "no",
-   "inicio": 63.39,
-   "fin": 63.6,
-   "corte": false
-  },
-  {
-   "texto": "disparan,",
-   "inicio": 63.6,
-   "fin": 64.31,
-   "corte": false
-  },
-  {
-   "texto": "nosotros",
-   "inicio": 64.31,
-   "fin": 64.94,
-   "corte": false
-  },
-  {
-   "texto": "no",
-   "inicio": 64.94,
-   "fin": 65.15,
-   "corte": false
-  },
-  {
-   "texto": "disparamos!",
-   "inicio": 65.15,
-   "fin": 66.0,
-   "corte": true
-  },
-  {
-   "texto": "¡Tom,",
-   "inicio": 68.95,
-   "fin": 69.34,
-   "corte": false
-  },
-  {
-   "texto": "no!",
-   "inicio": 69.34,
-   "fin": 69.6,
-   "corte": false
-  },
-  {
-   "texto": "¡Puede",
-   "inicio": 69.6,
-   "fin": 70.05,
-   "corte": false
-  },
-  {
-   "texto": "ser",
-   "inicio": 70.05,
-   "fin": 70.31,
-   "corte": false
-  },
-  {
-   "texto": "una",
-   "inicio": 70.31,
-   "fin": 70.57,
-   "corte": false
-  },
-  {
-   "texto": "trampa!",
-   "inicio": 70.57,
-   "fin": 71.09,
-   "corte": true
-  },
-  {
-   "texto": "No",
-   "inicio": 72.55,
-   "fin": 72.75,
-   "corte": false
-  },
-  {
-   "texto": "sé",
-   "inicio": 72.75,
-   "fin": 72.96,
-   "corte": false
-  },
-  {
-   "texto": "por",
-   "inicio": 72.96,
-   "fin": 73.23,
-   "corte": false
-  },
-  {
-   "texto": "qué",
-   "inicio": 73.23,
-   "fin": 73.51,
-   "corte": false
-  },
-  {
-   "texto": "lo",
-   "inicio": 73.51,
-   "fin": 73.71,
-   "corte": false
-  },
-  {
-   "texto": "hice,",
-   "inicio": 73.71,
-   "fin": 74.12,
-   "corte": false
-  },
-  {
-   "texto": "mamá.",
-   "inicio": 74.12,
-   "fin": 74.53,
-   "corte": false
-  },
-  {
-   "texto": "Solo",
-   "inicio": 74.53,
-   "fin": 74.87,
-   "corte": false
-  },
-  {
-   "texto": "salí.",
-   "inicio": 74.87,
-   "fin": 75.28,
-   "corte": true
-  },
-  {
-   "texto": "Karl.",
-   "inicio": 76.65,
-   "fin": 77.19,
-   "corte": false
-  },
-  {
-   "texto": "De",
-   "inicio": 77.19,
-   "fin": 77.47,
-   "corte": false
-  },
-  {
-   "texto": "Múnich.",
-   "inicio": 77.47,
-   "fin": 78.19,
-   "corte": true
-  },
-  {
-   "texto": "Tom.",
-   "inicio": 78.65,
-   "fin": 79.08,
-   "corte": false
-  },
-  {
-   "texto": "De",
-   "inicio": 79.08,
-   "fin": 79.33,
-   "corte": false
-  },
-  {
-   "texto": "Londres.",
-   "inicio": 79.33,
-   "fin": 80.1,
-   "corte": true
-  },
-  {
-   "texto": "Mi",
-   "inicio": 80.85,
-   "fin": 81.08,
-   "corte": false
-  },
-  {
-   "texto": "hija,",
-   "inicio": 81.08,
-   "fin": 81.55,
-   "corte": false
-  },
-  {
-   "texto": "Lena.",
-   "inicio": 81.55,
-   "fin": 82.02,
-   "corte": false
-  },
-  {
-   "texto": "Tiene",
-   "inicio": 82.02,
-   "fin": 82.49,
-   "corte": false
-  },
-  {
-   "texto": "tres",
-   "inicio": 82.49,
-   "fin": 82.88,
-   "corte": false
-  },
-  {
-   "texto": "años.",
-   "inicio": 82.88,
-   "fin": 83.35,
-   "corte": true
-  },
-  {
-   "texto": "¿Chocolate",
-   "inicio": 84.85,
-   "fin": 85.43,
-   "corte": false
-  },
-  {
-   "texto": "por",
-   "inicio": 85.43,
-   "fin": 85.64,
-   "corte": false
-  },
-  {
-   "texto": "tabaco?",
-   "inicio": 85.64,
-   "fin": 86.06,
-   "corte": true
-  },
-  {
-   "texto": "¡Buen",
-   "inicio": 86.65,
-   "fin": 87.23,
-   "corte": false
-  },
-  {
-   "texto": "negocio!",
-   "inicio": 87.23,
-   "fin": 88.11,
-   "corte": true
-  },
-  {
-   "texto": "Enterramos",
-   "inicio": 90.95,
-   "fin": 91.55,
-   "corte": false
-  },
-  {
-   "texto": "juntos",
-   "inicio": 91.55,
-   "fin": 91.93,
-   "corte": false
-  },
-  {
-   "texto": "a",
-   "inicio": 91.93,
-   "fin": 92.04,
-   "corte": false
-  },
-  {
-   "texto": "nuestros",
-   "inicio": 92.04,
-   "fin": 92.53,
-   "corte": false
-  },
-  {
-   "texto": "muertos.",
-   "inicio": 92.53,
-   "fin": 93.02,
-   "corte": true
-  },
-  {
-   "texto": "Y",
-   "inicio": 97.75,
-   "fin": 97.88,
-   "corte": false
-  },
-  {
-   "texto": "por",
-   "inicio": 97.88,
-   "fin": 98.14,
-   "corte": false
-  },
-  {
-   "texto": "unas",
-   "inicio": 98.14,
-   "fin": 98.46,
-   "corte": false
-  },
-  {
-   "texto": "horas,",
-   "inicio": 98.46,
-   "fin": 98.91,
-   "corte": false
-  },
-  {
-   "texto": "mamá,",
-   "inicio": 98.91,
-   "fin": 99.3,
-   "corte": false
-  },
-  {
-   "texto": "no",
-   "inicio": 99.3,
-   "fin": 99.49,
-   "corte": false
-  },
-  {
-   "texto": "hubo",
-   "inicio": 99.49,
-   "fin": 99.81,
-   "corte": false
-  },
-  {
-   "texto": "enemigos.",
-   "inicio": 99.81,
-   "fin": 100.46,
-   "corte": true
-  },
-  {
-   "texto": "Mañana",
-   "inicio": 102.75,
-   "fin": 103.2,
-   "corte": false
-  },
-  {
-   "texto": "volvemos",
-   "inicio": 103.2,
-   "fin": 103.79,
-   "corte": false
-  },
-  {
-   "texto": "a",
-   "inicio": 103.79,
-   "fin": 103.92,
-   "corte": false
-  },
-  {
-   "texto": "ser",
-   "inicio": 103.92,
-   "fin": 104.18,
-   "corte": false
-  },
-  {
-   "texto": "enemigos,",
-   "inicio": 104.18,
-   "fin": 104.83,
-   "corte": false
-  },
-  {
-   "texto": "Tom.",
-   "inicio": 104.83,
-   "fin": 105.15,
-   "corte": false
-  },
-  {
-   "texto": "Cuídate.",
-   "inicio": 105.15,
-   "fin": 105.74,
-   "corte": true
-  },
-  {
-   "texto": "Tú",
-   "inicio": 106.65,
-   "fin": 106.85,
-   "corte": false
-  },
-  {
-   "texto": "también,",
-   "inicio": 106.85,
-   "fin": 107.44,
-   "corte": false
-  },
-  {
-   "texto": "Karl.",
-   "inicio": 107.44,
-   "fin": 107.83,
-   "corte": false
-  },
-  {
-   "texto": "Feliz",
-   "inicio": 107.83,
-   "fin": 108.23,
-   "corte": false
-  },
-  {
-   "texto": "Navidad.",
-   "inicio": 108.23,
-   "fin": 108.82,
-   "corte": true
-  },
-  {
-   "texto": "¡A",
-   "inicio": 115.55,
-   "fin": 115.74,
-   "corte": false
-  },
-  {
-   "texto": "sus",
-   "inicio": 115.74,
-   "fin": 115.99,
-   "corte": false
-  },
-  {
-   "texto": "puestos!",
-   "inicio": 115.99,
-   "fin": 116.56,
-   "corte": false
-  },
-  {
-   "texto": "¡Todos",
-   "inicio": 116.56,
-   "fin": 117.0,
-   "corte": false
-  },
-  {
-   "texto": "a",
-   "inicio": 117.0,
-   "fin": 117.13,
-   "corte": false
-  },
-  {
-   "texto": "sus",
-   "inicio": 117.13,
-   "fin": 117.38,
-   "corte": false
-  },
-  {
-   "texto": "puestos!",
-   "inicio": 117.38,
-   "fin": 117.95,
-   "corte": true
-  },
-  {
-   "texto": "Al",
-   "inicio": 122.75,
-   "fin": 122.96,
-   "corte": false
-  },
-  {
-   "texto": "menos...",
-   "inicio": 122.96,
-   "fin": 123.58,
-   "corte": false
-  },
-  {
-   "texto": "pude",
-   "inicio": 123.58,
-   "fin": 123.93,
-   "corte": false
-  },
-  {
-   "texto": "vivir",
-   "inicio": 123.93,
-   "fin": 124.34,
-   "corte": false
-  },
-  {
-   "texto": "una",
-   "inicio": 124.34,
-   "fin": 124.62,
-   "corte": false
-  },
-  {
-   "texto": "Navidad",
-   "inicio": 124.62,
-   "fin": 125.17,
-   "corte": false
-  },
-  {
-   "texto": "más.",
-   "inicio": 125.17,
-   "fin": 125.52,
-   "corte": true
-  },
-  {
-   "texto": "Tom",
-   "inicio": 134.25,
-   "fin": 134.51,
-   "corte": false
-  },
-  {
-   "texto": "y",
-   "inicio": 134.51,
-   "fin": 134.64,
-   "corte": false
-  },
-  {
-   "texto": "Karl",
-   "inicio": 134.64,
-   "fin": 134.97,
-   "corte": false
-  },
-  {
-   "texto": "son",
-   "inicio": 134.97,
-   "fin": 135.23,
-   "corte": false
-  },
-  {
-   "texto": "personajes",
-   "inicio": 135.23,
-   "fin": 135.95,
-   "corte": false
-  },
-  {
-   "texto": "inventados.",
-   "inicio": 135.95,
-   "fin": 136.74,
-   "corte": false
-  },
-  {
-   "texto": "Pero",
-   "inicio": 136.74,
-   "fin": 137.07,
-   "corte": false
-  },
-  {
-   "texto": "la",
-   "inicio": 137.07,
-   "fin": 137.27,
-   "corte": false
-  },
-  {
-   "texto": "tregua",
-   "inicio": 137.27,
-   "fin": 137.72,
-   "corte": false
-  },
-  {
-   "texto": "fue",
-   "inicio": 137.72,
-   "fin": 137.99,
-   "corte": false
-  },
-  {
-   "texto": "real.",
-   "inicio": 137.99,
-   "fin": 138.38,
-   "corte": false
-  },
-  {
-   "texto": "En",
-   "inicio": 138.38,
-   "fin": 138.58,
-   "corte": false
-  },
-  {
-   "texto": "la",
-   "inicio": 138.58,
-   "fin": 138.77,
-   "corte": false
-  },
-  {
-   "texto": "Navidad",
-   "inicio": 138.77,
-   "fin": 139.3,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 139.3,
-   "fin": 139.49,
-   "corte": false
-  },
-  {
-   "texto": "1914,",
-   "inicio": 139.49,
-   "fin": 139.89,
-   "corte": false
-  },
-  {
-   "texto": "unos",
-   "inicio": 139.89,
-   "fin": 140.22,
-   "corte": false
-  },
-  {
-   "texto": "cien",
-   "inicio": 140.22,
-   "fin": 140.54,
-   "corte": false
-  },
-  {
-   "texto": "mil",
-   "inicio": 140.54,
-   "fin": 140.81,
-   "corte": false
-  },
-  {
-   "texto": "soldados",
-   "inicio": 140.81,
-   "fin": 141.39,
-   "corte": false
-  },
-  {
-   "texto": "dejaron",
-   "inicio": 141.39,
-   "fin": 141.92,
+   "texto": "Aquí",
+   "inicio": 18.59,
+   "fin": 18.92,
    "corte": false
   },
   {
    "texto": "las",
-   "inicio": 141.92,
-   "fin": 142.18,
+   "inicio": 18.92,
+   "fin": 19.19,
    "corte": false
   },
   {
-   "texto": "armas",
-   "inicio": 142.18,
-   "fin": 142.57,
+   "texto": "balas",
+   "inicio": 19.19,
+   "fin": 19.6,
    "corte": false
   },
   {
-   "texto": "por",
-   "inicio": 142.57,
-   "fin": 142.84,
+   "texto": "no",
+   "inicio": 19.6,
+   "fin": 19.8,
    "corte": false
   },
   {
-   "texto": "unas",
-   "inicio": 142.84,
-   "fin": 143.16,
+   "texto": "paran,",
+   "inicio": 19.8,
+   "fin": 20.27,
    "corte": false
   },
   {
-   "texto": "horas.",
-   "inicio": 143.16,
-   "fin": 143.62,
+   "texto": "ni",
+   "inicio": 20.27,
+   "fin": 20.47,
    "corte": false
   },
   {
-   "texto": "No",
-   "inicio": 143.62,
-   "fin": 143.82,
+   "texto": "siquiera",
+   "inicio": 20.47,
+   "fin": 21.08,
    "corte": false
   },
   {
-   "texto": "pasó",
-   "inicio": 143.82,
-   "fin": 144.15,
+   "texto": "de",
+   "inicio": 21.08,
+   "fin": 21.28,
+   "corte": false
+  },
+  {
+   "texto": "noche.",
+   "inicio": 21.28,
+   "fin": 21.75,
+   "corte": true
+  },
+  {
+   "texto": "¡Cabeza",
+   "inicio": 22.25,
+   "fin": 22.82,
+   "corte": false
+  },
+  {
+   "texto": "abajo,",
+   "inicio": 22.82,
+   "fin": 23.31,
+   "corte": false
+  },
+  {
+   "texto": "Tom!",
+   "inicio": 23.31,
+   "fin": 23.66,
+   "corte": false
+  },
+  {
+   "texto": "¡Abajo!",
+   "inicio": 23.66,
+   "fin": 24.23,
+   "corte": true
+  },
+  {
+   "texto": "Nos",
+   "inicio": 25.85,
+   "fin": 26.09,
+   "corte": false
+  },
+  {
+   "texto": "dijeron",
+   "inicio": 26.09,
+   "fin": 26.57,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 26.57,
+   "fin": 26.81,
+   "corte": false
+  },
+  {
+   "texto": "estaríamos",
+   "inicio": 26.81,
+   "fin": 27.47,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 144.15,
-   "fin": 144.34,
+   "inicio": 27.47,
+   "fin": 27.65,
    "corte": false
   },
   {
-   "texto": "todo",
-   "inicio": 144.34,
-   "fin": 144.67,
+   "texto": "casa",
+   "inicio": 27.65,
+   "fin": 27.96,
    "corte": false
   },
   {
-   "texto": "el",
-   "inicio": 144.67,
-   "fin": 144.87,
+   "texto": "para",
+   "inicio": 27.96,
+   "fin": 28.26,
    "corte": false
   },
   {
-   "texto": "frente,",
-   "inicio": 144.87,
-   "fin": 145.39,
+   "texto": "Navidad...",
+   "inicio": 28.26,
+   "fin": 28.92,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 145.39,
-   "fin": 145.52,
+   "inicio": 28.92,
+   "fin": 29.04,
+   "corte": false
+  },
+  {
+   "texto": "aquí",
+   "inicio": 29.04,
+   "fin": 29.34,
+   "corte": false
+  },
+  {
+   "texto": "seguimos.",
+   "inicio": 29.34,
+   "fin": 29.94,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 31.55,
+   "fin": 31.79,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 31.79,
+   "fin": 31.97,
+   "corte": false
+  },
+  {
+   "texto": "Nochebuena.",
+   "inicio": 31.97,
+   "fin": 32.7,
+   "corte": false
+  },
+  {
+   "texto": "Hace",
+   "inicio": 32.7,
+   "fin": 33.0,
+   "corte": false
+  },
+  {
+   "texto": "tanto",
+   "inicio": 33.0,
+   "fin": 33.37,
+   "corte": false
+  },
+  {
+   "texto": "frío",
+   "inicio": 33.37,
+   "fin": 33.67,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 33.67,
+   "fin": 33.91,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.91,
+   "fin": 34.09,
+   "corte": false
+  },
+  {
+   "texto": "barro",
+   "inicio": 34.09,
+   "fin": 34.46,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 34.46,
+   "fin": 34.64,
+   "corte": false
+  },
+  {
+   "texto": "ha",
+   "inicio": 34.64,
+   "fin": 34.82,
+   "corte": false
+  },
+  {
+   "texto": "vuelto",
+   "inicio": 34.82,
+   "fin": 35.25,
+   "corte": false
+  },
+  {
+   "texto": "piedra.",
+   "inicio": 35.25,
+   "fin": 35.73,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 38.35,
+   "fin": 38.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.47,
+   "fin": 38.65,
+   "corte": false
+  },
+  {
+   "texto": "pronto,",
+   "inicio": 38.65,
+   "fin": 39.14,
+   "corte": false
+  },
+  {
+   "texto": "mamá...",
+   "inicio": 39.14,
+   "fin": 39.63,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 39.63,
+   "fin": 39.87,
+   "corte": false
+  },
+  {
+   "texto": "disparos",
+   "inicio": 39.87,
+   "fin": 40.42,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 40.42,
+   "fin": 40.6,
+   "corte": false
+  },
+  {
+   "texto": "callaron.",
+   "inicio": 40.6,
+   "fin": 41.21,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 43.15,
+   "fin": 43.34,
+   "corte": false
+  },
+  {
+   "texto": "otro",
+   "inicio": 43.34,
+   "fin": 43.67,
+   "corte": false
+  },
+  {
+   "texto": "lado",
+   "inicio": 43.67,
+   "fin": 43.99,
+   "corte": false
+  },
+  {
+   "texto": "aparecieron",
+   "inicio": 43.99,
+   "fin": 44.77,
+   "corte": false
+  },
+  {
+   "texto": "lucecitas,",
+   "inicio": 44.77,
+   "fin": 45.49,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 45.49,
+   "fin": 45.75,
+   "corte": false
+  },
+  {
+   "texto": "tras",
+   "inicio": 45.75,
+   "fin": 46.07,
+   "corte": false
+  },
+  {
+   "texto": "otra.",
+   "inicio": 46.07,
+   "fin": 46.46,
+   "corte": true
+  },
+  {
+   "texto": "Eran",
+   "inicio": 47.95,
+   "fin": 48.23,
+   "corte": false
+  },
+  {
+   "texto": "velas.",
+   "inicio": 48.23,
+   "fin": 48.63,
+   "corte": false
+  },
+  {
+   "texto": "Los",
+   "inicio": 48.63,
+   "fin": 48.85,
+   "corte": false
+  },
+  {
+   "texto": "alemanes",
+   "inicio": 48.85,
+   "fin": 49.36,
+   "corte": false
+  },
+  {
+   "texto": "estaban",
+   "inicio": 49.36,
+   "fin": 49.81,
+   "corte": false
+  },
+  {
+   "texto": "encendiendo",
+   "inicio": 49.81,
+   "fin": 50.49,
+   "corte": false
+  },
+  {
+   "texto": "árboles",
+   "inicio": 50.49,
+   "fin": 50.94,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 50.94,
+   "fin": 51.11,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 51.11,
+   "fin": 51.56,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 51.56,
+   "fin": 51.73,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 51.73,
+   "fin": 51.95,
+   "corte": false
+  },
+  {
+   "texto": "trincheras.",
+   "inicio": 51.95,
+   "fin": 52.63,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 53.65,
+   "fin": 53.79,
+   "corte": false
+  },
+  {
+   "texto": "entonces...",
+   "inicio": 53.79,
+   "fin": 54.61,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 54.61,
+   "fin": 55.3,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 55.3,
+   "fin": 55.44,
+   "corte": false
+  },
+  {
+   "texto": "cantar.",
+   "inicio": 55.44,
+   "fin": 55.99,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 62.05,
+   "fin": 62.22,
+   "corte": false
+  },
+  {
+   "texto": "sabíamos",
+   "inicio": 62.22,
+   "fin": 62.74,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 62.74,
+   "fin": 62.97,
+   "corte": false
+  },
+  {
+   "texto": "hacer...",
+   "inicio": 62.97,
+   "fin": 63.49,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 63.49,
+   "fin": 63.72,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 63.72,
+   "fin": 63.95,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 63.95,
+   "fin": 64.18,
+   "corte": false
+  },
+  {
+   "texto": "respondimos",
+   "inicio": 64.18,
+   "fin": 64.87,
+   "corte": false
+  },
+  {
+   "texto": "cantando.",
+   "inicio": 64.87,
+   "fin": 65.44,
+   "corte": true
+  },
+  {
+   "texto": "¡Ingleses!",
+   "inicio": 70.15,
+   "fin": 70.93,
+   "corte": false
+  },
+  {
+   "texto": "¡Feliz",
+   "inicio": 70.93,
+   "fin": 71.42,
+   "corte": false
+  },
+  {
+   "texto": "Navidad!",
+   "inicio": 71.42,
+   "fin": 72.05,
+   "corte": false
+  },
+  {
+   "texto": "¡Ustedes",
+   "inicio": 72.05,
+   "fin": 72.69,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 72.69,
+   "fin": 72.9,
+   "corte": false
+  },
+  {
+   "texto": "disparan,",
+   "inicio": 72.9,
+   "fin": 73.61,
+   "corte": false
+  },
+  {
+   "texto": "nosotros",
+   "inicio": 73.61,
+   "fin": 74.24,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 74.24,
+   "fin": 74.45,
+   "corte": false
+  },
+  {
+   "texto": "disparamos!",
+   "inicio": 74.45,
+   "fin": 75.3,
+   "corte": true
+  },
+  {
+   "texto": "¡Tom,",
+   "inicio": 78.25,
+   "fin": 78.64,
+   "corte": false
+  },
+  {
+   "texto": "no!",
+   "inicio": 78.64,
+   "fin": 78.9,
+   "corte": false
+  },
+  {
+   "texto": "¡Puede",
+   "inicio": 78.9,
+   "fin": 79.35,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 79.35,
+   "fin": 79.61,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 79.61,
+   "fin": 79.87,
+   "corte": false
+  },
+  {
+   "texto": "trampa!",
+   "inicio": 79.87,
+   "fin": 80.39,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 81.85,
+   "fin": 82.05,
+   "corte": false
+  },
+  {
+   "texto": "sé",
+   "inicio": 82.05,
+   "fin": 82.26,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 82.26,
+   "fin": 82.53,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 82.53,
+   "fin": 82.81,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 82.81,
+   "fin": 83.01,
+   "corte": false
+  },
+  {
+   "texto": "hice,",
+   "inicio": 83.01,
+   "fin": 83.42,
+   "corte": false
+  },
+  {
+   "texto": "mamá.",
+   "inicio": 83.42,
+   "fin": 83.83,
+   "corte": false
+  },
+  {
+   "texto": "Solo",
+   "inicio": 83.83,
+   "fin": 84.17,
+   "corte": false
+  },
+  {
+   "texto": "salí.",
+   "inicio": 84.17,
+   "fin": 84.58,
+   "corte": true
+  },
+  {
+   "texto": "Karl.",
+   "inicio": 85.95,
+   "fin": 86.49,
+   "corte": false
+  },
+  {
+   "texto": "De",
+   "inicio": 86.49,
+   "fin": 86.77,
+   "corte": false
+  },
+  {
+   "texto": "Múnich.",
+   "inicio": 86.77,
+   "fin": 87.49,
+   "corte": true
+  },
+  {
+   "texto": "Tom.",
+   "inicio": 87.95,
+   "fin": 88.38,
+   "corte": false
+  },
+  {
+   "texto": "De",
+   "inicio": 88.38,
+   "fin": 88.63,
+   "corte": false
+  },
+  {
+   "texto": "Londres.",
+   "inicio": 88.63,
+   "fin": 89.4,
+   "corte": true
+  },
+  {
+   "texto": "Mi",
+   "inicio": 90.15,
+   "fin": 90.38,
+   "corte": false
+  },
+  {
+   "texto": "hija,",
+   "inicio": 90.38,
+   "fin": 90.85,
+   "corte": false
+  },
+  {
+   "texto": "Lena.",
+   "inicio": 90.85,
+   "fin": 91.32,
+   "corte": false
+  },
+  {
+   "texto": "Tiene",
+   "inicio": 91.32,
+   "fin": 91.79,
+   "corte": false
+  },
+  {
+   "texto": "tres",
+   "inicio": 91.79,
+   "fin": 92.18,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 92.18,
+   "fin": 92.65,
+   "corte": true
+  },
+  {
+   "texto": "¿Chocolate",
+   "inicio": 94.15,
+   "fin": 94.73,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 94.73,
+   "fin": 94.94,
+   "corte": false
+  },
+  {
+   "texto": "tabaco?",
+   "inicio": 94.94,
+   "fin": 95.36,
+   "corte": true
+  },
+  {
+   "texto": "¡Buen",
+   "inicio": 95.95,
+   "fin": 96.53,
+   "corte": false
+  },
+  {
+   "texto": "negocio!",
+   "inicio": 96.53,
+   "fin": 97.41,
+   "corte": true
+  },
+  {
+   "texto": "Enterramos",
+   "inicio": 100.25,
+   "fin": 100.85,
+   "corte": false
+  },
+  {
+   "texto": "juntos",
+   "inicio": 100.85,
+   "fin": 101.23,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 101.23,
+   "fin": 101.34,
+   "corte": false
+  },
+  {
+   "texto": "nuestros",
+   "inicio": 101.34,
+   "fin": 101.83,
+   "corte": false
+  },
+  {
+   "texto": "muertos.",
+   "inicio": 101.83,
+   "fin": 102.32,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 107.05,
+   "fin": 107.18,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 107.18,
+   "fin": 107.44,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 107.44,
+   "fin": 107.76,
+   "corte": false
+  },
+  {
+   "texto": "horas,",
+   "inicio": 107.76,
+   "fin": 108.21,
+   "corte": false
+  },
+  {
+   "texto": "mamá,",
+   "inicio": 108.21,
+   "fin": 108.6,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 108.6,
+   "fin": 108.79,
+   "corte": false
+  },
+  {
+   "texto": "hubo",
+   "inicio": 108.79,
+   "fin": 109.11,
+   "corte": false
+  },
+  {
+   "texto": "enemigos.",
+   "inicio": 109.11,
+   "fin": 109.76,
+   "corte": true
+  },
+  {
+   "texto": "Mañana",
+   "inicio": 112.05,
+   "fin": 112.5,
+   "corte": false
+  },
+  {
+   "texto": "volvemos",
+   "inicio": 112.5,
+   "fin": 113.09,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 113.09,
+   "fin": 113.22,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 113.22,
+   "fin": 113.48,
+   "corte": false
+  },
+  {
+   "texto": "enemigos,",
+   "inicio": 113.48,
+   "fin": 114.13,
+   "corte": false
+  },
+  {
+   "texto": "Tom.",
+   "inicio": 114.13,
+   "fin": 114.45,
+   "corte": false
+  },
+  {
+   "texto": "Cuídate.",
+   "inicio": 114.45,
+   "fin": 115.04,
+   "corte": true
+  },
+  {
+   "texto": "Tú",
+   "inicio": 115.95,
+   "fin": 116.15,
+   "corte": false
+  },
+  {
+   "texto": "también,",
+   "inicio": 116.15,
+   "fin": 116.74,
+   "corte": false
+  },
+  {
+   "texto": "Karl.",
+   "inicio": 116.74,
+   "fin": 117.13,
+   "corte": false
+  },
+  {
+   "texto": "Feliz",
+   "inicio": 117.13,
+   "fin": 117.53,
+   "corte": false
+  },
+  {
+   "texto": "Navidad.",
+   "inicio": 117.53,
+   "fin": 118.12,
+   "corte": true
+  },
+  {
+   "texto": "Karl",
+   "inicio": 120.15,
+   "fin": 120.44,
+   "corte": false
+  },
+  {
+   "texto": "me",
+   "inicio": 120.44,
+   "fin": 120.61,
+   "corte": false
+  },
+  {
+   "texto": "regaló",
+   "inicio": 120.61,
+   "fin": 121.01,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 121.01,
+   "fin": 121.18,
+   "corte": false
+  },
+  {
+   "texto": "botón",
+   "inicio": 121.18,
+   "fin": 121.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 121.53,
+   "fin": 121.7,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 121.7,
+   "fin": 121.87,
+   "corte": false
+  },
+  {
+   "texto": "abrigo.",
+   "inicio": 121.87,
+   "fin": 122.33,
+   "corte": false
+  },
+  {
+   "texto": "Desde",
+   "inicio": 122.33,
+   "fin": 122.68,
+   "corte": false
+  },
+  {
+   "texto": "entonces",
+   "inicio": 122.68,
+   "fin": 123.2,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 123.2,
+   "fin": 123.37,
+   "corte": false
+  },
+  {
+   "texto": "llevo",
+   "inicio": 123.37,
+   "fin": 123.71,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 123.71,
+   "fin": 124.17,
+   "corte": false
+  },
+  {
+   "texto": "conmigo.",
+   "inicio": 124.17,
+   "fin": 124.69,
+   "corte": true
+  },
+  {
+   "texto": "¡A",
+   "inicio": 125.85,
+   "fin": 126.04,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 126.04,
+   "fin": 126.29,
+   "corte": false
+  },
+  {
+   "texto": "puestos!",
+   "inicio": 126.29,
+   "fin": 126.86,
+   "corte": false
+  },
+  {
+   "texto": "¡Todos",
+   "inicio": 126.86,
+   "fin": 127.3,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 127.3,
+   "fin": 127.43,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 127.43,
+   "fin": 127.68,
+   "corte": false
+  },
+  {
+   "texto": "puestos!",
+   "inicio": 127.68,
+   "fin": 128.25,
+   "corte": true
+  },
+  {
+   "texto": "Mamá...",
+   "inicio": 139.05,
+   "fin": 139.71,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 139.71,
+   "fin": 139.95,
+   "corte": false
+  },
+  {
+   "texto": "estés",
+   "inicio": 139.95,
+   "fin": 140.44,
+   "corte": false
+  },
+  {
+   "texto": "triste.",
+   "inicio": 140.44,
+   "fin": 141.1,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 141.85,
+   "fin": 142.06,
+   "corte": false
+  },
+  {
+   "texto": "menos...",
+   "inicio": 142.06,
+   "fin": 142.68,
+   "corte": false
+  },
+  {
+   "texto": "pude",
+   "inicio": 142.68,
+   "fin": 143.03,
+   "corte": false
+  },
+  {
+   "texto": "vivir",
+   "inicio": 143.03,
+   "fin": 143.44,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 143.44,
+   "fin": 143.72,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 143.72,
+   "fin": 144.27,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 144.27,
+   "fin": 144.62,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 152.05,
+   "fin": 152.25,
+   "corte": false
+  },
+  {
+   "texto": "tregua",
+   "inicio": 152.25,
+   "fin": 152.73,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 152.73,
+   "fin": 152.93,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 152.93,
+   "fin": 153.48,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 153.48,
+   "fin": 153.75,
+   "corte": false
+  },
+  {
+   "texto": "real.",
+   "inicio": 153.75,
+   "fin": 154.16,
+   "corte": false
+  },
+  {
+   "texto": "En",
+   "inicio": 154.16,
+   "fin": 154.36,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 154.36,
+   "fin": 154.57,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 154.57,
+   "fin": 155.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 155.11,
+   "fin": 155.32,
+   "corte": false
+  },
+  {
+   "texto": "1914,",
+   "inicio": 155.32,
+   "fin": 155.72,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 155.72,
+   "fin": 156.06,
+   "corte": false
+  },
+  {
+   "texto": "cien",
+   "inicio": 156.06,
+   "fin": 156.4,
+   "corte": false
+  },
+  {
+   "texto": "mil",
+   "inicio": 156.4,
+   "fin": 156.68,
+   "corte": false
+  },
+  {
+   "texto": "soldados",
+   "inicio": 156.68,
+   "fin": 157.29,
+   "corte": false
+  },
+  {
+   "texto": "dejaron",
+   "inicio": 157.29,
+   "fin": 157.83,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 157.83,
+   "fin": 158.1,
+   "corte": false
+  },
+  {
+   "texto": "armas",
+   "inicio": 158.1,
+   "fin": 158.51,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 158.51,
+   "fin": 158.78,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 158.78,
+   "fin": 159.12,
+   "corte": false
+  },
+  {
+   "texto": "horas.",
+   "inicio": 159.12,
+   "fin": 159.6,
+   "corte": false
+  },
+  {
+   "texto": "No",
+   "inicio": 159.6,
+   "fin": 159.8,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 159.8,
+   "fin": 160.14,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 160.14,
+   "fin": 160.35,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 160.35,
+   "fin": 160.69,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 160.69,
+   "fin": 160.89,
+   "corte": false
+  },
+  {
+   "texto": "frente,",
+   "inicio": 160.89,
+   "fin": 161.44,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 161.44,
+   "fin": 161.57,
    "corte": false
   },
   {
    "texto": "nunca",
-   "inicio": 145.52,
-   "fin": 145.92,
+   "inicio": 161.57,
+   "fin": 161.98,
    "corte": false
   },
   {
    "texto": "volvió",
-   "inicio": 145.92,
-   "fin": 146.38,
+   "inicio": 161.98,
+   "fin": 162.46,
    "corte": false
   },
   {
    "texto": "a",
-   "inicio": 146.38,
-   "fin": 146.51,
+   "inicio": 162.46,
+   "fin": 162.59,
    "corte": false
   },
   {
    "texto": "ocurrir",
-   "inicio": 146.51,
-   "fin": 147.03,
+   "inicio": 162.59,
+   "fin": 163.14,
    "corte": false
   },
   {
    "texto": "a",
-   "inicio": 147.03,
-   "fin": 147.16,
+   "inicio": 163.14,
+   "fin": 163.27,
    "corte": false
   },
   {
    "texto": "esa",
-   "inicio": 147.16,
-   "fin": 147.43,
+   "inicio": 163.27,
+   "fin": 163.55,
    "corte": false
   },
   {
    "texto": "escala.",
-   "inicio": 147.43,
-   "fin": 147.95,
+   "inicio": 163.55,
+   "fin": 164.09,
    "corte": true
   }
  ],
@@ -1134,125 +1518,130 @@
    "fin": 13.62
   },
   {
-   "texto": "¡Cabeza abajo, Tom! ¡Abajo!",
+   "texto": "Querida mamá: te escribo desde una trinchera en Flandes. Aquí las balas no paran, ni siquiera de noche.",
    "inicio": 14.2,
-   "fin": 20.2
+   "fin": 22.0
   },
   {
-   "texto": "Querida mamá: nos dijeron que estaríamos en casa para Navidad.",
-   "inicio": 20.2,
-   "fin": 27.2
+   "texto": "¡Cabeza abajo, Tom! ¡Abajo! Nos dijeron que estaríamos en casa para Navidad... y aquí seguimos.",
+   "inicio": 22.0,
+   "fin": 30.0
   },
   {
    "texto": "Hoy es Nochebuena. Hace tanto frío que el barro se ha vuelto piedra.",
-   "inicio": 27.2,
-   "fin": 34.7
+   "inicio": 30.0,
+   "fin": 37.5
   },
   {
-   "texto": "Tom... ¿qué es eso?",
-   "inicio": 34.7,
-   "fin": 39.7
+   "texto": "Y de pronto, mamá... los disparos se callaron.",
+   "inicio": 37.5,
+   "fin": 42.5
   },
   {
-   "texto": "…",
-   "inicio": 39.7,
-   "fin": 44.2
+   "texto": "Al otro lado aparecieron lucecitas, una tras otra.",
+   "inicio": 42.5,
+   "fin": 47.5
   },
   {
-   "texto": "…",
-   "inicio": 44.2,
-   "fin": 48.7
+   "texto": "Eran velas. Los alemanes estaban encendiendo árboles de Navidad en sus trincheras.",
+   "inicio": 47.5,
+   "fin": 53.5
   },
   {
-   "texto": "…",
-   "inicio": 48.7,
-   "fin": 54.7
+   "texto": "Y entonces... empezaron a cantar.",
+   "inicio": 53.5,
+   "fin": 61.5
   },
   {
-   "texto": "Están cantando. Los alemanes están cantando.",
-   "inicio": 54.7,
-   "fin": 60.2
+   "texto": "No sabíamos qué hacer... así que les respondimos cantando.",
+   "inicio": 61.5,
+   "fin": 69.5
   },
   {
    "texto": "¡Ingleses! ¡Feliz Navidad! ¡Ustedes no disparan, nosotros no disparamos!",
-   "inicio": 60.2,
-   "fin": 66.7
+   "inicio": 69.5,
+   "fin": 76.0
   },
   {
    "texto": "¡Tom, no! ¡Puede ser una trampa!",
-   "inicio": 66.7,
-   "fin": 71.7
+   "inicio": 76.0,
+   "fin": 81.0
   },
   {
    "texto": "No sé por qué lo hice, mamá. Solo salí.",
-   "inicio": 71.7,
-   "fin": 76.2
+   "inicio": 81.0,
+   "fin": 85.5
   },
   {
    "texto": "Karl. De Múnich. Tom. De Londres. Mi hija, Lena. Tiene tres años.",
-   "inicio": 76.2,
-   "fin": 84.2
+   "inicio": 85.5,
+   "fin": 93.5
   },
   {
    "texto": "¿Chocolate por tabaco? ¡Buen negocio!",
-   "inicio": 84.2,
-   "fin": 89.7
+   "inicio": 93.5,
+   "fin": 99.0
   },
   {
    "texto": "Enterramos juntos a nuestros muertos.",
-   "inicio": 89.7,
-   "fin": 95.2
+   "inicio": 99.0,
+   "fin": 104.5
   },
   {
    "texto": "Y por unas horas, mamá, no hubo enemigos.",
-   "inicio": 95.2,
-   "fin": 102.2
+   "inicio": 104.5,
+   "fin": 111.5
   },
   {
    "texto": "Mañana volvemos a ser enemigos, Tom. Cuídate. Tú también, Karl. Feliz Navidad.",
-   "inicio": 102.2,
-   "fin": 110.2
+   "inicio": 111.5,
+   "fin": 119.5
   },
   {
-   "texto": "…",
-   "inicio": 110.2,
-   "fin": 115.2
+   "texto": "Karl me regaló un botón de su abrigo. Desde entonces lo llevo siempre conmigo.",
+   "inicio": 119.5,
+   "fin": 125.5
   },
   {
    "texto": "¡A sus puestos! ¡Todos a sus puestos!",
-   "inicio": 115.2,
-   "fin": 119.7
-  },
-  {
-   "texto": "Al menos... pude vivir una Navidad más.",
-   "inicio": 119.7,
-   "fin": 127.7
+   "inicio": 125.5,
+   "fin": 130.0
   },
   {
    "texto": "…",
-   "inicio": 127.7,
-   "fin": 133.7
+   "inicio": 130.0,
+   "fin": 137.5
   },
   {
-   "texto": "Tom y Karl son personajes inventados. Pero la tregua fue real. En la Navidad de 1914, unos cien mil soldados dejaron las armas por unas horas. No pasó en todo el frente, y nunca volvió a ocurrir a esa escala.",
-   "inicio": 133.7,
-   "fin": 148.5
+   "texto": "Mamá... no estés triste. Al menos... pude vivir una Navidad más.",
+   "inicio": 137.5,
+   "fin": 145.5
+  },
+  {
+   "texto": "…",
+   "inicio": 145.5,
+   "fin": 151.5
+  },
+  {
+   "texto": "La tregua de Navidad fue real. En la Navidad de 1914, unos cien mil soldados dejaron las armas por unas horas. No pasó en todo el frente, y nunca volvió a ocurrir a esa escala.",
+   "inicio": 151.5,
+   "fin": 164.7
   },
   {
    "texto": "¿Tú habrías salido de la trinchera?",
-   "inicio": 148.25,
-   "fin": 150.1
+   "inicio": 164.45,
+   "fin": 166.3
   },
   {
    "texto": "Gracias por abrir con nosotros las 24 puertas de este calendario.",
-   "inicio": 150.65,
-   "fin": 154.48
+   "inicio": 166.85,
+   "fin": 170.68
   },
   {
    "texto": "Sígueme para más historias el año que viene, y feliz Navidad.",
-   "inicio": 154.85,
-   "fin": 158.17
+   "inicio": 171.05,
+   "fin": 174.37
   }
  ],
- "duracion": 158.25
+ "duracion": 174.45
 }

@@ -1,0 +1,1128 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.22,
+   "corte": false
+  },
+  {
+   "texto": "1939,",
+   "inicio": 0.22,
+   "fin": 0.89,
+   "corte": false
+  },
+  {
+   "texto": "Robert",
+   "inicio": 0.9,
+   "fin": 1.34,
+   "corte": false
+  },
+  {
+   "texto": "May",
+   "inicio": 1.34,
+   "fin": 1.62,
+   "corte": false
+  },
+  {
+   "texto": "escribía",
+   "inicio": 1.62,
+   "fin": 2.39,
+   "corte": false
+  },
+  {
+   "texto": "anuncios",
+   "inicio": 2.39,
+   "fin": 2.95,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 2.95,
+   "fin": 3.29,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 3.29,
+   "fin": 3.57,
+   "corte": false
+  },
+  {
+   "texto": "cadena",
+   "inicio": 3.57,
+   "fin": 4.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.01,
+   "fin": 4.24,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 4.24,
+   "fin": 4.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.74,
+   "fin": 4.96,
+   "corte": false
+  },
+  {
+   "texto": "Chicago,",
+   "inicio": 4.96,
+   "fin": 5.47,
+   "corte": false
+  },
+  {
+   "texto": "Montgomery",
+   "inicio": 5.47,
+   "fin": 6.42,
+   "corte": false
+  },
+  {
+   "texto": "Ward.",
+   "inicio": 6.42,
+   "fin": 6.75,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 7.17,
+   "fin": 7.37,
+   "corte": false
+  },
+  {
+   "texto": "esposa,",
+   "inicio": 7.37,
+   "fin": 7.77,
+   "corte": false
+  },
+  {
+   "texto": "Evelyn,",
+   "inicio": 7.77,
+   "fin": 8.18,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 8.18,
+   "fin": 8.76,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 8.76,
+   "fin": 9.01,
+   "corte": false
+  },
+  {
+   "texto": "enferma",
+   "inicio": 9.01,
+   "fin": 9.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.47,
+   "fin": 9.67,
+   "corte": false
+  },
+  {
+   "texto": "cáncer,",
+   "inicio": 9.67,
+   "fin": 10.07,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.07,
+   "fin": 10.22,
+   "corte": false
+  },
+  {
+   "texto": "él",
+   "inicio": 10.23,
+   "fin": 10.77,
+   "corte": false
+  },
+  {
+   "texto": "apenas",
+   "inicio": 10.77,
+   "fin": 11.3,
+   "corte": false
+  },
+  {
+   "texto": "llegaba",
+   "inicio": 11.3,
+   "fin": 11.76,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 11.76,
+   "fin": 11.91,
+   "corte": false
+  },
+  {
+   "texto": "fin",
+   "inicio": 11.91,
+   "fin": 12.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.16,
+   "fin": 12.36,
+   "corte": false
+  },
+  {
+   "texto": "mes.",
+   "inicio": 12.36,
+   "fin": 12.61,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 13.03,
+   "fin": 13.19,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 13.19,
+   "fin": 13.52,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 13.52,
+   "fin": 13.68,
+   "corte": false
+  },
+  {
+   "texto": "pidió",
+   "inicio": 13.68,
+   "fin": 13.96,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.96,
+   "fin": 14.12,
+   "corte": false
+  },
+  {
+   "texto": "cuento",
+   "inicio": 14.13,
+   "fin": 14.45,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 14.45,
+   "fin": 14.69,
+   "corte": false
+  },
+  {
+   "texto": "regalar",
+   "inicio": 14.69,
+   "fin": 15.06,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 15.06,
+   "fin": 15.18,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 15.18,
+   "fin": 15.38,
+   "corte": false
+  },
+  {
+   "texto": "niños",
+   "inicio": 15.38,
+   "fin": 15.67,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 15.67,
+   "fin": 15.83,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 15.83,
+   "fin": 16.19,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 16.19,
+   "fin": 16.32,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 16.32,
+   "fin": 16.52,
+   "corte": false
+  },
+  {
+   "texto": "dejar",
+   "inicio": 16.52,
+   "fin": 16.8,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.8,
+   "fin": 16.96,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 16.97,
+   "fin": 17.33,
+   "corte": false
+  },
+  {
+   "texto": "libros",
+   "inicio": 17.33,
+   "fin": 17.65,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 17.66,
+   "fin": 17.9,
+   "corte": false
+  },
+  {
+   "texto": "colorear.",
+   "inicio": 17.9,
+   "fin": 18.3,
+   "corte": true
+  },
+  {
+   "texto": "May",
+   "inicio": 18.77,
+   "fin": 18.98,
+   "corte": false
+  },
+  {
+   "texto": "inventó",
+   "inicio": 18.98,
+   "fin": 19.37,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 19.37,
+   "fin": 19.54,
+   "corte": false
+  },
+  {
+   "texto": "reno",
+   "inicio": 19.54,
+   "fin": 19.8,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 19.8,
+   "fin": 20.01,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.01,
+   "fin": 20.23,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 20.23,
+   "fin": 20.68,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 20.68,
+   "fin": 20.85,
+   "corte": false
+  },
+  {
+   "texto": "burlaban",
+   "inicio": 20.85,
+   "fin": 21.28,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 21.28,
+   "fin": 21.5,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 21.5,
+   "fin": 21.67,
+   "corte": false
+  },
+  {
+   "texto": "nariz",
+   "inicio": 21.67,
+   "fin": 21.97,
+   "corte": false
+  },
+  {
+   "texto": "roja.",
+   "inicio": 21.97,
+   "fin": 22.23,
+   "corte": true
+  },
+  {
+   "texto": "Evelyn",
+   "inicio": 22.7,
+   "fin": 23.07,
+   "corte": false
+  },
+  {
+   "texto": "murió",
+   "inicio": 23.07,
+   "fin": 23.39,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 23.39,
+   "fin": 23.62,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 23.62,
+   "fin": 23.95,
+   "corte": false
+  },
+  {
+   "texto": "año,",
+   "inicio": 23.95,
+   "fin": 24.18,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 24.18,
+   "fin": 24.84,
+   "corte": false
+  },
+  {
+   "texto": "él",
+   "inicio": 24.84,
+   "fin": 25.02,
+   "corte": false
+  },
+  {
+   "texto": "terminó",
+   "inicio": 25.02,
+   "fin": 25.57,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 25.57,
+   "fin": 25.76,
+   "corte": false
+  },
+  {
+   "texto": "cuento.",
+   "inicio": 25.76,
+   "fin": 26.13,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 26.55,
+   "fin": 26.79,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 26.79,
+   "fin": 27.29,
+   "corte": false
+  },
+  {
+   "texto": "regaló",
+   "inicio": 27.29,
+   "fin": 27.79,
+   "corte": false
+  },
+  {
+   "texto": "2,4",
+   "inicio": 27.79,
+   "fin": 28.41,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 28.41,
+   "fin": 29.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.04,
+   "fin": 29.28,
+   "corte": false
+  },
+  {
+   "texto": "ejemplares.",
+   "inicio": 29.28,
+   "fin": 30.03,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 30.38,
+   "fin": 30.62,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.62,
+   "fin": 30.77,
+   "corte": false
+  },
+  {
+   "texto": "reno",
+   "inicio": 30.78,
+   "fin": 31.01,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 31.01,
+   "fin": 31.17,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 31.17,
+   "fin": 31.37,
+   "corte": false
+  },
+  {
+   "texto": "suyo:",
+   "inicio": 31.37,
+   "fin": 31.6,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 31.6,
+   "fin": 32.09,
+   "corte": false
+  },
+  {
+   "texto": "escribió",
+   "inicio": 32.09,
+   "fin": 32.49,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 32.49,
+   "fin": 32.72,
+   "corte": false
+  },
+  {
+   "texto": "empleado,",
+   "inicio": 32.72,
+   "fin": 33.12,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 33.12,
+   "fin": 33.56,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 33.56,
+   "fin": 33.76,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.76,
+   "fin": 33.96,
+   "corte": false
+  },
+  {
+   "texto": "derechos",
+   "inicio": 33.96,
+   "fin": 34.35,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 34.35,
+   "fin": 34.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.59,
+   "fin": 34.75,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 34.75,
+   "fin": 34.9,
+   "corte": false
+  },
+  {
+   "texto": "empresa.",
+   "inicio": 34.9,
+   "fin": 35.26,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 35.74,
+   "fin": 35.98,
+   "corte": false
+  },
+  {
+   "texto": "1946",
+   "inicio": 35.98,
+   "fin": 36.71,
+   "corte": false
+  },
+  {
+   "texto": "regalaron",
+   "inicio": 36.71,
+   "fin": 37.37,
+   "corte": false
+  },
+  {
+   "texto": "3,6",
+   "inicio": 37.37,
+   "fin": 37.97,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 37.97,
+   "fin": 38.71,
+   "corte": false
+  },
+  {
+   "texto": "más,",
+   "inicio": 38.71,
+   "fin": 39.01,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 39.01,
+   "fin": 39.19,
+   "corte": false
+  },
+  {
+   "texto": "May",
+   "inicio": 39.19,
+   "fin": 39.49,
+   "corte": false
+  },
+  {
+   "texto": "seguía",
+   "inicio": 39.49,
+   "fin": 40.25,
+   "corte": false
+  },
+  {
+   "texto": "lleno",
+   "inicio": 40.25,
+   "fin": 40.68,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.68,
+   "fin": 40.92,
+   "corte": false
+  },
+  {
+   "texto": "deudas",
+   "inicio": 40.92,
+   "fin": 41.4,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 41.4,
+   "fin": 41.7,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 41.7,
+   "fin": 42.0,
+   "corte": false
+  },
+  {
+   "texto": "facturas",
+   "inicio": 42.0,
+   "fin": 42.6,
+   "corte": false
+  },
+  {
+   "texto": "médicas.",
+   "inicio": 42.6,
+   "fin": 43.14,
+   "corte": true
+  },
+  {
+   "texto": "Entonces",
+   "inicio": 43.51,
+   "fin": 44.09,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 44.09,
+   "fin": 44.32,
+   "corte": false
+  },
+  {
+   "texto": "presidente",
+   "inicio": 44.32,
+   "fin": 45.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 45.01,
+   "fin": 45.24,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 45.24,
+   "fin": 45.47,
+   "corte": false
+  },
+  {
+   "texto": "compañía",
+   "inicio": 45.48,
+   "fin": 46.05,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 46.05,
+   "fin": 46.4,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 46.4,
+   "fin": 46.75,
+   "corte": false
+  },
+  {
+   "texto": "rarísimo:",
+   "inicio": 46.75,
+   "fin": 47.74,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 47.74,
+   "fin": 47.97,
+   "corte": false
+  },
+  {
+   "texto": "1947",
+   "inicio": 47.97,
+   "fin": 48.67,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 48.67,
+   "fin": 48.9,
+   "corte": false
+  },
+  {
+   "texto": "regaló",
+   "inicio": 48.9,
+   "fin": 49.51,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 49.52,
+   "fin": 49.8,
+   "corte": false
+  },
+  {
+   "texto": "derechos",
+   "inicio": 49.8,
+   "fin": 50.38,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 50.38,
+   "fin": 50.61,
+   "corte": false
+  },
+  {
+   "texto": "Rudolph.",
+   "inicio": 50.61,
+   "fin": 51.13,
+   "corte": true
+  },
+  {
+   "texto": "Dos",
+   "inicio": 51.49,
+   "fin": 51.76,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 51.76,
+   "fin": 52.08,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 52.08,
+   "fin": 52.72,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 52.72,
+   "fin": 52.93,
+   "corte": false
+  },
+  {
+   "texto": "cuñado,",
+   "inicio": 52.93,
+   "fin": 53.36,
+   "corte": false
+  },
+  {
+   "texto": "Johnny",
+   "inicio": 53.36,
+   "fin": 53.78,
+   "corte": false
+  },
+  {
+   "texto": "Marks,",
+   "inicio": 53.78,
+   "fin": 54.15,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 54.16,
+   "fin": 54.37,
+   "corte": false
+  },
+  {
+   "texto": "puso",
+   "inicio": 54.37,
+   "fin": 54.69,
+   "corte": false
+  },
+  {
+   "texto": "música.",
+   "inicio": 54.69,
+   "fin": 55.11,
+   "corte": true
+  },
+  {
+   "texto": "Gene",
+   "inicio": 55.44,
+   "fin": 55.72,
+   "corte": false
+  },
+  {
+   "texto": "Autry",
+   "inicio": 55.72,
+   "fin": 56.04,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 56.04,
+   "fin": 56.22,
+   "corte": false
+  },
+  {
+   "texto": "grabó",
+   "inicio": 56.22,
+   "fin": 56.55,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 56.55,
+   "fin": 56.68,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 56.68,
+   "fin": 56.87,
+   "corte": false
+  },
+  {
+   "texto": "volvió",
+   "inicio": 56.87,
+   "fin": 57.23,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 57.24,
+   "fin": 57.46,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 57.47,
+   "fin": 57.65,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 57.65,
+   "fin": 57.88,
+   "corte": false
+  },
+  {
+   "texto": "canciones",
+   "inicio": 57.88,
+   "fin": 58.38,
+   "corte": false
+  },
+  {
+   "texto": "navideñas",
+   "inicio": 58.38,
+   "fin": 58.89,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 58.89,
+   "fin": 59.12,
+   "corte": false
+  },
+  {
+   "texto": "vendidas",
+   "inicio": 59.12,
+   "fin": 59.58,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 59.58,
+   "fin": 59.76,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 59.76,
+   "fin": 59.95,
+   "corte": false
+  },
+  {
+   "texto": "historia.",
+   "inicio": 59.95,
+   "fin": 60.4,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 60.79,
+   "fin": 60.96,
+   "corte": false
+  },
+  {
+   "texto": "reno",
+   "inicio": 60.96,
+   "fin": 61.23,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 61.23,
+   "fin": 61.45,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 61.45,
+   "fin": 61.81,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 61.81,
+   "fin": 62.12,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 62.12,
+   "fin": 62.3,
+   "corte": false
+  },
+  {
+   "texto": "burlaban",
+   "inicio": 62.3,
+   "fin": 62.74,
+   "corte": false
+  },
+  {
+   "texto": "sacó",
+   "inicio": 62.74,
+   "fin": 63.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 63.01,
+   "fin": 63.18,
+   "corte": false
+  },
+  {
+   "texto": "deudas",
+   "inicio": 63.18,
+   "fin": 63.54,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 63.54,
+   "fin": 63.67,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 63.67,
+   "fin": 63.85,
+   "corte": false
+  },
+  {
+   "texto": "creador.",
+   "inicio": 63.85,
+   "fin": 64.24,
+   "corte": true
+  },
+  {
+   "texto": "¿Conocías",
+   "inicio": 64.72,
+   "fin": 65.13,
+   "corte": false
+  },
+  {
+   "texto": "esta",
+   "inicio": 65.13,
+   "fin": 65.37,
+   "corte": false
+  },
+  {
+   "texto": "historia?",
+   "inicio": 65.37,
+   "fin": 65.77,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En 1939, Robert May escribía anuncios para una cadena de tiendas de Chicago, Montgomery Ward.",
+   "inicio": 0.0,
+   "fin": 6.75
+  },
+  {
+   "texto": "Su esposa, Evelyn, estaba muy enferma de cáncer, y él apenas llegaba a fin de mes.",
+   "inicio": 7.17,
+   "fin": 12.61
+  },
+  {
+   "texto": "La tienda le pidió un cuento para regalar a los niños en Navidad y así dejar de comprar libros para colorear.",
+   "inicio": 13.03,
+   "fin": 18.3
+  },
+  {
+   "texto": "May inventó un reno del que todos se burlaban por su nariz roja.",
+   "inicio": 18.77,
+   "fin": 22.23
+  },
+  {
+   "texto": "Evelyn murió ese mismo año, pero él terminó el cuento.",
+   "inicio": 22.7,
+   "fin": 26.13
+  },
+  {
+   "texto": "La tienda regaló 2,4 millones de ejemplares.",
+   "inicio": 26.55,
+   "fin": 30.03
+  },
+  {
+   "texto": "Pero el reno no era suyo: lo escribió como empleado, así que los derechos eran de la empresa.",
+   "inicio": 30.38,
+   "fin": 35.26
+  },
+  {
+   "texto": "En 1946 regalaron 3,6 millones más, y May seguía lleno de deudas por las facturas médicas.",
+   "inicio": 35.74,
+   "fin": 43.14
+  },
+  {
+   "texto": "Entonces el presidente de la compañía hizo algo rarísimo: en 1947 le regaló los derechos de Rudolph.",
+   "inicio": 43.51,
+   "fin": 51.13
+  },
+  {
+   "texto": "Dos años después, su cuñado, Johnny Marks, le puso música.",
+   "inicio": 51.49,
+   "fin": 55.11
+  },
+  {
+   "texto": "Gene Autry la grabó y se volvió una de las canciones navideñas más vendidas de la historia.",
+   "inicio": 55.44,
+   "fin": 60.4
+  },
+  {
+   "texto": "El reno del que todos se burlaban sacó de deudas a su creador.",
+   "inicio": 60.79,
+   "fin": 64.24
+  },
+  {
+   "texto": "¿Conocías esta historia?",
+   "inicio": 64.72,
+   "fin": 65.77
+  }
+ ],
+ "duracion": 65.96
+}

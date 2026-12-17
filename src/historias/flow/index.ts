@@ -15,6 +15,7 @@ import { manhattan } from "./manhattan";
 import { bitcoinsBasura } from "./bitcoinsBasura";
 import { salvatorMundi } from "./salvatorMundi";
 import { paseVuelos } from "./paseVuelos";
+import { rudolph } from "./rudolph";
 import { fordCadena } from "./fordCadena";
 import { enron } from "./enron";
 import { primerSms } from "./primerSms";
@@ -44,5 +45,5 @@ import { rockefeller } from "./rockefeller";
 export const HISTORIAS_FLOW: HistoriaFlow[] = [
   apple, torre, pepsiAvion, pepsiFlota, loteria, clipRojo, blockbuster,
   mansaMusa, huntPlata, nauru, errorDedo, mcdonalds, manhattan, bitcoinsBasura,
-  salvatorMundi, paseVuelos, fordCadena, enron, primerSms, panAm, leySeca, orangeCounty, apolo17, ibmLenovo, viruela, nobelDinamita, chinaOmc, monaLisa, drakeTesoro, poyais, loQueElViento, motinTe, hermanosWright, argentinaMundial, cuentoNavidad, luisiana, blancanieves, embargo, reservaFederal, treguaNavidad, rockefeller,
+  salvatorMundi, paseVuelos, rudolph, fordCadena, enron, primerSms, panAm, leySeca, orangeCounty, apolo17, ibmLenovo, viruela, nobelDinamita, chinaOmc, monaLisa, drakeTesoro, poyais, loQueElViento, motinTe, hermanosWright, argentinaMundial, cuentoNavidad, luisiana, blancanieves, embargo, reservaFederal, treguaNavidad, rockefeller,
 ];

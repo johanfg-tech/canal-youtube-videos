@@ -32,7 +32,7 @@ def peso(tok):
 def tramos(mp3):
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", mp3]).decode())
-    err = subprocess.run(["ffmpeg", "-hide_banner", "-i", mp3, "-af", "silencedetect=noise=-35dB:d=0.25",
+    err = subprocess.run(["ffmpeg", "-hide_banner", "-i", mp3, "-af", "silencedetect=noise=-35dB:d=" + __import__("os").environ.get("SIL_D","0.25") + "",
                           "-f", "null", "-"], capture_output=True, text=True).stderr
     ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)]
     fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]

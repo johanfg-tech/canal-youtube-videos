@@ -1,0 +1,21 @@
+[
+ {"tipo": "titulo", "frase": 0, "lineas": ["¿Cuánto cuestan", "los 12 DÍAS", "de Navidad?"], "resaltar": "12 DÍAS", "img": {"src": "ia/fd/regalos-pila.png|ia/fd/perdiz-peral.png", "size": 640, "y": 1080}},
+ {"tipo": "lista", "frase": 1, "titulo": "La canción", "items": [
+   {"texto": "1 perdiz en un peral", "img": "ia/fd/perdiz-peral.png", "enFrase": 1, "mas": 1.0},
+   {"texto": "2 tórtolas", "img": "ia/fd/tortolas.png", "enFrase": 1, "mas": 2.6},
+   {"texto": "3 gallinas francesas", "img": "ia/fd/gallinas.png", "enFrase": 1, "mas": 3.6},
+   {"texto": "… 12 tamborileros", "img": "ia/fd/tambor.png", "enFrase": 1, "mas": 5.2}]},
+ {"tipo": "imagen", "frase": 2, "img": {"src": "ia/s16/c-banco-gigante.png|ia/fd/calculadora-navidad.png", "size": 760, "y": 820}, "texto": "Un banco lo calcula", "sub": "cada año desde 1984"},
+ {"tipo": "cifra", "frase": 3, "antes": "En 2026 cuesta", "valor": 52983, "prefijo": "$", "etiqueta": "un regalo de cada uno", "img": {"src": "ia/fd/regalos-pila.png|ia/fd/cisne.png", "size": 560, "y": 1080}},
+ {"tipo": "comparar", "frase": 4, "titulo": "El mismo regalo", "a": {"etiqueta": "1984", "valor": "$20.024", "altura": 0.38, "color": "#2ee59d"}, "b": {"etiqueta": "2026", "valor": "$52.983", "altura": 1, "color": "#ff5d5d"}, "pie": "Índice de precios de Navidad de PNC"},
+ {"tipo": "titulo", "frase": 5, "lineas": ["No son los pájaros:", "son las PERSONAS"], "resaltar": "PERSONAS", "img": {"src": "ia/fd/bailarina.png|ia/fd/tambor.png|ia/fd/gaitero.png", "size": 620, "y": 1060}},
+ {"tipo": "cifra", "frase": 6, "antes": "12 tamborileros", "valor": 8.4, "decimales": 1, "prefijo": "+", "sufijo": " %", "etiqueta": "en un solo año", "color": "#ff5d5d", "img": {"src": "ia/fd/tambor.png", "size": 560, "y": 1080}, "dur": 1.0},
+ {"tipo": "barras", "frase": 7, "titulo": "Subida en 2026", "items": [
+   {"etiqueta": "Personas", "valor": 3.3, "texto": "+3,3 %", "color": "#ff5d5d", "img": "ia/fd/bailarina.png"},
+   {"etiqueta": "Cosas", "valor": 1.6, "texto": "+1,6 %", "color": "#2ee59d", "img": "ia/fd/perdiz-peral.png"}], "pie": "los sueldos suben más rápido"},
+ {"tipo": "imagen", "frase": 8, "img": {"src": "ia/fd/cisne.png|ia/fd/cisnes-grupo.png", "size": 780, "y": 800}, "texto": "Los 7 cisnes", "sub": "tienen su propio índice"},
+ {"tipo": "imagen", "frase": 9, "img": {"src": "ia/fd/calendario-12.png|ia/fd/regalos-pila.png", "size": 760, "y": 800}, "texto": "La canción repite", "sub": "los regalos cada día"},
+ {"tipo": "cifra", "frase": 10, "antes": "Los 364 regalos", "valor": 223602, "prefijo": "$", "etiqueta": "la cuenta completa", "color": "#ff5d5d", "img": {"src": "ia/fd/regalos-montana.png|ia/s16/m-montana-billetes.png", "size": 580, "y": 1080}},
+ {"tipo": "titulo", "frase": 11, "lineas": ["Casi 1/4 de MILLÓN", "por una canción"], "resaltar": "MILLÓN", "img": {"src": "ia/s16/m-montana-billetes.png|ia/fd/partitura.png", "size": 620, "y": 1060}},
+ {"tipo": "remate", "frase": 12, "pregunta": "¿Qué regalo te parece más absurdo?"}
+]

@@ -1,0 +1,1073 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.22,
+   "corte": false
+  },
+  {
+   "texto": "1983,",
+   "inicio": 0.22,
+   "fin": 0.9,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 0.9,
+   "fin": 1.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.29,
+   "fin": 1.51,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 1.51,
+   "fin": 2.23,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 2.23,
+   "fin": 2.46,
+   "corte": false
+  },
+  {
+   "texto": "pelearon",
+   "inicio": 2.46,
+   "fin": 3.02,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.02,
+   "fin": 3.24,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 3.24,
+   "fin": 3.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.74,
+   "fin": 3.97,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 3.97,
+   "fin": 4.47,
+   "corte": false
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 4.47,
+   "fin": 4.92,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 4.92,
+   "fin": 5.37,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 5.37,
+   "fin": 5.65,
+   "corte": false
+  },
+  {
+   "texto": "muñeca.",
+   "inicio": 5.65,
+   "fin": 6.09,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 6.44,
+   "fin": 6.66,
+   "corte": false
+  },
+  {
+   "texto": "llamaban",
+   "inicio": 6.66,
+   "fin": 7.19,
+   "corte": false
+  },
+  {
+   "texto": "Cabbage",
+   "inicio": 7.19,
+   "fin": 7.68,
+   "corte": false
+  },
+  {
+   "texto": "Patch",
+   "inicio": 7.68,
+   "fin": 8.05,
+   "corte": false
+  },
+  {
+   "texto": "Kids.",
+   "inicio": 8.05,
+   "fin": 8.37,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 8.71,
+   "fin": 8.89,
+   "corte": false
+  },
+  {
+   "texto": "creador,",
+   "inicio": 8.89,
+   "fin": 9.31,
+   "corte": false
+  },
+  {
+   "texto": "Xavier",
+   "inicio": 9.31,
+   "fin": 9.68,
+   "corte": false
+  },
+  {
+   "texto": "Roberts,",
+   "inicio": 9.68,
+   "fin": 10.1,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 10.1,
+   "fin": 10.33,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 10.33,
+   "fin": 10.64,
+   "corte": false
+  },
+  {
+   "texto": "joven",
+   "inicio": 10.65,
+   "fin": 10.97,
+   "corte": false
+  },
+  {
+   "texto": "artista",
+   "inicio": 10.97,
+   "fin": 11.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.39,
+   "fin": 11.57,
+   "corte": false
+  },
+  {
+   "texto": "Georgia",
+   "inicio": 11.57,
+   "fin": 11.99,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.99,
+   "fin": 12.22,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 12.22,
+   "fin": 12.45,
+   "corte": false
+  },
+  {
+   "texto": "cosía",
+   "inicio": 12.45,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 12.78,
+   "fin": 12.92,
+   "corte": false
+  },
+  {
+   "texto": "mano.",
+   "inicio": 12.92,
+   "fin": 13.19,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 13.51,
+   "fin": 13.66,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 13.66,
+   "fin": 13.96,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 13.96,
+   "fin": 14.21,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 14.21,
+   "fin": 14.52,
+   "corte": false
+  },
+  {
+   "texto": "genial:",
+   "inicio": 14.52,
+   "fin": 14.92,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 14.92,
+   "fin": 15.5,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 15.5,
+   "fin": 15.76,
+   "corte": false
+  },
+  {
+   "texto": "vendía,",
+   "inicio": 15.76,
+   "fin": 16.16,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 16.16,
+   "fin": 16.68,
+   "corte": false
+  },
+  {
+   "texto": "daba",
+   "inicio": 16.69,
+   "fin": 16.99,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 16.99,
+   "fin": 17.19,
+   "corte": false
+  },
+  {
+   "texto": "adopción.",
+   "inicio": 17.19,
+   "fin": 17.69,
+   "corte": true
+  },
+  {
+   "texto": "Cada",
+   "inicio": 18.09,
+   "fin": 18.39,
+   "corte": false
+  },
+  {
+   "texto": "muñeca",
+   "inicio": 18.39,
+   "fin": 18.78,
+   "corte": false
+  },
+  {
+   "texto": "traía",
+   "inicio": 18.78,
+   "fin": 19.13,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 19.13,
+   "fin": 19.32,
+   "corte": false
+  },
+  {
+   "texto": "nombre,",
+   "inicio": 19.33,
+   "fin": 19.72,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 19.72,
+   "fin": 19.92,
+   "corte": false
+  },
+  {
+   "texto": "certificado",
+   "inicio": 19.92,
+   "fin": 20.56,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.56,
+   "fin": 20.75,
+   "corte": false
+  },
+  {
+   "texto": "nacimiento",
+   "inicio": 20.75,
+   "fin": 21.34,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 21.34,
+   "fin": 21.49,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 21.49,
+   "fin": 21.74,
+   "corte": false
+  },
+  {
+   "texto": "papeles",
+   "inicio": 21.74,
+   "fin": 22.18,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.18,
+   "fin": 22.38,
+   "corte": false
+  },
+  {
+   "texto": "adopción.",
+   "inicio": 22.38,
+   "fin": 22.87,
+   "corte": true
+  },
+  {
+   "texto": "Incluso",
+   "inicio": 23.2,
+   "fin": 23.63,
+   "corte": false
+  },
+  {
+   "texto": "montó",
+   "inicio": 23.63,
+   "fin": 23.97,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 23.97,
+   "fin": 24.16,
+   "corte": false
+  },
+  {
+   "texto": "hospital",
+   "inicio": 24.16,
+   "fin": 24.64,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.64,
+   "fin": 24.83,
+   "corte": false
+  },
+  {
+   "texto": "mentira",
+   "inicio": 24.83,
+   "fin": 25.26,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 25.27,
+   "fin": 25.6,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 25.6,
+   "fin": 25.84,
+   "corte": false
+  },
+  {
+   "texto": "muñecas",
+   "inicio": 25.84,
+   "fin": 26.27,
+   "corte": false
+  },
+  {
+   "texto": "nacían",
+   "inicio": 26.28,
+   "fin": 26.66,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.66,
+   "fin": 26.85,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 26.85,
+   "fin": 27.09,
+   "corte": false
+  },
+  {
+   "texto": "col.",
+   "inicio": 27.09,
+   "fin": 27.33,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 27.74,
+   "fin": 27.97,
+   "corte": false
+  },
+  {
+   "texto": "1982,",
+   "inicio": 27.97,
+   "fin": 28.66,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.66,
+   "fin": 28.88,
+   "corte": false
+  },
+  {
+   "texto": "juguetera",
+   "inicio": 28.88,
+   "fin": 29.65,
+   "corte": false
+  },
+  {
+   "texto": "Coleco",
+   "inicio": 29.65,
+   "fin": 30.11,
+   "corte": false
+  },
+  {
+   "texto": "compró",
+   "inicio": 30.11,
+   "fin": 30.56,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 30.56,
+   "fin": 30.79,
+   "corte": false
+  },
+  {
+   "texto": "licencia",
+   "inicio": 30.79,
+   "fin": 31.36,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.36,
+   "fin": 31.53,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 31.53,
+   "fin": 31.99,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 31.99,
+   "fin": 32.16,
+   "corte": false
+  },
+  {
+   "texto": "fabricarlas",
+   "inicio": 32.16,
+   "fin": 32.9,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.9,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "masa.",
+   "inicio": 33.13,
+   "fin": 33.47,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 33.74,
+   "fin": 33.93,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.93,
+   "fin": 34.18,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 34.18,
+   "fin": 34.44,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 34.44,
+   "fin": 35.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.01,
+   "fin": 35.26,
+   "corte": false
+  },
+  {
+   "texto": "1983",
+   "inicio": 35.26,
+   "fin": 36.02,
+   "corte": false
+  },
+  {
+   "texto": "estalló",
+   "inicio": 36.02,
+   "fin": 36.72,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.72,
+   "fin": 36.98,
+   "corte": false
+  },
+  {
+   "texto": "locura.",
+   "inicio": 36.98,
+   "fin": 37.48,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 37.83,
+   "fin": 38.03,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 38.03,
+   "fin": 38.29,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 38.29,
+   "fin": 38.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.71,
+   "fin": 38.91,
+   "corte": false
+  },
+  {
+   "texto": "Virginia",
+   "inicio": 38.91,
+   "fin": 39.43,
+   "corte": false
+  },
+  {
+   "texto": "Occidental,",
+   "inicio": 39.43,
+   "fin": 40.18,
+   "corte": false
+  },
+  {
+   "texto": "5.000",
+   "inicio": 40.18,
+   "fin": 40.8,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 40.8,
+   "fin": 41.32,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 41.32,
+   "fin": 41.53,
+   "corte": false
+  },
+  {
+   "texto": "lanzaron",
+   "inicio": 41.53,
+   "fin": 42.04,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 42.04,
+   "fin": 42.2,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 42.2,
+   "fin": 42.46,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 42.46,
+   "fin": 42.77,
+   "corte": false
+  },
+  {
+   "texto": "120",
+   "inicio": 42.77,
+   "fin": 43.33,
+   "corte": false
+  },
+  {
+   "texto": "muñecas.",
+   "inicio": 43.34,
+   "fin": 43.8,
+   "corte": true
+  },
+  {
+   "texto": "Hubo",
+   "inicio": 44.06,
+   "fin": 44.35,
+   "corte": false
+  },
+  {
+   "texto": "empujones,",
+   "inicio": 44.35,
+   "fin": 44.89,
+   "corte": false
+  },
+  {
+   "texto": "heridos,",
+   "inicio": 44.89,
+   "fin": 45.34,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 45.34,
+   "fin": 45.49,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 45.49,
+   "fin": 46.01,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 46.01,
+   "fin": 46.26,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 46.26,
+   "fin": 46.65,
+   "corte": false
+  },
+  {
+   "texto": "cientos",
+   "inicio": 46.66,
+   "fin": 47.1,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 47.1,
+   "fin": 47.3,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 47.3,
+   "fin": 47.74,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 47.74,
+   "fin": 47.94,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 47.94,
+   "fin": 48.14,
+   "corte": false
+  },
+  {
+   "texto": "reventa.",
+   "inicio": 48.14,
+   "fin": 48.58,
+   "corte": true
+  },
+  {
+   "texto": "Coleco",
+   "inicio": 48.95,
+   "fin": 49.41,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 49.41,
+   "fin": 50.01,
+   "corte": false
+  },
+  {
+   "texto": "3,2",
+   "inicio": 50.01,
+   "fin": 50.58,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 50.58,
+   "fin": 51.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 51.16,
+   "fin": 51.39,
+   "corte": false
+  },
+  {
+   "texto": "muñecas",
+   "inicio": 51.39,
+   "fin": 51.91,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 51.91,
+   "fin": 52.2,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 52.2,
+   "fin": 52.48,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 52.84,
+   "fin": 53.13,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 53.13,
+   "fin": 53.33,
+   "corte": false
+  },
+  {
+   "texto": "final",
+   "inicio": 53.33,
+   "fin": 53.67,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 53.67,
+   "fin": 53.86,
+   "corte": false
+  },
+  {
+   "texto": "irónico:",
+   "inicio": 53.86,
+   "fin": 54.3,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 54.3,
+   "fin": 54.86,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 54.86,
+   "fin": 55.1,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 55.1,
+   "fin": 55.49,
+   "corte": false
+  },
+  {
+   "texto": "invirtió",
+   "inicio": 55.49,
+   "fin": 55.98,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 55.98,
+   "fin": 56.18,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 56.18,
+   "fin": 56.37,
+   "corte": false
+  },
+  {
+   "texto": "ordenador,",
+   "inicio": 56.37,
+   "fin": 57.2,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 57.2,
+   "fin": 57.39,
+   "corte": false
+  },
+  {
+   "texto": "Adam,",
+   "inicio": 57.39,
+   "fin": 57.95,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 57.96,
+   "fin": 58.2,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 58.2,
+   "fin": 58.44,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 58.44,
+   "fin": 58.64,
+   "corte": false
+  },
+  {
+   "texto": "fracaso",
+   "inicio": 58.64,
+   "fin": 59.08,
+   "corte": false
+  },
+  {
+   "texto": "enorme.",
+   "inicio": 59.08,
+   "fin": 59.47,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 59.81,
+   "fin": 60.07,
+   "corte": false
+  },
+  {
+   "texto": "1988,",
+   "inicio": 60.07,
+   "fin": 60.84,
+   "corte": false
+  },
+  {
+   "texto": "Coleco",
+   "inicio": 60.84,
+   "fin": 61.35,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 61.35,
+   "fin": 61.73,
+   "corte": false
+  },
+  {
+   "texto": "declaró",
+   "inicio": 61.74,
+   "fin": 62.31,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 62.31,
+   "fin": 62.57,
+   "corte": false
+  },
+  {
+   "texto": "quiebra.",
+   "inicio": 62.57,
+   "fin": 63.15,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 63.59,
+   "fin": 63.75,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 63.75,
+   "fin": 63.91,
+   "corte": false
+  },
+  {
+   "texto": "habrías",
+   "inicio": 63.91,
+   "fin": 64.26,
+   "corte": false
+  },
+  {
+   "texto": "peleado",
+   "inicio": 64.26,
+   "fin": 64.62,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 64.62,
+   "fin": 64.81,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 64.81,
+   "fin": 65.01,
+   "corte": false
+  },
+  {
+   "texto": "muñeca?",
+   "inicio": 65.01,
+   "fin": 65.57,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En 1983, miles de personas se pelearon en tiendas de Estados Unidos por una muñeca.",
+   "inicio": 0.0,
+   "fin": 6.09
+  },
+  {
+   "texto": "Se llamaban Cabbage Patch Kids.",
+   "inicio": 6.44,
+   "fin": 8.37
+  },
+  {
+   "texto": "Su creador, Xavier Roberts, era un joven artista de Georgia que las cosía a mano.",
+   "inicio": 8.71,
+   "fin": 13.19
+  },
+  {
+   "texto": "Y tuvo una idea genial: no las vendía, las daba en adopción.",
+   "inicio": 13.51,
+   "fin": 17.69
+  },
+  {
+   "texto": "Cada muñeca traía su nombre, su certificado de nacimiento y sus papeles de adopción.",
+   "inicio": 18.09,
+   "fin": 22.87
+  },
+  {
+   "texto": "Incluso montó un hospital de mentira donde las muñecas nacían de una col.",
+   "inicio": 23.2,
+   "fin": 27.33
+  },
+  {
+   "texto": "En 1982, la juguetera Coleco compró la licencia y empezó a fabricarlas en masa.",
+   "inicio": 27.74,
+   "fin": 33.47
+  },
+  {
+   "texto": "Y en la Navidad de 1983 estalló la locura.",
+   "inicio": 33.74,
+   "fin": 37.48
+  },
+  {
+   "texto": "En una tienda de Virginia Occidental, 5.000 personas se lanzaron a por solo 120 muñecas.",
+   "inicio": 37.83,
+   "fin": 43.8
+  },
+  {
+   "texto": "Hubo empujones, heridos, y gente que pagaba cientos de dólares en la reventa.",
+   "inicio": 44.06,
+   "fin": 48.58
+  },
+  {
+   "texto": "Coleco vendió 3,2 millones de muñecas ese año.",
+   "inicio": 48.95,
+   "fin": 52.48
+  },
+  {
+   "texto": "Pero el final es irónico: con ese dinero invirtió en un ordenador, el Adam, que fue un fracaso enorme.",
+   "inicio": 52.84,
+   "fin": 59.47
+  },
+  {
+   "texto": "En 1988, Coleco se declaró en quiebra.",
+   "inicio": 59.81,
+   "fin": 63.15
+  },
+  {
+   "texto": "¿Tú te habrías peleado por una muñeca?",
+   "inicio": 63.59,
+   "fin": 65.57
+  }
+ ],
+ "duracion": 65.57
+}

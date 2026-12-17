@@ -1,0 +1,17 @@
+[
+ {"tipo": "titulo", "frase": 0, "lineas": ["Los regalos", "hacen DESAPARECER", "dinero"], "resaltar": "DESAPARECER", "img": {"src": "ia/fd/regalos-pila.png|ia/fd/billete-polvo.png", "size": 620, "y": 1080}},
+ {"tipo": "imagen", "frase": 1, "img": {"src": "ia/fd/profesor.png", "size": 760, "y": 820}, "texto": "Joel Waldfogel", "sub": "economista"},
+ {"tipo": "lista", "frase": 2, "titulo": "1993: la encuesta", "items": [
+   {"texto": "¿Cuánto costó el regalo?", "img": "ia/fd/etiqueta-precio.png", "enFrase": 2, "mas": 1.6},
+   {"texto": "¿Cuánto pagarías tú?", "img": "ia/fd/encuesta.png", "enFrase": 2, "mas": 4.4}]},
+ {"tipo": "imagen", "frase": 3, "img": {"src": "ia/fd/regalo-decepcion.png|ia/fd/estudiantes.png", "size": 760, "y": 820}, "texto": "Casi siempre", "sub": "valen menos de lo que costaron"},
+ {"tipo": "cifra", "frase": 4, "antes": "La diferencia", "valor": 20, "prefijo": "-", "sufijo": " %", "etiqueta": "del valor, de media", "color": "#ff5d5d", "img": {"src": "ia/fd/lupa-etiqueta.png", "size": 560, "y": 1080}},
+ {"tipo": "comparar", "frase": 5, "titulo": "Un suéter", "a": {"etiqueta": "Lo que costó", "valor": "$50", "altura": 1, "color": "#2ee59d"}, "b": {"etiqueta": "Lo que vale para ti", "valor": "$40", "altura": 0.8, "color": "#ff5d5d"}, "pie": "el mismo regalo, dos precios"},
+ {"tipo": "imagen", "frase": 6, "img": {"src": "ia/fd/billete-polvo.png", "size": 780, "y": 820}, "texto": "$10 que desaparecen", "sub": "no se los queda nadie"},
+ {"tipo": "titulo", "frase": 7, "lineas": ["Pérdida", "IRRECUPERABLE"], "resaltar": "IRRECUPERABLE", "img": {"src": "ia/fd/balanza-regalo.png", "size": 640, "y": 1060}},
+ {"tipo": "cifra", "frase": 8, "antes": "Solo en EE. UU.", "valor": 13000, "prefijo": "$", "sufijo": " millones", "etiqueta": "perdidos cada Navidad", "color": "#ff5d5d", "img": {"src": "ia/s16/m-montana-billetes.png|ia/fd/regalos-montana.png", "size": 560, "y": 1080}},
+ {"tipo": "imagen", "frase": 9, "img": {"src": "ia/fd/abuela-sobre.png|ia/fd/sueter-feo.png|ia/fd/calcetines-regalo.png", "size": 760, "y": 820}, "texto": "Abuelos y tíos lejanos", "sub": "los que más fallan"},
+ {"tipo": "imagen", "frase": 10, "img": {"src": "ia/fd/sobre-rojo.png|ia/fd/abuela-sobre.png", "size": 760, "y": 820}, "texto": "Por eso regalan", "sub": "dinero en efectivo"},
+ {"tipo": "imagen", "frase": 11, "img": {"src": "ia/fd/corazon-lazo.png", "size": 720, "y": 820}, "texto": "Ojo:", "sub": "el gesto también vale"},
+ {"tipo": "remate", "frase": 12, "pregunta": "¿Regalo o dinero?"}
+]

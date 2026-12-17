@@ -1,0 +1,1110 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Sabías",
+   "inicio": 0.0,
+   "fin": 0.37,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.37,
+   "fin": 0.6,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 0.6,
+   "fin": 0.83,
+   "corte": false
+  },
+  {
+   "texto": "regalos",
+   "inicio": 0.83,
+   "fin": 1.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.24,
+   "fin": 1.43,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 1.43,
+   "fin": 1.96,
+   "corte": false
+  },
+  {
+   "texto": "hacen",
+   "inicio": 1.97,
+   "fin": 2.29,
+   "corte": false
+  },
+  {
+   "texto": "desaparecer",
+   "inicio": 2.29,
+   "fin": 2.88,
+   "corte": false
+  },
+  {
+   "texto": "dinero?",
+   "inicio": 2.88,
+   "fin": 3.25,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 3.69,
+   "fin": 3.91,
+   "corte": false
+  },
+  {
+   "texto": "dice",
+   "inicio": 3.91,
+   "fin": 4.24,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 4.24,
+   "fin": 4.46,
+   "corte": false
+  },
+  {
+   "texto": "economista,",
+   "inicio": 4.46,
+   "fin": 5.12,
+   "corte": false
+  },
+  {
+   "texto": "Joel",
+   "inicio": 5.12,
+   "fin": 5.45,
+   "corte": false
+  },
+  {
+   "texto": "Waldfogel.",
+   "inicio": 5.45,
+   "fin": 6.06,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 6.46,
+   "fin": 6.66,
+   "corte": false
+  },
+  {
+   "texto": "1993",
+   "inicio": 6.66,
+   "fin": 7.28,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 7.28,
+   "fin": 7.53,
+   "corte": false
+  },
+  {
+   "texto": "preguntó",
+   "inicio": 7.53,
+   "fin": 8.05,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 8.05,
+   "fin": 8.2,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 8.2,
+   "fin": 8.46,
+   "corte": false
+  },
+  {
+   "texto": "alumnos",
+   "inicio": 8.46,
+   "fin": 8.92,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 8.92,
+   "fin": 9.33,
+   "corte": false
+  },
+  {
+   "texto": "habían",
+   "inicio": 9.33,
+   "fin": 9.88,
+   "corte": false
+  },
+  {
+   "texto": "costado",
+   "inicio": 9.88,
+   "fin": 10.34,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 10.34,
+   "fin": 10.59,
+   "corte": false
+  },
+  {
+   "texto": "regalos,",
+   "inicio": 10.6,
+   "fin": 11.06,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.06,
+   "fin": 11.21,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 11.21,
+   "fin": 11.88,
+   "corte": false
+  },
+  {
+   "texto": "habrían",
+   "inicio": 11.88,
+   "fin": 12.34,
+   "corte": false
+  },
+  {
+   "texto": "pagado",
+   "inicio": 12.35,
+   "fin": 12.75,
+   "corte": false
+  },
+  {
+   "texto": "ellos",
+   "inicio": 12.76,
+   "fin": 13.11,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 13.12,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "tenerlos.",
+   "inicio": 13.37,
+   "fin": 13.88,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 14.22,
+   "fin": 14.41,
+   "corte": false
+  },
+  {
+   "texto": "resultado:",
+   "inicio": 14.41,
+   "fin": 14.95,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 14.95,
+   "fin": 15.54,
+   "corte": false
+  },
+  {
+   "texto": "siempre,",
+   "inicio": 15.54,
+   "fin": 15.98,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 15.98,
+   "fin": 16.33,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.33,
+   "fin": 16.52,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 16.52,
+   "fin": 16.72,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.72,
+   "fin": 16.96,
+   "corte": false
+  },
+  {
+   "texto": "costaron.",
+   "inicio": 16.96,
+   "fin": 17.45,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 17.82,
+   "fin": 18.0,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 18.01,
+   "fin": 18.24,
+   "corte": false
+  },
+  {
+   "texto": "encuestas",
+   "inicio": 18.24,
+   "fin": 18.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.77,
+   "fin": 18.96,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 18.96,
+   "fin": 19.24,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 19.24,
+   "fin": 19.81,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.81,
+   "fin": 20.0,
+   "corte": false
+  },
+  {
+   "texto": "diferencia",
+   "inicio": 20.0,
+   "fin": 20.57,
+   "corte": false
+  },
+  {
+   "texto": "ronda",
+   "inicio": 20.57,
+   "fin": 20.91,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.91,
+   "fin": 21.1,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 21.1,
+   "fin": 21.57,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 21.57,
+   "fin": 21.67,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 22.03,
+   "fin": 22.21,
+   "corte": false
+  },
+  {
+   "texto": "decir:",
+   "inicio": 22.21,
+   "fin": 22.88,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 22.88,
+   "fin": 23.05,
+   "corte": false
+  },
+  {
+   "texto": "suéter",
+   "inicio": 23.05,
+   "fin": 23.41,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.41,
+   "fin": 23.58,
+   "corte": false
+  },
+  {
+   "texto": "50",
+   "inicio": 23.59,
+   "fin": 24.03,
+   "corte": false
+  },
+  {
+   "texto": "dólares,",
+   "inicio": 24.03,
+   "fin": 24.43,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 24.43,
+   "fin": 24.83,
+   "corte": false
+  },
+  {
+   "texto": "quien",
+   "inicio": 24.83,
+   "fin": 25.14,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 25.14,
+   "fin": 25.31,
+   "corte": false
+  },
+  {
+   "texto": "recibe,",
+   "inicio": 25.31,
+   "fin": 25.67,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 25.67,
+   "fin": 25.93,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 25.93,
+   "fin": 26.2,
+   "corte": false
+  },
+  {
+   "texto": "40.",
+   "inicio": 26.2,
+   "fin": 26.64,
+   "corte": true
+  },
+  {
+   "texto": "Esos",
+   "inicio": 27.02,
+   "fin": 27.34,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 27.34,
+   "fin": 27.87,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 27.87,
+   "fin": 28.35,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 28.35,
+   "fin": 28.56,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 28.56,
+   "fin": 28.78,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 28.78,
+   "fin": 29.04,
+   "corte": false
+  },
+  {
+   "texto": "queda",
+   "inicio": 29.04,
+   "fin": 29.41,
+   "corte": false
+  },
+  {
+   "texto": "nadie:",
+   "inicio": 29.42,
+   "fin": 30.05,
+   "corte": false
+  },
+  {
+   "texto": "simplemente",
+   "inicio": 30.05,
+   "fin": 30.75,
+   "corte": false
+  },
+  {
+   "texto": "desaparecen.",
+   "inicio": 30.75,
+   "fin": 31.44,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 31.82,
+   "fin": 32.05,
+   "corte": false
+  },
+  {
+   "texto": "economistas",
+   "inicio": 32.05,
+   "fin": 32.65,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 32.65,
+   "fin": 32.83,
+   "corte": false
+  },
+  {
+   "texto": "llaman",
+   "inicio": 32.83,
+   "fin": 33.33,
+   "corte": false
+  },
+  {
+   "texto": "pérdida",
+   "inicio": 33.33,
+   "fin": 33.75,
+   "corte": false
+  },
+  {
+   "texto": "irrecuperable.",
+   "inicio": 33.75,
+   "fin": 34.44,
+   "corte": true
+  },
+  {
+   "texto": "Solo",
+   "inicio": 34.79,
+   "fin": 35.09,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 35.09,
+   "fin": 35.28,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 35.28,
+   "fin": 35.72,
+   "corte": false
+  },
+  {
+   "texto": "Unidos,",
+   "inicio": 35.72,
+   "fin": 36.26,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 36.26,
+   "fin": 36.5,
+   "corte": false
+  },
+  {
+   "texto": "serían",
+   "inicio": 36.5,
+   "fin": 36.89,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 36.89,
+   "fin": 37.18,
+   "corte": false
+  },
+  {
+   "texto": "13.000",
+   "inicio": 37.19,
+   "fin": 37.82,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 37.82,
+   "fin": 38.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.31,
+   "fin": 38.5,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 38.5,
+   "fin": 38.94,
+   "corte": false
+  },
+  {
+   "texto": "perdidos",
+   "inicio": 38.94,
+   "fin": 39.6,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 39.6,
+   "fin": 39.89,
+   "corte": false
+  },
+  {
+   "texto": "Navidad.",
+   "inicio": 39.89,
+   "fin": 40.33,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 40.62,
+   "fin": 40.75,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 40.75,
+   "fin": 40.97,
+   "corte": false
+  },
+  {
+   "texto": "regalos",
+   "inicio": 40.97,
+   "fin": 41.37,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 41.37,
+   "fin": 41.59,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 41.59,
+   "fin": 41.81,
+   "corte": false
+  },
+  {
+   "texto": "valor",
+   "inicio": 41.81,
+   "fin": 42.12,
+   "corte": false
+  },
+  {
+   "texto": "pierden",
+   "inicio": 42.12,
+   "fin": 42.52,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 42.52,
+   "fin": 42.74,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 42.74,
+   "fin": 42.96,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.96,
+   "fin": 43.14,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 43.14,
+   "fin": 43.36,
+   "corte": false
+  },
+  {
+   "texto": "abuelos",
+   "inicio": 43.36,
+   "fin": 43.76,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 43.76,
+   "fin": 43.89,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 43.89,
+   "fin": 44.11,
+   "corte": false
+  },
+  {
+   "texto": "tíos",
+   "inicio": 44.12,
+   "fin": 44.38,
+   "corte": false
+  },
+  {
+   "texto": "lejanos.",
+   "inicio": 44.38,
+   "fin": 44.78,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 45.09,
+   "fin": 45.3,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 45.3,
+   "fin": 45.51,
+   "corte": false
+  },
+  {
+   "texto": "ellos",
+   "inicio": 45.51,
+   "fin": 45.81,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 45.81,
+   "fin": 46.02,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 46.02,
+   "fin": 46.23,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 46.23,
+   "fin": 46.45,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 46.45,
+   "fin": 46.66,
+   "corte": false
+  },
+  {
+   "texto": "regalan",
+   "inicio": 46.66,
+   "fin": 47.04,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 47.04,
+   "fin": 47.38,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 47.38,
+   "fin": 47.55,
+   "corte": false
+  },
+  {
+   "texto": "efectivo.",
+   "inicio": 47.55,
+   "fin": 47.97,
+   "corte": true
+  },
+  {
+   "texto": "Ojo:",
+   "inicio": 48.3,
+   "fin": 48.53,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 48.53,
+   "fin": 49.19,
+   "corte": false
+  },
+  {
+   "texto": "estudios",
+   "inicio": 49.19,
+   "fin": 49.65,
+   "corte": false
+  },
+  {
+   "texto": "dicen",
+   "inicio": 49.66,
+   "fin": 49.98,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 49.98,
+   "fin": 50.17,
+   "corte": false
+  },
+  {
+   "texto": "contrario,",
+   "inicio": 50.17,
+   "fin": 50.68,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 50.68,
+   "fin": 51.17,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 51.18,
+   "fin": 51.36,
+   "corte": false
+  },
+  {
+   "texto": "gesto",
+   "inicio": 51.36,
+   "fin": 51.69,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 51.69,
+   "fin": 52.11,
+   "corte": false
+  },
+  {
+   "texto": "vale.",
+   "inicio": 52.11,
+   "fin": 52.39,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 52.81,
+   "fin": 52.96,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 52.96,
+   "fin": 53.16,
+   "corte": false
+  },
+  {
+   "texto": "prefieres,",
+   "inicio": 53.16,
+   "fin": 53.86,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 53.86,
+   "fin": 54.02,
+   "corte": false
+  },
+  {
+   "texto": "regalo",
+   "inicio": 54.02,
+   "fin": 54.34,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 54.34,
+   "fin": 54.67,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 54.67,
+   "fin": 54.83,
+   "corte": false
+  },
+  {
+   "texto": "dinero?",
+   "inicio": 54.83,
+   "fin": 55.33,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Sabías que los regalos de Navidad hacen desaparecer dinero?",
+   "inicio": 0.0,
+   "fin": 3.25
+  },
+  {
+   "texto": "Lo dice un economista, Joel Waldfogel.",
+   "inicio": 3.69,
+   "fin": 6.06
+  },
+  {
+   "texto": "En 1993 les preguntó a sus alumnos cuánto habían costado sus regalos, y cuánto habrían pagado ellos por tenerlos.",
+   "inicio": 6.46,
+   "fin": 13.88
+  },
+  {
+   "texto": "El resultado: casi siempre, menos de lo que costaron.",
+   "inicio": 14.22,
+   "fin": 17.45
+  },
+  {
+   "texto": "En sus encuestas de años después, la diferencia ronda el 20 %.",
+   "inicio": 17.82,
+   "fin": 21.67
+  },
+  {
+   "texto": "Es decir: un suéter de 50 dólares, para quien lo recibe, vale unos 40.",
+   "inicio": 22.03,
+   "fin": 26.64
+  },
+  {
+   "texto": "Esos 10 dólares no se los queda nadie: simplemente desaparecen.",
+   "inicio": 27.02,
+   "fin": 31.44
+  },
+  {
+   "texto": "Los economistas lo llaman pérdida irrecuperable.",
+   "inicio": 31.82,
+   "fin": 34.44
+  },
+  {
+   "texto": "Solo en Estados Unidos, eso serían unos 13.000 millones de dólares perdidos cada Navidad.",
+   "inicio": 34.79,
+   "fin": 40.33
+  },
+  {
+   "texto": "Y los regalos que más valor pierden son los de los abuelos y los tíos lejanos.",
+   "inicio": 40.62,
+   "fin": 44.78
+  },
+  {
+   "texto": "Por eso ellos son los que más regalan dinero en efectivo.",
+   "inicio": 45.09,
+   "fin": 47.97
+  },
+  {
+   "texto": "Ojo: otros estudios dicen lo contrario, que el gesto también vale.",
+   "inicio": 48.3,
+   "fin": 52.39
+  },
+  {
+   "texto": "¿Tú qué prefieres, un regalo o el dinero?",
+   "inicio": 52.81,
+   "fin": 55.33
+  }
+ ],
+ "duracion": 55.33,
+ "voz": "narraciones/regalos-valor.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Los regalos",
+    "hacen DESAPARECER",
+    "dinero"
+   ],
+   "resaltar": "DESAPARECER",
+   "img": {
+    "src": "ia/fd/regalos-pila.png|ia/fd/billete-polvo.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/profesor.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "Joel Waldfogel",
+   "sub": "economista"
+  },
+  {
+   "tipo": "lista",
+   "frase": 2,
+   "titulo": "1993: la encuesta",
+   "items": [
+    {
+     "texto": "¿Cuánto costó el regalo?",
+     "img": "ia/fd/etiqueta-precio.png",
+     "en": 1.6
+    },
+    {
+     "texto": "¿Cuánto pagarías tú?",
+     "img": "ia/fd/encuesta.png",
+     "en": 4.4
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/regalo-decepcion.png|ia/fd/estudiantes.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "Casi siempre",
+   "sub": "valen menos de lo que costaron"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "La diferencia",
+   "valor": 20,
+   "prefijo": "-",
+   "sufijo": " %",
+   "etiqueta": "del valor, de media",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/lupa-etiqueta.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "Un suéter",
+   "a": {
+    "etiqueta": "Lo que costó",
+    "valor": "$50",
+    "altura": 1,
+    "color": "#2ee59d"
+   },
+   "b": {
+    "etiqueta": "Lo que vale para ti",
+    "valor": "$40",
+    "altura": 0.8,
+    "color": "#ff5d5d"
+   },
+   "pie": "el mismo regalo, dos precios"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/billete-polvo.png",
+    "size": 780,
+    "y": 820
+   },
+   "texto": "$10 que desaparecen",
+   "sub": "no se los queda nadie"
+  },
+  {
+   "tipo": "titulo",
+   "frase": 7,
+   "lineas": [
+    "Pérdida",
+    "IRRECUPERABLE"
+   ],
+   "resaltar": "IRRECUPERABLE",
+   "img": {
+    "src": "ia/fd/balanza-regalo.png",
+    "size": 640,
+    "y": 1060
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Solo en EE. UU.",
+   "valor": 13000,
+   "prefijo": "$",
+   "sufijo": " millones",
+   "etiqueta": "perdidos cada Navidad",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/m-montana-billetes.png|ia/fd/regalos-montana.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/abuela-sobre.png|ia/fd/sueter-feo.png|ia/fd/calcetines-regalo.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "Abuelos y tíos lejanos",
+   "sub": "los que más fallan"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/fd/sobre-rojo.png|ia/fd/abuela-sobre.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "Por eso regalan",
+   "sub": "dinero en efectivo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 11,
+   "img": {
+    "src": "ia/fd/corazon-lazo.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "Ojo:",
+   "sub": "el gesto también vale"
+  },
+  {
+   "tipo": "remate",
+   "frase": 12,
+   "pregunta": "¿Regalo o dinero?"
+  }
+ ]
+}

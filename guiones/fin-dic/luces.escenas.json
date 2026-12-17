@@ -1,0 +1,14 @@
+[
+ {"tipo": "titulo", "frase": 0, "lineas": ["Las luces de Navidad", "gastan como", "un PAÍS entero"], "resaltar": "PAÍS", "img": {"src": "ia/fd/casa-luces.png|ia/fd/rayo.png", "size": 640, "y": 1080}},
+ {"tipo": "cifra", "frase": 1, "antes": "Cada temporada en EE. UU.", "valor": 6600, "sufijo": " millones", "etiqueta": "de kilovatios hora", "img": {"src": "ia/fd/contador-electrico.png|ia/fd/bombilla-navidad.png", "size": 560, "y": 1080}},
+ {"tipo": "imagen", "frase": 2, "img": {"src": "ia/s16/a-mundo-sorprendido.png|ia/fd/rayo.png", "size": 780, "y": 820}, "texto": "Más que El Salvador", "sub": "o Etiopía en todo un año (2015)"},
+ {"tipo": "imagen", "frase": 3, "img": {"src": "ia/fd/casa-luces.png", "size": 760, "y": 820}, "texto": "Pero en cada casa", "sub": "la cuenta es pequeña"},
+ {"tipo": "cifra", "frase": 4, "antes": "100 bombillas antiguas", "valor": 40, "sufijo": " W", "etiqueta": "lo que gasta una tira", "img": {"src": "ia/fd/enchufe-luces.png|ia/fd/bombilla-navidad.png", "size": 560, "y": 1080}},
+ {"tipo": "cifra", "frase": 5, "antes": "Un hogar con luces", "valor": 12, "prefijo": "+$", "etiqueta": "en la factura de diciembre", "color": "#ff5d5d", "img": {"src": "ia/fd/factura-luz.png", "size": 560, "y": 1080}},
+ {"tipo": "barras", "frase": 6, "titulo": "Consumo de las luces", "items": [
+   {"etiqueta": "Antiguas", "valor": 100, "texto": "100 %", "color": "#ff5d5d", "img": "ia/fd/bombilla-navidad.png"},
+   {"etiqueta": "LED", "valor": 10, "texto": "10 %", "color": "#2ee59d", "img": "ia/fd/enchufe-luces.png"}], "pie": "hasta un 90 % menos"},
+ {"tipo": "imagen", "frase": 7, "img": {"src": "ia/fd/casa-luces.png|ia/fd/factura-luz.png|ia/fd/contador-electrico.png", "size": 760, "y": 820}, "texto": "Decenas de miles de bombillas", "sub": "= cientos de dólares"},
+ {"tipo": "imagen", "frase": 8, "img": {"src": "ia/fd/casa-luces.png|ia/fd/bombilla-navidad.png", "size": 780, "y": 820}, "texto": "Barrios que compiten", "sub": "y vecinos que pagan entre todos"},
+ {"tipo": "remate", "frase": 9, "pregunta": "¿Tú pones muchas luces?"}
+]

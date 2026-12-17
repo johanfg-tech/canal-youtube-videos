@@ -1,0 +1,1193 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 0.2,
+   "fin": 0.71,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.71,
+   "fin": 0.92,
+   "corte": false
+  },
+  {
+   "texto": "diciembre",
+   "inicio": 0.92,
+   "fin": 1.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.48,
+   "fin": 1.68,
+   "corte": false
+  },
+  {
+   "texto": "2004,",
+   "inicio": 1.68,
+   "fin": 2.51,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 2.51,
+   "fin": 2.82,
+   "corte": false
+  },
+  {
+   "texto": "ladrones",
+   "inicio": 2.82,
+   "fin": 3.33,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 3.33,
+   "fin": 3.53,
+   "corte": false
+  },
+  {
+   "texto": "llevaron",
+   "inicio": 3.53,
+   "fin": 4.04,
+   "corte": false
+  },
+  {
+   "texto": "26,5",
+   "inicio": 4.04,
+   "fin": 4.6,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 4.6,
+   "fin": 5.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.11,
+   "fin": 5.31,
+   "corte": false
+  },
+  {
+   "texto": "libras",
+   "inicio": 5.31,
+   "fin": 5.72,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.72,
+   "fin": 5.92,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.92,
+   "fin": 6.13,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 6.13,
+   "fin": 6.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.49,
+   "fin": 6.69,
+   "corte": false
+  },
+  {
+   "texto": "Belfast.",
+   "inicio": 6.69,
+   "fin": 7.15,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 7.54,
+   "fin": 7.76,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 7.77,
+   "fin": 7.95,
+   "corte": false
+  },
+  {
+   "texto": "mayor",
+   "inicio": 7.95,
+   "fin": 8.27,
+   "corte": false
+  },
+  {
+   "texto": "robo",
+   "inicio": 8.27,
+   "fin": 8.54,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.55,
+   "fin": 8.73,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 8.73,
+   "fin": 9.09,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.1,
+   "fin": 9.28,
+   "corte": false
+  },
+  {
+   "texto": "efectivo",
+   "inicio": 9.28,
+   "fin": 9.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.74,
+   "fin": 9.92,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 9.92,
+   "fin": 10.1,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 10.1,
+   "fin": 10.56,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 10.56,
+   "fin": 10.79,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 10.79,
+   "fin": 11.11,
+   "corte": false
+  },
+  {
+   "texto": "Unido.",
+   "inicio": 11.11,
+   "fin": 11.43,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 11.9,
+   "fin": 12.16,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 12.16,
+   "fin": 12.33,
+   "corte": false
+  },
+  {
+   "texto": "entraron",
+   "inicio": 12.33,
+   "fin": 12.77,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 12.77,
+   "fin": 12.99,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.99,
+   "fin": 13.16,
+   "corte": false
+  },
+  {
+   "texto": "fuerza.",
+   "inicio": 13.16,
+   "fin": 13.51,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 13.9,
+   "fin": 14.08,
+   "corte": false
+  },
+  {
+   "texto": "noche",
+   "inicio": 14.08,
+   "fin": 14.38,
+   "corte": false
+  },
+  {
+   "texto": "anterior,",
+   "inicio": 14.38,
+   "fin": 14.95,
+   "corte": false
+  },
+  {
+   "texto": "secuestraron",
+   "inicio": 14.95,
+   "fin": 15.57,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 15.57,
+   "fin": 15.74,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 15.74,
+   "fin": 15.96,
+   "corte": false
+  },
+  {
+   "texto": "casas",
+   "inicio": 15.96,
+   "fin": 16.27,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 16.27,
+   "fin": 16.4,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 16.4,
+   "fin": 16.62,
+   "corte": false
+  },
+  {
+   "texto": "familias",
+   "inicio": 16.62,
+   "fin": 17.06,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.06,
+   "fin": 17.24,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 17.24,
+   "fin": 17.46,
+   "corte": false
+  },
+  {
+   "texto": "empleados",
+   "inicio": 17.46,
+   "fin": 17.94,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 17.94,
+   "fin": 18.16,
+   "corte": false
+  },
+  {
+   "texto": "banco.",
+   "inicio": 18.16,
+   "fin": 18.47,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 18.87,
+   "fin": 19.04,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 19.04,
+   "fin": 19.26,
+   "corte": false
+  },
+  {
+   "texto": "siguiente,",
+   "inicio": 19.27,
+   "fin": 19.75,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 19.75,
+   "fin": 19.98,
+   "corte": false
+  },
+  {
+   "texto": "empleados",
+   "inicio": 19.98,
+   "fin": 20.46,
+   "corte": false
+  },
+  {
+   "texto": "fueron",
+   "inicio": 20.46,
+   "fin": 20.82,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 20.82,
+   "fin": 20.95,
+   "corte": false
+  },
+  {
+   "texto": "trabajar",
+   "inicio": 20.95,
+   "fin": 21.53,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 21.53,
+   "fin": 21.8,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 21.8,
+   "fin": 21.97,
+   "corte": false
+  },
+  {
+   "texto": "nada.",
+   "inicio": 21.97,
+   "fin": 22.24,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 22.69,
+   "fin": 22.82,
+   "corte": false
+  },
+  {
+   "texto": "mediodía,",
+   "inicio": 22.82,
+   "fin": 23.27,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 23.27,
+   "fin": 23.67,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.67,
+   "fin": 23.85,
+   "corte": false
+  },
+  {
+   "texto": "ellos",
+   "inicio": 23.85,
+   "fin": 24.16,
+   "corte": false
+  },
+  {
+   "texto": "sacó",
+   "inicio": 24.16,
+   "fin": 24.43,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 24.43,
+   "fin": 24.61,
+   "corte": false
+  },
+  {
+   "texto": "millón",
+   "inicio": 24.61,
+   "fin": 24.97,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.97,
+   "fin": 25.15,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 25.15,
+   "fin": 25.38,
+   "corte": false
+  },
+  {
+   "texto": "bolsa",
+   "inicio": 25.38,
+   "fin": 25.69,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.69,
+   "fin": 25.87,
+   "corte": false
+  },
+  {
+   "texto": "deporte,",
+   "inicio": 25.87,
+   "fin": 26.27,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 26.28,
+   "fin": 26.75,
+   "corte": false
+  },
+  {
+   "texto": "prueba.",
+   "inicio": 26.75,
+   "fin": 27.11,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 27.5,
+   "fin": 27.63,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 27.63,
+   "fin": 27.8,
+   "corte": false
+  },
+  {
+   "texto": "cerrar,",
+   "inicio": 27.8,
+   "fin": 28.3,
+   "corte": false
+  },
+  {
+   "texto": "ayudaron",
+   "inicio": 28.3,
+   "fin": 28.74,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 28.74,
+   "fin": 28.87,
+   "corte": false
+  },
+  {
+   "texto": "cargar",
+   "inicio": 28.87,
+   "fin": 29.22,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.22,
+   "fin": 29.39,
+   "corte": false
+  },
+  {
+   "texto": "resto",
+   "inicio": 29.4,
+   "fin": 29.7,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.7,
+   "fin": 29.88,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 29.88,
+   "fin": 30.09,
+   "corte": false
+  },
+  {
+   "texto": "furgoneta.",
+   "inicio": 30.09,
+   "fin": 30.57,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 31.0,
+   "fin": 31.2,
+   "corte": false
+  },
+  {
+   "texto": "policía",
+   "inicio": 31.2,
+   "fin": 31.65,
+   "corte": false
+  },
+  {
+   "texto": "culpó",
+   "inicio": 31.65,
+   "fin": 31.99,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 31.99,
+   "fin": 32.19,
+   "corte": false
+  },
+  {
+   "texto": "IRA,",
+   "inicio": 32.19,
+   "fin": 32.44,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 32.44,
+   "fin": 32.96,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 32.96,
+   "fin": 33.41,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 33.41,
+   "fin": 33.61,
+   "corte": false
+  },
+  {
+   "texto": "negó.",
+   "inicio": 33.61,
+   "fin": 33.9,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 34.3,
+   "fin": 34.58,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.58,
+   "fin": 34.76,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 34.76,
+   "fin": 35.08,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 35.09,
+   "fin": 35.41,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 35.41,
+   "fin": 35.59,
+   "corte": false
+  },
+  {
+   "texto": "truco:",
+   "inicio": 35.6,
+   "fin": 36.25,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 36.25,
+   "fin": 36.44,
+   "corte": false
+  },
+  {
+   "texto": "Irlanda",
+   "inicio": 36.44,
+   "fin": 36.86,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 36.86,
+   "fin": 37.09,
+   "corte": false
+  },
+  {
+   "texto": "Norte,",
+   "inicio": 37.09,
+   "fin": 37.55,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 37.55,
+   "fin": 37.97,
+   "corte": false
+  },
+  {
+   "texto": "bancos",
+   "inicio": 37.97,
+   "fin": 38.34,
+   "corte": false
+  },
+  {
+   "texto": "imprimen",
+   "inicio": 38.34,
+   "fin": 38.8,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 38.8,
+   "fin": 39.03,
+   "corte": false
+  },
+  {
+   "texto": "propios",
+   "inicio": 39.03,
+   "fin": 39.45,
+   "corte": false
+  },
+  {
+   "texto": "billetes.",
+   "inicio": 39.45,
+   "fin": 39.91,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 40.21,
+   "fin": 40.43,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.43,
+   "fin": 40.64,
+   "corte": false
+  },
+  {
+   "texto": "cambió",
+   "inicio": 40.64,
+   "fin": 41.13,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 41.13,
+   "fin": 41.43,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 41.43,
+   "fin": 41.64,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 41.64,
+   "fin": 42.07,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 42.08,
+   "fin": 42.29,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 42.29,
+   "fin": 42.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.59,
+   "fin": 42.76,
+   "corte": false
+  },
+  {
+   "texto": "colores",
+   "inicio": 42.77,
+   "fin": 43.15,
+   "corte": false
+  },
+  {
+   "texto": "nuevos.",
+   "inicio": 43.15,
+   "fin": 43.5,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 43.82,
+   "fin": 44.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.0,
+   "fin": 44.19,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 44.19,
+   "fin": 44.65,
+   "corte": false
+  },
+  {
+   "texto": "libras",
+   "inicio": 44.65,
+   "fin": 45.02,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 45.02,
+   "fin": 45.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 45.29,
+   "fin": 45.48,
+   "corte": false
+  },
+  {
+   "texto": "marrón",
+   "inicio": 45.48,
+   "fin": 45.98,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 45.98,
+   "fin": 46.12,
+   "corte": false
+  },
+  {
+   "texto": "verde,",
+   "inicio": 46.12,
+   "fin": 46.7,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 46.7,
+   "fin": 46.84,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 46.84,
+   "fin": 47.02,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 47.03,
+   "fin": 47.21,
+   "corte": false
+  },
+  {
+   "texto": "20,",
+   "inicio": 47.21,
+   "fin": 47.67,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 47.67,
+   "fin": 47.86,
+   "corte": false
+  },
+  {
+   "texto": "morado",
+   "inicio": 47.86,
+   "fin": 48.23,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 48.23,
+   "fin": 48.36,
+   "corte": false
+  },
+  {
+   "texto": "azul.",
+   "inicio": 48.36,
+   "fin": 48.64,
+   "corte": true
+  },
+  {
+   "texto": "Más",
+   "inicio": 49.01,
+   "fin": 49.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 49.24,
+   "fin": 49.43,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 49.43,
+   "fin": 49.62,
+   "corte": false
+  },
+  {
+   "texto": "mitad",
+   "inicio": 49.62,
+   "fin": 49.95,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 49.95,
+   "fin": 50.19,
+   "corte": false
+  },
+  {
+   "texto": "botín",
+   "inicio": 50.19,
+   "fin": 50.52,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 50.52,
+   "fin": 50.81,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 50.81,
+   "fin": 51.28,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 51.28,
+   "fin": 51.47,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 51.47,
+   "fin": 51.71,
+   "corte": false
+  },
+  {
+   "texto": "banco,",
+   "inicio": 51.71,
+   "fin": 52.04,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 52.04,
+   "fin": 52.42,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 52.42,
+   "fin": 52.61,
+   "corte": false
+  },
+  {
+   "texto": "jefe",
+   "inicio": 52.61,
+   "fin": 52.9,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 52.9,
+   "fin": 53.08,
+   "corte": false
+  },
+  {
+   "texto": "policía",
+   "inicio": 53.09,
+   "fin": 53.51,
+   "corte": false
+  },
+  {
+   "texto": "dijo",
+   "inicio": 53.51,
+   "fin": 53.8,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 53.8,
+   "fin": 54.03,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 54.03,
+   "fin": 54.22,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 54.22,
+   "fin": 54.51,
+   "corte": false
+  },
+  {
+   "texto": "papel",
+   "inicio": 54.51,
+   "fin": 54.84,
+   "corte": false
+  },
+  {
+   "texto": "mojado.",
+   "inicio": 54.84,
+   "fin": 55.22,
+   "corte": true
+  },
+  {
+   "texto": "Cambiar",
+   "inicio": 55.57,
+   "fin": 56.12,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 56.12,
+   "fin": 56.44,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 56.44,
+   "fin": 56.67,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 56.67,
+   "fin": 57.13,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 57.13,
+   "fin": 57.31,
+   "corte": false
+  },
+  {
+   "texto": "costó",
+   "inicio": 57.31,
+   "fin": 57.63,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 57.63,
+   "fin": 57.81,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 57.81,
+   "fin": 58.13,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 58.13,
+   "fin": 58.4,
+   "corte": false
+  },
+  {
+   "texto": "5",
+   "inicio": 58.4,
+   "fin": 58.81,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 58.81,
+   "fin": 59.27,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 59.27,
+   "fin": 59.45,
+   "corte": false
+  },
+  {
+   "texto": "libras.",
+   "inicio": 59.45,
+   "fin": 59.82,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 60.19,
+   "fin": 60.38,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 60.39,
+   "fin": 60.54,
+   "corte": false
+  },
+  {
+   "texto": "parece",
+   "inicio": 60.54,
+   "fin": 60.84,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 60.84,
+   "fin": 61.0,
+   "corte": false
+  },
+  {
+   "texto": "truco",
+   "inicio": 61.0,
+   "fin": 61.26,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 61.26,
+   "fin": 61.45,
+   "corte": false
+  },
+  {
+   "texto": "banco?",
+   "inicio": 61.46,
+   "fin": 61.96,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El 20 de diciembre de 2004, unos ladrones se llevaron 26,5 millones de libras de un banco de Belfast.",
+   "inicio": 0.0,
+   "fin": 7.15
+  },
+  {
+   "texto": "Fue el mayor robo de dinero en efectivo de la historia del Reino Unido.",
+   "inicio": 7.54,
+   "fin": 11.43
+  },
+  {
+   "texto": "Pero no entraron por la fuerza.",
+   "inicio": 11.9,
+   "fin": 13.51
+  },
+  {
+   "texto": "La noche anterior, secuestraron en sus casas a las familias de dos empleados del banco.",
+   "inicio": 13.9,
+   "fin": 18.47
+  },
+  {
+   "texto": "Al día siguiente, los empleados fueron a trabajar como si nada.",
+   "inicio": 18.87,
+   "fin": 22.24
+  },
+  {
+   "texto": "A mediodía, uno de ellos sacó un millón en una bolsa de deporte, como prueba.",
+   "inicio": 22.69,
+   "fin": 27.11
+  },
+  {
+   "texto": "Y al cerrar, ayudaron a cargar el resto en una furgoneta.",
+   "inicio": 27.5,
+   "fin": 30.57
+  },
+  {
+   "texto": "La policía culpó al IRA, que siempre lo negó.",
+   "inicio": 31.0,
+   "fin": 33.9
+  },
+  {
+   "texto": "Pero el banco tenía un truco: en Irlanda del Norte, algunos bancos imprimen sus propios billetes.",
+   "inicio": 34.3,
+   "fin": 39.91
+  },
+  {
+   "texto": "Así que cambió todos sus billetes por otros de colores nuevos.",
+   "inicio": 40.21,
+   "fin": 43.5
+  },
+  {
+   "texto": "El de 10 libras pasó de marrón a verde, y el de 20, de morado a azul.",
+   "inicio": 43.82,
+   "fin": 48.64
+  },
+  {
+   "texto": "Más de la mitad del botín eran billetes de ese banco, y el jefe de policía dijo que ya eran papel mojado.",
+   "inicio": 49.01,
+   "fin": 55.22
+  },
+  {
+   "texto": "Cambiar todos los billetes le costó al banco unos 5 millones de libras.",
+   "inicio": 55.57,
+   "fin": 59.82
+  },
+  {
+   "texto": "¿Qué te parece el truco del banco?",
+   "inicio": 60.19,
+   "fin": 61.96
+  }
+ ],
+ "duracion": 61.96
+}

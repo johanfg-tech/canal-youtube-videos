@@ -1,0 +1,16 @@
+[
+ {"tipo": "titulo", "frase": 0, "lineas": ["Mismo precio,", "MENOS producto"], "resaltar": "MENOS", "img": {"src": "ia/fd/papas-bolsa.png|ia/fd/cereales.png|ia/fd/papel-higienico.png", "size": 620, "y": 1080}},
+ {"tipo": "titulo", "frase": 1, "lineas": ["Se llama", "REDUFLACIÓN"], "resaltar": "REDUFLACIÓN", "img": {"src": "ia/fd/estanteria-super.png", "size": 640, "y": 1060}},
+ {"tipo": "imagen", "frase": 2, "img": {"src": "ia/fd/etiqueta-precio.png|ia/fd/cereales.png", "size": 720, "y": 820}, "texto": "El precio no sube", "sub": "el paquete encoge"},
+ {"tipo": "comparar", "frase": 3, "titulo": "Doritos (EE. UU., 2022)", "a": {"etiqueta": "Antes", "valor": "9,75 oz", "altura": 1, "color": "#2ee59d"}, "b": {"etiqueta": "Después", "valor": "9,25 oz", "altura": 0.95, "color": "#ff5d5d"}, "pie": "unas 5 papas menos por bolsa"},
+ {"tipo": "comparar", "frase": 4, "titulo": "Botella de Gatorade", "a": {"etiqueta": "Antes", "valor": "32 oz", "altura": 1, "color": "#2ee59d"}, "b": {"etiqueta": "Después", "valor": "28 oz", "altura": 0.875, "color": "#ff5d5d"}, "pie": "con un diseño nuevo"},
+ {"tipo": "cifra", "frase": 5, "antes": "Toblerone (Reino Unido, 2016)", "valor": 10, "prefijo": "-", "sufijo": " %", "etiqueta": "de chocolate, mismo precio", "color": "#ff5d5d", "img": {"src": "ia/fd/chocolate.png", "size": 560, "y": 1080}},
+ {"tipo": "imagen", "frase": 6, "img": {"src": "ia/fd/lupa-etiqueta.png|ia/fd/ticket-super.png", "size": 720, "y": 820}, "texto": "Miramos el precio", "sub": "no el peso"},
+ {"tipo": "barras", "frase": 7, "titulo": "Lo que notamos", "items": [
+   {"etiqueta": "Precio +10 %", "valor": 100, "texto": "¡Enfado!", "color": "#ff5d5d", "img": "ia/fd/etiqueta-precio.png"},
+   {"etiqueta": "Paquete -10 %", "valor": 12, "texto": "Casi nadie", "color": "#2ee59d", "img": "ia/fd/papas-bolsa.png"}], "pie": "el mismo golpe al bolsillo"},
+ {"tipo": "titulo", "frase": 8, "lineas": ["¿Cómo", "DEFENDERTE?"], "resaltar": "DEFENDERTE?", "img": {"src": "ia/fd/carrito-lleno.png", "size": 600, "y": 1080}},
+ {"tipo": "imagen", "frase": 9, "img": {"src": "ia/fd/lupa-etiqueta.png", "size": 740, "y": 820}, "texto": "Precio por kilo o litro", "sub": "en la etiqueta del súper"},
+ {"tipo": "imagen", "frase": 10, "img": {"src": "ia/fd/etiqueta-precio.png|ia/fd/estanteria-super.png", "size": 720, "y": 820}, "texto": "Si el producto encoge", "sub": "ese número sube"},
+ {"tipo": "remate", "frase": 11, "pregunta": "¿Has pillado alguno?"}
+]

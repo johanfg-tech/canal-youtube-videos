@@ -1,0 +1,966 @@
+{
+ "palabras": [
+  {
+   "texto": "Las",
+   "inicio": 0.0,
+   "fin": 0.25,
+   "corte": false
+  },
+  {
+   "texto": "luces",
+   "inicio": 0.25,
+   "fin": 0.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.61,
+   "fin": 0.81,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 0.81,
+   "fin": 1.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.26,
+   "fin": 1.46,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 1.47,
+   "fin": 1.92,
+   "corte": false
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 1.92,
+   "fin": 2.32,
+   "corte": false
+  },
+  {
+   "texto": "gastan",
+   "inicio": 2.32,
+   "fin": 2.73,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 2.73,
+   "fin": 2.98,
+   "corte": false
+  },
+  {
+   "texto": "electricidad",
+   "inicio": 2.98,
+   "fin": 3.69,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 3.69,
+   "fin": 3.94,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 3.94,
+   "fin": 4.39,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 4.39,
+   "fin": 4.8,
+   "corte": false
+  },
+  {
+   "texto": "enteros.",
+   "inicio": 4.8,
+   "fin": 5.25,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 5.59,
+   "fin": 5.82,
+   "corte": false
+  },
+  {
+   "texto": "estudio",
+   "inicio": 5.82,
+   "fin": 6.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.31,
+   "fin": 6.53,
+   "corte": false
+  },
+  {
+   "texto": "2015",
+   "inicio": 6.54,
+   "fin": 7.2,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 7.2,
+   "fin": 7.42,
+   "corte": false
+  },
+  {
+   "texto": "calculó:",
+   "inicio": 7.42,
+   "fin": 8.23,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 8.23,
+   "fin": 8.57,
+   "corte": false
+  },
+  {
+   "texto": "6.600",
+   "inicio": 8.57,
+   "fin": 9.23,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 9.23,
+   "fin": 9.78,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.78,
+   "fin": 10.0,
+   "corte": false
+  },
+  {
+   "texto": "kilovatios",
+   "inicio": 10.01,
+   "fin": 10.67,
+   "corte": false
+  },
+  {
+   "texto": "hora",
+   "inicio": 10.67,
+   "fin": 11.0,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 11.0,
+   "fin": 11.49,
+   "corte": false
+  },
+  {
+   "texto": "temporada.",
+   "inicio": 11.49,
+   "fin": 12.1,
+   "corte": true
+  },
+  {
+   "texto": "Más",
+   "inicio": 12.4,
+   "fin": 12.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.65,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 12.85,
+   "fin": 13.05,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 13.05,
+   "fin": 13.3,
+   "corte": false
+  },
+  {
+   "texto": "gastaban",
+   "inicio": 13.3,
+   "fin": 13.8,
+   "corte": false
+  },
+  {
+   "texto": "entonces,",
+   "inicio": 13.8,
+   "fin": 14.3,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.3,
+   "fin": 14.5,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 14.5,
+   "fin": 14.8,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 14.8,
+   "fin": 15.0,
+   "corte": false
+  },
+  {
+   "texto": "año,",
+   "inicio": 15.0,
+   "fin": 15.25,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 15.25,
+   "fin": 15.78,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 15.78,
+   "fin": 16.08,
+   "corte": false
+  },
+  {
+   "texto": "El",
+   "inicio": 16.08,
+   "fin": 16.28,
+   "corte": false
+  },
+  {
+   "texto": "Salvador",
+   "inicio": 16.28,
+   "fin": 16.78,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 16.78,
+   "fin": 16.93,
+   "corte": false
+  },
+  {
+   "texto": "Etiopía.",
+   "inicio": 16.93,
+   "fin": 17.38,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 17.83,
+   "fin": 18.24,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 18.24,
+   "fin": 18.43,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 18.43,
+   "fin": 18.71,
+   "corte": false
+  },
+  {
+   "texto": "casa,",
+   "inicio": 18.71,
+   "fin": 18.99,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 18.99,
+   "fin": 19.17,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 19.17,
+   "fin": 19.55,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 19.55,
+   "fin": 19.73,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 19.73,
+   "fin": 20.06,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 20.06,
+   "fin": 20.29,
+   "corte": false
+  },
+  {
+   "texto": "pequeña.",
+   "inicio": 20.29,
+   "fin": 20.71,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 21.03,
+   "fin": 21.27,
+   "corte": false
+  },
+  {
+   "texto": "tira",
+   "inicio": 21.27,
+   "fin": 21.54,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.55,
+   "fin": 21.73,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 21.73,
+   "fin": 22.24,
+   "corte": false
+  },
+  {
+   "texto": "bombillas",
+   "inicio": 22.24,
+   "fin": 22.75,
+   "corte": false
+  },
+  {
+   "texto": "antiguas",
+   "inicio": 22.75,
+   "fin": 23.21,
+   "corte": false
+  },
+  {
+   "texto": "usa",
+   "inicio": 23.22,
+   "fin": 23.45,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 23.45,
+   "fin": 23.73,
+   "corte": false
+  },
+  {
+   "texto": "40",
+   "inicio": 23.73,
+   "fin": 24.19,
+   "corte": false
+  },
+  {
+   "texto": "vatios.",
+   "inicio": 24.19,
+   "fin": 24.56,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 24.84,
+   "fin": 25.02,
+   "corte": false
+  },
+  {
+   "texto": "hogar",
+   "inicio": 25.02,
+   "fin": 25.32,
+   "corte": false
+  },
+  {
+   "texto": "típico",
+   "inicio": 25.32,
+   "fin": 25.67,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 25.67,
+   "fin": 25.89,
+   "corte": false
+  },
+  {
+   "texto": "luces",
+   "inicio": 25.89,
+   "fin": 26.2,
+   "corte": false
+  },
+  {
+   "texto": "paga",
+   "inicio": 26.2,
+   "fin": 26.46,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 26.46,
+   "fin": 26.72,
+   "corte": false
+  },
+  {
+   "texto": "12",
+   "inicio": 26.72,
+   "fin": 27.16,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 27.16,
+   "fin": 27.55,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 27.56,
+   "fin": 27.77,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 27.77,
+   "fin": 27.95,
+   "corte": false
+  },
+  {
+   "texto": "diciembre.",
+   "inicio": 27.95,
+   "fin": 28.43,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 28.67,
+   "fin": 28.84,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 28.84,
+   "fin": 29.12,
+   "corte": false
+  },
+  {
+   "texto": "bombillas",
+   "inicio": 29.12,
+   "fin": 29.73,
+   "corte": false
+  },
+  {
+   "texto": "LED,",
+   "inicio": 29.73,
+   "fin": 30.01,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.01,
+   "fin": 30.23,
+   "corte": false
+  },
+  {
+   "texto": "consumo",
+   "inicio": 30.23,
+   "fin": 30.73,
+   "corte": false
+  },
+  {
+   "texto": "baja",
+   "inicio": 30.73,
+   "fin": 31.06,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 31.06,
+   "fin": 31.45,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 31.45,
+   "fin": 31.67,
+   "corte": false
+  },
+  {
+   "texto": "90",
+   "inicio": 31.68,
+   "fin": 32.23,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 32.23,
+   "fin": 32.34,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 32.71,
+   "fin": 32.9,
+   "corte": false
+  },
+  {
+   "texto": "problema",
+   "inicio": 32.9,
+   "fin": 33.38,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 33.38,
+   "fin": 33.61,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 33.61,
+   "fin": 33.85,
+   "corte": false
+  },
+  {
+   "texto": "casas",
+   "inicio": 33.85,
+   "fin": 34.18,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.18,
+   "fin": 34.42,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 34.42,
+   "fin": 34.61,
+   "corte": false
+  },
+  {
+   "texto": "pasan:",
+   "inicio": 34.61,
+   "fin": 35.19,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 35.19,
+   "fin": 35.43,
+   "corte": false
+  },
+  {
+   "texto": "decenas",
+   "inicio": 35.43,
+   "fin": 35.85,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.85,
+   "fin": 36.04,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 36.04,
+   "fin": 36.37,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.37,
+   "fin": 36.56,
+   "corte": false
+  },
+  {
+   "texto": "bombillas,",
+   "inicio": 36.56,
+   "fin": 37.08,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.08,
+   "fin": 37.27,
+   "corte": false
+  },
+  {
+   "texto": "factura",
+   "inicio": 37.27,
+   "fin": 37.7,
+   "corte": false
+  },
+  {
+   "texto": "sube",
+   "inicio": 37.7,
+   "fin": 37.98,
+   "corte": false
+  },
+  {
+   "texto": "cientos",
+   "inicio": 37.98,
+   "fin": 38.41,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.41,
+   "fin": 38.6,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 38.6,
+   "fin": 39.29,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 39.43,
+   "fin": 39.66,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 39.66,
+   "fin": 39.89,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 39.9,
+   "fin": 40.13,
+   "corte": false
+  },
+  {
+   "texto": "barrios",
+   "inicio": 40.13,
+   "fin": 40.55,
+   "corte": false
+  },
+  {
+   "texto": "enteros",
+   "inicio": 40.55,
+   "fin": 40.98,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.98,
+   "fin": 41.21,
+   "corte": false
+  },
+  {
+   "texto": "compiten",
+   "inicio": 41.21,
+   "fin": 41.68,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 41.68,
+   "fin": 41.96,
+   "corte": false
+  },
+  {
+   "texto": "año,",
+   "inicio": 41.96,
+   "fin": 42.2,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 42.2,
+   "fin": 42.51,
+   "corte": false
+  },
+  {
+   "texto": "vecinos",
+   "inicio": 42.51,
+   "fin": 42.93,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.93,
+   "fin": 43.17,
+   "corte": false
+  },
+  {
+   "texto": "pagan",
+   "inicio": 43.17,
+   "fin": 43.5,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.5,
+   "fin": 43.68,
+   "corte": false
+  },
+  {
+   "texto": "luz",
+   "inicio": 43.69,
+   "fin": 43.92,
+   "corte": false
+  },
+  {
+   "texto": "entre",
+   "inicio": 43.92,
+   "fin": 44.25,
+   "corte": false
+  },
+  {
+   "texto": "todos.",
+   "inicio": 44.25,
+   "fin": 44.58,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 44.95,
+   "fin": 45.29,
+   "corte": false
+  },
+  {
+   "texto": "pones",
+   "inicio": 45.3,
+   "fin": 45.58,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 45.58,
+   "fin": 45.91,
+   "corte": false
+  },
+  {
+   "texto": "luces",
+   "inicio": 45.91,
+   "fin": 46.2,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 46.2,
+   "fin": 46.36,
+   "corte": false
+  },
+  {
+   "texto": "Navidad?",
+   "inicio": 46.36,
+   "fin": 46.73,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Las luces de Navidad de Estados Unidos gastan más electricidad que algunos países enteros.",
+   "inicio": 0.0,
+   "fin": 5.25
+  },
+  {
+   "texto": "Un estudio de 2015 lo calculó: unos 6.600 millones de kilovatios hora cada temporada.",
+   "inicio": 5.59,
+   "fin": 12.1
+  },
+  {
+   "texto": "Más de lo que gastaban entonces, en todo un año, países como El Salvador o Etiopía.",
+   "inicio": 12.4,
+   "fin": 17.38
+  },
+  {
+   "texto": "Pero en cada casa, la cuenta es mucho más pequeña.",
+   "inicio": 17.83,
+   "fin": 20.71
+  },
+  {
+   "texto": "Una tira de 100 bombillas antiguas usa unos 40 vatios.",
+   "inicio": 21.03,
+   "fin": 24.56
+  },
+  {
+   "texto": "Un hogar típico con luces paga unos 12 dólares más en diciembre.",
+   "inicio": 24.84,
+   "fin": 28.43
+  },
+  {
+   "texto": "Y con bombillas LED, el consumo baja hasta un 90 %.",
+   "inicio": 28.67,
+   "fin": 32.34
+  },
+  {
+   "texto": "El problema son las casas que se pasan: con decenas de miles de bombillas, la factura sube cientos de dólares.",
+   "inicio": 32.71,
+   "fin": 39.29
+  },
+  {
+   "texto": "Por eso hay barrios enteros que compiten cada año, y vecinos que pagan la luz entre todos.",
+   "inicio": 39.43,
+   "fin": 44.58
+  },
+  {
+   "texto": "¿Tú pones muchas luces en Navidad?",
+   "inicio": 44.95,
+   "fin": 46.73
+  }
+ ],
+ "duracion": 46.92,
+ "voz": "narraciones/luces.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Las luces de Navidad",
+    "gastan como",
+    "un PAÍS entero"
+   ],
+   "resaltar": "PAÍS",
+   "img": {
+    "src": "ia/fd/casa-luces.png|ia/fd/rayo.png",
+    "size": 640,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Cada temporada en EE. UU.",
+   "valor": 6600,
+   "sufijo": " millones",
+   "etiqueta": "de kilovatios hora",
+   "img": {
+    "src": "ia/fd/contador-electrico.png|ia/fd/bombilla-navidad.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-mundo-sorprendido.png|ia/fd/rayo.png",
+    "size": 780,
+    "y": 820
+   },
+   "texto": "Más que El Salvador",
+   "sub": "o Etiopía en todo un año (2015)"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/casa-luces.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "Pero en cada casa",
+   "sub": "la cuenta es pequeña"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "100 bombillas antiguas",
+   "valor": 40,
+   "sufijo": " W",
+   "etiqueta": "lo que gasta una tira",
+   "img": {
+    "src": "ia/fd/enchufe-luces.png|ia/fd/bombilla-navidad.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Un hogar con luces",
+   "valor": 12,
+   "prefijo": "+$",
+   "etiqueta": "en la factura de diciembre",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/factura-luz.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "barras",
+   "frase": 6,
+   "titulo": "Consumo de las luces",
+   "items": [
+    {
+     "etiqueta": "Antiguas",
+     "valor": 100,
+     "texto": "100 %",
+     "color": "#ff5d5d",
+     "img": "ia/fd/bombilla-navidad.png"
+    },
+    {
+     "etiqueta": "LED",
+     "valor": 10,
+     "texto": "10 %",
+     "color": "#2ee59d",
+     "img": "ia/fd/enchufe-luces.png"
+    }
+   ],
+   "pie": "hasta un 90 % menos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/casa-luces.png|ia/fd/factura-luz.png|ia/fd/contador-electrico.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "Decenas de miles de bombillas",
+   "sub": "= cientos de dólares"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/casa-luces.png|ia/fd/bombilla-navidad.png",
+    "size": 780,
+    "y": 820
+   },
+   "texto": "Barrios que compiten",
+   "sub": "y vecinos que pagan entre todos"
+  },
+  {
+   "tipo": "remate",
+   "frase": 9,
+   "pregunta": "¿Tú pones muchas luces?"
+  }
+ ]
+}

@@ -1,0 +1,1068 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Has",
+   "inicio": 0.12,
+   "fin": 0.34,
+   "corte": false
+  },
+  {
+   "texto": "notado",
+   "inicio": 0.34,
+   "fin": 0.69,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.69,
+   "fin": 0.91,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 0.91,
+   "fin": 1.3,
+   "corte": false
+  },
+  {
+   "texto": "productos",
+   "inicio": 1.3,
+   "fin": 1.78,
+   "corte": false
+  },
+  {
+   "texto": "encogen,",
+   "inicio": 1.78,
+   "fin": 2.17,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 2.17,
+   "fin": 2.43,
+   "corte": false
+  },
+  {
+   "texto": "cuestan",
+   "inicio": 2.43,
+   "fin": 2.82,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 2.82,
+   "fin": 2.99,
+   "corte": false
+  },
+  {
+   "texto": "mismo?",
+   "inicio": 2.99,
+   "fin": 3.3,
+   "corte": true
+  },
+  {
+   "texto": "Tiene",
+   "inicio": 3.91,
+   "fin": 4.31,
+   "corte": false
+  },
+  {
+   "texto": "nombre:",
+   "inicio": 4.31,
+   "fin": 5.07,
+   "corte": false
+  },
+  {
+   "texto": "reduflación.",
+   "inicio": 5.07,
+   "fin": 5.82,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 6.12,
+   "fin": 6.3,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 6.3,
+   "fin": 6.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.53,
+   "fin": 6.71,
+   "corte": false
+  },
+  {
+   "texto": "subir",
+   "inicio": 6.71,
+   "fin": 7.03,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 7.03,
+   "fin": 7.21,
+   "corte": false
+  },
+  {
+   "texto": "precio,",
+   "inicio": 7.21,
+   "fin": 7.78,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 7.78,
+   "fin": 7.96,
+   "corte": false
+  },
+  {
+   "texto": "marca",
+   "inicio": 7.96,
+   "fin": 8.28,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 8.28,
+   "fin": 8.46,
+   "corte": false
+  },
+  {
+   "texto": "da",
+   "inicio": 8.46,
+   "fin": 8.64,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 8.64,
+   "fin": 8.96,
+   "corte": false
+  },
+  {
+   "texto": "producto.",
+   "inicio": 8.96,
+   "fin": 9.41,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 9.93,
+   "fin": 10.18,
+   "corte": false
+  },
+  {
+   "texto": "2022,",
+   "inicio": 10.18,
+   "fin": 10.91,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 10.92,
+   "fin": 11.22,
+   "corte": false
+  },
+  {
+   "texto": "bolsas",
+   "inicio": 11.22,
+   "fin": 11.71,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.71,
+   "fin": 11.96,
+   "corte": false
+  },
+  {
+   "texto": "Doritos",
+   "inicio": 11.96,
+   "fin": 12.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 12.51,
+   "fin": 12.75,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 12.76,
+   "fin": 13.31,
+   "corte": false
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 13.31,
+   "fin": 13.8,
+   "corte": false
+  },
+  {
+   "texto": "pasaron",
+   "inicio": 13.8,
+   "fin": 14.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.35,
+   "fin": 14.6,
+   "corte": false
+  },
+  {
+   "texto": "9,75",
+   "inicio": 14.6,
+   "fin": 15.4,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 15.4,
+   "fin": 15.58,
+   "corte": false
+  },
+  {
+   "texto": "9,25",
+   "inicio": 15.58,
+   "fin": 16.26,
+   "corte": false
+  },
+  {
+   "texto": "onzas:",
+   "inicio": 16.26,
+   "fin": 16.68,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 16.69,
+   "fin": 17.05,
+   "corte": false
+  },
+  {
+   "texto": "5",
+   "inicio": 17.05,
+   "fin": 17.78,
+   "corte": false
+  },
+  {
+   "texto": "papas",
+   "inicio": 17.78,
+   "fin": 18.21,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 18.21,
+   "fin": 18.64,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 18.64,
+   "fin": 18.94,
+   "corte": false
+  },
+  {
+   "texto": "bolsa.",
+   "inicio": 18.95,
+   "fin": 19.37,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 19.78,
+   "fin": 20.02,
+   "corte": false
+  },
+  {
+   "texto": "botellas",
+   "inicio": 20.02,
+   "fin": 20.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.51,
+   "fin": 20.71,
+   "corte": false
+  },
+  {
+   "texto": "Gatorade",
+   "inicio": 20.71,
+   "fin": 21.2,
+   "corte": false
+  },
+  {
+   "texto": "bajaron",
+   "inicio": 21.2,
+   "fin": 21.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.65,
+   "fin": 21.84,
+   "corte": false
+  },
+  {
+   "texto": "32",
+   "inicio": 21.84,
+   "fin": 22.34,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.34,
+   "fin": 22.48,
+   "corte": false
+  },
+  {
+   "texto": "28",
+   "inicio": 22.48,
+   "fin": 22.98,
+   "corte": false
+  },
+  {
+   "texto": "onzas,",
+   "inicio": 22.98,
+   "fin": 23.32,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 23.32,
+   "fin": 23.57,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 23.57,
+   "fin": 23.99,
+   "corte": false
+  },
+  {
+   "texto": "diseño",
+   "inicio": 23.99,
+   "fin": 24.38,
+   "corte": false
+  },
+  {
+   "texto": "nuevo.",
+   "inicio": 24.38,
+   "fin": 24.73,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 25.06,
+   "fin": 25.22,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 25.22,
+   "fin": 25.44,
+   "corte": false
+  },
+  {
+   "texto": "2016,",
+   "inicio": 25.44,
+   "fin": 26.1,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.1,
+   "fin": 26.32,
+   "corte": false
+  },
+  {
+   "texto": "Toblerone",
+   "inicio": 26.32,
+   "fin": 26.92,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 26.92,
+   "fin": 27.19,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 27.19,
+   "fin": 27.58,
+   "corte": false
+  },
+  {
+   "texto": "Unido",
+   "inicio": 27.58,
+   "fin": 27.96,
+   "corte": false
+  },
+  {
+   "texto": "separó",
+   "inicio": 27.96,
+   "fin": 28.4,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 28.4,
+   "fin": 28.67,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 28.67,
+   "fin": 28.95,
+   "corte": false
+  },
+  {
+   "texto": "picos:",
+   "inicio": 28.95,
+   "fin": 29.33,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 29.33,
+   "fin": 29.7,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 29.7,
+   "fin": 30.25,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 30.25,
+   "fin": 30.36,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 30.36,
+   "fin": 30.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.74,
+   "fin": 30.96,
+   "corte": false
+  },
+  {
+   "texto": "chocolate.",
+   "inicio": 30.96,
+   "fin": 31.56,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 31.96,
+   "fin": 32.16,
+   "corte": false
+  },
+  {
+   "texto": "truco",
+   "inicio": 32.16,
+   "fin": 32.5,
+   "corte": false
+  },
+  {
+   "texto": "funciona",
+   "inicio": 32.5,
+   "fin": 32.98,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 32.98,
+   "fin": 33.37,
+   "corte": false
+  },
+  {
+   "texto": "miramos",
+   "inicio": 33.37,
+   "fin": 33.8,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.81,
+   "fin": 34.0,
+   "corte": false
+  },
+  {
+   "texto": "precio,",
+   "inicio": 34.0,
+   "fin": 34.59,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 34.59,
+   "fin": 34.78,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.79,
+   "fin": 34.98,
+   "corte": false
+  },
+  {
+   "texto": "peso.",
+   "inicio": 34.98,
+   "fin": 35.27,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 35.51,
+   "fin": 35.71,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.71,
+   "fin": 35.9,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 35.9,
+   "fin": 36.29,
+   "corte": false
+  },
+  {
+   "texto": "sube",
+   "inicio": 36.29,
+   "fin": 36.58,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 36.58,
+   "fin": 36.77,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 36.77,
+   "fin": 37.25,
+   "corte": false
+  },
+  {
+   "texto": "%,",
+   "inicio": 37.25,
+   "fin": 37.35,
+   "corte": false
+  },
+  {
+   "texto": "nos",
+   "inicio": 37.35,
+   "fin": 37.59,
+   "corte": false
+  },
+  {
+   "texto": "enfadamos;",
+   "inicio": 37.59,
+   "fin": 38.12,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 38.12,
+   "fin": 38.5,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 38.5,
+   "fin": 38.7,
+   "corte": false
+  },
+  {
+   "texto": "paquete",
+   "inicio": 38.7,
+   "fin": 39.13,
+   "corte": false
+  },
+  {
+   "texto": "encoge",
+   "inicio": 39.13,
+   "fin": 39.52,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 39.52,
+   "fin": 39.71,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 39.71,
+   "fin": 40.19,
+   "corte": false
+  },
+  {
+   "texto": "%,",
+   "inicio": 40.19,
+   "fin": 40.29,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 40.29,
+   "fin": 40.85,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 40.85,
+   "fin": 41.19,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 41.19,
+   "fin": 41.38,
+   "corte": false
+  },
+  {
+   "texto": "nota.",
+   "inicio": 41.38,
+   "fin": 41.67,
+   "corte": true
+  },
+  {
+   "texto": "¿Cómo",
+   "inicio": 42.31,
+   "fin": 42.58,
+   "corte": false
+  },
+  {
+   "texto": "defenderte?",
+   "inicio": 42.58,
+   "fin": 43.12,
+   "corte": true
+  },
+  {
+   "texto": "Mira",
+   "inicio": 43.46,
+   "fin": 43.7,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 43.7,
+   "fin": 43.87,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 43.87,
+   "fin": 44.2,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 44.2,
+   "fin": 44.41,
+   "corte": false
+  },
+  {
+   "texto": "kilo",
+   "inicio": 44.41,
+   "fin": 44.66,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 44.66,
+   "fin": 44.78,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 44.78,
+   "fin": 44.99,
+   "corte": false
+  },
+  {
+   "texto": "litro",
+   "inicio": 44.99,
+   "fin": 45.28,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 45.28,
+   "fin": 45.44,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 45.44,
+   "fin": 45.61,
+   "corte": false
+  },
+  {
+   "texto": "etiqueta",
+   "inicio": 45.61,
+   "fin": 46.02,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 46.02,
+   "fin": 46.23,
+   "corte": false
+  },
+  {
+   "texto": "súper.",
+   "inicio": 46.23,
+   "fin": 46.52,
+   "corte": true
+  },
+  {
+   "texto": "Ahí",
+   "inicio": 46.72,
+   "fin": 46.96,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 46.96,
+   "fin": 47.15,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 47.15,
+   "fin": 47.39,
+   "corte": false
+  },
+  {
+   "texto": "trucos:",
+   "inicio": 47.39,
+   "fin": 47.77,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 47.77,
+   "fin": 48.21,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 48.21,
+   "fin": 48.4,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 48.4,
+   "fin": 48.88,
+   "corte": false
+  },
+  {
+   "texto": "encoge,",
+   "inicio": 48.88,
+   "fin": 49.52,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 49.52,
+   "fin": 49.75,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 49.75,
+   "fin": 50.14,
+   "corte": false
+  },
+  {
+   "texto": "sube.",
+   "inicio": 50.14,
+   "fin": 50.42,
+   "corte": true
+  },
+  {
+   "texto": "¿Has",
+   "inicio": 50.97,
+   "fin": 51.15,
+   "corte": false
+  },
+  {
+   "texto": "pillado",
+   "inicio": 51.15,
+   "fin": 51.49,
+   "corte": false
+  },
+  {
+   "texto": "algún",
+   "inicio": 51.49,
+   "fin": 51.75,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 51.75,
+   "fin": 52.12,
+   "corte": false
+  },
+  {
+   "texto": "encogido?",
+   "inicio": 52.12,
+   "fin": 52.49,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Has notado que algunos productos encogen, pero cuestan lo mismo?",
+   "inicio": 0.12,
+   "fin": 3.3
+  },
+  {
+   "texto": "Tiene nombre: reduflación.",
+   "inicio": 3.91,
+   "fin": 5.82
+  },
+  {
+   "texto": "En vez de subir el precio, la marca te da menos producto.",
+   "inicio": 6.12,
+   "fin": 9.41
+  },
+  {
+   "texto": "En 2022, las bolsas de Doritos en Estados Unidos pasaron de 9,75 a 9,25 onzas: unas 5 papas menos por bolsa.",
+   "inicio": 9.93,
+   "fin": 19.37
+  },
+  {
+   "texto": "Las botellas de Gatorade bajaron de 32 a 28 onzas, con un diseño nuevo.",
+   "inicio": 19.78,
+   "fin": 24.73
+  },
+  {
+   "texto": "Y en 2016, la Toblerone del Reino Unido separó más sus picos: un 10 % menos de chocolate.",
+   "inicio": 25.06,
+   "fin": 31.56
+  },
+  {
+   "texto": "El truco funciona porque miramos el precio, no el peso.",
+   "inicio": 31.96,
+   "fin": 35.27
+  },
+  {
+   "texto": "Si el precio sube un 10 %, nos enfadamos; si el paquete encoge un 10 %, casi nadie lo nota.",
+   "inicio": 35.51,
+   "fin": 41.67
+  },
+  {
+   "texto": "¿Cómo defenderte?",
+   "inicio": 42.31,
+   "fin": 43.12
+  },
+  {
+   "texto": "Mira el precio por kilo o por litro en la etiqueta del súper.",
+   "inicio": 43.46,
+   "fin": 46.52
+  },
+  {
+   "texto": "Ahí no hay trucos: si el producto encoge, ese número sube.",
+   "inicio": 46.72,
+   "fin": 50.42
+  },
+  {
+   "texto": "¿Has pillado algún producto encogido?",
+   "inicio": 50.97,
+   "fin": 52.49
+  }
+ ],
+ "duracion": 52.61,
+ "voz": "narraciones/reduflacion.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Mismo precio,",
+    "MENOS producto"
+   ],
+   "resaltar": "MENOS",
+   "img": {
+    "src": "ia/fd/papas-bolsa.png|ia/fd/cereales.png|ia/fd/papel-higienico.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "titulo",
+   "frase": 1,
+   "lineas": [
+    "Se llama",
+    "REDUFLACIÓN"
+   ],
+   "resaltar": "REDUFLACIÓN",
+   "img": {
+    "src": "ia/fd/estanteria-super.png",
+    "size": 640,
+    "y": 1060
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/etiqueta-precio.png|ia/fd/cereales.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "El precio no sube",
+   "sub": "el paquete encoge"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 3,
+   "titulo": "Doritos (EE. UU., 2022)",
+   "a": {
+    "etiqueta": "Antes",
+    "valor": "9,75 oz",
+    "altura": 1,
+    "color": "#2ee59d"
+   },
+   "b": {
+    "etiqueta": "Después",
+    "valor": "9,25 oz",
+    "altura": 0.95,
+    "color": "#ff5d5d"
+   },
+   "pie": "unas 5 papas menos por bolsa"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 4,
+   "titulo": "Botella de Gatorade",
+   "a": {
+    "etiqueta": "Antes",
+    "valor": "32 oz",
+    "altura": 1,
+    "color": "#2ee59d"
+   },
+   "b": {
+    "etiqueta": "Después",
+    "valor": "28 oz",
+    "altura": 0.875,
+    "color": "#ff5d5d"
+   },
+   "pie": "con un diseño nuevo"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Toblerone (Reino Unido, 2016)",
+   "valor": 10,
+   "prefijo": "-",
+   "sufijo": " %",
+   "etiqueta": "de chocolate, mismo precio",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/chocolate.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/lupa-etiqueta.png|ia/fd/ticket-super.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "Miramos el precio",
+   "sub": "no el peso"
+  },
+  {
+   "tipo": "barras",
+   "frase": 7,
+   "titulo": "Lo que notamos",
+   "items": [
+    {
+     "etiqueta": "Precio +10 %",
+     "valor": 100,
+     "texto": "¡Enfado!",
+     "color": "#ff5d5d",
+     "img": "ia/fd/etiqueta-precio.png"
+    },
+    {
+     "etiqueta": "Paquete -10 %",
+     "valor": 12,
+     "texto": "Casi nadie",
+     "color": "#2ee59d",
+     "img": "ia/fd/papas-bolsa.png"
+    }
+   ],
+   "pie": "el mismo golpe al bolsillo"
+  },
+  {
+   "tipo": "titulo",
+   "frase": 8,
+   "lineas": [
+    "¿Cómo",
+    "DEFENDERTE?"
+   ],
+   "resaltar": "DEFENDERTE?",
+   "img": {
+    "src": "ia/fd/carrito-lleno.png",
+    "size": 600,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/lupa-etiqueta.png",
+    "size": 740,
+    "y": 820
+   },
+   "texto": "Precio por kilo o litro",
+   "sub": "en la etiqueta del súper"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/fd/etiqueta-precio.png|ia/fd/estanteria-super.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "Si el producto encoge",
+   "sub": "ese número sube"
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿Has pillado alguno?"
+  }
+ ]
+}

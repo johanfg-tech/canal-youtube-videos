@@ -1,0 +1,1139 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.23,
+   "corte": false
+  },
+  {
+   "texto": "1843,",
+   "inicio": 0.23,
+   "fin": 0.9,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.91,
+   "fin": 1.13,
+   "corte": false
+  },
+  {
+   "texto": "señor",
+   "inicio": 1.13,
+   "fin": 1.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.53,
+   "fin": 1.75,
+   "corte": false
+  },
+  {
+   "texto": "Londres",
+   "inicio": 1.75,
+   "fin": 2.45,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 2.45,
+   "fin": 2.84,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 2.84,
+   "fin": 3.07,
+   "corte": false
+  },
+  {
+   "texto": "problema:",
+   "inicio": 3.07,
+   "fin": 3.63,
+   "corte": false
+  },
+  {
+   "texto": "demasiadas",
+   "inicio": 3.64,
+   "fin": 4.74,
+   "corte": false
+  },
+  {
+   "texto": "cartas",
+   "inicio": 4.74,
+   "fin": 5.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.19,
+   "fin": 5.42,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 5.42,
+   "fin": 5.92,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 5.92,
+   "fin": 6.21,
+   "corte": false
+  },
+  {
+   "texto": "contestar.",
+   "inicio": 6.21,
+   "fin": 6.83,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 7.33,
+   "fin": 7.53,
+   "corte": false
+  },
+  {
+   "texto": "llamaba",
+   "inicio": 7.53,
+   "fin": 7.98,
+   "corte": false
+  },
+  {
+   "texto": "Henry",
+   "inicio": 7.98,
+   "fin": 8.33,
+   "corte": false
+  },
+  {
+   "texto": "Cole,",
+   "inicio": 8.33,
+   "fin": 8.63,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.64,
+   "fin": 9.06,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 9.06,
+   "fin": 9.31,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 9.31,
+   "fin": 9.51,
+   "corte": false
+  },
+  {
+   "texto": "funcionario",
+   "inicio": 9.51,
+   "fin": 10.16,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 10.16,
+   "fin": 10.41,
+   "corte": false
+  },
+  {
+   "texto": "ocupado.",
+   "inicio": 10.41,
+   "fin": 10.86,
+   "corte": true
+  },
+  {
+   "texto": "Tres",
+   "inicio": 11.34,
+   "fin": 11.61,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 11.61,
+   "fin": 11.89,
+   "corte": false
+  },
+  {
+   "texto": "antes,",
+   "inicio": 11.89,
+   "fin": 12.21,
+   "corte": false
+  },
+  {
+   "texto": "Gran",
+   "inicio": 12.21,
+   "fin": 12.63,
+   "corte": false
+  },
+  {
+   "texto": "Bretaña",
+   "inicio": 12.63,
+   "fin": 13.04,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 13.05,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "creado",
+   "inicio": 13.37,
+   "fin": 13.74,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.74,
+   "fin": 13.92,
+   "corte": false
+  },
+  {
+   "texto": "sello",
+   "inicio": 13.92,
+   "fin": 14.25,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.25,
+   "fin": 14.43,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 14.43,
+   "fin": 14.61,
+   "corte": false
+  },
+  {
+   "texto": "penique,",
+   "inicio": 14.62,
+   "fin": 15.33,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 15.34,
+   "fin": 15.47,
+   "corte": false
+  },
+  {
+   "texto": "enviar",
+   "inicio": 15.47,
+   "fin": 15.84,
+   "corte": false
+  },
+  {
+   "texto": "cartas",
+   "inicio": 15.84,
+   "fin": 16.21,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.21,
+   "fin": 16.4,
+   "corte": false
+  },
+  {
+   "texto": "volvió",
+   "inicio": 16.4,
+   "fin": 16.77,
+   "corte": false
+  },
+  {
+   "texto": "baratísimo.",
+   "inicio": 16.77,
+   "fin": 17.46,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 17.86,
+   "fin": 18.1,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 18.1,
+   "fin": 18.51,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 18.51,
+   "fin": 18.81,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.81,
+   "fin": 19.0,
+   "corte": false
+  },
+  {
+   "texto": "mundo",
+   "inicio": 19.0,
+   "fin": 19.34,
+   "corte": false
+  },
+  {
+   "texto": "escribía,",
+   "inicio": 19.34,
+   "fin": 20.11,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.12,
+   "fin": 20.26,
+   "corte": false
+  },
+  {
+   "texto": "Cole",
+   "inicio": 20.26,
+   "fin": 20.55,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 20.55,
+   "fin": 20.75,
+   "corte": false
+  },
+  {
+   "texto": "daba",
+   "inicio": 20.75,
+   "fin": 21.04,
+   "corte": false
+  },
+  {
+   "texto": "abasto.",
+   "inicio": 21.04,
+   "fin": 21.43,
+   "corte": true
+  },
+  {
+   "texto": "Entonces",
+   "inicio": 21.89,
+   "fin": 22.38,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 22.38,
+   "fin": 22.67,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 22.67,
+   "fin": 22.91,
+   "corte": false
+  },
+  {
+   "texto": "idea:",
+   "inicio": 22.91,
+   "fin": 23.2,
+   "corte": false
+  },
+  {
+   "texto": "pedirle",
+   "inicio": 23.2,
+   "fin": 24.02,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 24.03,
+   "fin": 24.17,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 24.17,
+   "fin": 24.36,
+   "corte": false
+  },
+  {
+   "texto": "pintor",
+   "inicio": 24.37,
+   "fin": 24.75,
+   "corte": false
+  },
+  {
+   "texto": "amigo,",
+   "inicio": 24.75,
+   "fin": 25.22,
+   "corte": false
+  },
+  {
+   "texto": "John",
+   "inicio": 25.22,
+   "fin": 25.51,
+   "corte": false
+  },
+  {
+   "texto": "Horsley,",
+   "inicio": 25.51,
+   "fin": 26.18,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 26.18,
+   "fin": 26.37,
+   "corte": false
+  },
+  {
+   "texto": "dibujo",
+   "inicio": 26.37,
+   "fin": 26.76,
+   "corte": false
+  },
+  {
+   "texto": "navideño",
+   "inicio": 26.76,
+   "fin": 27.25,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 27.25,
+   "fin": 27.44,
+   "corte": false
+  },
+  {
+   "texto": "impreso.",
+   "inicio": 27.44,
+   "fin": 27.88,
+   "corte": true
+  },
+  {
+   "texto": "Solo",
+   "inicio": 28.24,
+   "fin": 28.48,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 28.48,
+   "fin": 28.77,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 28.77,
+   "fin": 28.97,
+   "corte": false
+  },
+  {
+   "texto": "añadir",
+   "inicio": 28.98,
+   "fin": 29.3,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.3,
+   "fin": 29.47,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 29.47,
+   "fin": 29.79,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.79,
+   "fin": 29.92,
+   "corte": false
+  },
+  {
+   "texto": "enviarlo.",
+   "inicio": 29.92,
+   "fin": 30.32,
+   "corte": true
+  },
+  {
+   "texto": "Mandó",
+   "inicio": 30.71,
+   "fin": 31.02,
+   "corte": false
+  },
+  {
+   "texto": "imprimir",
+   "inicio": 31.02,
+   "fin": 31.46,
+   "corte": false
+  },
+  {
+   "texto": "1.000",
+   "inicio": 31.46,
+   "fin": 31.99,
+   "corte": false
+  },
+  {
+   "texto": "tarjetas,",
+   "inicio": 31.99,
+   "fin": 32.43,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 32.44,
+   "fin": 32.8,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.8,
+   "fin": 33.02,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 33.02,
+   "fin": 33.24,
+   "corte": false
+  },
+  {
+   "texto": "sobraron",
+   "inicio": 33.24,
+   "fin": 33.68,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 33.68,
+   "fin": 33.86,
+   "corte": false
+  },
+  {
+   "texto": "vendieron",
+   "inicio": 33.86,
+   "fin": 34.34,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 34.35,
+   "fin": 34.48,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 34.48,
+   "fin": 34.65,
+   "corte": false
+  },
+  {
+   "texto": "chelín",
+   "inicio": 34.66,
+   "fin": 35.01,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 35.01,
+   "fin": 35.27,
+   "corte": false
+  },
+  {
+   "texto": "una.",
+   "inicio": 35.27,
+   "fin": 35.49,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 35.86,
+   "fin": 36.09,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 36.09,
+   "fin": 36.36,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 36.36,
+   "fin": 36.64,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.64,
+   "fin": 36.82,
+   "corte": false
+  },
+  {
+   "texto": "época:",
+   "inicio": 36.82,
+   "fin": 37.14,
+   "corte": false
+  },
+  {
+   "texto": "mucha",
+   "inicio": 37.14,
+   "fin": 37.78,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 37.78,
+   "fin": 38.1,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 38.1,
+   "fin": 38.28,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 38.28,
+   "fin": 38.46,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 38.46,
+   "fin": 38.65,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 38.65,
+   "fin": 38.97,
+   "corte": false
+  },
+  {
+   "texto": "permitir.",
+   "inicio": 38.97,
+   "fin": 39.43,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 39.84,
+   "fin": 39.97,
+   "corte": false
+  },
+  {
+   "texto": "hubo",
+   "inicio": 39.97,
+   "fin": 40.25,
+   "corte": false
+  },
+  {
+   "texto": "polémica:",
+   "inicio": 40.25,
+   "fin": 40.7,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.7,
+   "fin": 41.25,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 41.25,
+   "fin": 41.43,
+   "corte": false
+  },
+  {
+   "texto": "dibujo,",
+   "inicio": 41.43,
+   "fin": 41.79,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 41.8,
+   "fin": 42.15,
+   "corte": false
+  },
+  {
+   "texto": "niño",
+   "inicio": 42.15,
+   "fin": 42.42,
+   "corte": false
+  },
+  {
+   "texto": "pequeño",
+   "inicio": 42.42,
+   "fin": 42.83,
+   "corte": false
+  },
+  {
+   "texto": "brindaba",
+   "inicio": 42.83,
+   "fin": 43.28,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 43.28,
+   "fin": 43.51,
+   "corte": false
+  },
+  {
+   "texto": "vino",
+   "inicio": 43.51,
+   "fin": 43.78,
+   "corte": false
+  },
+  {
+   "texto": "junto",
+   "inicio": 43.78,
+   "fin": 44.1,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 44.1,
+   "fin": 44.24,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 44.24,
+   "fin": 44.42,
+   "corte": false
+  },
+  {
+   "texto": "familia.",
+   "inicio": 44.42,
+   "fin": 44.83,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 45.25,
+   "fin": 45.54,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 45.54,
+   "fin": 45.74,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 45.74,
+   "fin": 46.03,
+   "corte": false
+  },
+  {
+   "texto": "triunfó,",
+   "inicio": 46.03,
+   "fin": 46.78,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 46.78,
+   "fin": 46.93,
+   "corte": false
+  },
+  {
+   "texto": "décadas",
+   "inicio": 46.93,
+   "fin": 47.37,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 47.37,
+   "fin": 47.81,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 47.81,
+   "fin": 48.0,
+   "corte": false
+  },
+  {
+   "texto": "enviaban",
+   "inicio": 48.01,
+   "fin": 48.49,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 48.49,
+   "fin": 48.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 48.98,
+   "fin": 49.18,
+   "corte": false
+  },
+  {
+   "texto": "tarjetas",
+   "inicio": 49.18,
+   "fin": 49.67,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 49.67,
+   "fin": 49.96,
+   "corte": false
+  },
+  {
+   "texto": "Navidad.",
+   "inicio": 49.96,
+   "fin": 50.4,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 50.86,
+   "fin": 51.09,
+   "corte": false
+  },
+  {
+   "texto": "quedan",
+   "inicio": 51.09,
+   "fin": 51.45,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 51.45,
+   "fin": 51.72,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 51.73,
+   "fin": 51.95,
+   "corte": false
+  },
+  {
+   "texto": "docena",
+   "inicio": 51.95,
+   "fin": 52.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 52.32,
+   "fin": 52.5,
+   "corte": false
+  },
+  {
+   "texto": "aquellas",
+   "inicio": 52.5,
+   "fin": 52.96,
+   "corte": false
+  },
+  {
+   "texto": "primeras",
+   "inicio": 52.96,
+   "fin": 53.41,
+   "corte": false
+  },
+  {
+   "texto": "tarjetas.",
+   "inicio": 53.42,
+   "fin": 53.87,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 54.14,
+   "fin": 54.28,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 54.28,
+   "fin": 54.47,
+   "corte": false
+  },
+  {
+   "texto": "2001,",
+   "inicio": 54.47,
+   "fin": 55.25,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 55.25,
+   "fin": 55.49,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 55.49,
+   "fin": 55.68,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 55.68,
+   "fin": 56.06,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 56.06,
+   "fin": 56.25,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 56.25,
+   "fin": 56.49,
+   "corte": false
+  },
+  {
+   "texto": "subasta",
+   "inicio": 56.49,
+   "fin": 56.92,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 56.92,
+   "fin": 57.16,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 57.16,
+   "fin": 57.4,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 57.4,
+   "fin": 57.59,
+   "corte": false
+  },
+  {
+   "texto": "20.000",
+   "inicio": 57.59,
+   "fin": 58.21,
+   "corte": false
+  },
+  {
+   "texto": "libras,",
+   "inicio": 58.21,
+   "fin": 58.83,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 58.83,
+   "fin": 59.02,
+   "corte": false
+  },
+  {
+   "texto": "récord",
+   "inicio": 59.02,
+   "fin": 59.41,
+   "corte": false
+  },
+  {
+   "texto": "mundial.",
+   "inicio": 59.41,
+   "fin": 59.84,
+   "corte": true
+  },
+  {
+   "texto": "Todo",
+   "inicio": 60.31,
+   "fin": 60.58,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 60.58,
+   "fin": 60.8,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 60.8,
+   "fin": 60.98,
+   "corte": false
+  },
+  {
+   "texto": "hombre",
+   "inicio": 60.98,
+   "fin": 61.34,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 61.34,
+   "fin": 61.56,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 61.56,
+   "fin": 61.74,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 61.74,
+   "fin": 62.1,
+   "corte": false
+  },
+  {
+   "texto": "escribir",
+   "inicio": 62.1,
+   "fin": 62.68,
+   "corte": false
+  },
+  {
+   "texto": "tantas",
+   "inicio": 62.68,
+   "fin": 63.04,
+   "corte": false
+  },
+  {
+   "texto": "cartas.",
+   "inicio": 63.04,
+   "fin": 63.4,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 63.86,
+   "fin": 64.03,
+   "corte": false
+  },
+  {
+   "texto": "todavía",
+   "inicio": 64.03,
+   "fin": 64.4,
+   "corte": false
+  },
+  {
+   "texto": "envías",
+   "inicio": 64.4,
+   "fin": 64.73,
+   "corte": false
+  },
+  {
+   "texto": "tarjetas",
+   "inicio": 64.74,
+   "fin": 65.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 65.15,
+   "fin": 65.32,
+   "corte": false
+  },
+  {
+   "texto": "Navidad?",
+   "inicio": 65.32,
+   "fin": 65.88,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En 1843, un señor de Londres tenía un problema: demasiadas cartas de Navidad por contestar.",
+   "inicio": 0.0,
+   "fin": 6.83
+  },
+  {
+   "texto": "Se llamaba Henry Cole, y era un funcionario muy ocupado.",
+   "inicio": 7.33,
+   "fin": 10.86
+  },
+  {
+   "texto": "Tres años antes, Gran Bretaña había creado el sello de un penique, y enviar cartas se volvió baratísimo.",
+   "inicio": 11.34,
+   "fin": 17.46
+  },
+  {
+   "texto": "Así que todo el mundo escribía, y Cole no daba abasto.",
+   "inicio": 17.86,
+   "fin": 21.43
+  },
+  {
+   "texto": "Entonces tuvo una idea: pedirle a un pintor amigo, John Horsley, un dibujo navideño ya impreso.",
+   "inicio": 21.89,
+   "fin": 27.88
+  },
+  {
+   "texto": "Solo había que añadir el nombre y enviarlo.",
+   "inicio": 28.24,
+   "fin": 30.32
+  },
+  {
+   "texto": "Mandó imprimir 1.000 tarjetas, y las que sobraron se vendieron a un chelín cada una.",
+   "inicio": 30.71,
+   "fin": 35.49
+  },
+  {
+   "texto": "Era caro para la época: mucha gente no se lo podía permitir.",
+   "inicio": 35.86,
+   "fin": 39.43
+  },
+  {
+   "texto": "Y hubo polémica: en el dibujo, un niño pequeño brindaba con vino junto a su familia.",
+   "inicio": 39.84,
+   "fin": 44.83
+  },
+  {
+   "texto": "Pero la idea triunfó, y décadas después se enviaban millones de tarjetas cada Navidad.",
+   "inicio": 45.25,
+   "fin": 50.4
+  },
+  {
+   "texto": "Hoy quedan solo una docena de aquellas primeras tarjetas.",
+   "inicio": 50.86,
+   "fin": 53.87
+  },
+  {
+   "texto": "Y en 2001, una se vendió en una subasta por más de 20.000 libras, un récord mundial.",
+   "inicio": 54.14,
+   "fin": 59.84
+  },
+  {
+   "texto": "Todo por un hombre que no quería escribir tantas cartas.",
+   "inicio": 60.31,
+   "fin": 63.4
+  },
+  {
+   "texto": "¿Tú todavía envías tarjetas de Navidad?",
+   "inicio": 63.86,
+   "fin": 65.88
+  }
+ ],
+ "duracion": 65.88
+}

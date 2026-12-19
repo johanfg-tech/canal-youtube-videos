@@ -1,0 +1,177 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Por qué la leche",
+   "está AL FONDO?"
+  ],
+  "resaltar": "AL FONDO?",
+  "img": {
+   "src": "ia/fd/leche.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/leche.png|ia/fd/estanteria-super.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Razón práctica",
+  "sub": "descarga atrás y frío rápido"
+ },
+ {
+  "tipo": "titulo",
+  "frase": 2,
+  "lineas": [
+   "Pero también hay",
+   "NEGOCIO"
+  ],
+  "resaltar": "NEGOCIO",
+  "img": {
+   "src": "ia/fd/carrito-lleno.png",
+   "size": 600,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/leche.png|ia/fd/pan.png|ia/fd/huevos.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Lo que más se compra",
+  "sub": "y casi nunca va sola"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/estanteria-super.png",
+   "size": 760,
+   "y": 820
+  },
+  "texto": "Cruzas todo el súper",
+  "sub": "pasillo tras pasillo"
+ },
+ {
+  "tipo": "lista",
+  "frase": 5,
+  "titulo": "Por el camino…",
+  "items": [
+   {
+    "texto": "Dulces",
+    "img": "ia/fd/chocolate.png",
+    "enFrase": 5,
+    "mas": 2.4
+   },
+   {
+    "texto": "Cereales",
+    "img": "ia/fd/cereales.png",
+    "enFrase": 5,
+    "mas": 3.2
+   },
+   {
+    "texto": "Papas",
+    "img": "ia/fd/papas-bolsa.png",
+    "enFrase": 5,
+    "mas": 3.9
+   }
+  ]
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "De lo que compramos",
+  "valor": 50,
+  "prefijo": "≈",
+  "sufijo": " %",
+  "etiqueta": "no estaba en la lista",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/carrito-lleno.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "barras",
+  "frase": 7,
+  "titulo": "Dónde lo ponen",
+  "items": [
+   {
+    "etiqueta": "Básicos",
+    "valor": 30,
+    "texto": "al fondo",
+    "color": "#2ee59d",
+    "img": "ia/fd/leche.png"
+   },
+   {
+    "etiqueta": "Caprichos",
+    "valor": 100,
+    "texto": "a tus ojos",
+    "color": "#ff5d5d",
+    "img": "ia/fd/chocolate.png"
+   }
+  ],
+  "pie": "lo caro, siempre a la vista"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/chocolate.png|ia/fd/ticket-super.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En la caja",
+  "sub": "chicles y chocolates"
+ },
+ {
+  "tipo": "titulo",
+  "frase": 9,
+  "lineas": [
+   "¿Cómo",
+   "DEFENDERTE?"
+  ],
+  "resaltar": "DEFENDERTE?",
+  "img": {
+   "src": "ia/fd/lupa-etiqueta.png",
+   "size": 600,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 10,
+  "img": {
+   "src": "ia/fd/ticket-super.png|ia/fd/pan.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lleva una lista",
+  "sub": "y no vayas con hambre"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 11,
+  "img": {
+   "src": "ia/fd/leche.png",
+   "size": 720,
+   "y": 820
+  },
+  "texto": "Solo leche",
+  "sub": "no mires a los lados"
+ },
+ {
+  "tipo": "remate",
+  "frase": 12,
+  "pregunta": "¿Te pasa a ti?"
+ }
+]

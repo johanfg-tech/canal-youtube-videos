@@ -1,0 +1,1019 @@
+{
+ "palabras": [
+  {
+   "texto": "Este",
+   "inicio": 0.0,
+   "fin": 0.31,
+   "corte": false
+  },
+  {
+   "texto": "hombre",
+   "inicio": 0.31,
+   "fin": 0.72,
+   "corte": false
+  },
+  {
+   "texto": "quebró",
+   "inicio": 0.72,
+   "fin": 1.13,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 1.13,
+   "fin": 1.39,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 1.39,
+   "fin": 1.75,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 1.75,
+   "fin": 2.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.11,
+   "fin": 2.32,
+   "corte": false
+  },
+  {
+   "texto": "cumplir",
+   "inicio": 2.32,
+   "fin": 2.91,
+   "corte": false
+  },
+  {
+   "texto": "30",
+   "inicio": 2.91,
+   "fin": 3.43,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 3.43,
+   "fin": 3.74,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 4.11,
+   "fin": 4.33,
+   "corte": false
+  },
+  {
+   "texto": "llamaba",
+   "inicio": 4.34,
+   "fin": 4.83,
+   "corte": false
+  },
+  {
+   "texto": "Milton",
+   "inicio": 4.83,
+   "fin": 5.27,
+   "corte": false
+  },
+  {
+   "texto": "Hershey,",
+   "inicio": 5.27,
+   "fin": 6.0,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 6.0,
+   "fin": 6.17,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 6.17,
+   "fin": 6.39,
+   "corte": false
+  },
+  {
+   "texto": "1876",
+   "inicio": 6.39,
+   "fin": 7.05,
+   "corte": false
+  },
+  {
+   "texto": "abrió",
+   "inicio": 7.05,
+   "fin": 7.44,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 7.44,
+   "fin": 7.71,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 7.71,
+   "fin": 8.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.16,
+   "fin": 8.37,
+   "corte": false
+  },
+  {
+   "texto": "dulces",
+   "inicio": 8.38,
+   "fin": 8.82,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 8.82,
+   "fin": 9.04,
+   "corte": false
+  },
+  {
+   "texto": "Filadelfia.",
+   "inicio": 9.04,
+   "fin": 9.7,
+   "corte": true
+  },
+  {
+   "texto": "Seis",
+   "inicio": 10.06,
+   "fin": 10.41,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 10.41,
+   "fin": 10.77,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 10.77,
+   "fin": 11.5,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 11.51,
+   "fin": 11.97,
+   "corte": false
+  },
+  {
+   "texto": "arruinado.",
+   "inicio": 11.98,
+   "fin": 12.62,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 13.03,
+   "fin": 13.19,
+   "corte": false
+  },
+  {
+   "texto": "intentó",
+   "inicio": 13.19,
+   "fin": 13.56,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 13.56,
+   "fin": 13.72,
+   "corte": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 13.72,
+   "fin": 14.0,
+   "corte": false
+  },
+  {
+   "texto": "York,",
+   "inicio": 14.0,
+   "fin": 14.47,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 14.47,
+   "fin": 14.59,
+   "corte": false
+  },
+  {
+   "texto": "volvió",
+   "inicio": 14.59,
+   "fin": 14.92,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 14.92,
+   "fin": 15.04,
+   "corte": false
+  },
+  {
+   "texto": "quebrar.",
+   "inicio": 15.04,
+   "fin": 15.4,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 15.8,
+   "fin": 15.99,
+   "corte": false
+  },
+  {
+   "texto": "familia",
+   "inicio": 15.99,
+   "fin": 16.4,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 16.41,
+   "fin": 16.59,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 16.59,
+   "fin": 16.78,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 16.78,
+   "fin": 17.15,
+   "corte": false
+  },
+  {
+   "texto": "prestarle",
+   "inicio": 17.15,
+   "fin": 17.66,
+   "corte": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 17.66,
+   "fin": 17.85,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 17.85,
+   "fin": 18.03,
+   "corte": false
+  },
+  {
+   "texto": "dólar.",
+   "inicio": 18.03,
+   "fin": 18.36,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 18.7,
+   "fin": 18.97,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 18.97,
+   "fin": 19.15,
+   "corte": false
+  },
+  {
+   "texto": "Lancaster",
+   "inicio": 19.15,
+   "fin": 19.65,
+   "corte": false
+  },
+  {
+   "texto": "probó",
+   "inicio": 19.65,
+   "fin": 19.97,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 19.97,
+   "fin": 20.19,
+   "corte": false
+  },
+  {
+   "texto": "caramelos",
+   "inicio": 20.19,
+   "fin": 20.69,
+   "corte": false
+  },
+  {
+   "texto": "hechos",
+   "inicio": 20.69,
+   "fin": 21.05,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 21.05,
+   "fin": 21.28,
+   "corte": false
+  },
+  {
+   "texto": "leche",
+   "inicio": 21.28,
+   "fin": 21.6,
+   "corte": false
+  },
+  {
+   "texto": "fresca,",
+   "inicio": 21.6,
+   "fin": 22.2,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.2,
+   "fin": 22.34,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 22.34,
+   "fin": 22.56,
+   "corte": false
+  },
+  {
+   "texto": "fin",
+   "inicio": 22.57,
+   "fin": 22.79,
+   "corte": false
+  },
+  {
+   "texto": "funcionaron.",
+   "inicio": 22.79,
+   "fin": 23.38,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 23.74,
+   "fin": 23.92,
+   "corte": false
+  },
+  {
+   "texto": "1900",
+   "inicio": 23.92,
+   "fin": 24.46,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 24.47,
+   "fin": 24.83,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 24.83,
+   "fin": 25.01,
+   "corte": false
+  },
+  {
+   "texto": "fábrica",
+   "inicio": 25.01,
+   "fin": 25.42,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.42,
+   "fin": 25.6,
+   "corte": false
+  },
+  {
+   "texto": "caramelos",
+   "inicio": 25.6,
+   "fin": 26.11,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 26.11,
+   "fin": 26.33,
+   "corte": false
+  },
+  {
+   "texto": "1",
+   "inicio": 26.33,
+   "fin": 26.88,
+   "corte": false
+  },
+  {
+   "texto": "millón",
+   "inicio": 26.88,
+   "fin": 27.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.24,
+   "fin": 27.42,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 27.43,
+   "fin": 27.84,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 28.14,
+   "fin": 28.28,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 28.28,
+   "fin": 28.5,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 28.5,
+   "fin": 28.73,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 28.73,
+   "fin": 29.09,
+   "corte": false
+  },
+  {
+   "texto": "apostó",
+   "inicio": 29.09,
+   "fin": 29.45,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 29.45,
+   "fin": 29.68,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 29.68,
+   "fin": 29.95,
+   "corte": false
+  },
+  {
+   "texto": "nuevo:",
+   "inicio": 29.95,
+   "fin": 30.27,
+   "corte": false
+  },
+  {
+   "texto": "chocolate",
+   "inicio": 30.27,
+   "fin": 31.08,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 31.08,
+   "fin": 31.31,
+   "corte": false
+  },
+  {
+   "texto": "leche",
+   "inicio": 31.31,
+   "fin": 31.63,
+   "corte": false
+  },
+  {
+   "texto": "barato,",
+   "inicio": 31.63,
+   "fin": 31.99,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 31.99,
+   "fin": 32.58,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 32.58,
+   "fin": 33.01,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.01,
+   "fin": 33.19,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 33.19,
+   "fin": 33.51,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 33.84,
+   "fin": 34.05,
+   "corte": false
+  },
+  {
+   "texto": "1907",
+   "inicio": 34.05,
+   "fin": 34.68,
+   "corte": false
+  },
+  {
+   "texto": "lanzó",
+   "inicio": 34.68,
+   "fin": 35.05,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 35.05,
+   "fin": 35.31,
+   "corte": false
+  },
+  {
+   "texto": "famosos",
+   "inicio": 35.32,
+   "fin": 35.79,
+   "corte": false
+  },
+  {
+   "texto": "Kisses,",
+   "inicio": 35.79,
+   "fin": 36.21,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 36.21,
+   "fin": 36.37,
+   "corte": false
+  },
+  {
+   "texto": "construyó",
+   "inicio": 36.37,
+   "fin": 37.2,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 37.2,
+   "fin": 37.41,
+   "corte": false
+  },
+  {
+   "texto": "pueblo",
+   "inicio": 37.41,
+   "fin": 37.83,
+   "corte": false
+  },
+  {
+   "texto": "entero",
+   "inicio": 37.83,
+   "fin": 38.26,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 38.26,
+   "fin": 38.57,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 38.57,
+   "fin": 38.84,
+   "corte": false
+  },
+  {
+   "texto": "obreros.",
+   "inicio": 38.84,
+   "fin": 39.31,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 39.57,
+   "fin": 39.94,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 39.94,
+   "fin": 40.18,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 40.18,
+   "fin": 40.49,
+   "corte": false
+  },
+  {
+   "texto": "sorprendente",
+   "inicio": 40.49,
+   "fin": 41.34,
+   "corte": false
+  },
+  {
+   "texto": "vino",
+   "inicio": 41.34,
+   "fin": 41.7,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 41.71,
+   "fin": 41.95,
+   "corte": false
+  },
+  {
+   "texto": "1918.",
+   "inicio": 41.95,
+   "fin": 42.68,
+   "corte": true
+  },
+  {
+   "texto": "Hershey",
+   "inicio": 43.06,
+   "fin": 43.48,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 43.48,
+   "fin": 43.62,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 43.63,
+   "fin": 43.81,
+   "corte": false
+  },
+  {
+   "texto": "esposa",
+   "inicio": 43.81,
+   "fin": 44.19,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 44.19,
+   "fin": 44.38,
+   "corte": false
+  },
+  {
+   "texto": "tenían",
+   "inicio": 44.38,
+   "fin": 44.76,
+   "corte": false
+  },
+  {
+   "texto": "hijos,",
+   "inicio": 44.76,
+   "fin": 45.34,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 45.34,
+   "fin": 45.57,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 45.57,
+   "fin": 45.81,
+   "corte": false
+  },
+  {
+   "texto": "donaron",
+   "inicio": 45.81,
+   "fin": 46.23,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 46.23,
+   "fin": 46.66,
+   "corte": false
+  },
+  {
+   "texto": "toda",
+   "inicio": 46.66,
+   "fin": 46.94,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 46.94,
+   "fin": 47.13,
+   "corte": false
+  },
+  {
+   "texto": "fortuna",
+   "inicio": 47.13,
+   "fin": 47.56,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 47.56,
+   "fin": 47.7,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 47.7,
+   "fin": 47.93,
+   "corte": false
+  },
+  {
+   "texto": "escuela",
+   "inicio": 47.94,
+   "fin": 48.36,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 48.36,
+   "fin": 48.64,
+   "corte": false
+  },
+  {
+   "texto": "niños",
+   "inicio": 48.64,
+   "fin": 48.97,
+   "corte": false
+  },
+  {
+   "texto": "huérfanos.",
+   "inicio": 48.97,
+   "fin": 49.77,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 49.9,
+   "fin": 50.14,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 50.14,
+   "fin": 50.37,
+   "corte": false
+  },
+  {
+   "texto": "escuela",
+   "inicio": 50.37,
+   "fin": 50.79,
+   "corte": false
+  },
+  {
+   "texto": "controla",
+   "inicio": 50.79,
+   "fin": 51.25,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 51.25,
+   "fin": 51.43,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 51.44,
+   "fin": 51.85,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 51.85,
+   "fin": 51.99,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 51.99,
+   "fin": 52.32,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 52.32,
+   "fin": 52.55,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 52.55,
+   "fin": 52.73,
+   "corte": false
+  },
+  {
+   "texto": "20.000",
+   "inicio": 52.73,
+   "fin": 53.34,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 53.34,
+   "fin": 53.8,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 53.8,
+   "fin": 53.99,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 53.99,
+   "fin": 54.4,
+   "corte": true
+  },
+  {
+   "texto": "Todo",
+   "inicio": 54.71,
+   "fin": 55.0,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 55.0,
+   "fin": 55.39,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 55.39,
+   "fin": 55.63,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 55.63,
+   "fin": 55.87,
+   "corte": false
+  },
+  {
+   "texto": "quiebras.",
+   "inicio": 55.88,
+   "fin": 56.36,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 56.65,
+   "fin": 56.8,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 56.8,
+   "fin": 56.95,
+   "corte": false
+  },
+  {
+   "texto": "habrías",
+   "inicio": 56.95,
+   "fin": 57.28,
+   "corte": false
+  },
+  {
+   "texto": "rendido",
+   "inicio": 57.28,
+   "fin": 57.62,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 57.62,
+   "fin": 57.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 57.95,
+   "fin": 58.1,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 58.1,
+   "fin": 58.25,
+   "corte": false
+  },
+  {
+   "texto": "segunda?",
+   "inicio": 58.25,
+   "fin": 58.58,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Este hombre quebró dos veces antes de cumplir 30 años.",
+   "inicio": 0.0,
+   "fin": 3.74
+  },
+  {
+   "texto": "Se llamaba Milton Hershey, y en 1876 abrió una tienda de dulces en Filadelfia.",
+   "inicio": 4.11,
+   "fin": 9.7
+  },
+  {
+   "texto": "Seis años después, estaba arruinado.",
+   "inicio": 10.06,
+   "fin": 12.62
+  },
+  {
+   "texto": "Lo intentó en Nueva York, y volvió a quebrar.",
+   "inicio": 13.03,
+   "fin": 15.4
+  },
+  {
+   "texto": "Su familia ya no quería prestarle ni un dólar.",
+   "inicio": 15.8,
+   "fin": 18.36
+  },
+  {
+   "texto": "Pero en Lancaster probó con caramelos hechos con leche fresca, y por fin funcionaron.",
+   "inicio": 18.7,
+   "fin": 23.38
+  },
+  {
+   "texto": "En 1900 vendió su fábrica de caramelos por 1 millón de dólares.",
+   "inicio": 23.74,
+   "fin": 27.84
+  },
+  {
+   "texto": "Y con ese dinero apostó por algo nuevo: chocolate con leche barato, para todo el mundo.",
+   "inicio": 28.14,
+   "fin": 33.51
+  },
+  {
+   "texto": "En 1907 lanzó los famosos Kisses, y construyó un pueblo entero para sus obreros.",
+   "inicio": 33.84,
+   "fin": 39.31
+  },
+  {
+   "texto": "Pero lo más sorprendente vino en 1918.",
+   "inicio": 39.57,
+   "fin": 42.68
+  },
+  {
+   "texto": "Hershey y su esposa no tenían hijos, así que donaron casi toda su fortuna a una escuela para niños huérfanos.",
+   "inicio": 43.06,
+   "fin": 49.77
+  },
+  {
+   "texto": "Hoy esa escuela controla la empresa y tiene más de 20.000 millones de dólares.",
+   "inicio": 49.9,
+   "fin": 54.4
+  },
+  {
+   "texto": "Todo empezó con dos quiebras.",
+   "inicio": 54.71,
+   "fin": 56.36
+  },
+  {
+   "texto": "¿Tú te habrías rendido después de la segunda?",
+   "inicio": 56.65,
+   "fin": 58.58
+  }
+ ],
+ "duracion": 58.75
+}

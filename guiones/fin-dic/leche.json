@@ -1,0 +1,1129 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.21,
+   "fin": 0.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 0.41,
+   "fin": 0.58,
+   "corte": false
+  },
+  {
+   "texto": "leche",
+   "inicio": 0.58,
+   "fin": 0.87,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 0.87,
+   "fin": 1.24,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 1.24,
+   "fin": 1.49,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 1.49,
+   "fin": 1.65,
+   "corte": false
+  },
+  {
+   "texto": "fondo",
+   "inicio": 1.65,
+   "fin": 1.94,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 1.94,
+   "fin": 2.15,
+   "corte": false
+  },
+  {
+   "texto": "supermercado?",
+   "inicio": 2.15,
+   "fin": 2.73,
+   "corte": true
+  },
+  {
+   "texto": "Hay",
+   "inicio": 3.16,
+   "fin": 3.4,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 3.4,
+   "fin": 3.64,
+   "corte": false
+  },
+  {
+   "texto": "razón",
+   "inicio": 3.64,
+   "fin": 3.97,
+   "corte": false
+  },
+  {
+   "texto": "práctica:",
+   "inicio": 3.97,
+   "fin": 4.83,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 4.83,
+   "fin": 5.06,
+   "corte": false
+  },
+  {
+   "texto": "camiones",
+   "inicio": 5.07,
+   "fin": 5.54,
+   "corte": false
+  },
+  {
+   "texto": "descargan",
+   "inicio": 5.54,
+   "fin": 6.07,
+   "corte": false
+  },
+  {
+   "texto": "atrás,",
+   "inicio": 6.07,
+   "fin": 6.54,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 6.54,
+   "fin": 6.69,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 6.69,
+   "fin": 6.88,
+   "corte": false
+  },
+  {
+   "texto": "leche",
+   "inicio": 6.88,
+   "fin": 7.21,
+   "corte": false
+  },
+  {
+   "texto": "necesita",
+   "inicio": 7.21,
+   "fin": 7.69,
+   "corte": false
+  },
+  {
+   "texto": "frío",
+   "inicio": 7.69,
+   "fin": 7.97,
+   "corte": false
+  },
+  {
+   "texto": "rápido.",
+   "inicio": 7.97,
+   "fin": 8.35,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 8.67,
+   "fin": 8.94,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 8.95,
+   "fin": 9.36,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 9.36,
+   "fin": 9.59,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 9.59,
+   "fin": 9.81,
+   "corte": false
+  },
+  {
+   "texto": "razón",
+   "inicio": 9.82,
+   "fin": 10.13,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.14,
+   "fin": 10.32,
+   "corte": false
+  },
+  {
+   "texto": "negocio.",
+   "inicio": 10.32,
+   "fin": 10.73,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 11.02,
+   "fin": 11.21,
+   "corte": false
+  },
+  {
+   "texto": "leche",
+   "inicio": 11.21,
+   "fin": 11.56,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 11.56,
+   "fin": 11.75,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.76,
+   "fin": 11.95,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 11.95,
+   "fin": 12.15,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 12.15,
+   "fin": 12.39,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 12.39,
+   "fin": 12.64,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 12.64,
+   "fin": 12.83,
+   "corte": false
+  },
+  {
+   "texto": "compra,",
+   "inicio": 12.84,
+   "fin": 13.23,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.23,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 13.38,
+   "fin": 13.67,
+   "corte": false
+  },
+  {
+   "texto": "nunca",
+   "inicio": 13.67,
+   "fin": 14.01,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 14.01,
+   "fin": 14.21,
+   "corte": false
+  },
+  {
+   "texto": "compra",
+   "inicio": 14.21,
+   "fin": 14.6,
+   "corte": false
+  },
+  {
+   "texto": "sola.",
+   "inicio": 14.6,
+   "fin": 14.9,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 15.19,
+   "fin": 15.55,
+   "corte": false
+  },
+  {
+   "texto": "llegar",
+   "inicio": 15.55,
+   "fin": 15.85,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 15.85,
+   "fin": 15.96,
+   "corte": false
+  },
+  {
+   "texto": "ella",
+   "inicio": 15.96,
+   "fin": 16.19,
+   "corte": false
+  },
+  {
+   "texto": "tienes",
+   "inicio": 16.19,
+   "fin": 16.49,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.49,
+   "fin": 16.67,
+   "corte": false
+  },
+  {
+   "texto": "cruzar",
+   "inicio": 16.67,
+   "fin": 17.21,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 17.21,
+   "fin": 17.43,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.43,
+   "fin": 17.58,
+   "corte": false
+  },
+  {
+   "texto": "súper.",
+   "inicio": 17.58,
+   "fin": 17.85,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 18.12,
+   "fin": 18.27,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 18.27,
+   "fin": 18.53,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.53,
+   "fin": 18.73,
+   "corte": false
+  },
+  {
+   "texto": "camino",
+   "inicio": 18.73,
+   "fin": 19.13,
+   "corte": false
+  },
+  {
+   "texto": "pasas",
+   "inicio": 19.13,
+   "fin": 19.48,
+   "corte": false
+  },
+  {
+   "texto": "junto",
+   "inicio": 19.48,
+   "fin": 19.84,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 19.84,
+   "fin": 19.99,
+   "corte": false
+  },
+  {
+   "texto": "cientos",
+   "inicio": 19.99,
+   "fin": 20.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.44,
+   "fin": 20.64,
+   "corte": false
+  },
+  {
+   "texto": "productos:",
+   "inicio": 20.64,
+   "fin": 21.33,
+   "corte": false
+  },
+  {
+   "texto": "galletas,",
+   "inicio": 21.33,
+   "fin": 21.83,
+   "corte": false
+  },
+  {
+   "texto": "cereales,",
+   "inicio": 21.83,
+   "fin": 22.33,
+   "corte": false
+  },
+  {
+   "texto": "papas.",
+   "inicio": 22.34,
+   "fin": 22.69,
+   "corte": true
+  },
+  {
+   "texto": "Según",
+   "inicio": 22.82,
+   "fin": 23.17,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 23.17,
+   "fin": 23.86,
+   "corte": false
+  },
+  {
+   "texto": "estudios,",
+   "inicio": 23.86,
+   "fin": 24.36,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 24.36,
+   "fin": 24.65,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.65,
+   "fin": 24.85,
+   "corte": false
+  },
+  {
+   "texto": "mitad",
+   "inicio": 24.85,
+   "fin": 25.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.19,
+   "fin": 25.39,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 25.39,
+   "fin": 25.58,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 25.59,
+   "fin": 25.96,
+   "corte": false
+  },
+  {
+   "texto": "compramos",
+   "inicio": 25.96,
+   "fin": 26.5,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 26.5,
+   "fin": 26.7,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 26.7,
+   "fin": 27.09,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 27.09,
+   "fin": 27.29,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.29,
+   "fin": 27.48,
+   "corte": false
+  },
+  {
+   "texto": "lista.",
+   "inicio": 27.48,
+   "fin": 27.83,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 28.09,
+   "fin": 28.45,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 28.45,
+   "fin": 28.68,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 28.68,
+   "fin": 28.91,
+   "corte": false
+  },
+  {
+   "texto": "productos",
+   "inicio": 28.92,
+   "fin": 29.43,
+   "corte": false
+  },
+  {
+   "texto": "básicos",
+   "inicio": 29.43,
+   "fin": 29.84,
+   "corte": false
+  },
+  {
+   "texto": "están",
+   "inicio": 29.85,
+   "fin": 30.17,
+   "corte": false
+  },
+  {
+   "texto": "lejos,",
+   "inicio": 30.17,
+   "fin": 30.5,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.5,
+   "fin": 30.63,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 30.64,
+   "fin": 30.87,
+   "corte": false
+  },
+  {
+   "texto": "caprichos,",
+   "inicio": 30.87,
+   "fin": 31.38,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 31.38,
+   "fin": 31.52,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.52,
+   "fin": 31.7,
+   "corte": false
+  },
+  {
+   "texto": "altura",
+   "inicio": 31.71,
+   "fin": 32.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.08,
+   "fin": 32.26,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 32.26,
+   "fin": 32.49,
+   "corte": false
+  },
+  {
+   "texto": "ojos.",
+   "inicio": 32.5,
+   "fin": 32.77,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 32.98,
+   "fin": 33.11,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.11,
+   "fin": 33.29,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.29,
+   "fin": 33.46,
+   "corte": false
+  },
+  {
+   "texto": "caja,",
+   "inicio": 33.46,
+   "fin": 33.73,
+   "corte": false
+  },
+  {
+   "texto": "chicles",
+   "inicio": 33.73,
+   "fin": 34.28,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.28,
+   "fin": 34.41,
+   "corte": false
+  },
+  {
+   "texto": "chocolates,",
+   "inicio": 34.41,
+   "fin": 34.94,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 34.94,
+   "fin": 35.33,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 35.33,
+   "fin": 35.68,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 35.68,
+   "fin": 35.86,
+   "corte": false
+  },
+  {
+   "texto": "estás",
+   "inicio": 35.86,
+   "fin": 36.17,
+   "corte": false
+  },
+  {
+   "texto": "esperando.",
+   "inicio": 36.17,
+   "fin": 37.01,
+   "corte": true
+  },
+  {
+   "texto": "¿Cómo",
+   "inicio": 37.19,
+   "fin": 37.46,
+   "corte": false
+  },
+  {
+   "texto": "defenderte?",
+   "inicio": 37.46,
+   "fin": 37.99,
+   "corte": true
+  },
+  {
+   "texto": "Lleva",
+   "inicio": 38.22,
+   "fin": 38.52,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 38.52,
+   "fin": 38.74,
+   "corte": false
+  },
+  {
+   "texto": "lista,",
+   "inicio": 38.74,
+   "fin": 39.04,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 39.04,
+   "fin": 39.17,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 39.17,
+   "fin": 39.48,
+   "corte": false
+  },
+  {
+   "texto": "vayas",
+   "inicio": 39.48,
+   "fin": 39.78,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 39.78,
+   "fin": 39.95,
+   "corte": false
+  },
+  {
+   "texto": "súper",
+   "inicio": 39.95,
+   "fin": 40.25,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 40.26,
+   "fin": 40.47,
+   "corte": false
+  },
+  {
+   "texto": "hambre.",
+   "inicio": 40.47,
+   "fin": 40.82,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 41.2,
+   "fin": 41.33,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 41.33,
+   "fin": 41.49,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 41.49,
+   "fin": 41.74,
+   "corte": false
+  },
+  {
+   "texto": "vas",
+   "inicio": 41.74,
+   "fin": 41.95,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 41.95,
+   "fin": 42.16,
+   "corte": false
+  },
+  {
+   "texto": "leche,",
+   "inicio": 42.16,
+   "fin": 42.57,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 42.57,
+   "fin": 42.73,
+   "corte": false
+  },
+  {
+   "texto": "mires",
+   "inicio": 42.74,
+   "fin": 43.02,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 43.03,
+   "fin": 43.15,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 43.15,
+   "fin": 43.36,
+   "corte": false
+  },
+  {
+   "texto": "lados.",
+   "inicio": 43.36,
+   "fin": 43.65,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 43.93,
+   "fin": 44.1,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 44.1,
+   "fin": 44.47,
+   "corte": false
+  },
+  {
+   "texto": "sales",
+   "inicio": 44.47,
+   "fin": 44.75,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 44.75,
+   "fin": 44.96,
+   "corte": false
+  },
+  {
+   "texto": "súper",
+   "inicio": 44.96,
+   "fin": 45.24,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 45.24,
+   "fin": 45.45,
+   "corte": false
+  },
+  {
+   "texto": "cosas",
+   "inicio": 45.45,
+   "fin": 45.73,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 45.73,
+   "fin": 45.94,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 45.94,
+   "fin": 46.1,
+   "corte": false
+  },
+  {
+   "texto": "ibas",
+   "inicio": 46.1,
+   "fin": 46.35,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 46.35,
+   "fin": 46.47,
+   "corte": false
+  },
+  {
+   "texto": "comprar?",
+   "inicio": 46.47,
+   "fin": 46.84,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué la leche siempre está al fondo del supermercado?",
+   "inicio": 0.0,
+   "fin": 2.73
+  },
+  {
+   "texto": "Hay una razón práctica: los camiones descargan atrás, y la leche necesita frío rápido.",
+   "inicio": 3.16,
+   "fin": 8.35
+  },
+  {
+   "texto": "Pero también hay una razón de negocio.",
+   "inicio": 8.67,
+   "fin": 10.73
+  },
+  {
+   "texto": "La leche es de lo que más se compra, y casi nunca se compra sola.",
+   "inicio": 11.02,
+   "fin": 14.9
+  },
+  {
+   "texto": "Para llegar a ella tienes que cruzar todo el súper.",
+   "inicio": 15.19,
+   "fin": 17.85
+  },
+  {
+   "texto": "Y por el camino pasas junto a cientos de productos: galletas, cereales, papas.",
+   "inicio": 18.12,
+   "fin": 22.69
+  },
+  {
+   "texto": "Según algunos estudios, casi la mitad de lo que compramos no estaba en la lista.",
+   "inicio": 22.82,
+   "fin": 27.83
+  },
+  {
+   "texto": "Por eso los productos básicos están lejos, y los caprichos, a la altura de tus ojos.",
+   "inicio": 28.09,
+   "fin": 32.77
+  },
+  {
+   "texto": "Y en la caja, chicles y chocolates, para cuando ya estás esperando.",
+   "inicio": 32.98,
+   "fin": 37.01
+  },
+  {
+   "texto": "¿Cómo defenderte?",
+   "inicio": 37.19,
+   "fin": 37.99
+  },
+  {
+   "texto": "Lleva una lista, y no vayas al súper con hambre.",
+   "inicio": 38.22,
+   "fin": 40.82
+  },
+  {
+   "texto": "Y si solo vas por leche, no mires a los lados.",
+   "inicio": 41.2,
+   "fin": 43.65
+  },
+  {
+   "texto": "¿Tú también sales del súper con cosas que no ibas a comprar?",
+   "inicio": 43.93,
+   "fin": 46.84
+  }
+ ],
+ "duracion": 46.84,
+ "voz": "narraciones/leche.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Por qué la leche",
+    "está AL FONDO?"
+   ],
+   "resaltar": "AL FONDO?",
+   "img": {
+    "src": "ia/fd/leche.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/leche.png|ia/fd/estanteria-super.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Razón práctica",
+   "sub": "descarga atrás y frío rápido"
+  },
+  {
+   "tipo": "titulo",
+   "frase": 2,
+   "lineas": [
+    "Pero también hay",
+    "NEGOCIO"
+   ],
+   "resaltar": "NEGOCIO",
+   "img": {
+    "src": "ia/fd/carrito-lleno.png",
+    "size": 600,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/leche.png|ia/fd/pan.png|ia/fd/huevos.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Lo que más se compra",
+   "sub": "y casi nunca va sola"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/estanteria-super.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "Cruzas todo el súper",
+   "sub": "pasillo tras pasillo"
+  },
+  {
+   "tipo": "lista",
+   "frase": 5,
+   "titulo": "Por el camino…",
+   "items": [
+    {
+     "texto": "Dulces",
+     "img": "ia/fd/chocolate.png",
+     "en": 2.4
+    },
+    {
+     "texto": "Cereales",
+     "img": "ia/fd/cereales.png",
+     "en": 3.2
+    },
+    {
+     "texto": "Papas",
+     "img": "ia/fd/papas-bolsa.png",
+     "en": 3.9
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "De lo que compramos",
+   "valor": 50,
+   "prefijo": "≈",
+   "sufijo": " %",
+   "etiqueta": "no estaba en la lista",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/carrito-lleno.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "barras",
+   "frase": 7,
+   "titulo": "Dónde lo ponen",
+   "items": [
+    {
+     "etiqueta": "Básicos",
+     "valor": 30,
+     "texto": "al fondo",
+     "color": "#2ee59d",
+     "img": "ia/fd/leche.png"
+    },
+    {
+     "etiqueta": "Caprichos",
+     "valor": 100,
+     "texto": "a tus ojos",
+     "color": "#ff5d5d",
+     "img": "ia/fd/chocolate.png"
+    }
+   ],
+   "pie": "lo caro, siempre a la vista"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/chocolate.png|ia/fd/ticket-super.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En la caja",
+   "sub": "chicles y chocolates"
+  },
+  {
+   "tipo": "titulo",
+   "frase": 9,
+   "lineas": [
+    "¿Cómo",
+    "DEFENDERTE?"
+   ],
+   "resaltar": "DEFENDERTE?",
+   "img": {
+    "src": "ia/fd/lupa-etiqueta.png",
+    "size": 600,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/fd/ticket-super.png|ia/fd/pan.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lleva una lista",
+   "sub": "y no vayas con hambre"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 11,
+   "img": {
+    "src": "ia/fd/leche.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "Solo leche",
+   "sub": "no mires a los lados"
+  },
+  {
+   "tipo": "remate",
+   "frase": 12,
+   "pregunta": "¿Te pasa a ti?"
+  }
+ ]
+}

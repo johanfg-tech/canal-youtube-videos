@@ -1,0 +1,141 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Por qué",
+   "acaban en 99?"
+  ],
+  "resaltar": "99",
+  "img": {
+   "src": "ia/fd/etiqueta-999.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/k-cerebro-brilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Leemos",
+  "sub": "de izquierda a derecha"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 2,
+  "titulo": "Lo que sentimos",
+  "a": {
+   "etiqueta": "9,99",
+   "valor": "9…",
+   "altura": 0.45,
+   "color": "#2ee59d",
+   "img": "ia/fd/etiqueta-999.png"
+  },
+  "b": {
+   "etiqueta": "10,00",
+   "valor": "10",
+   "altura": 0.7,
+   "color": "#ff5d5d",
+   "img": "ia/s16/etiqueta-precio.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/k-cerebro-brilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Efecto",
+  "sub": "del dígito izquierdo"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Diferencia real",
+  "valor": 1,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "céntimo",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/moneda-cobre.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "Se vendió más a…",
+  "a": {
+   "etiqueta": "39 $",
+   "valor": "más ventas",
+   "altura": 0.75,
+   "color": "#2ee59d",
+   "img": "ia/fd/etiqueta-999.png"
+  },
+  "b": {
+   "etiqueta": "34 $",
+   "valor": "menos",
+   "altura": 0.45,
+   "color": "#ff5d5d",
+   "img": "ia/s16/etiqueta-precio.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/etiqueta-999.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El 9",
+  "sub": "huele a oferta"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/estanteria-super.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En casi",
+  "sub": "todas las tiendas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/bolsa-lujo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El lujo:",
+  "sub": "precios redondos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Truco:",
+  "sub": "redondea hacia arriba"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Te fijas en los céntimos?"
+ }
+]

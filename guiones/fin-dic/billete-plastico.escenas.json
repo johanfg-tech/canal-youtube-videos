@@ -1,0 +1,152 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Billetes de",
+   "PLÁSTICO"
+  ],
+  "resaltar": "PLÁSTICO",
+  "img": {
+   "src": "ia/fd/billete-polimero.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Australia cambia a dólares en",
+  "valor": 1966,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "y llegan los falsos",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/m-detective.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/k-pizarra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Banco central",
+  "sub": "y científicos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/billete-polimero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Polímero:",
+  "sub": "un tipo de plástico"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Primer billete en",
+  "valor": 1988,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "con ventana transparente",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/billete-polimero.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/lavadora.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Duran más",
+  "sub": "y aguantan la lavadora"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-inversores-mundo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Decenas",
+  "sub": "de países"
+ },
+ {
+  "tipo": "lista",
+  "frase": 7,
+  "titulo": "Algunos",
+  "items": [
+   {
+    "texto": "Canadá",
+    "img": "ia/fd/billete-polimero.png",
+    "enFrase": 7,
+    "mas": 0.2
+   },
+   {
+    "texto": "Reino Unido",
+    "img": "ia/fd/billete-polimero.png",
+    "enFrase": 7,
+    "mas": 0.9
+   },
+   {
+    "texto": "México y Chile",
+    "img": "ia/fd/billete-polimero.png",
+    "enFrase": 7,
+    "mas": 1.8
+   }
+  ]
+ },
+ {
+  "tipo": "comparar",
+  "frase": 8,
+  "titulo": "Coste",
+  "a": {
+   "etiqueta": "Al fabricar",
+   "valor": "más caro",
+   "altura": 0.7,
+   "color": "#ff5d5d",
+   "img": "ia/fd/billete-polimero.png"
+  },
+  "b": {
+   "etiqueta": "A largo plazo",
+   "valor": "más barato",
+   "altura": 0.35,
+   "color": "#2ee59d",
+   "img": "ia/s16/c-hucha-crece.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Gastar al principio",
+  "sub": "para ahorrar"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Hay billetes de plástico en tu país?"
+ }
+]

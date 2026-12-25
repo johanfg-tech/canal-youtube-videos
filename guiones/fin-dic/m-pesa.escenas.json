@@ -1,0 +1,144 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Móvil sí,",
+   "BANCO no"
+  ],
+  "resaltar": "BANCO",
+  "img": {
+   "src": "ia/s24/movil-clasico.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Kenia lanza M-Pesa en",
+  "valor": 2007,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "una compañía de teléfonos",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s24/movil-clasico.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s24/movil-clasico.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Dinero",
+  "sub": "por mensaje de texto"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/tienda-barrio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sin banco:",
+  "sub": "la tienda del barrio"
+ },
+ {
+  "tipo": "lista",
+  "frase": 4,
+  "titulo": "Pagaban",
+  "items": [
+   {
+    "texto": "Facturas",
+    "img": "ia/fd/factura-luz.png",
+    "enFrase": 4,
+    "mas": 0.3
+   },
+   {
+    "texto": "Sueldos",
+    "img": "ia/s16/sobre-dinero.png",
+    "enFrase": 4,
+    "mas": 1.1
+   },
+   {
+    "texto": "Envíos a la familia",
+    "img": "ia/s16/m-enviar-carta.png",
+    "enFrase": 4,
+    "mas": 1.9
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/mujer-movil.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La mayoría",
+  "sub": "de los adultos lo usa"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Hogares que salieron de la pobreza",
+  "valor": 194000,
+  "decimales": 0,
+  "prefijo": "~",
+  "sufijo": "",
+  "etiqueta": "según la revista Science",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/mujer-movil.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sobre todo",
+  "sub": "mujeres emprendedoras"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/g-cohete-sube.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Kenia",
+  "sub": "se adelantó"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/m-bombilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La innovación",
+  "sub": "viene de cualquier lado"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Pagas con el móvil?"
+ }
+]

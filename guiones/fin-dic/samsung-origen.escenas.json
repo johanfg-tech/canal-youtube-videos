@@ -1,0 +1,158 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Empezó con",
+   "PESCADO seco"
+  ],
+  "resaltar": "PESCADO",
+  "img": {
+   "src": "ia/fd/pescado-seco.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Daegu, Corea,",
+  "valor": 1938,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Lee Byung-chul",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/tienda-1938.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "lista",
+  "frase": 2,
+  "titulo": "Vendía",
+  "items": [
+   {
+    "texto": "Pescado seco",
+    "img": "ia/fd/pescado-seco.png",
+    "enFrase": 2,
+    "mas": 0.2
+   },
+   {
+    "texto": "Verduras",
+    "img": "ia/fd/tomate.png",
+    "enFrase": 2,
+    "mas": 0.9
+   },
+   {
+    "texto": "Fideos",
+    "img": "ia/fd/bloque-fideos.png",
+    "enFrase": 2,
+    "mas": 1.6
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/n-estrellas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Samsung",
+  "sub": "«tres estrellas»"
+ },
+ {
+  "tipo": "lista",
+  "frase": 4,
+  "titulo": "Después",
+  "items": [
+   {
+    "texto": "Azúcar",
+    "img": "ia/s16/k-saco-ayuda.png",
+    "enFrase": 4,
+    "mas": 0.6
+   },
+   {
+    "texto": "Lana",
+    "img": "ia/s16/n-ovejas.png",
+    "enFrase": 4,
+    "mas": 1.3
+   },
+   {
+    "texto": "Seguros",
+    "img": "ia/s16/contrato.png",
+    "enFrase": 4,
+    "mas": 2.0
+   }
+  ]
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Samsung Electronics,",
+  "valor": 1969,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "televisores en blanco y negro",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/televisor-bn.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/chip.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Chips de memoria",
+  "sub": "cuando pocos creían"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s24/movil-moderno.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Gigante",
+  "sub": "de móviles y chips"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/g-cohete-sube.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "De una tienda",
+  "sub": "a gigante"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todos empiezan",
+  "sub": "pequeños"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tienes algo Samsung?"
+ }
+]

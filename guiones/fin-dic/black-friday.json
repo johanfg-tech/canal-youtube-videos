@@ -1,0 +1,983 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 0.18,
+   "fin": 0.53,
+   "corte": false
+  },
+  {
+   "texto": "Black",
+   "inicio": 0.54,
+   "fin": 0.85,
+   "corte": false
+  },
+  {
+   "texto": "Friday",
+   "inicio": 0.85,
+   "fin": 1.2,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 1.2,
+   "fin": 1.38,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 1.38,
+   "fin": 1.69,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.69,
+   "fin": 1.87,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 1.87,
+   "fin": 2.09,
+   "corte": false
+  },
+  {
+   "texto": "tiendas,",
+   "inicio": 2.09,
+   "fin": 2.63,
+   "corte": false
+  },
+  {
+   "texto": "sino",
+   "inicio": 2.63,
+   "fin": 2.9,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 2.9,
+   "fin": 3.08,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 3.08,
+   "fin": 3.25,
+   "corte": false
+  },
+  {
+   "texto": "policía.",
+   "inicio": 3.26,
+   "fin": 3.66,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.92,
+   "fin": 4.12,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 4.12,
+   "fin": 4.36,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 4.36,
+   "fin": 4.65,
+   "corte": false
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 4.65,
+   "fin": 5.19,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 5.19,
+   "fin": 5.33,
+   "corte": false
+  },
+  {
+   "texto": "sesenta,",
+   "inicio": 5.33,
+   "fin": 5.77,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.77,
+   "fin": 5.96,
+   "corte": false
+  },
+  {
+   "texto": "Filadelfia,",
+   "inicio": 5.96,
+   "fin": 6.55,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 6.55,
+   "fin": 6.74,
+   "corte": false
+  },
+  {
+   "texto": "viernes",
+   "inicio": 6.74,
+   "fin": 7.18,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 7.18,
+   "fin": 7.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.61,
+   "fin": 7.81,
+   "corte": false
+  },
+  {
+   "texto": "Acción",
+   "inicio": 7.81,
+   "fin": 8.2,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.2,
+   "fin": 8.39,
+   "corte": false
+  },
+  {
+   "texto": "Gracias",
+   "inicio": 8.39,
+   "fin": 8.83,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 8.83,
+   "fin": 9.07,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 9.07,
+   "fin": 9.27,
+   "corte": false
+  },
+  {
+   "texto": "caos.",
+   "inicio": 9.27,
+   "fin": 9.56,
+   "corte": true
+  },
+  {
+   "texto": "Llegaban",
+   "inicio": 9.75,
+   "fin": 10.22,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 10.22,
+   "fin": 10.55,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.55,
+   "fin": 10.74,
+   "corte": false
+  },
+  {
+   "texto": "compradores",
+   "inicio": 10.74,
+   "fin": 11.35,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.36,
+   "fin": 11.5,
+   "corte": false
+  },
+  {
+   "texto": "turistas,",
+   "inicio": 11.5,
+   "fin": 11.97,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.97,
+   "fin": 12.11,
+   "corte": false
+  },
+  {
+   "texto": "además",
+   "inicio": 12.11,
+   "fin": 12.49,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 12.49,
+   "fin": 12.82,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 12.82,
+   "fin": 13.01,
+   "corte": false
+  },
+  {
+   "texto": "gran",
+   "inicio": 13.01,
+   "fin": 13.29,
+   "corte": false
+  },
+  {
+   "texto": "partido",
+   "inicio": 13.29,
+   "fin": 13.71,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.71,
+   "fin": 13.9,
+   "corte": false
+  },
+  {
+   "texto": "fútbol",
+   "inicio": 13.9,
+   "fin": 14.28,
+   "corte": false
+  },
+  {
+   "texto": "americano.",
+   "inicio": 14.28,
+   "fin": 14.8,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 15.02,
+   "fin": 15.29,
+   "corte": false
+  },
+  {
+   "texto": "policías",
+   "inicio": 15.29,
+   "fin": 15.83,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 15.83,
+   "fin": 16.05,
+   "corte": false
+  },
+  {
+   "texto": "podían",
+   "inicio": 16.05,
+   "fin": 16.48,
+   "corte": false
+  },
+  {
+   "texto": "librar",
+   "inicio": 16.48,
+   "fin": 16.91,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 16.91,
+   "fin": 17.07,
+   "corte": false
+  },
+  {
+   "texto": "tenían",
+   "inicio": 17.07,
+   "fin": 17.5,
+   "corte": false
+  },
+  {
+   "texto": "turnos",
+   "inicio": 17.5,
+   "fin": 17.94,
+   "corte": false
+  },
+  {
+   "texto": "larguísimos.",
+   "inicio": 17.94,
+   "fin": 18.64,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 18.83,
+   "fin": 19.21,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 19.21,
+   "fin": 19.44,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 19.45,
+   "fin": 19.63,
+   "corte": false
+  },
+  {
+   "texto": "llamaron",
+   "inicio": 19.63,
+   "fin": 20.09,
+   "corte": false
+  },
+  {
+   "texto": "viernes",
+   "inicio": 20.09,
+   "fin": 20.51,
+   "corte": false
+  },
+  {
+   "texto": "negro.",
+   "inicio": 20.51,
+   "fin": 20.83,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 21.21,
+   "fin": 21.4,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 21.41,
+   "fin": 21.75,
+   "corte": false
+  },
+  {
+   "texto": "intentaron",
+   "inicio": 21.75,
+   "fin": 22.21,
+   "corte": false
+  },
+  {
+   "texto": "cambiarle",
+   "inicio": 22.21,
+   "fin": 22.63,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 22.64,
+   "fin": 22.79,
+   "corte": false
+  },
+  {
+   "texto": "nombre,",
+   "inicio": 22.79,
+   "fin": 23.28,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 23.28,
+   "fin": 23.51,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 23.51,
+   "fin": 23.66,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 23.66,
+   "fin": 23.81,
+   "corte": false
+  },
+  {
+   "texto": "consiguieron.",
+   "inicio": 23.82,
+   "fin": 24.35,
+   "corte": true
+  },
+  {
+   "texto": "Años",
+   "inicio": 24.65,
+   "fin": 24.94,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 24.94,
+   "fin": 25.36,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 25.37,
+   "fin": 25.56,
+   "corte": false
+  },
+  {
+   "texto": "popularizó",
+   "inicio": 25.56,
+   "fin": 26.13,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 26.13,
+   "fin": 26.41,
+   "corte": false
+  },
+  {
+   "texto": "explicación:",
+   "inicio": 26.41,
+   "fin": 27.03,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 27.03,
+   "fin": 27.22,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 27.22,
+   "fin": 27.78,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 27.78,
+   "fin": 27.97,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.97,
+   "fin": 28.21,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 28.21,
+   "fin": 28.45,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 28.45,
+   "fin": 28.88,
+   "corte": false
+  },
+  {
+   "texto": "pasaban",
+   "inicio": 28.88,
+   "fin": 29.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.31,
+   "fin": 29.5,
+   "corte": false
+  },
+  {
+   "texto": "números",
+   "inicio": 29.5,
+   "fin": 29.92,
+   "corte": false
+  },
+  {
+   "texto": "rojos",
+   "inicio": 29.93,
+   "fin": 30.44,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 30.44,
+   "fin": 30.59,
+   "corte": false
+  },
+  {
+   "texto": "negros.",
+   "inicio": 30.59,
+   "fin": 30.97,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 31.23,
+   "fin": 31.44,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 31.44,
+   "fin": 31.61,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 31.62,
+   "fin": 31.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.83,
+   "fin": 32.0,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 32.0,
+   "fin": 32.21,
+   "corte": false
+  },
+  {
+   "texto": "días",
+   "inicio": 32.22,
+   "fin": 32.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.47,
+   "fin": 32.64,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 32.64,
+   "fin": 32.86,
+   "corte": false
+  },
+  {
+   "texto": "ventas",
+   "inicio": 32.86,
+   "fin": 33.2,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 33.2,
+   "fin": 33.41,
+   "corte": false
+  },
+  {
+   "texto": "año,",
+   "inicio": 33.42,
+   "fin": 33.63,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.63,
+   "fin": 33.97,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 33.97,
+   "fin": 34.22,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 34.23,
+   "fin": 34.64,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.64,
+   "fin": 34.81,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 34.81,
+   "fin": 35.11,
+   "corte": true
+  },
+  {
+   "texto": "Ojo:",
+   "inicio": 35.58,
+   "fin": 35.81,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 35.81,
+   "fin": 36.55,
+   "corte": false
+  },
+  {
+   "texto": "ofertas",
+   "inicio": 36.55,
+   "fin": 36.96,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 36.96,
+   "fin": 37.15,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 37.15,
+   "fin": 37.38,
+   "corte": false
+  },
+  {
+   "texto": "tan",
+   "inicio": 37.38,
+   "fin": 37.61,
+   "corte": false
+  },
+  {
+   "texto": "buenas,",
+   "inicio": 37.61,
+   "fin": 37.97,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 37.97,
+   "fin": 38.48,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 38.48,
+   "fin": 38.9,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 38.9,
+   "fin": 39.31,
+   "corte": false
+  },
+  {
+   "texto": "suben",
+   "inicio": 39.31,
+   "fin": 39.63,
+   "corte": false
+  },
+  {
+   "texto": "antes.",
+   "inicio": 39.63,
+   "fin": 39.95,
+   "corte": true
+  },
+  {
+   "texto": "Truco:",
+   "inicio": 40.38,
+   "fin": 40.7,
+   "corte": false
+  },
+  {
+   "texto": "apunta",
+   "inicio": 40.7,
+   "fin": 41.35,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 41.35,
+   "fin": 41.53,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 41.53,
+   "fin": 41.9,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 41.9,
+   "fin": 42.17,
+   "corte": false
+  },
+  {
+   "texto": "semanas",
+   "inicio": 42.17,
+   "fin": 42.58,
+   "corte": false
+  },
+  {
+   "texto": "antes,",
+   "inicio": 42.59,
+   "fin": 43.05,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 43.05,
+   "fin": 43.19,
+   "corte": false
+  },
+  {
+   "texto": "compara.",
+   "inicio": 43.19,
+   "fin": 43.6,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 44.15,
+   "fin": 44.29,
+   "corte": false
+  },
+  {
+   "texto": "compras",
+   "inicio": 44.3,
+   "fin": 44.63,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 44.63,
+   "fin": 44.85,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 44.85,
+   "fin": 45.0,
+   "corte": false
+  },
+  {
+   "texto": "Black",
+   "inicio": 45.0,
+   "fin": 45.26,
+   "corte": false
+  },
+  {
+   "texto": "Friday?",
+   "inicio": 45.26,
+   "fin": 45.56,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El nombre Black Friday no nació en las tiendas, sino en la policía.",
+   "inicio": 0.0,
+   "fin": 3.66
+  },
+  {
+   "texto": "En los años cincuenta y sesenta, en Filadelfia, el viernes después de Acción de Gracias era un caos.",
+   "inicio": 3.92,
+   "fin": 9.56
+  },
+  {
+   "texto": "Llegaban miles de compradores y turistas, y además había un gran partido de fútbol americano.",
+   "inicio": 9.75,
+   "fin": 14.8
+  },
+  {
+   "texto": "Los policías no podían librar y tenían turnos larguísimos.",
+   "inicio": 15.02,
+   "fin": 18.64
+  },
+  {
+   "texto": "Por eso lo llamaron viernes negro.",
+   "inicio": 18.83,
+   "fin": 20.83
+  },
+  {
+   "texto": "Las tiendas intentaron cambiarle el nombre, pero no lo consiguieron.",
+   "inicio": 21.21,
+   "fin": 24.35
+  },
+  {
+   "texto": "Años después se popularizó otra explicación: el día en que las tiendas pasaban de números rojos a negros.",
+   "inicio": 24.65,
+   "fin": 30.97
+  },
+  {
+   "texto": "Hoy es uno de los días de más ventas del año, en casi todo el mundo.",
+   "inicio": 31.23,
+   "fin": 35.11
+  },
+  {
+   "texto": "Ojo: muchas ofertas no son tan buenas, porque algunos precios suben antes.",
+   "inicio": 35.58,
+   "fin": 39.95
+  },
+  {
+   "texto": "Truco: apunta el precio unas semanas antes, y compara.",
+   "inicio": 40.38,
+   "fin": 43.6
+  },
+  {
+   "texto": "¿Tú compras algo en Black Friday?",
+   "inicio": 44.15,
+   "fin": 45.56
+  }
+ ],
+ "duracion": 45.56,
+ "voz": "narraciones/black-friday.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Black Friday",
+    "nació en la POLICÍA"
+   ],
+   "resaltar": "POLICÍA",
+   "img": {
+    "src": "ia/fd/policia-silbato.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/multitud-compras.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Filadelfia",
+   "sub": "años 50 y 60"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/multitud-compras.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Compradores, turistas",
+   "sub": "y un gran partido"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/policia-silbato.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sin días libres",
+   "sub": "turnos larguísimos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/policia-silbato.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Viernes",
+   "sub": "negro»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-megafono.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las tiendas",
+   "sub": "no lograron cambiarlo"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 6,
+   "titulo": "La otra explicación",
+   "a": {
+    "etiqueta": "Números rojos",
+    "valor": "pérdidas",
+    "altura": 0.35,
+    "color": "#ff5d5d",
+    "img": "ia/s16/c-flecha-roja-cae.png"
+   },
+   "b": {
+    "etiqueta": "Números negros",
+    "valor": "ganancias",
+    "altura": 0.7,
+    "color": "#2ee59d",
+    "img": "ia/s16/c-flecha-verde.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/carrito-lleno.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Uno de los días",
+   "sub": "de más ventas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-precios-suben.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ojo:",
+   "sub": "algunos precios suben antes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Truco:",
+   "sub": "apunta el precio antes"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Compras en Black Friday?"
+  }
+ ]
+}

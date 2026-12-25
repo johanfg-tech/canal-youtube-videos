@@ -1,0 +1,876 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.24,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.24,
+   "fin": 0.61,
+   "corte": false
+  },
+  {
+   "texto": "tantos",
+   "inicio": 0.61,
+   "fin": 0.99,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 0.99,
+   "fin": 1.42,
+   "corte": false
+  },
+  {
+   "texto": "acaban",
+   "inicio": 1.42,
+   "fin": 1.81,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.81,
+   "fin": 2.0,
+   "corte": false
+  },
+  {
+   "texto": "99?",
+   "inicio": 2.0,
+   "fin": 2.77,
+   "corte": true
+  },
+  {
+   "texto": "Porque",
+   "inicio": 2.91,
+   "fin": 3.26,
+   "corte": false
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 3.26,
+   "fin": 3.65,
+   "corte": false
+  },
+  {
+   "texto": "cerebro",
+   "inicio": 3.65,
+   "fin": 4.04,
+   "corte": false
+  },
+  {
+   "texto": "lee",
+   "inicio": 4.04,
+   "fin": 4.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.26,
+   "fin": 4.43,
+   "corte": false
+  },
+  {
+   "texto": "izquierda",
+   "inicio": 4.43,
+   "fin": 4.91,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 4.91,
+   "fin": 5.04,
+   "corte": false
+  },
+  {
+   "texto": "derecha.",
+   "inicio": 5.04,
+   "fin": 5.43,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 5.68,
+   "fin": 5.87,
+   "corte": false
+  },
+  {
+   "texto": "ver",
+   "inicio": 5.87,
+   "fin": 6.11,
+   "corte": false
+  },
+  {
+   "texto": "9,99,",
+   "inicio": 6.11,
+   "fin": 6.62,
+   "corte": false
+  },
+  {
+   "texto": "nos",
+   "inicio": 6.63,
+   "fin": 6.86,
+   "corte": false
+  },
+  {
+   "texto": "fijamos",
+   "inicio": 6.86,
+   "fin": 7.28,
+   "corte": false
+  },
+  {
+   "texto": "primero",
+   "inicio": 7.28,
+   "fin": 7.94,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.95,
+   "fin": 8.13,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 8.13,
+   "fin": 8.32,
+   "corte": false
+  },
+  {
+   "texto": "9,",
+   "inicio": 8.32,
+   "fin": 8.75,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.75,
+   "fin": 8.89,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 8.89,
+   "fin": 9.08,
+   "corte": false
+  },
+  {
+   "texto": "sentimos",
+   "inicio": 9.08,
+   "fin": 9.78,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 9.78,
+   "fin": 10.01,
+   "corte": false
+  },
+  {
+   "texto": "cerca",
+   "inicio": 10.01,
+   "fin": 10.34,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.34,
+   "fin": 10.53,
+   "corte": false
+  },
+  {
+   "texto": "9",
+   "inicio": 10.53,
+   "fin": 10.95,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 10.96,
+   "fin": 11.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.19,
+   "fin": 11.38,
+   "corte": false
+  },
+  {
+   "texto": "10.",
+   "inicio": 11.38,
+   "fin": 11.85,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 12.13,
+   "fin": 12.34,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 12.34,
+   "fin": 12.7,
+   "corte": false
+  },
+  {
+   "texto": "efecto",
+   "inicio": 12.7,
+   "fin": 13.12,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 13.12,
+   "fin": 13.38,
+   "corte": false
+  },
+  {
+   "texto": "dígito",
+   "inicio": 13.38,
+   "fin": 13.79,
+   "corte": false
+  },
+  {
+   "texto": "izquierdo.",
+   "inicio": 13.79,
+   "fin": 14.36,
+   "corte": true
+  },
+  {
+   "texto": "Solo",
+   "inicio": 14.67,
+   "fin": 14.96,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 14.97,
+   "fin": 15.16,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 15.16,
+   "fin": 15.36,
+   "corte": false
+  },
+  {
+   "texto": "céntimo",
+   "inicio": 15.36,
+   "fin": 15.8,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.8,
+   "fin": 16.0,
+   "corte": false
+  },
+  {
+   "texto": "diferencia,",
+   "inicio": 16.0,
+   "fin": 16.58,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 16.59,
+   "fin": 16.88,
+   "corte": false
+  },
+  {
+   "texto": "parece",
+   "inicio": 16.88,
+   "fin": 17.27,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 17.27,
+   "fin": 17.62,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 17.62,
+   "fin": 17.86,
+   "corte": false
+  },
+  {
+   "texto": "barato.",
+   "inicio": 17.86,
+   "fin": 18.25,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 18.6,
+   "fin": 18.8,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.8,
+   "fin": 18.99,
+   "corte": false
+  },
+  {
+   "texto": "experimento,",
+   "inicio": 19.0,
+   "fin": 19.63,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 19.63,
+   "fin": 20.03,
+   "corte": false
+  },
+  {
+   "texto": "prenda",
+   "inicio": 20.04,
+   "fin": 20.43,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 20.43,
+   "fin": 20.62,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 20.62,
+   "fin": 21.01,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 21.01,
+   "fin": 21.26,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 21.26,
+   "fin": 21.41,
+   "corte": false
+  },
+  {
+   "texto": "39",
+   "inicio": 21.41,
+   "fin": 21.9,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 21.9,
+   "fin": 22.34,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 22.34,
+   "fin": 22.58,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.58,
+   "fin": 22.73,
+   "corte": false
+  },
+  {
+   "texto": "34.",
+   "inicio": 22.73,
+   "fin": 23.22,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 23.56,
+   "fin": 23.73,
+   "corte": false
+  },
+  {
+   "texto": "9",
+   "inicio": 23.73,
+   "fin": 24.12,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 24.12,
+   "fin": 24.29,
+   "corte": false
+  },
+  {
+   "texto": "final",
+   "inicio": 24.29,
+   "fin": 24.59,
+   "corte": false
+  },
+  {
+   "texto": "nos",
+   "inicio": 24.59,
+   "fin": 24.8,
+   "corte": false
+  },
+  {
+   "texto": "hace",
+   "inicio": 24.8,
+   "fin": 25.06,
+   "corte": false
+  },
+  {
+   "texto": "pensar",
+   "inicio": 25.06,
+   "fin": 25.4,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 25.4,
+   "fin": 25.61,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 25.61,
+   "fin": 25.78,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 25.78,
+   "fin": 25.99,
+   "corte": false
+  },
+  {
+   "texto": "oferta.",
+   "inicio": 25.99,
+   "fin": 26.33,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 26.57,
+   "fin": 26.79,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 26.79,
+   "fin": 27.0,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 27.0,
+   "fin": 27.22,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 27.22,
+   "fin": 27.61,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 27.61,
+   "fin": 27.79,
+   "corte": false
+  },
+  {
+   "texto": "usan",
+   "inicio": 27.79,
+   "fin": 28.05,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 28.05,
+   "fin": 28.22,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 28.22,
+   "fin": 28.48,
+   "corte": false
+  },
+  {
+   "texto": "todo.",
+   "inicio": 28.48,
+   "fin": 28.74,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 29.11,
+   "fin": 29.31,
+   "corte": false
+  },
+  {
+   "texto": "cambio,",
+   "inicio": 29.31,
+   "fin": 29.71,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 29.71,
+   "fin": 29.96,
+   "corte": false
+  },
+  {
+   "texto": "marcas",
+   "inicio": 29.96,
+   "fin": 30.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.36,
+   "fin": 30.56,
+   "corte": false
+  },
+  {
+   "texto": "lujo",
+   "inicio": 30.56,
+   "fin": 30.85,
+   "corte": false
+  },
+  {
+   "texto": "prefieren",
+   "inicio": 30.86,
+   "fin": 31.4,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 31.4,
+   "fin": 31.85,
+   "corte": false
+  },
+  {
+   "texto": "redondos,",
+   "inicio": 31.85,
+   "fin": 32.35,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 32.35,
+   "fin": 32.65,
+   "corte": false
+  },
+  {
+   "texto": "parecer",
+   "inicio": 32.65,
+   "fin": 33.1,
+   "corte": false
+  },
+  {
+   "texto": "exclusivas.",
+   "inicio": 33.1,
+   "fin": 33.69,
+   "corte": true
+  },
+  {
+   "texto": "Truco:",
+   "inicio": 34.22,
+   "fin": 34.52,
+   "corte": false
+  },
+  {
+   "texto": "redondea",
+   "inicio": 34.52,
+   "fin": 35.3,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 35.31,
+   "fin": 35.68,
+   "corte": false
+  },
+  {
+   "texto": "hacia",
+   "inicio": 35.68,
+   "fin": 35.98,
+   "corte": false
+  },
+  {
+   "texto": "arriba",
+   "inicio": 35.98,
+   "fin": 36.32,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 36.32,
+   "fin": 36.65,
+   "corte": false
+  },
+  {
+   "texto": "mires",
+   "inicio": 36.65,
+   "fin": 36.95,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 36.95,
+   "fin": 37.12,
+   "corte": false
+  },
+  {
+   "texto": "precio.",
+   "inicio": 37.12,
+   "fin": 37.45,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 38.01,
+   "fin": 38.15,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 38.15,
+   "fin": 38.29,
+   "corte": false
+  },
+  {
+   "texto": "fijas",
+   "inicio": 38.29,
+   "fin": 38.52,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 38.52,
+   "fin": 38.66,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 38.66,
+   "fin": 38.83,
+   "corte": false
+  },
+  {
+   "texto": "céntimos?",
+   "inicio": 38.83,
+   "fin": 39.17,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué tantos precios acaban en 99?",
+   "inicio": 0.0,
+   "fin": 2.77
+  },
+  {
+   "texto": "Porque nuestro cerebro lee de izquierda a derecha.",
+   "inicio": 2.91,
+   "fin": 5.43
+  },
+  {
+   "texto": "Al ver 9,99, nos fijamos primero en el 9, y lo sentimos más cerca de 9 que de 10.",
+   "inicio": 5.68,
+   "fin": 11.85
+  },
+  {
+   "texto": "Se llama efecto del dígito izquierdo.",
+   "inicio": 12.13,
+   "fin": 14.36
+  },
+  {
+   "texto": "Solo es un céntimo de diferencia, pero parece mucho más barato.",
+   "inicio": 14.67,
+   "fin": 18.25
+  },
+  {
+   "texto": "En un experimento, una prenda se vendió más a 39 dólares que a 34.",
+   "inicio": 18.6,
+   "fin": 23.22
+  },
+  {
+   "texto": "El 9 al final nos hace pensar que es una oferta.",
+   "inicio": 23.56,
+   "fin": 26.33
+  },
+  {
+   "texto": "Por eso las tiendas lo usan en casi todo.",
+   "inicio": 26.57,
+   "fin": 28.74
+  },
+  {
+   "texto": "En cambio, las marcas de lujo prefieren precios redondos, para parecer exclusivas.",
+   "inicio": 29.11,
+   "fin": 33.69
+  },
+  {
+   "texto": "Truco: redondea siempre hacia arriba cuando mires un precio.",
+   "inicio": 34.22,
+   "fin": 37.45
+  },
+  {
+   "texto": "¿Tú te fijas en los céntimos?",
+   "inicio": 38.01,
+   "fin": 39.17
+  }
+ ],
+ "duracion": 39.31,
+ "voz": "narraciones/precios-99.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Por qué",
+    "acaban en 99?"
+   ],
+   "resaltar": "99",
+   "img": {
+    "src": "ia/fd/etiqueta-999.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/k-cerebro-brilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Leemos",
+   "sub": "de izquierda a derecha"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 2,
+   "titulo": "Lo que sentimos",
+   "a": {
+    "etiqueta": "9,99",
+    "valor": "9…",
+    "altura": 0.45,
+    "color": "#2ee59d",
+    "img": "ia/fd/etiqueta-999.png"
+   },
+   "b": {
+    "etiqueta": "10,00",
+    "valor": "10",
+    "altura": 0.7,
+    "color": "#ff5d5d",
+    "img": "ia/s16/etiqueta-precio.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/k-cerebro-brilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Efecto",
+   "sub": "del dígito izquierdo"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Diferencia real",
+   "valor": 1,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "céntimo",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/moneda-cobre.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "Se vendió más a…",
+   "a": {
+    "etiqueta": "39 $",
+    "valor": "más ventas",
+    "altura": 0.75,
+    "color": "#2ee59d",
+    "img": "ia/fd/etiqueta-999.png"
+   },
+   "b": {
+    "etiqueta": "34 $",
+    "valor": "menos",
+    "altura": 0.45,
+    "color": "#ff5d5d",
+    "img": "ia/s16/etiqueta-precio.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/etiqueta-999.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El 9",
+   "sub": "huele a oferta"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/estanteria-super.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En casi",
+   "sub": "todas las tiendas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/bolsa-lujo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El lujo:",
+   "sub": "precios redondos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Truco:",
+   "sub": "redondea hacia arriba"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Te fijas en los céntimos?"
+  }
+ ]
+}

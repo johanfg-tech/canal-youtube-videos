@@ -1,0 +1,943 @@
+{
+ "palabras": [
+  {
+   "texto": "Cuando",
+   "inicio": 0.0,
+   "fin": 0.37,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 0.37,
+   "fin": 0.65,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 0.65,
+   "fin": 0.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.83,
+   "fin": 1.02,
+   "corte": false
+  },
+  {
+   "texto": "todos,",
+   "inicio": 1.02,
+   "fin": 1.52,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 1.52,
+   "fin": 1.66,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 1.66,
+   "fin": 1.98,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 1.98,
+   "fin": 2.31,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 2.31,
+   "fin": 2.49,
+   "corte": false
+  },
+  {
+   "texto": "cuida.",
+   "inicio": 2.49,
+   "fin": 2.82,
+   "corte": true
+  },
+  {
+   "texto": "Imagina",
+   "inicio": 3.12,
+   "fin": 3.52,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 3.52,
+   "fin": 3.7,
+   "corte": false
+  },
+  {
+   "texto": "prado",
+   "inicio": 3.7,
+   "fin": 4.01,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 4.01,
+   "fin": 4.32,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 4.33,
+   "fin": 4.82,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 4.82,
+   "fin": 5.04,
+   "corte": false
+  },
+  {
+   "texto": "pastores",
+   "inicio": 5.04,
+   "fin": 5.49,
+   "corte": false
+  },
+  {
+   "texto": "pueden",
+   "inicio": 5.49,
+   "fin": 5.84,
+   "corte": false
+  },
+  {
+   "texto": "llevar",
+   "inicio": 5.85,
+   "fin": 6.2,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 6.2,
+   "fin": 6.42,
+   "corte": false
+  },
+  {
+   "texto": "vacas",
+   "inicio": 6.42,
+   "fin": 6.73,
+   "corte": false
+  },
+  {
+   "texto": "gratis.",
+   "inicio": 6.74,
+   "fin": 7.09,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 7.45,
+   "fin": 7.57,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 7.58,
+   "fin": 7.83,
+   "corte": false
+  },
+  {
+   "texto": "pastor",
+   "inicio": 7.83,
+   "fin": 8.17,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 8.17,
+   "fin": 8.34,
+   "corte": false
+  },
+  {
+   "texto": "conviene",
+   "inicio": 8.34,
+   "fin": 8.76,
+   "corte": false
+  },
+  {
+   "texto": "meter",
+   "inicio": 8.76,
+   "fin": 9.06,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 9.06,
+   "fin": 9.27,
+   "corte": false
+  },
+  {
+   "texto": "vaca",
+   "inicio": 9.27,
+   "fin": 9.52,
+   "corte": false
+  },
+  {
+   "texto": "más,",
+   "inicio": 9.52,
+   "fin": 9.73,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 9.74,
+   "fin": 10.2,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 10.2,
+   "fin": 10.36,
+   "corte": false
+  },
+  {
+   "texto": "ganancia",
+   "inicio": 10.37,
+   "fin": 10.79,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 10.79,
+   "fin": 10.96,
+   "corte": false
+  },
+  {
+   "texto": "suya.",
+   "inicio": 10.96,
+   "fin": 11.21,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 11.66,
+   "fin": 11.93,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 11.94,
+   "fin": 12.11,
+   "corte": false
+  },
+  {
+   "texto": "daño",
+   "inicio": 12.12,
+   "fin": 12.39,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 12.39,
+   "fin": 12.57,
+   "corte": false
+  },
+  {
+   "texto": "prado",
+   "inicio": 12.57,
+   "fin": 12.88,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 12.88,
+   "fin": 13.06,
+   "corte": false
+  },
+  {
+   "texto": "pagan",
+   "inicio": 13.06,
+   "fin": 13.5,
+   "corte": false
+  },
+  {
+   "texto": "todos.",
+   "inicio": 13.5,
+   "fin": 13.82,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 14.05,
+   "fin": 14.28,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.28,
+   "fin": 14.51,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 14.51,
+   "fin": 14.79,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 14.79,
+   "fin": 15.02,
+   "corte": false
+  },
+  {
+   "texto": "añade",
+   "inicio": 15.03,
+   "fin": 15.35,
+   "corte": false
+  },
+  {
+   "texto": "vacas,",
+   "inicio": 15.35,
+   "fin": 15.68,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 15.68,
+   "fin": 15.82,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 15.82,
+   "fin": 16.24,
+   "corte": false
+  },
+  {
+   "texto": "final",
+   "inicio": 16.24,
+   "fin": 16.57,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 16.57,
+   "fin": 16.93,
+   "corte": false
+  },
+  {
+   "texto": "prado",
+   "inicio": 16.94,
+   "fin": 17.26,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 17.26,
+   "fin": 17.45,
+   "corte": false
+  },
+  {
+   "texto": "queda",
+   "inicio": 17.45,
+   "fin": 17.77,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 17.77,
+   "fin": 18.01,
+   "corte": false
+  },
+  {
+   "texto": "hierba.",
+   "inicio": 18.01,
+   "fin": 18.38,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 18.72,
+   "fin": 19.02,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 19.02,
+   "fin": 19.34,
+   "corte": false
+  },
+  {
+   "texto": "pierden.",
+   "inicio": 19.34,
+   "fin": 19.74,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 20.11,
+   "fin": 20.35,
+   "corte": false
+  },
+  {
+   "texto": "ecologista",
+   "inicio": 20.35,
+   "fin": 21.05,
+   "corte": false
+  },
+  {
+   "texto": "Garrett",
+   "inicio": 21.06,
+   "fin": 21.59,
+   "corte": false
+  },
+  {
+   "texto": "Hardin",
+   "inicio": 21.59,
+   "fin": 22.06,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 22.06,
+   "fin": 22.29,
+   "corte": false
+  },
+  {
+   "texto": "llamó",
+   "inicio": 22.3,
+   "fin": 22.71,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.71,
+   "fin": 22.94,
+   "corte": false
+  },
+  {
+   "texto": "tragedia",
+   "inicio": 22.94,
+   "fin": 23.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.53,
+   "fin": 23.77,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 23.77,
+   "fin": 24.06,
+   "corte": false
+  },
+  {
+   "texto": "comunes,",
+   "inicio": 24.07,
+   "fin": 24.6,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.6,
+   "fin": 24.83,
+   "corte": false
+  },
+  {
+   "texto": "1968.",
+   "inicio": 24.83,
+   "fin": 25.54,
+   "corte": true
+  },
+  {
+   "texto": "Pasa",
+   "inicio": 25.83,
+   "fin": 26.09,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 26.09,
+   "fin": 26.31,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.31,
+   "fin": 26.48,
+   "corte": false
+  },
+  {
+   "texto": "pesca",
+   "inicio": 26.48,
+   "fin": 26.78,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 26.78,
+   "fin": 26.96,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 26.96,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "mar,",
+   "inicio": 27.13,
+   "fin": 27.62,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 27.62,
+   "fin": 27.79,
+   "corte": false
+  },
+  {
+   "texto": "agua",
+   "inicio": 27.79,
+   "fin": 28.05,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 28.05,
+   "fin": 28.18,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.18,
+   "fin": 28.36,
+   "corte": false
+  },
+  {
+   "texto": "contaminación",
+   "inicio": 28.36,
+   "fin": 29.01,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 29.01,
+   "fin": 29.22,
+   "corte": false
+  },
+  {
+   "texto": "aire.",
+   "inicio": 29.22,
+   "fin": 29.48,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 29.76,
+   "fin": 29.95,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 29.95,
+   "fin": 30.5,
+   "corte": false
+  },
+  {
+   "texto": "Elinor",
+   "inicio": 30.5,
+   "fin": 30.87,
+   "corte": false
+  },
+  {
+   "texto": "Ostrom",
+   "inicio": 30.87,
+   "fin": 31.24,
+   "corte": false
+  },
+  {
+   "texto": "ganó",
+   "inicio": 31.24,
+   "fin": 31.52,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 31.52,
+   "fin": 31.7,
+   "corte": false
+  },
+  {
+   "texto": "Nobel",
+   "inicio": 31.7,
+   "fin": 32.02,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 32.02,
+   "fin": 32.25,
+   "corte": false
+  },
+  {
+   "texto": "estudiar",
+   "inicio": 32.26,
+   "fin": 32.72,
+   "corte": false
+  },
+  {
+   "texto": "cómo",
+   "inicio": 32.72,
+   "fin": 33.15,
+   "corte": false
+  },
+  {
+   "texto": "algunas",
+   "inicio": 33.15,
+   "fin": 33.56,
+   "corte": false
+  },
+  {
+   "texto": "comunidades",
+   "inicio": 33.56,
+   "fin": 34.16,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 34.16,
+   "fin": 34.35,
+   "corte": false
+  },
+  {
+   "texto": "evitan",
+   "inicio": 34.35,
+   "fin": 34.72,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 34.72,
+   "fin": 34.95,
+   "corte": false
+  },
+  {
+   "texto": "reglas",
+   "inicio": 34.95,
+   "fin": 35.32,
+   "corte": false
+  },
+  {
+   "texto": "propias.",
+   "inicio": 35.32,
+   "fin": 35.73,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 35.95,
+   "fin": 36.14,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 36.14,
+   "fin": 36.38,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 36.38,
+   "fin": 36.57,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.57,
+   "fin": 36.76,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 36.76,
+   "fin": 37.09,
+   "corte": false
+  },
+  {
+   "texto": "necesita",
+   "inicio": 37.09,
+   "fin": 37.71,
+   "corte": false
+  },
+  {
+   "texto": "reglas",
+   "inicio": 37.71,
+   "fin": 38.09,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 38.09,
+   "fin": 38.37,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 38.37,
+   "fin": 38.61,
+   "corte": false
+  },
+  {
+   "texto": "dure.",
+   "inicio": 38.61,
+   "fin": 38.9,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 39.23,
+   "fin": 39.57,
+   "corte": false
+  },
+  {
+   "texto": "ejemplo",
+   "inicio": 39.57,
+   "fin": 39.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.95,
+   "fin": 40.12,
+   "corte": false
+  },
+  {
+   "texto": "esto",
+   "inicio": 40.12,
+   "fin": 40.37,
+   "corte": false
+  },
+  {
+   "texto": "ves",
+   "inicio": 40.37,
+   "fin": 40.58,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.58,
+   "fin": 40.74,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 40.75,
+   "fin": 40.91,
+   "corte": false
+  },
+  {
+   "texto": "ciudad?",
+   "inicio": 40.91,
+   "fin": 41.25,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Cuando algo es de todos, a veces nadie lo cuida.",
+   "inicio": 0.0,
+   "fin": 2.82
+  },
+  {
+   "texto": "Imagina un prado donde todos los pastores pueden llevar sus vacas gratis.",
+   "inicio": 3.12,
+   "fin": 7.09
+  },
+  {
+   "texto": "A cada pastor le conviene meter una vaca más, porque la ganancia es suya.",
+   "inicio": 7.45,
+   "fin": 11.21
+  },
+  {
+   "texto": "Pero el daño al prado lo pagan todos.",
+   "inicio": 11.66,
+   "fin": 13.82
+  },
+  {
+   "texto": "Así que cada uno añade vacas, y al final el prado se queda sin hierba.",
+   "inicio": 14.05,
+   "fin": 18.38
+  },
+  {
+   "texto": "Y todos pierden.",
+   "inicio": 18.72,
+   "fin": 19.74
+  },
+  {
+   "texto": "El ecologista Garrett Hardin lo llamó la tragedia de los comunes, en 1968.",
+   "inicio": 20.11,
+   "fin": 25.54
+  },
+  {
+   "texto": "Pasa con la pesca en el mar, el agua o la contaminación del aire.",
+   "inicio": 25.83,
+   "fin": 29.48
+  },
+  {
+   "texto": "La economista Elinor Ostrom ganó el Nobel por estudiar cómo algunas comunidades lo evitan con reglas propias.",
+   "inicio": 29.76,
+   "fin": 35.73
+  },
+  {
+   "texto": "Lo que es de todos necesita reglas para que dure.",
+   "inicio": 35.95,
+   "fin": 38.9
+  },
+  {
+   "texto": "¿Qué ejemplo de esto ves en tu ciudad?",
+   "inicio": 39.23,
+   "fin": 41.25
+  }
+ ],
+ "duracion": 41.25,
+ "voz": "narraciones/tragedia-comunes.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "De todos…",
+    "y de NADIE"
+   ],
+   "resaltar": "NADIE",
+   "img": {
+    "src": "ia/fd/prado-vacas.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/prado-vacas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un prado",
+   "sub": "gratis para todos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/vaca-trigo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una vaca más",
+   "sub": "ganancia para mí"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/prado-seco.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El daño",
+   "sub": "lo pagan todos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/prado-seco.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sin",
+   "sub": "hierba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Todos",
+   "sub": "pierden"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Garrett Hardin,",
+   "valor": 1968,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "la tragedia de los comunes",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "lista",
+   "frase": 7,
+   "titulo": "Pasa con",
+   "items": [
+    {
+     "texto": "La pesca",
+     "img": "ia/fd/barco-pesca.png",
+     "en": 0.2
+    },
+    {
+     "texto": "El agua",
+     "img": "ia/s16/vaso-agua.png",
+     "en": 1.0
+    },
+    {
+     "texto": "El aire",
+     "img": "ia/s16/nube-rayo.png",
+     "en": 1.8
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Elinor Ostrom",
+   "sub": "Nobel por las soluciones"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/n-balanza-justicia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo común",
+   "sub": "necesita reglas"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Ves algún ejemplo cerca?"
+  }
+ ]
+}

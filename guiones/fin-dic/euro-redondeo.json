@@ -1,0 +1,853 @@
+{
+ "palabras": [
+  {
+   "texto": "Cuando",
+   "inicio": 0.0,
+   "fin": 0.35,
+   "corte": false
+  },
+  {
+   "texto": "llegó",
+   "inicio": 0.35,
+   "fin": 0.65,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 0.65,
+   "fin": 0.83,
+   "corte": false
+  },
+  {
+   "texto": "euro,",
+   "inicio": 0.83,
+   "fin": 1.28,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 1.28,
+   "fin": 1.63,
+   "corte": false
+  },
+  {
+   "texto": "sintieron",
+   "inicio": 1.63,
+   "fin": 2.11,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.11,
+   "fin": 2.54,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 2.54,
+   "fin": 2.8,
+   "corte": false
+  },
+  {
+   "texto": "subió",
+   "inicio": 2.8,
+   "fin": 3.1,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.1,
+   "fin": 3.27,
+   "corte": false
+  },
+  {
+   "texto": "golpe.",
+   "inicio": 3.28,
+   "fin": 3.58,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.98,
+   "fin": 4.18,
+   "corte": false
+  },
+  {
+   "texto": "2002,",
+   "inicio": 4.18,
+   "fin": 4.77,
+   "corte": false
+  },
+  {
+   "texto": "doce",
+   "inicio": 4.77,
+   "fin": 5.21,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 5.21,
+   "fin": 5.61,
+   "corte": false
+  },
+  {
+   "texto": "cambiaron",
+   "inicio": 5.61,
+   "fin": 6.15,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 6.15,
+   "fin": 6.39,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 6.39,
+   "fin": 6.84,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 6.84,
+   "fin": 7.08,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 7.08,
+   "fin": 7.57,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 7.57,
+   "fin": 7.72,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 7.72,
+   "fin": 8.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.16,
+   "fin": 8.36,
+   "corte": false
+  },
+  {
+   "texto": "euro.",
+   "inicio": 8.36,
+   "fin": 8.65,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 9.05,
+   "fin": 9.27,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 9.27,
+   "fin": 9.67,
+   "corte": false
+  },
+  {
+   "texto": "oficiales",
+   "inicio": 9.67,
+   "fin": 10.15,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 10.15,
+   "fin": 10.32,
+   "corte": false
+  },
+  {
+   "texto": "convirtieron",
+   "inicio": 10.32,
+   "fin": 10.94,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 10.94,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 11.16,
+   "fin": 11.38,
+   "corte": false
+  },
+  {
+   "texto": "tasa",
+   "inicio": 11.38,
+   "fin": 11.64,
+   "corte": false
+  },
+  {
+   "texto": "exacta.",
+   "inicio": 11.64,
+   "fin": 12.13,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 12.61,
+   "fin": 12.87,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 12.87,
+   "fin": 13.22,
+   "corte": false
+  },
+  {
+   "texto": "negocios",
+   "inicio": 13.22,
+   "fin": 13.65,
+   "corte": false
+  },
+  {
+   "texto": "aprovecharon",
+   "inicio": 13.65,
+   "fin": 14.25,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 14.25,
+   "fin": 14.5,
+   "corte": false
+  },
+  {
+   "texto": "redondear",
+   "inicio": 14.51,
+   "fin": 14.98,
+   "corte": false
+  },
+  {
+   "texto": "hacia",
+   "inicio": 14.98,
+   "fin": 15.28,
+   "corte": false
+  },
+  {
+   "texto": "arriba.",
+   "inicio": 15.28,
+   "fin": 15.62,
+   "corte": true
+  },
+  {
+   "texto": "Sobre",
+   "inicio": 16.06,
+   "fin": 16.48,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 16.48,
+   "fin": 16.83,
+   "corte": false
+  },
+  {
+   "texto": "cafés,",
+   "inicio": 16.83,
+   "fin": 17.24,
+   "corte": false
+  },
+  {
+   "texto": "restaurantes",
+   "inicio": 17.25,
+   "fin": 18.07,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 18.07,
+   "fin": 18.25,
+   "corte": false
+  },
+  {
+   "texto": "peluquerías.",
+   "inicio": 18.25,
+   "fin": 19.02,
+   "corte": true
+  },
+  {
+   "texto": "Según",
+   "inicio": 19.47,
+   "fin": 19.8,
+   "corte": false
+  },
+  {
+   "texto": "Eurostat,",
+   "inicio": 19.8,
+   "fin": 20.27,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.27,
+   "fin": 20.46,
+   "corte": false
+  },
+  {
+   "texto": "efecto",
+   "inicio": 20.46,
+   "fin": 21.02,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 21.02,
+   "fin": 21.2,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.2,
+   "fin": 21.39,
+   "corte": false
+  },
+  {
+   "texto": "inflación",
+   "inicio": 21.39,
+   "fin": 21.91,
+   "corte": false
+  },
+  {
+   "texto": "total",
+   "inicio": 21.91,
+   "fin": 22.23,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 22.23,
+   "fin": 22.47,
+   "corte": false
+  },
+  {
+   "texto": "pequeño:",
+   "inicio": 22.47,
+   "fin": 23.25,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 23.25,
+   "fin": 23.53,
+   "corte": false
+  },
+  {
+   "texto": "décimas.",
+   "inicio": 23.53,
+   "fin": 23.95,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 24.33,
+   "fin": 24.56,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.57,
+   "fin": 24.72,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 24.72,
+   "fin": 25.0,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 25.0,
+   "fin": 25.16,
+   "corte": false
+  },
+  {
+   "texto": "notaba",
+   "inicio": 25.16,
+   "fin": 25.47,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 25.47,
+   "fin": 25.63,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 25.63,
+   "fin": 25.79,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 25.79,
+   "fin": 25.99,
+   "corte": false
+  },
+  {
+   "texto": "compraba",
+   "inicio": 25.99,
+   "fin": 26.52,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 26.53,
+   "fin": 26.76,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 26.76,
+   "fin": 26.96,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 27.35,
+   "fin": 27.49,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 27.49,
+   "fin": 27.76,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 27.76,
+   "fin": 27.99,
+   "corte": false
+  },
+  {
+   "texto": "nuevos",
+   "inicio": 27.99,
+   "fin": 28.35,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 28.35,
+   "fin": 28.76,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 28.76,
+   "fin": 29.03,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 29.03,
+   "fin": 29.26,
+   "corte": false
+  },
+  {
+   "texto": "pequeños",
+   "inicio": 29.26,
+   "fin": 29.71,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.71,
+   "fin": 29.89,
+   "corte": false
+  },
+  {
+   "texto": "número,",
+   "inicio": 29.9,
+   "fin": 30.49,
+   "corte": false
+  },
+  {
+   "texto": "parecían",
+   "inicio": 30.49,
+   "fin": 30.94,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 30.94,
+   "fin": 31.17,
+   "corte": false
+  },
+  {
+   "texto": "baratos.",
+   "inicio": 31.17,
+   "fin": 31.57,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 31.95,
+   "fin": 32.14,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 32.14,
+   "fin": 32.32,
+   "corte": false
+  },
+  {
+   "texto": "ilusión",
+   "inicio": 32.32,
+   "fin": 32.73,
+   "corte": false
+  },
+  {
+   "texto": "monetaria:",
+   "inicio": 32.73,
+   "fin": 33.23,
+   "corte": false
+  },
+  {
+   "texto": "confundir",
+   "inicio": 33.24,
+   "fin": 34.06,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.06,
+   "fin": 34.24,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 34.24,
+   "fin": 34.61,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 34.61,
+   "fin": 34.83,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.84,
+   "fin": 35.02,
+   "corte": false
+  },
+  {
+   "texto": "valor",
+   "inicio": 35.02,
+   "fin": 35.34,
+   "corte": false
+  },
+  {
+   "texto": "real.",
+   "inicio": 35.34,
+   "fin": 35.61,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 36.07,
+   "fin": 36.25,
+   "corte": false
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 36.25,
+   "fin": 36.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.65,
+   "fin": 36.83,
+   "corte": false
+  },
+  {
+   "texto": "moneda,",
+   "inicio": 36.83,
+   "fin": 37.37,
+   "corte": false
+  },
+  {
+   "texto": "conviene",
+   "inicio": 37.37,
+   "fin": 37.82,
+   "corte": false
+  },
+  {
+   "texto": "seguir",
+   "inicio": 37.82,
+   "fin": 38.18,
+   "corte": false
+  },
+  {
+   "texto": "haciendo",
+   "inicio": 38.18,
+   "fin": 38.63,
+   "corte": false
+  },
+  {
+   "texto": "cuentas.",
+   "inicio": 38.63,
+   "fin": 39.03,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 39.51,
+   "fin": 39.7,
+   "corte": false
+  },
+  {
+   "texto": "recuerdas",
+   "inicio": 39.7,
+   "fin": 40.19,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 40.19,
+   "fin": 40.42,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 40.42,
+   "fin": 40.83,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 40.83,
+   "fin": 41.27,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 41.27,
+   "fin": 41.5,
+   "corte": false
+  },
+  {
+   "texto": "euro?",
+   "inicio": 41.5,
+   "fin": 41.77,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Cuando llegó el euro, muchos sintieron que todo subió de golpe.",
+   "inicio": 0.0,
+   "fin": 3.58
+  },
+  {
+   "texto": "En 2002, doce países cambiaron sus monedas por billetes y monedas de euro.",
+   "inicio": 3.98,
+   "fin": 8.65
+  },
+  {
+   "texto": "Los precios oficiales se convirtieron con una tasa exacta.",
+   "inicio": 9.05,
+   "fin": 12.13
+  },
+  {
+   "texto": "Pero muchos negocios aprovecharon para redondear hacia arriba.",
+   "inicio": 12.61,
+   "fin": 15.62
+  },
+  {
+   "texto": "Sobre todo cafés, restaurantes y peluquerías.",
+   "inicio": 16.06,
+   "fin": 19.02
+  },
+  {
+   "texto": "Según Eurostat, el efecto en la inflación total fue pequeño: unas décimas.",
+   "inicio": 19.47,
+   "fin": 23.95
+  },
+  {
+   "texto": "Pero la gente lo notaba en lo que compraba cada día.",
+   "inicio": 24.33,
+   "fin": 26.96
+  },
+  {
+   "texto": "Y como los nuevos precios eran más pequeños en número, parecían más baratos.",
+   "inicio": 27.35,
+   "fin": 31.57
+  },
+  {
+   "texto": "Es la ilusión monetaria: confundir el número con el valor real.",
+   "inicio": 31.95,
+   "fin": 35.61
+  },
+  {
+   "texto": "Al cambiar de moneda, conviene seguir haciendo cuentas.",
+   "inicio": 36.07,
+   "fin": 39.03
+  },
+  {
+   "texto": "¿Tú recuerdas los precios antes del euro?",
+   "inicio": 39.51,
+   "fin": 41.77
+  }
+ ],
+ "duracion": 41.95,
+ "voz": "narraciones/euro-redondeo.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Llegó el euro…",
+    "y TODO subió"
+   ],
+   "resaltar": "TODO",
+   "img": {
+    "src": "ia/fd/monedas-euro.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Países que estrenan el euro en 2002",
+   "valor": 12,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "países",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/monedas-euro.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-calculadora-larga.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Conversión",
+   "sub": "con tasa exacta"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/a-precios-suben.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pero muchos",
+   "sub": "redondearon hacia arriba"
+  },
+  {
+   "tipo": "lista",
+   "frase": 4,
+   "titulo": "Sobre todo",
+   "items": [
+    {
+     "texto": "Cafés",
+     "img": "ia/fd/vaso-cafe.png",
+     "en": 0.2
+    },
+    {
+     "texto": "Restaurantes",
+     "img": "ia/fd/cuenta-restaurante.png",
+     "en": 0.9
+    },
+    {
+     "texto": "Peluquerías",
+     "img": "ia/fd/peluqueria.png",
+     "en": 1.7
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/a-termometro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Eurostat:",
+   "sub": "unas décimas en total"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/cuenta-restaurante.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pero se notaba",
+   "sub": "cada día"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/monedas-euro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Números pequeños",
+   "sub": "parecen baratos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/k-cerebro-brilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ilusión",
+   "sub": "monetaria"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Al cambiar de moneda",
+   "sub": "haz cuentas"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Recuerdas los precios de antes?"
+  }
+ ]
+}

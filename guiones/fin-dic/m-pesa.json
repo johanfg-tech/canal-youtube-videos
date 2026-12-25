@@ -1,0 +1,984 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "Kenia,",
+   "inicio": 0.19,
+   "fin": 0.51,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 0.51,
+   "fin": 1.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.15,
+   "fin": 1.33,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 1.33,
+   "fin": 1.79,
+   "corte": false
+  },
+  {
+   "texto": "tenían",
+   "inicio": 1.79,
+   "fin": 2.16,
+   "corte": false
+  },
+  {
+   "texto": "móvil,",
+   "inicio": 2.16,
+   "fin": 2.48,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 2.48,
+   "fin": 3.03,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 3.03,
+   "fin": 3.21,
+   "corte": false
+  },
+  {
+   "texto": "tenían",
+   "inicio": 3.21,
+   "fin": 3.58,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 3.58,
+   "fin": 3.95,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.95,
+   "fin": 4.13,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.13,
+   "fin": 4.31,
+   "corte": false
+  },
+  {
+   "texto": "banco.",
+   "inicio": 4.32,
+   "fin": 4.64,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 5.1,
+   "fin": 5.31,
+   "corte": false
+  },
+  {
+   "texto": "2007,",
+   "inicio": 5.31,
+   "fin": 6.14,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 6.14,
+   "fin": 6.41,
+   "corte": false
+  },
+  {
+   "texto": "compañía",
+   "inicio": 6.41,
+   "fin": 6.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.95,
+   "fin": 7.17,
+   "corte": false
+  },
+  {
+   "texto": "teléfonos",
+   "inicio": 7.17,
+   "fin": 7.77,
+   "corte": false
+  },
+  {
+   "texto": "lanzó",
+   "inicio": 7.77,
+   "fin": 8.32,
+   "corte": false
+  },
+  {
+   "texto": "M-Pesa.",
+   "inicio": 8.33,
+   "fin": 8.71,
+   "corte": true
+  },
+  {
+   "texto": "Permitía",
+   "inicio": 9.09,
+   "fin": 9.54,
+   "corte": false
+  },
+  {
+   "texto": "guardar",
+   "inicio": 9.55,
+   "fin": 9.95,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 9.95,
+   "fin": 10.09,
+   "corte": false
+  },
+  {
+   "texto": "enviar",
+   "inicio": 10.09,
+   "fin": 10.45,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 10.45,
+   "fin": 10.82,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 10.82,
+   "fin": 11.04,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 11.04,
+   "fin": 11.22,
+   "corte": false
+  },
+  {
+   "texto": "simple",
+   "inicio": 11.22,
+   "fin": 11.59,
+   "corte": false
+  },
+  {
+   "texto": "mensaje",
+   "inicio": 11.59,
+   "fin": 11.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.0,
+   "fin": 12.18,
+   "corte": false
+  },
+  {
+   "texto": "texto.",
+   "inicio": 12.18,
+   "fin": 12.49,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 12.86,
+   "fin": 13.04,
+   "corte": false
+  },
+  {
+   "texto": "hacía",
+   "inicio": 13.04,
+   "fin": 13.36,
+   "corte": false
+  },
+  {
+   "texto": "falta",
+   "inicio": 13.36,
+   "fin": 13.68,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.68,
+   "fin": 13.87,
+   "corte": false
+  },
+  {
+   "texto": "banco:",
+   "inicio": 13.87,
+   "fin": 14.56,
+   "corte": false
+  },
+  {
+   "texto": "bastaba",
+   "inicio": 14.56,
+   "fin": 14.97,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 14.97,
+   "fin": 15.2,
+   "corte": false
+  },
+  {
+   "texto": "ir",
+   "inicio": 15.2,
+   "fin": 15.39,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 15.39,
+   "fin": 15.52,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 15.52,
+   "fin": 15.75,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 15.75,
+   "fin": 16.12,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.12,
+   "fin": 16.3,
+   "corte": false
+  },
+  {
+   "texto": "barrio",
+   "inicio": 16.3,
+   "fin": 16.67,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 16.67,
+   "fin": 16.94,
+   "corte": false
+  },
+  {
+   "texto": "meter",
+   "inicio": 16.94,
+   "fin": 17.26,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 17.26,
+   "fin": 17.4,
+   "corte": false
+  },
+  {
+   "texto": "sacar",
+   "inicio": 17.4,
+   "fin": 17.72,
+   "corte": false
+  },
+  {
+   "texto": "efectivo.",
+   "inicio": 17.72,
+   "fin": 18.56,
+   "corte": true
+  },
+  {
+   "texto": "Pronto,",
+   "inicio": 18.69,
+   "fin": 19.03,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.03,
+   "fin": 19.2,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 19.2,
+   "fin": 19.49,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 19.49,
+   "fin": 19.98,
+   "corte": false
+  },
+  {
+   "texto": "facturas,",
+   "inicio": 19.98,
+   "fin": 20.4,
+   "corte": false
+  },
+  {
+   "texto": "sueldos",
+   "inicio": 20.4,
+   "fin": 20.78,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.78,
+   "fin": 20.91,
+   "corte": false
+  },
+  {
+   "texto": "enviaba",
+   "inicio": 20.91,
+   "fin": 21.29,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 21.29,
+   "fin": 21.63,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 21.63,
+   "fin": 21.75,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 21.75,
+   "fin": 21.92,
+   "corte": false
+  },
+  {
+   "texto": "familia",
+   "inicio": 21.92,
+   "fin": 22.3,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 22.3,
+   "fin": 22.47,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 22.47,
+   "fin": 22.64,
+   "corte": false
+  },
+  {
+   "texto": "campo.",
+   "inicio": 22.64,
+   "fin": 22.94,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 23.34,
+   "fin": 23.57,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.57,
+   "fin": 23.75,
+   "corte": false
+  },
+  {
+   "texto": "mayoría",
+   "inicio": 23.75,
+   "fin": 24.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.16,
+   "fin": 24.34,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 24.34,
+   "fin": 24.57,
+   "corte": false
+  },
+  {
+   "texto": "adultos",
+   "inicio": 24.57,
+   "fin": 24.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.98,
+   "fin": 25.17,
+   "corte": false
+  },
+  {
+   "texto": "Kenia",
+   "inicio": 25.17,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 25.49,
+   "fin": 25.67,
+   "corte": false
+  },
+  {
+   "texto": "usa.",
+   "inicio": 25.67,
+   "fin": 25.9,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 26.27,
+   "fin": 26.49,
+   "corte": false
+  },
+  {
+   "texto": "estudio",
+   "inicio": 26.49,
+   "fin": 26.98,
+   "corte": false
+  },
+  {
+   "texto": "publicado",
+   "inicio": 26.98,
+   "fin": 27.57,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 27.58,
+   "fin": 27.79,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.79,
+   "fin": 28.01,
+   "corte": false
+  },
+  {
+   "texto": "revista",
+   "inicio": 28.01,
+   "fin": 28.62,
+   "corte": false
+  },
+  {
+   "texto": "Science",
+   "inicio": 28.62,
+   "fin": 29.11,
+   "corte": false
+  },
+  {
+   "texto": "calculó",
+   "inicio": 29.11,
+   "fin": 29.6,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 29.6,
+   "fin": 29.87,
+   "corte": false
+  },
+  {
+   "texto": "M-Pesa",
+   "inicio": 29.87,
+   "fin": 30.25,
+   "corte": false
+  },
+  {
+   "texto": "sacó",
+   "inicio": 30.25,
+   "fin": 30.58,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.58,
+   "fin": 30.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 30.8,
+   "fin": 31.01,
+   "corte": false
+  },
+  {
+   "texto": "pobreza",
+   "inicio": 31.01,
+   "fin": 31.5,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 31.5,
+   "fin": 31.66,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 31.67,
+   "fin": 31.99,
+   "corte": false
+  },
+  {
+   "texto": "194.000",
+   "inicio": 31.99,
+   "fin": 32.75,
+   "corte": false
+  },
+  {
+   "texto": "hogares.",
+   "inicio": 32.75,
+   "fin": 33.24,
+   "corte": true
+  },
+  {
+   "texto": "Sobre",
+   "inicio": 33.56,
+   "fin": 33.87,
+   "corte": false
+  },
+  {
+   "texto": "todo,",
+   "inicio": 33.87,
+   "fin": 34.14,
+   "corte": false
+  },
+  {
+   "texto": "ayudó",
+   "inicio": 34.14,
+   "fin": 34.65,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 34.65,
+   "fin": 34.78,
+   "corte": false
+  },
+  {
+   "texto": "mujeres",
+   "inicio": 34.78,
+   "fin": 35.18,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.18,
+   "fin": 35.41,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 35.41,
+   "fin": 35.9,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 35.9,
+   "fin": 36.12,
+   "corte": false
+  },
+  {
+   "texto": "propios",
+   "inicio": 36.13,
+   "fin": 36.53,
+   "corte": false
+  },
+  {
+   "texto": "negocios.",
+   "inicio": 36.53,
+   "fin": 36.98,
+   "corte": true
+  },
+  {
+   "texto": "Kenia",
+   "inicio": 37.33,
+   "fin": 37.65,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 37.65,
+   "fin": 37.83,
+   "corte": false
+  },
+  {
+   "texto": "adelantó",
+   "inicio": 37.83,
+   "fin": 38.43,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 38.43,
+   "fin": 38.7,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 38.7,
+   "fin": 38.83,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 38.84,
+   "fin": 39.2,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 39.2,
+   "fin": 39.56,
+   "corte": false
+  },
+  {
+   "texto": "ricos",
+   "inicio": 39.56,
+   "fin": 39.88,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 39.88,
+   "fin": 40.06,
+   "corte": false
+  },
+  {
+   "texto": "pagos",
+   "inicio": 40.06,
+   "fin": 40.38,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 40.38,
+   "fin": 40.6,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 40.6,
+   "fin": 40.79,
+   "corte": false
+  },
+  {
+   "texto": "móvil.",
+   "inicio": 40.79,
+   "fin": 41.1,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 41.49,
+   "fin": 41.66,
+   "corte": false
+  },
+  {
+   "texto": "innovación",
+   "inicio": 41.67,
+   "fin": 42.19,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 42.19,
+   "fin": 42.36,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 42.36,
+   "fin": 42.75,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 42.75,
+   "fin": 43.05,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 43.06,
+   "fin": 43.23,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 43.23,
+   "fin": 43.53,
+   "corte": false
+  },
+  {
+   "texto": "esperas.",
+   "inicio": 43.53,
+   "fin": 43.92,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 44.39,
+   "fin": 44.56,
+   "corte": false
+  },
+  {
+   "texto": "pagas",
+   "inicio": 44.57,
+   "fin": 44.87,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 44.87,
+   "fin": 45.09,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 45.09,
+   "fin": 45.26,
+   "corte": false
+  },
+  {
+   "texto": "móvil?",
+   "inicio": 45.27,
+   "fin": 45.57,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En Kenia, millones de personas tenían móvil, pero no tenían cuenta en el banco.",
+   "inicio": 0.0,
+   "fin": 4.64
+  },
+  {
+   "texto": "En 2007, una compañía de teléfonos lanzó M-Pesa.",
+   "inicio": 5.1,
+   "fin": 8.71
+  },
+  {
+   "texto": "Permitía guardar y enviar dinero con un simple mensaje de texto.",
+   "inicio": 9.09,
+   "fin": 12.49
+  },
+  {
+   "texto": "No hacía falta un banco: bastaba con ir a una tienda de barrio para meter o sacar efectivo.",
+   "inicio": 12.86,
+   "fin": 18.56
+  },
+  {
+   "texto": "Pronto, la gente pagaba facturas, sueldos y enviaba dinero a su familia en el campo.",
+   "inicio": 18.69,
+   "fin": 22.94
+  },
+  {
+   "texto": "Hoy la mayoría de los adultos de Kenia lo usa.",
+   "inicio": 23.34,
+   "fin": 25.9
+  },
+  {
+   "texto": "Un estudio publicado en la revista Science calculó que M-Pesa sacó de la pobreza a unos 194.000 hogares.",
+   "inicio": 26.27,
+   "fin": 33.24
+  },
+  {
+   "texto": "Sobre todo, ayudó a mujeres que empezaron sus propios negocios.",
+   "inicio": 33.56,
+   "fin": 36.98
+  },
+  {
+   "texto": "Kenia se adelantó años a muchos países ricos en pagos con el móvil.",
+   "inicio": 37.33,
+   "fin": 41.1
+  },
+  {
+   "texto": "La innovación no siempre viene de donde esperas.",
+   "inicio": 41.49,
+   "fin": 43.92
+  },
+  {
+   "texto": "¿Tú pagas con el móvil?",
+   "inicio": 44.39,
+   "fin": 45.57
+  }
+ ],
+ "duracion": 45.79,
+ "voz": "narraciones/m-pesa.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Móvil sí,",
+    "BANCO no"
+   ],
+   "resaltar": "BANCO",
+   "img": {
+    "src": "ia/s24/movil-clasico.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Kenia lanza M-Pesa en",
+   "valor": 2007,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "una compañía de teléfonos",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s24/movil-clasico.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s24/movil-clasico.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Dinero",
+   "sub": "por mensaje de texto"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/tienda-barrio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sin banco:",
+   "sub": "la tienda del barrio"
+  },
+  {
+   "tipo": "lista",
+   "frase": 4,
+   "titulo": "Pagaban",
+   "items": [
+    {
+     "texto": "Facturas",
+     "img": "ia/fd/factura-luz.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Sueldos",
+     "img": "ia/s16/sobre-dinero.png",
+     "en": 1.1
+    },
+    {
+     "texto": "Envíos a la familia",
+     "img": "ia/s16/m-enviar-carta.png",
+     "en": 1.9
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/mujer-movil.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La mayoría",
+   "sub": "de los adultos lo usa"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Hogares que salieron de la pobreza",
+   "valor": 194000,
+   "decimales": 0,
+   "prefijo": "~",
+   "sufijo": "",
+   "etiqueta": "según la revista Science",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/c-planta-crece.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/mujer-movil.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sobre todo",
+   "sub": "mujeres emprendedoras"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-cohete-sube.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Kenia",
+   "sub": "se adelantó"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/m-bombilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La innovación",
+   "sub": "viene de cualquier lado"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Pagas con el móvil?"
+  }
+ ]
+}

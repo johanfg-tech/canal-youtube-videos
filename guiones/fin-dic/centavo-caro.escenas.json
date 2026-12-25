@@ -1,0 +1,143 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "1 centavo",
+   "cuesta 4"
+  ],
+  "resaltar": "4",
+  "img": {
+   "src": "ia/s16/moneda-cobre.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/moneda-cobre.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cobre y zinc",
+  "sub": "más caros"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Coste de un centavo en 2024",
+  "valor": 3.7,
+  "decimales": 1,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "centavos",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/moneda-cobre.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pierde dinero",
+  "sub": "con cada moneda"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/frasco-monedas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Olvidadas",
+  "sub": "en cajones y frascos"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Dejan de fabricarse en",
+  "valor": 2025,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Estados Unidos",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/prensa-monedas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/moneda-cobre.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Siguen valiendo",
+  "sub": "pero no se hacen"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "En efectivo se redondea a",
+  "valor": 5,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "centavos",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/cajon-monedas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "lista",
+  "frase": 8,
+  "titulo": "Ya lo hicieron",
+  "items": [
+   {
+    "texto": "Canadá",
+    "img": "ia/s16/monedas.png",
+    "enFrase": 8,
+    "mas": 0.3
+   },
+   {
+    "texto": "Australia",
+    "img": "ia/s16/monedas.png",
+    "enFrase": 8,
+    "mas": 1.2
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si cuesta más",
+  "sub": "de lo que vale…"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Hay monedas que ya nadie usa?"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Black Friday",
+   "nació en la POLICÍA"
+  ],
+  "resaltar": "POLICÍA",
+  "img": {
+   "src": "ia/fd/policia-silbato.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/multitud-compras.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Filadelfia",
+  "sub": "años 50 y 60"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/multitud-compras.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Compradores, turistas",
+  "sub": "y un gran partido"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/policia-silbato.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sin días libres",
+  "sub": "turnos larguísimos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/policia-silbato.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Viernes",
+  "sub": "negro»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-megafono.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las tiendas",
+  "sub": "no lograron cambiarlo"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 6,
+  "titulo": "La otra explicación",
+  "a": {
+   "etiqueta": "Números rojos",
+   "valor": "pérdidas",
+   "altura": 0.35,
+   "color": "#ff5d5d",
+   "img": "ia/s16/c-flecha-roja-cae.png"
+  },
+  "b": {
+   "etiqueta": "Números negros",
+   "valor": "ganancias",
+   "altura": 0.7,
+   "color": "#2ee59d",
+   "img": "ia/s16/c-flecha-verde.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/carrito-lleno.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Uno de los días",
+  "sub": "de más ventas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-precios-suben.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ojo:",
+  "sub": "algunos precios suben antes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Truco:",
+  "sub": "apunta el precio antes"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Compras en Black Friday?"
+ }
+]

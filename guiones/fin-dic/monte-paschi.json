@@ -1,0 +1,935 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.23,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 0.23,
+   "fin": 0.64,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 0.64,
+   "fin": 0.93,
+   "corte": false
+  },
+  {
+   "texto": "antiguo",
+   "inicio": 0.93,
+   "fin": 1.45,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 1.45,
+   "fin": 1.74,
+   "corte": false
+  },
+  {
+   "texto": "mundo",
+   "inicio": 1.74,
+   "fin": 2.15,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.15,
+   "fin": 2.44,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 2.44,
+   "fin": 2.84,
+   "corte": false
+  },
+  {
+   "texto": "abierto",
+   "inicio": 2.84,
+   "fin": 3.37,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 3.37,
+   "fin": 3.9,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 3.9,
+   "fin": 4.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.19,
+   "fin": 4.42,
+   "corte": false
+  },
+  {
+   "texto": "550",
+   "inicio": 4.42,
+   "fin": 5.06,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 5.06,
+   "fin": 5.4,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 5.82,
+   "fin": 6.08,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 6.08,
+   "fin": 6.54,
+   "corte": false
+  },
+  {
+   "texto": "Monte",
+   "inicio": 6.54,
+   "fin": 7.0,
+   "corte": false
+  },
+  {
+   "texto": "dei",
+   "inicio": 7.0,
+   "fin": 7.33,
+   "corte": false
+  },
+  {
+   "texto": "Paschi",
+   "inicio": 7.33,
+   "fin": 7.85,
+   "corte": false
+  },
+  {
+   "texto": "di",
+   "inicio": 7.85,
+   "fin": 8.42,
+   "corte": false
+  },
+  {
+   "texto": "Siena,",
+   "inicio": 8.43,
+   "fin": 8.88,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.88,
+   "fin": 9.08,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 9.08,
+   "fin": 9.54,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.54,
+   "fin": 9.8,
+   "corte": false
+  },
+  {
+   "texto": "Italia",
+   "inicio": 9.8,
+   "fin": 10.33,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 10.33,
+   "fin": 10.59,
+   "corte": false
+  },
+  {
+   "texto": "1472.",
+   "inicio": 10.59,
+   "fin": 11.38,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 11.83,
+   "fin": 12.01,
+   "corte": false
+  },
+  {
+   "texto": "fundó",
+   "inicio": 12.01,
+   "fin": 12.33,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.33,
+   "fin": 12.51,
+   "corte": false
+  },
+  {
+   "texto": "ciudad",
+   "inicio": 12.51,
+   "fin": 12.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.87,
+   "fin": 13.05,
+   "corte": false
+  },
+  {
+   "texto": "Siena",
+   "inicio": 13.06,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 13.37,
+   "fin": 13.64,
+   "corte": false
+  },
+  {
+   "texto": "prestar",
+   "inicio": 13.65,
+   "fin": 14.05,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 14.05,
+   "fin": 14.42,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 14.42,
+   "fin": 14.55,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 14.55,
+   "fin": 14.87,
+   "corte": false
+  },
+  {
+   "texto": "humilde",
+   "inicio": 14.87,
+   "fin": 15.28,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 15.28,
+   "fin": 15.5,
+   "corte": false
+  },
+  {
+   "texto": "cobrar",
+   "inicio": 15.51,
+   "fin": 15.87,
+   "corte": false
+  },
+  {
+   "texto": "intereses",
+   "inicio": 15.87,
+   "fin": 16.37,
+   "corte": false
+  },
+  {
+   "texto": "abusivos.",
+   "inicio": 16.37,
+   "fin": 16.82,
+   "corte": true
+  },
+  {
+   "texto": "Sobrevivió",
+   "inicio": 17.18,
+   "fin": 17.83,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.83,
+   "fin": 18.0,
+   "corte": false
+  },
+  {
+   "texto": "guerras,",
+   "inicio": 18.0,
+   "fin": 18.49,
+   "corte": false
+  },
+  {
+   "texto": "pestes,",
+   "inicio": 18.66,
+   "fin": 19.09,
+   "corte": false
+  },
+  {
+   "texto": "imperios",
+   "inicio": 19.09,
+   "fin": 19.64,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.64,
+   "fin": 19.8,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 19.8,
+   "fin": 19.96,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.96,
+   "fin": 20.18,
+   "corte": false
+  },
+  {
+   "texto": "unificación",
+   "inicio": 20.18,
+   "fin": 20.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.89,
+   "fin": 21.11,
+   "corte": false
+  },
+  {
+   "texto": "Italia.",
+   "inicio": 21.11,
+   "fin": 21.54,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 21.9,
+   "fin": 22.14,
+   "corte": false
+  },
+  {
+   "texto": "durante",
+   "inicio": 22.14,
+   "fin": 22.58,
+   "corte": false
+  },
+  {
+   "texto": "siglos",
+   "inicio": 22.58,
+   "fin": 22.96,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 22.97,
+   "fin": 23.16,
+   "corte": false
+  },
+  {
+   "texto": "orgullo",
+   "inicio": 23.16,
+   "fin": 23.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.59,
+   "fin": 23.79,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.79,
+   "fin": 23.98,
+   "corte": false
+  },
+  {
+   "texto": "ciudad.",
+   "inicio": 23.98,
+   "fin": 24.37,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 24.82,
+   "fin": 25.08,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 25.08,
+   "fin": 25.26,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 25.26,
+   "fin": 25.43,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 25.43,
+   "fin": 25.74,
+   "corte": false
+  },
+  {
+   "texto": "veintiuno",
+   "inicio": 25.74,
+   "fin": 26.22,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 26.22,
+   "fin": 26.49,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 26.49,
+   "fin": 26.88,
+   "corte": false
+  },
+  {
+   "texto": "problemas.",
+   "inicio": 26.88,
+   "fin": 27.37,
+   "corte": true
+  },
+  {
+   "texto": "Compró",
+   "inicio": 27.74,
+   "fin": 28.16,
+   "corte": false
+  },
+  {
+   "texto": "otro",
+   "inicio": 28.16,
+   "fin": 28.47,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 28.47,
+   "fin": 28.84,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 28.84,
+   "fin": 29.1,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 29.1,
+   "fin": 29.41,
+   "corte": false
+  },
+  {
+   "texto": "justo",
+   "inicio": 29.41,
+   "fin": 29.77,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 29.78,
+   "fin": 30.14,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.14,
+   "fin": 30.35,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 30.35,
+   "fin": 30.56,
+   "corte": false
+  },
+  {
+   "texto": "crisis",
+   "inicio": 30.56,
+   "fin": 30.97,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.97,
+   "fin": 31.18,
+   "corte": false
+  },
+  {
+   "texto": "2008,",
+   "inicio": 31.18,
+   "fin": 32.01,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 32.02,
+   "fin": 32.17,
+   "corte": false
+  },
+  {
+   "texto": "acumuló",
+   "inicio": 32.17,
+   "fin": 32.64,
+   "corte": false
+  },
+  {
+   "texto": "enormes",
+   "inicio": 32.64,
+   "fin": 33.11,
+   "corte": false
+  },
+  {
+   "texto": "pérdidas.",
+   "inicio": 33.11,
+   "fin": 33.63,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 34.05,
+   "fin": 34.25,
+   "corte": false
+  },
+  {
+   "texto": "2017,",
+   "inicio": 34.25,
+   "fin": 34.86,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.86,
+   "fin": 35.07,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 35.07,
+   "fin": 35.58,
+   "corte": false
+  },
+  {
+   "texto": "italiano",
+   "inicio": 35.58,
+   "fin": 36.09,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 36.09,
+   "fin": 36.39,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 36.39,
+   "fin": 36.65,
+   "corte": false
+  },
+  {
+   "texto": "rescatarlo",
+   "inicio": 36.65,
+   "fin": 37.26,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 37.26,
+   "fin": 37.51,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 37.51,
+   "fin": 37.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.87,
+   "fin": 38.07,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 38.07,
+   "fin": 38.58,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.58,
+   "fin": 38.78,
+   "corte": false
+  },
+  {
+   "texto": "euros.",
+   "inicio": 38.78,
+   "fin": 39.14,
+   "corte": true
+  },
+  {
+   "texto": "Aun",
+   "inicio": 39.57,
+   "fin": 39.81,
+   "corte": false
+  },
+  {
+   "texto": "así,",
+   "inicio": 39.81,
+   "fin": 40.05,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 40.05,
+   "fin": 40.61,
+   "corte": false
+  },
+  {
+   "texto": "abierto",
+   "inicio": 40.62,
+   "fin": 41.05,
+   "corte": false
+  },
+  {
+   "texto": "hoy.",
+   "inicio": 41.05,
+   "fin": 41.29,
+   "corte": true
+  },
+  {
+   "texto": "Ni",
+   "inicio": 41.78,
+   "fin": 41.96,
+   "corte": false
+  },
+  {
+   "texto": "500",
+   "inicio": 41.96,
+   "fin": 42.47,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 42.47,
+   "fin": 42.75,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.75,
+   "fin": 42.93,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 42.93,
+   "fin": 43.39,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 43.39,
+   "fin": 43.58,
+   "corte": false
+  },
+  {
+   "texto": "protegen",
+   "inicio": 43.58,
+   "fin": 44.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.04,
+   "fin": 44.22,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 44.22,
+   "fin": 44.45,
+   "corte": false
+  },
+  {
+   "texto": "mala",
+   "inicio": 44.46,
+   "fin": 44.73,
+   "corte": false
+  },
+  {
+   "texto": "decisión.",
+   "inicio": 44.73,
+   "fin": 45.19,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuántos",
+   "inicio": 45.72,
+   "fin": 46.07,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 46.08,
+   "fin": 46.31,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 46.31,
+   "fin": 46.59,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 46.59,
+   "fin": 46.75,
+   "corte": false
+  },
+  {
+   "texto": "banco?",
+   "inicio": 46.75,
+   "fin": 47.03,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El banco más antiguo del mundo que sigue abierto tiene más de 550 años.",
+   "inicio": 0.0,
+   "fin": 5.4
+  },
+  {
+   "texto": "Se llama Monte dei Paschi di Siena, y nació en Italia en 1472.",
+   "inicio": 5.82,
+   "fin": 11.38
+  },
+  {
+   "texto": "Lo fundó la ciudad de Siena para prestar dinero a gente humilde sin cobrar intereses abusivos.",
+   "inicio": 11.83,
+   "fin": 16.82
+  },
+  {
+   "texto": "Sobrevivió a guerras, pestes, imperios y a la unificación de Italia.",
+   "inicio": 17.18,
+   "fin": 21.54
+  },
+  {
+   "texto": "Fue durante siglos el orgullo de la ciudad.",
+   "inicio": 21.9,
+   "fin": 24.37
+  },
+  {
+   "texto": "Pero en el siglo veintiuno tuvo grandes problemas.",
+   "inicio": 24.82,
+   "fin": 27.37
+  },
+  {
+   "texto": "Compró otro banco muy caro justo antes de la crisis de 2008, y acumuló enormes pérdidas.",
+   "inicio": 27.74,
+   "fin": 33.63
+  },
+  {
+   "texto": "En 2017, el gobierno italiano tuvo que rescatarlo con miles de millones de euros.",
+   "inicio": 34.05,
+   "fin": 39.14
+  },
+  {
+   "texto": "Aun así, sigue abierto hoy.",
+   "inicio": 39.57,
+   "fin": 41.29
+  },
+  {
+   "texto": "Ni 500 años de historia te protegen de una mala decisión.",
+   "inicio": 41.78,
+   "fin": 45.19
+  },
+  {
+   "texto": "¿Cuántos años tiene tu banco?",
+   "inicio": 45.72,
+   "fin": 47.03
+  }
+ ],
+ "duracion": 47.31,
+ "voz": "narraciones/monte-paschi.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El banco de",
+    "550 AÑOS"
+   ],
+   "resaltar": "AÑOS",
+   "img": {
+    "src": "ia/fd/palacio-siena.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Nace en Siena en",
+   "valor": 1472,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Monte dei Paschi",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/palacio-siena.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/c-banco-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Préstamos",
+   "sub": "a gente humilde"
+  },
+  {
+   "tipo": "lista",
+   "frase": 3,
+   "titulo": "Sobrevivió a…",
+   "items": [
+    {
+     "texto": "Guerras",
+     "img": "ia/s16/n-cañones.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Pestes",
+     "img": "ia/s16/c-persona-alarmada.png",
+     "en": 0.9
+    },
+    {
+     "texto": "Imperios",
+     "img": "ia/s16/n-rey-deudas.png",
+     "en": 1.8
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/palacio-siena.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Orgullo",
+   "sub": "de la ciudad"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/nube-rayo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Siglo XXI:",
+   "sub": "problemas"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Compra cara antes de la crisis de",
+   "valor": 2008,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "enormes pérdidas",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/c-flecha-roja-cae.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Rescate del Estado en",
+   "valor": 2017,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "miles de millones de euros",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/c-salvavidas-banco.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-banco-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sigue",
+   "sub": "abierto"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-dos-caminos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una mala decisión",
+   "sub": "pesa más que la historia"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuántos años tiene tu banco?"
+  }
+ ]
+}

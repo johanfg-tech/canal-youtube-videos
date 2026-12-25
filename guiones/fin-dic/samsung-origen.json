@@ -1,0 +1,911 @@
+{
+ "palabras": [
+  {
+   "texto": "Samsung",
+   "inicio": 0.0,
+   "fin": 0.46,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 0.46,
+   "fin": 0.87,
+   "corte": false
+  },
+  {
+   "texto": "vendiendo",
+   "inicio": 0.87,
+   "fin": 1.43,
+   "corte": false
+  },
+  {
+   "texto": "pescado",
+   "inicio": 1.43,
+   "fin": 1.88,
+   "corte": false
+  },
+  {
+   "texto": "seco",
+   "inicio": 1.88,
+   "fin": 2.19,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 2.19,
+   "fin": 2.34,
+   "corte": false
+  },
+  {
+   "texto": "fideos.",
+   "inicio": 2.34,
+   "fin": 2.75,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.05,
+   "fin": 3.27,
+   "corte": false
+  },
+  {
+   "texto": "1938,",
+   "inicio": 3.28,
+   "fin": 3.94,
+   "corte": false
+  },
+  {
+   "texto": "Lee",
+   "inicio": 3.94,
+   "fin": 4.22,
+   "corte": false
+  },
+  {
+   "texto": "Byung-chul",
+   "inicio": 4.22,
+   "fin": 4.83,
+   "corte": false
+  },
+  {
+   "texto": "abrió",
+   "inicio": 4.83,
+   "fin": 5.22,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 5.22,
+   "fin": 5.49,
+   "corte": false
+  },
+  {
+   "texto": "pequeña",
+   "inicio": 5.5,
+   "fin": 5.99,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 6.0,
+   "fin": 6.49,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.5,
+   "fin": 6.72,
+   "corte": false
+  },
+  {
+   "texto": "comercio",
+   "inicio": 6.72,
+   "fin": 7.27,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.27,
+   "fin": 7.49,
+   "corte": false
+  },
+  {
+   "texto": "Daegu,",
+   "inicio": 7.49,
+   "fin": 7.88,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.88,
+   "fin": 8.27,
+   "corte": false
+  },
+  {
+   "texto": "Corea.",
+   "inicio": 8.27,
+   "fin": 8.66,
+   "corte": true
+  },
+  {
+   "texto": "Vendía",
+   "inicio": 8.91,
+   "fin": 9.35,
+   "corte": false
+  },
+  {
+   "texto": "pescado",
+   "inicio": 9.35,
+   "fin": 9.84,
+   "corte": false
+  },
+  {
+   "texto": "seco,",
+   "inicio": 9.84,
+   "fin": 10.16,
+   "corte": false
+  },
+  {
+   "texto": "verduras",
+   "inicio": 10.16,
+   "fin": 10.71,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.71,
+   "fin": 10.87,
+   "corte": false
+  },
+  {
+   "texto": "fideos",
+   "inicio": 10.87,
+   "fin": 11.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.31,
+   "fin": 11.52,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.53,
+   "fin": 11.74,
+   "corte": false
+  },
+  {
+   "texto": "zona.",
+   "inicio": 11.74,
+   "fin": 12.07,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 12.4,
+   "fin": 12.6,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 12.6,
+   "fin": 12.98,
+   "corte": false
+  },
+  {
+   "texto": "Samsung",
+   "inicio": 12.98,
+   "fin": 13.41,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 13.42,
+   "fin": 13.95,
+   "corte": false
+  },
+  {
+   "texto": "tres",
+   "inicio": 13.95,
+   "fin": 14.39,
+   "corte": false
+  },
+  {
+   "texto": "estrellas,",
+   "inicio": 14.39,
+   "fin": 14.92,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 14.92,
+   "fin": 15.07,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 15.07,
+   "fin": 15.6,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.6,
+   "fin": 15.84,
+   "corte": false
+  },
+  {
+   "texto": "fuera",
+   "inicio": 15.85,
+   "fin": 16.18,
+   "corte": false
+  },
+  {
+   "texto": "grande",
+   "inicio": 16.18,
+   "fin": 16.57,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 16.57,
+   "fin": 16.71,
+   "corte": false
+  },
+  {
+   "texto": "duradera.",
+   "inicio": 16.71,
+   "fin": 17.19,
+   "corte": true
+  },
+  {
+   "texto": "Después",
+   "inicio": 17.65,
+   "fin": 18.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.04,
+   "fin": 18.22,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 18.22,
+   "fin": 18.4,
+   "corte": false
+  },
+  {
+   "texto": "guerra",
+   "inicio": 18.4,
+   "fin": 18.75,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.75,
+   "fin": 18.92,
+   "corte": false
+  },
+  {
+   "texto": "Corea,",
+   "inicio": 18.92,
+   "fin": 19.23,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 19.23,
+   "fin": 19.41,
+   "corte": false
+  },
+  {
+   "texto": "metió",
+   "inicio": 19.41,
+   "fin": 19.72,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 19.72,
+   "fin": 19.89,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 19.89,
+   "fin": 20.07,
+   "corte": false
+  },
+  {
+   "texto": "azúcar,",
+   "inicio": 20.07,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.42,
+   "fin": 20.6,
+   "corte": false
+  },
+  {
+   "texto": "lana",
+   "inicio": 20.6,
+   "fin": 20.86,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.86,
+   "fin": 20.99,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 20.99,
+   "fin": 21.21,
+   "corte": false
+  },
+  {
+   "texto": "seguros.",
+   "inicio": 21.21,
+   "fin": 21.61,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 21.84,
+   "fin": 22.06,
+   "corte": false
+  },
+  {
+   "texto": "1969",
+   "inicio": 22.06,
+   "fin": 22.71,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 22.71,
+   "fin": 23.03,
+   "corte": false
+  },
+  {
+   "texto": "Samsung",
+   "inicio": 23.03,
+   "fin": 23.52,
+   "corte": false
+  },
+  {
+   "texto": "Electronics,",
+   "inicio": 23.52,
+   "fin": 24.23,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.23,
+   "fin": 24.5,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 24.5,
+   "fin": 24.93,
+   "corte": false
+  },
+  {
+   "texto": "haciendo",
+   "inicio": 24.94,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "televisores",
+   "inicio": 25.48,
+   "fin": 26.18,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 26.18,
+   "fin": 26.4,
+   "corte": false
+  },
+  {
+   "texto": "blanco",
+   "inicio": 26.4,
+   "fin": 26.84,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 26.84,
+   "fin": 27.0,
+   "corte": false
+  },
+  {
+   "texto": "negro.",
+   "inicio": 27.0,
+   "fin": 27.38,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 27.91,
+   "fin": 28.12,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 28.12,
+   "fin": 28.33,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 28.33,
+   "fin": 28.59,
+   "corte": false
+  },
+  {
+   "texto": "invirtió",
+   "inicio": 28.59,
+   "fin": 29.01,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.01,
+   "fin": 29.18,
+   "corte": false
+  },
+  {
+   "texto": "chips",
+   "inicio": 29.18,
+   "fin": 29.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.48,
+   "fin": 29.65,
+   "corte": false
+  },
+  {
+   "texto": "memoria,",
+   "inicio": 29.65,
+   "fin": 30.21,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 30.22,
+   "fin": 30.7,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 30.71,
+   "fin": 31.0,
+   "corte": false
+  },
+  {
+   "texto": "creían",
+   "inicio": 31.0,
+   "fin": 31.34,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.34,
+   "fin": 31.51,
+   "corte": false
+  },
+  {
+   "texto": "ellos.",
+   "inicio": 31.51,
+   "fin": 31.81,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 32.13,
+   "fin": 32.35,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 32.35,
+   "fin": 32.53,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 32.53,
+   "fin": 32.88,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.88,
+   "fin": 33.06,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.06,
+   "fin": 33.28,
+   "corte": false
+  },
+  {
+   "texto": "mayores",
+   "inicio": 33.28,
+   "fin": 33.68,
+   "corte": false
+  },
+  {
+   "texto": "fabricantes",
+   "inicio": 33.68,
+   "fin": 34.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.26,
+   "fin": 34.44,
+   "corte": false
+  },
+  {
+   "texto": "móviles",
+   "inicio": 34.44,
+   "fin": 34.84,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.84,
+   "fin": 34.97,
+   "corte": false
+  },
+  {
+   "texto": "chips",
+   "inicio": 34.97,
+   "fin": 35.28,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 35.28,
+   "fin": 35.51,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 35.51,
+   "fin": 35.82,
+   "corte": true
+  },
+  {
+   "texto": "De",
+   "inicio": 36.11,
+   "fin": 36.33,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 36.33,
+   "fin": 36.6,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 36.6,
+   "fin": 37.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.03,
+   "fin": 37.25,
+   "corte": false
+  },
+  {
+   "texto": "pescado",
+   "inicio": 37.25,
+   "fin": 37.74,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 37.74,
+   "fin": 37.9,
+   "corte": false
+  },
+  {
+   "texto": "gigante",
+   "inicio": 37.9,
+   "fin": 38.39,
+   "corte": false
+  },
+  {
+   "texto": "tecnológico.",
+   "inicio": 38.39,
+   "fin": 39.1,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 39.36,
+   "fin": 39.61,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 39.61,
+   "fin": 40.05,
+   "corte": false
+  },
+  {
+   "texto": "empresas",
+   "inicio": 40.06,
+   "fin": 40.55,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 40.55,
+   "fin": 41.0,
+   "corte": false
+  },
+  {
+   "texto": "empiezan",
+   "inicio": 41.0,
+   "fin": 41.49,
+   "corte": false
+  },
+  {
+   "texto": "pequeñas.",
+   "inicio": 41.49,
+   "fin": 41.99,
+   "corte": true
+  },
+  {
+   "texto": "¿Tienes",
+   "inicio": 42.48,
+   "fin": 42.77,
+   "corte": false
+  },
+  {
+   "texto": "algún",
+   "inicio": 42.77,
+   "fin": 43.03,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 43.03,
+   "fin": 43.4,
+   "corte": false
+  },
+  {
+   "texto": "Samsung?",
+   "inicio": 43.4,
+   "fin": 43.73,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Samsung empezó vendiendo pescado seco y fideos.",
+   "inicio": 0.0,
+   "fin": 2.75
+  },
+  {
+   "texto": "En 1938, Lee Byung-chul abrió una pequeña empresa de comercio en Daegu, en Corea.",
+   "inicio": 3.05,
+   "fin": 8.66
+  },
+  {
+   "texto": "Vendía pescado seco, verduras y fideos de la zona.",
+   "inicio": 8.91,
+   "fin": 12.07
+  },
+  {
+   "texto": "El nombre Samsung significa tres estrellas, y quería que fuera grande y duradera.",
+   "inicio": 12.4,
+   "fin": 17.19
+  },
+  {
+   "texto": "Después de la guerra de Corea, se metió en el azúcar, la lana y los seguros.",
+   "inicio": 17.65,
+   "fin": 21.61
+  },
+  {
+   "texto": "En 1969 creó Samsung Electronics, que empezó haciendo televisores en blanco y negro.",
+   "inicio": 21.84,
+   "fin": 27.38
+  },
+  {
+   "texto": "Con los años, invirtió en chips de memoria, cuando pocos creían en ellos.",
+   "inicio": 27.91,
+   "fin": 31.81
+  },
+  {
+   "texto": "Hoy es uno de los mayores fabricantes de móviles y chips del mundo.",
+   "inicio": 32.13,
+   "fin": 35.82
+  },
+  {
+   "texto": "De una tienda de pescado a gigante tecnológico.",
+   "inicio": 36.11,
+   "fin": 39.1
+  },
+  {
+   "texto": "Las grandes empresas también empiezan pequeñas.",
+   "inicio": 39.36,
+   "fin": 41.99
+  },
+  {
+   "texto": "¿Tienes algún producto Samsung?",
+   "inicio": 42.48,
+   "fin": 43.73
+  }
+ ],
+ "duracion": 43.89,
+ "voz": "narraciones/samsung-origen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Empezó con",
+    "PESCADO seco"
+   ],
+   "resaltar": "PESCADO",
+   "img": {
+    "src": "ia/fd/pescado-seco.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Daegu, Corea,",
+   "valor": 1938,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Lee Byung-chul",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/tienda-1938.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "lista",
+   "frase": 2,
+   "titulo": "Vendía",
+   "items": [
+    {
+     "texto": "Pescado seco",
+     "img": "ia/fd/pescado-seco.png",
+     "en": 0.2
+    },
+    {
+     "texto": "Verduras",
+     "img": "ia/fd/tomate.png",
+     "en": 0.9
+    },
+    {
+     "texto": "Fideos",
+     "img": "ia/fd/bloque-fideos.png",
+     "en": 1.6
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/n-estrellas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Samsung",
+   "sub": "«tres estrellas»"
+  },
+  {
+   "tipo": "lista",
+   "frase": 4,
+   "titulo": "Después",
+   "items": [
+    {
+     "texto": "Azúcar",
+     "img": "ia/s16/k-saco-ayuda.png",
+     "en": 0.6
+    },
+    {
+     "texto": "Lana",
+     "img": "ia/s16/n-ovejas.png",
+     "en": 1.3
+    },
+    {
+     "texto": "Seguros",
+     "img": "ia/s16/contrato.png",
+     "en": 2.0
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Samsung Electronics,",
+   "valor": 1969,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "televisores en blanco y negro",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/televisor-bn.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/chip.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Chips de memoria",
+   "sub": "cuando pocos creían"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s24/movil-moderno.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Gigante",
+   "sub": "de móviles y chips"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-cohete-sube.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "De una tienda",
+   "sub": "a gigante"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-planta-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Todos empiezan",
+   "sub": "pequeños"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tienes algo Samsung?"
+  }
+ ]
+}

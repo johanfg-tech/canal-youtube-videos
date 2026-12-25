@@ -1,0 +1,846 @@
+{
+ "palabras": [
+  {
+   "texto": "Romper",
+   "inicio": 0.0,
+   "fin": 0.36,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 0.36,
+   "fin": 0.59,
+   "corte": false
+  },
+  {
+   "texto": "ventana",
+   "inicio": 0.59,
+   "fin": 1.0,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 1.0,
+   "fin": 1.18,
+   "corte": false
+  },
+  {
+   "texto": "ayuda",
+   "inicio": 1.18,
+   "fin": 1.5,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 1.5,
+   "fin": 1.64,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.64,
+   "fin": 1.82,
+   "corte": false
+  },
+  {
+   "texto": "economía,",
+   "inicio": 1.82,
+   "fin": 2.27,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 2.28,
+   "fin": 2.87,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 2.87,
+   "fin": 3.05,
+   "corte": false
+  },
+  {
+   "texto": "parezca.",
+   "inicio": 3.05,
+   "fin": 3.46,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.67,
+   "fin": 3.89,
+   "corte": false
+  },
+  {
+   "texto": "1850,",
+   "inicio": 3.9,
+   "fin": 4.57,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.57,
+   "fin": 4.79,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 4.79,
+   "fin": 5.59,
+   "corte": false
+  },
+  {
+   "texto": "francés",
+   "inicio": 5.59,
+   "fin": 6.09,
+   "corte": false
+  },
+  {
+   "texto": "Frédéric",
+   "inicio": 6.1,
+   "fin": 6.66,
+   "corte": false
+  },
+  {
+   "texto": "Bastiat",
+   "inicio": 6.66,
+   "fin": 7.16,
+   "corte": false
+  },
+  {
+   "texto": "contó",
+   "inicio": 7.16,
+   "fin": 7.69,
+   "corte": false
+  },
+  {
+   "texto": "esta",
+   "inicio": 7.69,
+   "fin": 8.02,
+   "corte": false
+  },
+  {
+   "texto": "historia.",
+   "inicio": 8.02,
+   "fin": 8.58,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 8.88,
+   "fin": 9.06,
+   "corte": false
+  },
+  {
+   "texto": "niño",
+   "inicio": 9.06,
+   "fin": 9.33,
+   "corte": false
+  },
+  {
+   "texto": "rompe",
+   "inicio": 9.33,
+   "fin": 9.64,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 9.64,
+   "fin": 9.82,
+   "corte": false
+  },
+  {
+   "texto": "ventana",
+   "inicio": 9.82,
+   "fin": 10.22,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.22,
+   "fin": 10.4,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.4,
+   "fin": 10.63,
+   "corte": false
+  },
+  {
+   "texto": "tienda.",
+   "inicio": 10.63,
+   "fin": 10.98,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 11.35,
+   "fin": 11.54,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 11.54,
+   "fin": 11.88,
+   "corte": false
+  },
+  {
+   "texto": "dice:",
+   "inicio": 11.88,
+   "fin": 12.34,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 12.34,
+   "fin": 12.58,
+   "corte": false
+  },
+  {
+   "texto": "bien,",
+   "inicio": 12.58,
+   "fin": 12.87,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 12.87,
+   "fin": 13.11,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.11,
+   "fin": 13.3,
+   "corte": false
+  },
+  {
+   "texto": "cristalero",
+   "inicio": 13.31,
+   "fin": 13.88,
+   "corte": false
+  },
+  {
+   "texto": "tendrá",
+   "inicio": 13.88,
+   "fin": 14.27,
+   "corte": false
+  },
+  {
+   "texto": "trabajo.",
+   "inicio": 14.27,
+   "fin": 14.7,
+   "corte": true
+  },
+  {
+   "texto": "Eso",
+   "inicio": 15.21,
+   "fin": 15.39,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 15.39,
+   "fin": 15.53,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 15.53,
+   "fin": 15.67,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.67,
+   "fin": 15.85,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 15.85,
+   "fin": 15.99,
+   "corte": false
+  },
+  {
+   "texto": "ve.",
+   "inicio": 15.99,
+   "fin": 16.38,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 16.53,
+   "fin": 16.77,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 16.78,
+   "fin": 16.98,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 16.98,
+   "fin": 17.22,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 17.22,
+   "fin": 17.43,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 17.43,
+   "fin": 17.59,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 17.59,
+   "fin": 17.75,
+   "corte": false
+  },
+  {
+   "texto": "ve:",
+   "inicio": 17.75,
+   "fin": 18.37,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 18.37,
+   "fin": 18.57,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 18.57,
+   "fin": 18.77,
+   "corte": false
+  },
+  {
+   "texto": "dinero,",
+   "inicio": 18.77,
+   "fin": 19.22,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 19.22,
+   "fin": 19.39,
+   "corte": false
+  },
+  {
+   "texto": "tendero",
+   "inicio": 19.39,
+   "fin": 19.75,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 19.75,
+   "fin": 19.91,
+   "corte": false
+  },
+  {
+   "texto": "iba",
+   "inicio": 19.92,
+   "fin": 20.12,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 20.12,
+   "fin": 20.24,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 20.24,
+   "fin": 20.61,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 20.61,
+   "fin": 20.85,
+   "corte": false
+  },
+  {
+   "texto": "zapatos.",
+   "inicio": 20.85,
+   "fin": 21.22,
+   "corte": true
+  },
+  {
+   "texto": "Ahora",
+   "inicio": 21.55,
+   "fin": 21.85,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 21.85,
+   "fin": 22.02,
+   "corte": false
+  },
+  {
+   "texto": "cristalero",
+   "inicio": 22.03,
+   "fin": 22.54,
+   "corte": false
+  },
+  {
+   "texto": "gana,",
+   "inicio": 22.54,
+   "fin": 23.07,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 23.08,
+   "fin": 23.33,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.33,
+   "fin": 23.51,
+   "corte": false
+  },
+  {
+   "texto": "zapatero",
+   "inicio": 23.51,
+   "fin": 23.94,
+   "corte": false
+  },
+  {
+   "texto": "pierde.",
+   "inicio": 23.94,
+   "fin": 24.28,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 24.59,
+   "fin": 24.72,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 24.72,
+   "fin": 24.9,
+   "corte": false
+  },
+  {
+   "texto": "tendero,",
+   "inicio": 24.9,
+   "fin": 25.31,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 25.31,
+   "fin": 25.63,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 25.64,
+   "fin": 25.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.86,
+   "fin": 26.04,
+   "corte": false
+  },
+  {
+   "texto": "ventana",
+   "inicio": 26.04,
+   "fin": 26.45,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 26.45,
+   "fin": 26.58,
+   "corte": false
+  },
+  {
+   "texto": "zapatos,",
+   "inicio": 26.58,
+   "fin": 27.22,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 27.22,
+   "fin": 27.49,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 27.49,
+   "fin": 27.81,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.81,
+   "fin": 27.99,
+   "corte": false
+  },
+  {
+   "texto": "ventana.",
+   "inicio": 27.99,
+   "fin": 28.39,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 28.77,
+   "fin": 28.95,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 28.95,
+   "fin": 29.28,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.28,
+   "fin": 29.47,
+   "corte": false
+  },
+  {
+   "texto": "falacia",
+   "inicio": 29.47,
+   "fin": 29.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.89,
+   "fin": 30.08,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 30.08,
+   "fin": 30.27,
+   "corte": false
+  },
+  {
+   "texto": "ventana",
+   "inicio": 30.27,
+   "fin": 30.69,
+   "corte": false
+  },
+  {
+   "texto": "rota.",
+   "inicio": 30.69,
+   "fin": 30.97,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 31.38,
+   "fin": 31.59,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 31.59,
+   "fin": 31.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.8,
+   "fin": 31.97,
+   "corte": false
+  },
+  {
+   "texto": "destrucción",
+   "inicio": 31.97,
+   "fin": 32.52,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 32.52,
+   "fin": 32.69,
+   "corte": false
+  },
+  {
+   "texto": "crea",
+   "inicio": 32.69,
+   "fin": 32.94,
+   "corte": false
+  },
+  {
+   "texto": "riqueza,",
+   "inicio": 32.94,
+   "fin": 33.5,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 33.5,
+   "fin": 33.83,
+   "corte": false
+  },
+  {
+   "texto": "genere",
+   "inicio": 33.83,
+   "fin": 34.17,
+   "corte": false
+  },
+  {
+   "texto": "trabajo.",
+   "inicio": 34.17,
+   "fin": 34.55,
+   "corte": true
+  },
+  {
+   "texto": "¿Habías",
+   "inicio": 34.89,
+   "fin": 35.26,
+   "corte": false
+  },
+  {
+   "texto": "oído",
+   "inicio": 35.26,
+   "fin": 35.53,
+   "corte": false
+  },
+  {
+   "texto": "esta",
+   "inicio": 35.53,
+   "fin": 35.81,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 35.81,
+   "fin": 36.09,
+   "corte": false
+  },
+  {
+   "texto": "antes?",
+   "inicio": 36.09,
+   "fin": 36.41,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Romper una ventana no ayuda a la economía, aunque lo parezca.",
+   "inicio": 0.0,
+   "fin": 3.46
+  },
+  {
+   "texto": "En 1850, el economista francés Frédéric Bastiat contó esta historia.",
+   "inicio": 3.67,
+   "fin": 8.58
+  },
+  {
+   "texto": "Un niño rompe la ventana de una tienda.",
+   "inicio": 8.88,
+   "fin": 10.98
+  },
+  {
+   "texto": "La gente dice: qué bien, así el cristalero tendrá trabajo.",
+   "inicio": 11.35,
+   "fin": 14.7
+  },
+  {
+   "texto": "Eso es lo que se ve.",
+   "inicio": 15.21,
+   "fin": 16.38
+  },
+  {
+   "texto": "Pero hay algo que no se ve: con ese dinero, el tendero se iba a comprar unos zapatos.",
+   "inicio": 16.53,
+   "fin": 21.22
+  },
+  {
+   "texto": "Ahora el cristalero gana, pero el zapatero pierde.",
+   "inicio": 21.55,
+   "fin": 24.28
+  },
+  {
+   "texto": "Y el tendero, en vez de ventana y zapatos, solo tiene la ventana.",
+   "inicio": 24.59,
+   "fin": 28.39
+  },
+  {
+   "texto": "Se llama la falacia de la ventana rota.",
+   "inicio": 28.77,
+   "fin": 30.97
+  },
+  {
+   "texto": "Por eso la destrucción no crea riqueza, aunque genere trabajo.",
+   "inicio": 31.38,
+   "fin": 34.55
+  },
+  {
+   "texto": "¿Habías oído esta idea antes?",
+   "inicio": 34.89,
+   "fin": 36.41
+  }
+ ],
+ "duracion": 36.6,
+ "voz": "narraciones/ventana-rota.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Romper una ventana",
+    "NO ayuda"
+   ],
+   "resaltar": "NO",
+   "img": {
+    "src": "ia/fd/escaparate-roto.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Frédéric Bastiat,",
+   "valor": 1850,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "economista francés",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/a-escribiendo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/escaparate-roto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un niño rompe",
+   "sub": "un escaparate"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/cristalero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«¡Qué bien!",
+   "sub": "trabajo para el cristalero»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/cristalero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo que",
+   "sub": "se ve"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/zapatos-nuevos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo que no se ve:",
+   "sub": "los zapatos que no compró"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 6,
+   "titulo": "Uno gana, otro pierde",
+   "a": {
+    "etiqueta": "Cristalero",
+    "valor": "gana",
+    "altura": 0.7,
+    "color": "#2ee59d",
+    "img": "ia/fd/cristalero.png"
+   },
+   "b": {
+    "etiqueta": "Zapatero",
+    "valor": "pierde",
+    "altura": 0.25,
+    "color": "#ff5d5d",
+    "img": "ia/fd/zapatos-nuevos.png"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 7,
+   "titulo": "El tendero",
+   "a": {
+    "etiqueta": "Antes",
+    "valor": "ventana + zapatos",
+    "altura": 0.8,
+    "color": "#2ee59d",
+    "img": "ia/fd/zapatos-nuevos.png"
+   },
+   "b": {
+    "etiqueta": "Ahora",
+    "valor": "solo ventana",
+    "altura": 0.4,
+    "color": "#ff5d5d",
+    "img": "ia/fd/escaparate-roto.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/escaparate-roto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La falacia",
+   "sub": "de la ventana rota"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/k-ciudad-ruinas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Destruir",
+   "sub": "no crea riqueza"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Conocías esta idea?"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El 20 % hace",
+   "el 80 %"
+  ],
+  "resaltar": "80 %",
+  "img": {
+   "src": "ia/fd/vaina-guisantes.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/a-escribiendo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Vilfredo Pareto",
+  "sub": "economista italiano"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 2,
+  "titulo": "Tierra en Italia",
+  "a": {
+   "etiqueta": "20 % de la gente",
+   "valor": "80 % tierra",
+   "altura": 0.8,
+   "color": "#ffd23f",
+   "img": "ia/s16/k-campesino-tierra.png"
+  },
+  "b": {
+   "etiqueta": "80 % de la gente",
+   "valor": "20 % tierra",
+   "altura": 0.2,
+   "color": "#ff5d5d",
+   "img": "ia/s16/k-aldea-pobre.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/vaina-guisantes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Su huerto:",
+  "sub": "pocas plantas, muchos guisantes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/huerto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La proporción",
+  "sub": "se repite"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-montana-dolares.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pocos clientes",
+  "sub": "la mayoría de las ventas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/cartera-gastos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pocos gastos",
+  "sub": "casi todo tu dinero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/a-balanza-duda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No siempre",
+  "sub": "80 y 20 exactos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Truco:",
+  "sub": "empieza por los grandes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Poco cambio",
+  "sub": "gran resultado"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuál es tu mayor gasto?"
+ }
+]

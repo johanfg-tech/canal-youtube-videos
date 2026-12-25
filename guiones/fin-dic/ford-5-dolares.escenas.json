@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Duplicó sueldos",
+   "y GANÓ más"
+  ],
+  "resaltar": "GANÓ",
+  "img": {
+   "src": "ia/fd/coche-modelo-t.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Fábricas de Ford,",
+  "valor": 1913,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "la gente se iba",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/cadena-montaje.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/cadena-montaje.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Trabajo duro",
+  "sub": "y aburrido"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Sueldo al día en 1914",
+  "valor": 5,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/fajo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-montana-dolares.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Casi",
+  "sub": "el doble"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Jornada de",
+  "valor": 8,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " h",
+  "etiqueta": "horas",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/k-reloj-pared.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/cola-obreros.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Miles",
+  "sub": "hacen cola"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Menos rotación",
+  "sub": "menos costes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/coche-modelo-t.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los obreros",
+  "sub": "compran coches"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pagar bien",
+  "sub": "puede ser negocio"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cambiarías por el doble?"
+ }
+]

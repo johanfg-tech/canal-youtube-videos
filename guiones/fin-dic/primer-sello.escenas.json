@@ -1,0 +1,125 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Pagaba",
+   "quien RECIBÍA"
+  ],
+  "resaltar": "RECIBÍA",
+  "img": {
+   "src": "ia/fd/carta-antigua.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/carta-antigua.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Precio según",
+  "sub": "distancia y hojas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/g-hombre-enfadado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Caro",
+  "sub": "y lo rechazaban"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/m-lupa-letra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Trucos:",
+  "sub": "mensajes en el sobre"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/a-escribiendo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Rowland Hill",
+  "sub": "una idea sencilla"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/sello-negro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un penique fijo",
+  "sub": "lo paga quien envía"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Nace el Penny Black en",
+  "valor": 1840,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "el primer sello",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/sello-negro.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/cartero-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Correo barato",
+  "sub": "cartas disparadas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-mapa-europa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Otros países",
+  "sub": "lo copian"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/m-bombilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una idea simple",
+  "sub": "cambia un negocio"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuándo enviaste tu última carta?"
+ }
+]

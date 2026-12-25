@@ -1,0 +1,149 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El banco de",
+   "550 AÑOS"
+  ],
+  "resaltar": "AÑOS",
+  "img": {
+   "src": "ia/fd/palacio-siena.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Nace en Siena en",
+  "valor": 1472,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Monte dei Paschi",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/palacio-siena.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/c-banco-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Préstamos",
+  "sub": "a gente humilde"
+ },
+ {
+  "tipo": "lista",
+  "frase": 3,
+  "titulo": "Sobrevivió a…",
+  "items": [
+   {
+    "texto": "Guerras",
+    "img": "ia/s16/n-cañones.png",
+    "enFrase": 3,
+    "mas": 0.3
+   },
+   {
+    "texto": "Pestes",
+    "img": "ia/s16/c-persona-alarmada.png",
+    "enFrase": 3,
+    "mas": 0.9
+   },
+   {
+    "texto": "Imperios",
+    "img": "ia/s16/n-rey-deudas.png",
+    "enFrase": 3,
+    "mas": 1.8
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/palacio-siena.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Orgullo",
+  "sub": "de la ciudad"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/nube-rayo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Siglo XXI:",
+  "sub": "problemas"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Compra cara antes de la crisis de",
+  "valor": 2008,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "enormes pérdidas",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/c-flecha-roja-cae.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Rescate del Estado en",
+  "valor": 2017,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "miles de millones de euros",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/c-salvavidas-banco.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-banco-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sigue",
+  "sub": "abierto"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-dos-caminos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una mala decisión",
+  "sub": "pesa más que la historia"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuántos años tiene tu banco?"
+ }
+]

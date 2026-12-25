@@ -1,0 +1,141 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Romper una ventana",
+   "NO ayuda"
+  ],
+  "resaltar": "NO",
+  "img": {
+   "src": "ia/fd/escaparate-roto.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Frédéric Bastiat,",
+  "valor": 1850,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "economista francés",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/a-escribiendo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/escaparate-roto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un niño rompe",
+  "sub": "un escaparate"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/cristalero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«¡Qué bien!",
+  "sub": "trabajo para el cristalero»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/cristalero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo que",
+  "sub": "se ve"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/zapatos-nuevos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo que no se ve:",
+  "sub": "los zapatos que no compró"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 6,
+  "titulo": "Uno gana, otro pierde",
+  "a": {
+   "etiqueta": "Cristalero",
+   "valor": "gana",
+   "altura": 0.7,
+   "color": "#2ee59d",
+   "img": "ia/fd/cristalero.png"
+  },
+  "b": {
+   "etiqueta": "Zapatero",
+   "valor": "pierde",
+   "altura": 0.25,
+   "color": "#ff5d5d",
+   "img": "ia/fd/zapatos-nuevos.png"
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 7,
+  "titulo": "El tendero",
+  "a": {
+   "etiqueta": "Antes",
+   "valor": "ventana + zapatos",
+   "altura": 0.8,
+   "color": "#2ee59d",
+   "img": "ia/fd/zapatos-nuevos.png"
+  },
+  "b": {
+   "etiqueta": "Ahora",
+   "valor": "solo ventana",
+   "altura": 0.4,
+   "color": "#ff5d5d",
+   "img": "ia/fd/escaparate-roto.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/escaparate-roto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La falacia",
+  "sub": "de la ventana rota"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/k-ciudad-ruinas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Destruir",
+  "sub": "no crea riqueza"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Conocías esta idea?"
+ }
+]

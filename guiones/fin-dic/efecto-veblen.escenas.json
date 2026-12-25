@@ -1,0 +1,139 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Más caro,",
+   "MÁS ventas"
+  ],
+  "resaltar": "MÁS",
+  "img": {
+   "src": "ia/s16/bolsa-lujo.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Normalmente",
+  "sub": "sube el precio, bajan ventas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/bolsa-lujo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Con el lujo",
+  "sub": "pasa lo contrario"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-escribiendo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Efecto Veblen",
+  "sub": "Thorstein Veblen"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Consumo ostentoso,",
+  "valor": 1899,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "comprar para que te vean",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/reloj-lujo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "lista",
+  "frase": 5,
+  "titulo": "No se compran por lo que hacen",
+  "items": [
+   {
+    "texto": "Un bolso",
+    "img": "ia/s16/bolsa-lujo.png",
+    "enFrase": 5,
+    "mas": 0.2
+   },
+   {
+    "texto": "Un reloj",
+    "img": "ia/fd/reloj-lujo.png",
+    "enFrase": 5,
+    "mas": 1.0
+   },
+   {
+    "texto": "Un coche",
+    "img": "ia/s16/k-coche-rojo.png",
+    "enFrase": 5,
+    "mas": 2.2
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/reloj-lujo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Caro",
+  "sub": "= estatus"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/a-billete-encoge.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si bajara",
+  "sub": "ya no sería exclusivo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-papelera-billetes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Antes destruir",
+  "sub": "que rebajar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El precio",
+  "sub": "es parte del producto"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Pagarías más por una marca?"
+ }
+]

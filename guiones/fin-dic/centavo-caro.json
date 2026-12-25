@@ -1,0 +1,942 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 0.19,
+   "fin": 0.63,
+   "corte": false
+  },
+  {
+   "texto": "Unidos,",
+   "inicio": 0.63,
+   "fin": 1.01,
+   "corte": false
+  },
+  {
+   "texto": "fabricar",
+   "inicio": 1.02,
+   "fin": 1.5,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 1.5,
+   "fin": 1.74,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 1.74,
+   "fin": 2.13,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.13,
+   "fin": 2.32,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 2.32,
+   "fin": 2.51,
+   "corte": false
+  },
+  {
+   "texto": "centavo",
+   "inicio": 2.51,
+   "fin": 2.95,
+   "corte": false
+  },
+  {
+   "texto": "costaba",
+   "inicio": 2.95,
+   "fin": 3.38,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 3.38,
+   "fin": 3.83,
+   "corte": false
+  },
+  {
+   "texto": "4",
+   "inicio": 3.83,
+   "fin": 4.26,
+   "corte": false
+  },
+  {
+   "texto": "centavos.",
+   "inicio": 4.26,
+   "fin": 4.74,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 4.95,
+   "fin": 5.14,
+   "corte": false
+  },
+  {
+   "texto": "cobre",
+   "inicio": 5.14,
+   "fin": 5.47,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 5.47,
+   "fin": 5.62,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.62,
+   "fin": 5.81,
+   "corte": false
+  },
+  {
+   "texto": "zinc",
+   "inicio": 5.81,
+   "fin": 6.09,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 6.1,
+   "fin": 6.29,
+   "corte": false
+  },
+  {
+   "texto": "habían",
+   "inicio": 6.29,
+   "fin": 6.67,
+   "corte": false
+  },
+  {
+   "texto": "encarecido",
+   "inicio": 6.67,
+   "fin": 7.24,
+   "corte": false
+  },
+  {
+   "texto": "mucho.",
+   "inicio": 7.24,
+   "fin": 7.58,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 8.06,
+   "fin": 8.31,
+   "corte": false
+  },
+  {
+   "texto": "2024,",
+   "inicio": 8.31,
+   "fin": 9.05,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 9.05,
+   "fin": 9.6,
+   "corte": false
+  },
+  {
+   "texto": "centavo",
+   "inicio": 9.6,
+   "fin": 10.16,
+   "corte": false
+  },
+  {
+   "texto": "costaba",
+   "inicio": 10.16,
+   "fin": 10.71,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 10.71,
+   "fin": 11.08,
+   "corte": false
+  },
+  {
+   "texto": "3,7",
+   "inicio": 11.09,
+   "fin": 11.7,
+   "corte": false
+  },
+  {
+   "texto": "centavos",
+   "inicio": 11.7,
+   "fin": 12.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.32,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "fabricar.",
+   "inicio": 12.78,
+   "fin": 13.39,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 13.61,
+   "fin": 13.81,
+   "corte": false
+  },
+  {
+   "texto": "decir,",
+   "inicio": 13.81,
+   "fin": 14.15,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 14.15,
+   "fin": 14.35,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 14.35,
+   "fin": 14.84,
+   "corte": false
+  },
+  {
+   "texto": "perdía",
+   "inicio": 14.84,
+   "fin": 15.23,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 15.23,
+   "fin": 15.74,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 15.74,
+   "fin": 15.98,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 15.98,
+   "fin": 16.28,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 16.28,
+   "fin": 16.9,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.9,
+   "fin": 17.14,
+   "corte": false
+  },
+  {
+   "texto": "hacía.",
+   "inicio": 17.14,
+   "fin": 17.48,
+   "corte": true
+  },
+  {
+   "texto": "Además,",
+   "inicio": 17.62,
+   "fin": 17.96,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 17.96,
+   "fin": 18.21,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 18.21,
+   "fin": 18.5,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 18.5,
+   "fin": 18.71,
+   "corte": false
+  },
+  {
+   "texto": "usaba:",
+   "inicio": 18.71,
+   "fin": 19.35,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 19.35,
+   "fin": 19.51,
+   "corte": false
+  },
+  {
+   "texto": "quedaban",
+   "inicio": 19.52,
+   "fin": 19.93,
+   "corte": false
+  },
+  {
+   "texto": "olvidadas",
+   "inicio": 19.94,
+   "fin": 20.4,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.4,
+   "fin": 20.56,
+   "corte": false
+  },
+  {
+   "texto": "cajones",
+   "inicio": 20.56,
+   "fin": 20.94,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.94,
+   "fin": 21.07,
+   "corte": false
+  },
+  {
+   "texto": "frascos.",
+   "inicio": 21.07,
+   "fin": 21.44,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 21.72,
+   "fin": 21.98,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.98,
+   "fin": 22.24,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 22.24,
+   "fin": 22.45,
+   "corte": false
+  },
+  {
+   "texto": "2025,",
+   "inicio": 22.45,
+   "fin": 23.07,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.07,
+   "fin": 23.28,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 23.28,
+   "fin": 23.79,
+   "corte": false
+  },
+  {
+   "texto": "decidió",
+   "inicio": 23.8,
+   "fin": 24.26,
+   "corte": false
+  },
+  {
+   "texto": "dejar",
+   "inicio": 24.26,
+   "fin": 24.62,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.62,
+   "fin": 24.83,
+   "corte": false
+  },
+  {
+   "texto": "fabricarlas.",
+   "inicio": 24.83,
+   "fin": 25.5,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 25.77,
+   "fin": 25.98,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 25.98,
+   "fin": 26.18,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 26.19,
+   "fin": 26.39,
+   "corte": false
+  },
+  {
+   "texto": "siguen",
+   "inicio": 26.39,
+   "fin": 26.72,
+   "corte": false
+  },
+  {
+   "texto": "valiendo,",
+   "inicio": 26.72,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 27.13,
+   "fin": 27.66,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 27.67,
+   "fin": 27.83,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 27.83,
+   "fin": 27.99,
+   "corte": false
+  },
+  {
+   "texto": "hacen",
+   "inicio": 27.99,
+   "fin": 28.28,
+   "corte": false
+  },
+  {
+   "texto": "nuevas.",
+   "inicio": 28.28,
+   "fin": 28.61,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 28.96,
+   "fin": 29.17,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 29.17,
+   "fin": 29.54,
+   "corte": false
+  },
+  {
+   "texto": "redondean",
+   "inicio": 29.54,
+   "fin": 29.99,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 29.99,
+   "fin": 30.15,
+   "corte": false
+  },
+  {
+   "texto": "múltiplo",
+   "inicio": 30.15,
+   "fin": 30.56,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.56,
+   "fin": 30.72,
+   "corte": false
+  },
+  {
+   "texto": "5",
+   "inicio": 30.72,
+   "fin": 31.09,
+   "corte": false
+  },
+  {
+   "texto": "centavos",
+   "inicio": 31.09,
+   "fin": 31.5,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 31.5,
+   "fin": 31.71,
+   "corte": false
+  },
+  {
+   "texto": "cercano",
+   "inicio": 31.71,
+   "fin": 32.07,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 32.07,
+   "fin": 32.4,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 32.4,
+   "fin": 32.56,
+   "corte": false
+  },
+  {
+   "texto": "paga",
+   "inicio": 32.57,
+   "fin": 32.81,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.81,
+   "fin": 32.97,
+   "corte": false
+  },
+  {
+   "texto": "efectivo.",
+   "inicio": 32.98,
+   "fin": 33.38,
+   "corte": true
+  },
+  {
+   "texto": "Otros",
+   "inicio": 33.62,
+   "fin": 33.97,
+   "corte": false
+  },
+  {
+   "texto": "países,",
+   "inicio": 33.98,
+   "fin": 34.38,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 34.38,
+   "fin": 34.68,
+   "corte": false
+  },
+  {
+   "texto": "Canadá",
+   "inicio": 34.68,
+   "fin": 35.09,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 35.09,
+   "fin": 35.24,
+   "corte": false
+  },
+  {
+   "texto": "Australia,",
+   "inicio": 35.24,
+   "fin": 35.8,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 35.8,
+   "fin": 36.0,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 36.0,
+   "fin": 36.2,
+   "corte": false
+  },
+  {
+   "texto": "habían",
+   "inicio": 36.2,
+   "fin": 36.6,
+   "corte": false
+  },
+  {
+   "texto": "hecho",
+   "inicio": 36.61,
+   "fin": 36.96,
+   "corte": false
+  },
+  {
+   "texto": "antes.",
+   "inicio": 36.96,
+   "fin": 37.31,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 37.78,
+   "fin": 38.08,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 38.08,
+   "fin": 38.23,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 38.23,
+   "fin": 38.52,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 38.53,
+   "fin": 38.82,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 38.82,
+   "fin": 39.01,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 39.01,
+   "fin": 39.19,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 39.19,
+   "fin": 39.34,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 39.34,
+   "fin": 39.53,
+   "corte": false
+  },
+  {
+   "texto": "vale,",
+   "inicio": 39.53,
+   "fin": 39.92,
+   "corte": false
+  },
+  {
+   "texto": "deja",
+   "inicio": 39.92,
+   "fin": 40.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.15,
+   "fin": 40.29,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 40.29,
+   "fin": 40.55,
+   "corte": false
+  },
+  {
+   "texto": "sentido.",
+   "inicio": 40.55,
+   "fin": 40.89,
+   "corte": true
+  },
+  {
+   "texto": "¿En",
+   "inicio": 41.29,
+   "fin": 41.48,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 41.49,
+   "fin": 41.68,
+   "corte": false
+  },
+  {
+   "texto": "país",
+   "inicio": 41.68,
+   "fin": 41.97,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 41.97,
+   "fin": 42.21,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 42.21,
+   "fin": 42.64,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.64,
+   "fin": 42.88,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 42.88,
+   "fin": 43.07,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 43.07,
+   "fin": 43.41,
+   "corte": false
+  },
+  {
+   "texto": "usa?",
+   "inicio": 43.41,
+   "fin": 43.65,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En Estados Unidos, fabricar una moneda de un centavo costaba casi 4 centavos.",
+   "inicio": 0.0,
+   "fin": 4.74
+  },
+  {
+   "texto": "El cobre y el zinc se habían encarecido mucho.",
+   "inicio": 4.95,
+   "fin": 7.58
+  },
+  {
+   "texto": "En 2024, cada centavo costaba unos 3,7 centavos de fabricar.",
+   "inicio": 8.06,
+   "fin": 13.39
+  },
+  {
+   "texto": "Es decir, el gobierno perdía dinero con cada moneda que hacía.",
+   "inicio": 13.61,
+   "fin": 17.48
+  },
+  {
+   "texto": "Además, casi nadie las usaba: se quedaban olvidadas en cajones y frascos.",
+   "inicio": 17.62,
+   "fin": 21.44
+  },
+  {
+   "texto": "Así que en 2025, el gobierno decidió dejar de fabricarlas.",
+   "inicio": 21.72,
+   "fin": 25.5
+  },
+  {
+   "texto": "Las que hay siguen valiendo, pero no se hacen nuevas.",
+   "inicio": 25.77,
+   "fin": 28.61
+  },
+  {
+   "texto": "Las tiendas redondean al múltiplo de 5 centavos más cercano cuando se paga en efectivo.",
+   "inicio": 28.96,
+   "fin": 33.38
+  },
+  {
+   "texto": "Otros países, como Canadá o Australia, ya lo habían hecho antes.",
+   "inicio": 33.62,
+   "fin": 37.31
+  },
+  {
+   "texto": "Cuando el dinero cuesta más que lo que vale, deja de tener sentido.",
+   "inicio": 37.78,
+   "fin": 40.89
+  },
+  {
+   "texto": "¿En tu país hay monedas que ya nadie usa?",
+   "inicio": 41.29,
+   "fin": 43.65
+  }
+ ],
+ "duracion": 43.65,
+ "voz": "narraciones/centavo-caro.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "1 centavo",
+    "cuesta 4"
+   ],
+   "resaltar": "4",
+   "img": {
+    "src": "ia/s16/moneda-cobre.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/moneda-cobre.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cobre y zinc",
+   "sub": "más caros"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Coste de un centavo en 2024",
+   "valor": 3.7,
+   "decimales": 1,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "centavos",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/moneda-cobre.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pierde dinero",
+   "sub": "con cada moneda"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/frasco-monedas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Olvidadas",
+   "sub": "en cajones y frascos"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Dejan de fabricarse en",
+   "valor": 2025,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Estados Unidos",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/prensa-monedas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/moneda-cobre.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Siguen valiendo",
+   "sub": "pero no se hacen"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "En efectivo se redondea a",
+   "valor": 5,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "centavos",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/cajon-monedas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "lista",
+   "frase": 8,
+   "titulo": "Ya lo hicieron",
+   "items": [
+    {
+     "texto": "Canadá",
+     "img": "ia/s16/monedas.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Australia",
+     "img": "ia/s16/monedas.png",
+     "en": 1.2
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Si cuesta más",
+   "sub": "de lo que vale…"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Hay monedas que ya nadie usa?"
+  }
+ ]
+}

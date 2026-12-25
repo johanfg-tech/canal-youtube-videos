@@ -1,0 +1,139 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Llegó el euro…",
+   "y TODO subió"
+  ],
+  "resaltar": "TODO",
+  "img": {
+   "src": "ia/fd/monedas-euro.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Países que estrenan el euro en 2002",
+  "valor": 12,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "países",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/monedas-euro.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-calculadora-larga.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Conversión",
+  "sub": "con tasa exacta"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-precios-suben.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pero muchos",
+  "sub": "redondearon hacia arriba"
+ },
+ {
+  "tipo": "lista",
+  "frase": 4,
+  "titulo": "Sobre todo",
+  "items": [
+   {
+    "texto": "Cafés",
+    "img": "ia/fd/vaso-cafe.png",
+    "enFrase": 4,
+    "mas": 0.2
+   },
+   {
+    "texto": "Restaurantes",
+    "img": "ia/fd/cuenta-restaurante.png",
+    "enFrase": 4,
+    "mas": 0.9
+   },
+   {
+    "texto": "Peluquerías",
+    "img": "ia/fd/peluqueria.png",
+    "enFrase": 4,
+    "mas": 1.7
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/a-termometro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Eurostat:",
+  "sub": "unas décimas en total"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/cuenta-restaurante.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pero se notaba",
+  "sub": "cada día"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/monedas-euro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Números pequeños",
+  "sub": "parecen baratos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/k-cerebro-brilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ilusión",
+  "sub": "monetaria"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Al cambiar de moneda",
+  "sub": "haz cuentas"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Recuerdas los precios de antes?"
+ }
+]

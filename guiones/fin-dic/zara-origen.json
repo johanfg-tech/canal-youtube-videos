@@ -1,0 +1,957 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "hombre",
+   "inicio": 0.21,
+   "fin": 0.64,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.64,
+   "fin": 0.91,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 0.91,
+   "fin": 1.23,
+   "corte": false
+  },
+  {
+   "texto": "Zara",
+   "inicio": 1.23,
+   "fin": 1.55,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 1.55,
+   "fin": 1.97,
+   "corte": false
+  },
+  {
+   "texto": "haciendo",
+   "inicio": 1.97,
+   "fin": 2.51,
+   "corte": false
+  },
+  {
+   "texto": "batas.",
+   "inicio": 2.51,
+   "fin": 2.88,
+   "corte": true
+  },
+  {
+   "texto": "Amancio",
+   "inicio": 3.33,
+   "fin": 3.74,
+   "corte": false
+  },
+  {
+   "texto": "Ortega",
+   "inicio": 3.74,
+   "fin": 4.1,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 4.1,
+   "fin": 4.37,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.38,
+   "fin": 4.56,
+   "corte": false
+  },
+  {
+   "texto": "colegio",
+   "inicio": 4.56,
+   "fin": 4.96,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 4.97,
+   "fin": 5.19,
+   "corte": false
+  },
+  {
+   "texto": "joven",
+   "inicio": 5.19,
+   "fin": 5.51,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 5.51,
+   "fin": 5.77,
+   "corte": false
+  },
+  {
+   "texto": "trabajó",
+   "inicio": 5.77,
+   "fin": 6.18,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 6.18,
+   "fin": 6.45,
+   "corte": false
+  },
+  {
+   "texto": "chico",
+   "inicio": 6.45,
+   "fin": 6.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.77,
+   "fin": 6.95,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 6.95,
+   "fin": 7.18,
+   "corte": false
+  },
+  {
+   "texto": "recados",
+   "inicio": 7.18,
+   "fin": 7.59,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.59,
+   "fin": 7.77,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 7.77,
+   "fin": 7.99,
+   "corte": false
+  },
+  {
+   "texto": "camisería.",
+   "inicio": 7.99,
+   "fin": 8.49,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 8.94,
+   "fin": 9.16,
+   "corte": false
+  },
+  {
+   "texto": "1963",
+   "inicio": 9.16,
+   "fin": 9.81,
+   "corte": false
+  },
+  {
+   "texto": "montó",
+   "inicio": 9.81,
+   "fin": 10.19,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 10.19,
+   "fin": 10.41,
+   "corte": false
+  },
+  {
+   "texto": "pequeño",
+   "inicio": 10.41,
+   "fin": 10.9,
+   "corte": false
+  },
+  {
+   "texto": "taller",
+   "inicio": 10.9,
+   "fin": 11.34,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 11.34,
+   "fin": 11.56,
+   "corte": false
+  },
+  {
+   "texto": "La",
+   "inicio": 11.56,
+   "fin": 11.77,
+   "corte": false
+  },
+  {
+   "texto": "Coruña,",
+   "inicio": 11.77,
+   "fin": 12.21,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 12.21,
+   "fin": 12.43,
+   "corte": false
+  },
+  {
+   "texto": "España,",
+   "inicio": 12.43,
+   "fin": 12.99,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 12.99,
+   "fin": 13.76,
+   "corte": false
+  },
+  {
+   "texto": "fabricaba",
+   "inicio": 13.76,
+   "fin": 14.36,
+   "corte": false
+  },
+  {
+   "texto": "batas",
+   "inicio": 14.36,
+   "fin": 14.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.74,
+   "fin": 14.96,
+   "corte": false
+  },
+  {
+   "texto": "casa.",
+   "inicio": 14.96,
+   "fin": 15.28,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 15.75,
+   "fin": 16.04,
+   "corte": false
+  },
+  {
+   "texto": "1975",
+   "inicio": 16.04,
+   "fin": 16.88,
+   "corte": false
+  },
+  {
+   "texto": "abrió",
+   "inicio": 16.89,
+   "fin": 17.38,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 17.38,
+   "fin": 17.78,
+   "corte": false
+  },
+  {
+   "texto": "primera",
+   "inicio": 17.78,
+   "fin": 18.42,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 18.42,
+   "fin": 18.98,
+   "corte": false
+  },
+  {
+   "texto": "Zara.",
+   "inicio": 18.99,
+   "fin": 19.41,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 19.86,
+   "fin": 20.04,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 20.05,
+   "fin": 20.32,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 20.32,
+   "fin": 20.55,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.55,
+   "fin": 20.73,
+   "corte": false
+  },
+  {
+   "texto": "moda",
+   "inicio": 20.73,
+   "fin": 21.01,
+   "corte": false
+  },
+  {
+   "texto": "rápida:",
+   "inicio": 21.01,
+   "fin": 21.37,
+   "corte": false
+  },
+  {
+   "texto": "ver",
+   "inicio": 21.37,
+   "fin": 21.6,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 21.6,
+   "fin": 22.18,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 22.18,
+   "fin": 22.4,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.41,
+   "fin": 22.59,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 22.59,
+   "fin": 22.91,
+   "corte": false
+  },
+  {
+   "texto": "quiere",
+   "inicio": 22.91,
+   "fin": 23.28,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.28,
+   "fin": 23.41,
+   "corte": false
+  },
+  {
+   "texto": "llevarlo",
+   "inicio": 23.41,
+   "fin": 23.87,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 23.87,
+   "fin": 24.01,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.01,
+   "fin": 24.19,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 24.19,
+   "fin": 24.56,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.56,
+   "fin": 24.74,
+   "corte": false
+  },
+  {
+   "texto": "pocas",
+   "inicio": 24.74,
+   "fin": 25.06,
+   "corte": false
+  },
+  {
+   "texto": "semanas.",
+   "inicio": 25.06,
+   "fin": 25.48,
+   "corte": true
+  },
+  {
+   "texto": "Mientras",
+   "inicio": 25.8,
+   "fin": 26.28,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 26.28,
+   "fin": 26.61,
+   "corte": false
+  },
+  {
+   "texto": "marcas",
+   "inicio": 26.62,
+   "fin": 27.0,
+   "corte": false
+  },
+  {
+   "texto": "diseñaban",
+   "inicio": 27.0,
+   "fin": 27.53,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 27.53,
+   "fin": 27.77,
+   "corte": false
+  },
+  {
+   "texto": "meses",
+   "inicio": 27.77,
+   "fin": 28.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.11,
+   "fin": 28.3,
+   "corte": false
+  },
+  {
+   "texto": "antelación,",
+   "inicio": 28.3,
+   "fin": 29.17,
+   "corte": false
+  },
+  {
+   "texto": "Zara",
+   "inicio": 29.17,
+   "fin": 29.46,
+   "corte": false
+  },
+  {
+   "texto": "cambiaba",
+   "inicio": 29.46,
+   "fin": 29.95,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.95,
+   "fin": 30.14,
+   "corte": false
+  },
+  {
+   "texto": "ropa",
+   "inicio": 30.14,
+   "fin": 30.56,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 30.56,
+   "fin": 30.85,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 30.85,
+   "fin": 31.19,
+   "corte": false
+  },
+  {
+   "texto": "días.",
+   "inicio": 31.19,
+   "fin": 31.48,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 31.85,
+   "fin": 32.12,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 32.12,
+   "fin": 32.39,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 32.39,
+   "fin": 32.72,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 32.72,
+   "fin": 33.1,
+   "corte": false
+  },
+  {
+   "texto": "Inditex,",
+   "inicio": 33.1,
+   "fin": 33.58,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.58,
+   "fin": 33.8,
+   "corte": false
+  },
+  {
+   "texto": "mayor",
+   "inicio": 33.8,
+   "fin": 34.4,
+   "corte": false
+  },
+  {
+   "texto": "grupo",
+   "inicio": 34.4,
+   "fin": 34.78,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.78,
+   "fin": 35.0,
+   "corte": false
+  },
+  {
+   "texto": "moda",
+   "inicio": 35.0,
+   "fin": 35.32,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 35.32,
+   "fin": 35.59,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 35.59,
+   "fin": 35.97,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 36.33,
+   "fin": 36.46,
+   "corte": false
+  },
+  {
+   "texto": "Ortega",
+   "inicio": 36.46,
+   "fin": 36.82,
+   "corte": false
+  },
+  {
+   "texto": "llegó",
+   "inicio": 36.82,
+   "fin": 37.13,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 37.13,
+   "fin": 37.27,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 37.27,
+   "fin": 37.49,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 37.49,
+   "fin": 37.72,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.72,
+   "fin": 37.89,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 37.9,
+   "fin": 38.12,
+   "corte": false
+  },
+  {
+   "texto": "hombres",
+   "inicio": 38.12,
+   "fin": 38.52,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 38.52,
+   "fin": 38.74,
+   "corte": false
+  },
+  {
+   "texto": "ricos",
+   "inicio": 38.75,
+   "fin": 39.06,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 39.06,
+   "fin": 39.28,
+   "corte": false
+  },
+  {
+   "texto": "planeta.",
+   "inicio": 39.28,
+   "fin": 39.68,
+   "corte": true
+  },
+  {
+   "texto": "Todo",
+   "inicio": 40.13,
+   "fin": 40.45,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 40.46,
+   "fin": 41.03,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 41.03,
+   "fin": 41.31,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 41.31,
+   "fin": 41.64,
+   "corte": false
+  },
+  {
+   "texto": "batas.",
+   "inicio": 41.64,
+   "fin": 42.02,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 42.36,
+   "fin": 42.59,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 42.59,
+   "fin": 43.0,
+   "corte": false
+  },
+  {
+   "texto": "ideas",
+   "inicio": 43.0,
+   "fin": 43.32,
+   "corte": false
+  },
+  {
+   "texto": "pueden",
+   "inicio": 43.32,
+   "fin": 43.68,
+   "corte": false
+  },
+  {
+   "texto": "nacer",
+   "inicio": 43.69,
+   "fin": 44.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.0,
+   "fin": 44.19,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 44.19,
+   "fin": 44.37,
+   "corte": false
+  },
+  {
+   "texto": "taller",
+   "inicio": 44.37,
+   "fin": 44.73,
+   "corte": false
+  },
+  {
+   "texto": "pequeño.",
+   "inicio": 44.73,
+   "fin": 45.14,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 45.6,
+   "fin": 45.75,
+   "corte": false
+  },
+  {
+   "texto": "compras",
+   "inicio": 45.75,
+   "fin": 46.08,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 46.08,
+   "fin": 46.23,
+   "corte": false
+  },
+  {
+   "texto": "Zara?",
+   "inicio": 46.23,
+   "fin": 46.68,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El hombre que creó Zara empezó haciendo batas.",
+   "inicio": 0.0,
+   "fin": 2.88
+  },
+  {
+   "texto": "Amancio Ortega dejó el colegio muy joven y trabajó como chico de los recados en una camisería.",
+   "inicio": 3.33,
+   "fin": 8.49
+  },
+  {
+   "texto": "En 1963 montó un pequeño taller en La Coruña, en España, donde fabricaba batas de casa.",
+   "inicio": 8.94,
+   "fin": 15.28
+  },
+  {
+   "texto": "En 1975 abrió la primera tienda Zara.",
+   "inicio": 15.75,
+   "fin": 19.41
+  },
+  {
+   "texto": "Su idea fue la moda rápida: ver lo que la gente quiere y llevarlo a la tienda en pocas semanas.",
+   "inicio": 19.86,
+   "fin": 25.48
+  },
+  {
+   "texto": "Mientras otras marcas diseñaban con meses de antelación, Zara cambiaba la ropa cada pocos días.",
+   "inicio": 25.8,
+   "fin": 31.48
+  },
+  {
+   "texto": "Con los años nació Inditex, el mayor grupo de moda del mundo.",
+   "inicio": 31.85,
+   "fin": 35.97
+  },
+  {
+   "texto": "Y Ortega llegó a ser uno de los hombres más ricos del planeta.",
+   "inicio": 36.33,
+   "fin": 39.68
+  },
+  {
+   "texto": "Todo empezó con unas batas.",
+   "inicio": 40.13,
+   "fin": 42.02
+  },
+  {
+   "texto": "Las grandes ideas pueden nacer de un taller pequeño.",
+   "inicio": 42.36,
+   "fin": 45.14
+  },
+  {
+   "texto": "¿Tú compras en Zara?",
+   "inicio": 45.6,
+   "fin": 46.68
+  }
+ ],
+ "duracion": 46.68,
+ "voz": "narraciones/zara-origen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Zara empezó",
+    "con BATAS"
+   ],
+   "resaltar": "BATAS",
+   "img": {
+    "src": "ia/fd/bata-casa.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/k-joven-pensativo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Amancio Ortega",
+   "sub": "chico de los recados"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Taller en La Coruña,",
+   "valor": 1963,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "batas de casa",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/taller-costura.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Primera tienda Zara en",
+   "valor": 1975,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/tienda-ropa.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-reloj-rapido.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Moda rápida",
+   "sub": "en pocas semanas"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "Cambiar la ropa",
+   "a": {
+    "etiqueta": "Otras marcas",
+    "valor": "meses",
+    "altura": 0.8,
+    "color": "#ff5d5d",
+    "img": "ia/fd/calendario-enero.png"
+   },
+   "b": {
+    "etiqueta": "Zara",
+    "valor": "días",
+    "altura": 0.25,
+    "color": "#2ee59d",
+    "img": "ia/fd/tienda-ropa.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Inditex",
+   "sub": "el mayor grupo de moda"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/m-yate.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Uno de los más ricos",
+   "sub": "del planeta"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/bata-casa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Todo empezó",
+   "sub": "con unas batas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/taller-costura.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las grandes ideas",
+   "sub": "nacen pequeñas"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Compras en Zara?"
+  }
+ ]
+}

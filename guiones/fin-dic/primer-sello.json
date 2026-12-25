@@ -1,0 +1,926 @@
+{
+ "palabras": [
+  {
+   "texto": "Antes",
+   "inicio": 0.0,
+   "fin": 0.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.32,
+   "fin": 0.51,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 0.51,
+   "fin": 0.74,
+   "corte": false
+  },
+  {
+   "texto": "sellos,",
+   "inicio": 0.74,
+   "fin": 1.11,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 1.11,
+   "fin": 1.5,
+   "corte": false
+  },
+  {
+   "texto": "cartas",
+   "inicio": 1.5,
+   "fin": 1.87,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 1.87,
+   "fin": 2.1,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 2.1,
+   "fin": 2.47,
+   "corte": false
+  },
+  {
+   "texto": "quien",
+   "inicio": 2.47,
+   "fin": 2.8,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 2.8,
+   "fin": 3.03,
+   "corte": false
+  },
+  {
+   "texto": "recibía.",
+   "inicio": 3.03,
+   "fin": 3.44,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 3.9,
+   "fin": 4.04,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.04,
+   "fin": 4.22,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 4.22,
+   "fin": 4.58,
+   "corte": false
+  },
+  {
+   "texto": "dependía",
+   "inicio": 4.58,
+   "fin": 5.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.03,
+   "fin": 5.21,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 5.21,
+   "fin": 5.39,
+   "corte": false
+  },
+  {
+   "texto": "distancia",
+   "inicio": 5.4,
+   "fin": 5.89,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 5.89,
+   "fin": 6.03,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 6.03,
+   "fin": 6.25,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 6.25,
+   "fin": 6.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.62,
+   "fin": 6.79,
+   "corte": false
+  },
+  {
+   "texto": "hojas.",
+   "inicio": 6.8,
+   "fin": 7.11,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 7.51,
+   "fin": 7.74,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 7.74,
+   "fin": 8.15,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.15,
+   "fin": 8.28,
+   "corte": false
+  },
+  {
+   "texto": "complicado,",
+   "inicio": 8.28,
+   "fin": 8.83,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.83,
+   "fin": 9.24,
+   "corte": false
+  },
+  {
+   "texto": "mucha",
+   "inicio": 9.24,
+   "fin": 9.56,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 9.56,
+   "fin": 9.88,
+   "corte": false
+  },
+  {
+   "texto": "rechazaba",
+   "inicio": 9.88,
+   "fin": 10.38,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 10.39,
+   "fin": 10.61,
+   "corte": false
+  },
+  {
+   "texto": "cartas",
+   "inicio": 10.62,
+   "fin": 10.98,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 10.98,
+   "fin": 11.26,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 11.26,
+   "fin": 11.44,
+   "corte": false
+  },
+  {
+   "texto": "pagar.",
+   "inicio": 11.44,
+   "fin": 11.76,
+   "corte": true
+  },
+  {
+   "texto": "Incluso",
+   "inicio": 12.27,
+   "fin": 12.7,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 12.7,
+   "fin": 13.02,
+   "corte": false
+  },
+  {
+   "texto": "trucos:",
+   "inicio": 13.03,
+   "fin": 13.4,
+   "corte": false
+  },
+  {
+   "texto": "marcar",
+   "inicio": 13.4,
+   "fin": 14.08,
+   "corte": false
+  },
+  {
+   "texto": "señales",
+   "inicio": 14.08,
+   "fin": 14.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.51,
+   "fin": 14.69,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 14.7,
+   "fin": 14.88,
+   "corte": false
+  },
+  {
+   "texto": "sobre",
+   "inicio": 14.88,
+   "fin": 15.21,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 15.21,
+   "fin": 15.5,
+   "corte": false
+  },
+  {
+   "texto": "mandar",
+   "inicio": 15.5,
+   "fin": 15.87,
+   "corte": false
+  },
+  {
+   "texto": "mensajes",
+   "inicio": 15.87,
+   "fin": 16.34,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 16.34,
+   "fin": 16.58,
+   "corte": false
+  },
+  {
+   "texto": "abrirlo.",
+   "inicio": 16.58,
+   "fin": 17.0,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 17.68,
+   "fin": 17.88,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 17.88,
+   "fin": 18.22,
+   "corte": false
+  },
+  {
+   "texto": "Unido,",
+   "inicio": 18.22,
+   "fin": 18.69,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.69,
+   "fin": 18.88,
+   "corte": false
+  },
+  {
+   "texto": "profesor",
+   "inicio": 18.88,
+   "fin": 19.37,
+   "corte": false
+  },
+  {
+   "texto": "Rowland",
+   "inicio": 19.37,
+   "fin": 19.81,
+   "corte": false
+  },
+  {
+   "texto": "Hill",
+   "inicio": 19.81,
+   "fin": 20.1,
+   "corte": false
+  },
+  {
+   "texto": "propuso",
+   "inicio": 20.1,
+   "fin": 20.54,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 20.54,
+   "fin": 20.78,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 20.79,
+   "fin": 21.08,
+   "corte": false
+  },
+  {
+   "texto": "sencilla.",
+   "inicio": 21.08,
+   "fin": 21.56,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 22.06,
+   "fin": 22.23,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 22.24,
+   "fin": 22.59,
+   "corte": false
+  },
+  {
+   "texto": "fijo",
+   "inicio": 22.59,
+   "fin": 22.85,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.85,
+   "fin": 23.02,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 23.03,
+   "fin": 23.2,
+   "corte": false
+  },
+  {
+   "texto": "penique,",
+   "inicio": 23.2,
+   "fin": 23.6,
+   "corte": false
+  },
+  {
+   "texto": "pagado",
+   "inicio": 23.6,
+   "fin": 24.21,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 24.21,
+   "fin": 24.43,
+   "corte": false
+  },
+  {
+   "texto": "quien",
+   "inicio": 24.43,
+   "fin": 24.74,
+   "corte": false
+  },
+  {
+   "texto": "envía,",
+   "inicio": 24.74,
+   "fin": 25.05,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 25.05,
+   "fin": 25.52,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 25.52,
+   "fin": 25.7,
+   "corte": false
+  },
+  {
+   "texto": "papelito",
+   "inicio": 25.7,
+   "fin": 26.14,
+   "corte": false
+  },
+  {
+   "texto": "pegado.",
+   "inicio": 26.14,
+   "fin": 26.49,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 27.02,
+   "fin": 27.32,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 27.32,
+   "fin": 27.72,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 27.73,
+   "fin": 27.96,
+   "corte": false
+  },
+  {
+   "texto": "Penny",
+   "inicio": 27.96,
+   "fin": 28.51,
+   "corte": false
+  },
+  {
+   "texto": "Black,",
+   "inicio": 28.51,
+   "fin": 29.21,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.22,
+   "fin": 29.45,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 29.45,
+   "fin": 29.92,
+   "corte": false
+  },
+  {
+   "texto": "sello",
+   "inicio": 29.92,
+   "fin": 30.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.33,
+   "fin": 30.56,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 30.56,
+   "fin": 30.79,
+   "corte": false
+  },
+  {
+   "texto": "historia,",
+   "inicio": 30.79,
+   "fin": 31.66,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.66,
+   "fin": 31.89,
+   "corte": false
+  },
+  {
+   "texto": "1840.",
+   "inicio": 31.89,
+   "fin": 32.59,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 33.17,
+   "fin": 33.33,
+   "corte": false
+  },
+  {
+   "texto": "correo",
+   "inicio": 33.34,
+   "fin": 33.67,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 33.67,
+   "fin": 33.83,
+   "corte": false
+  },
+  {
+   "texto": "volvió",
+   "inicio": 33.83,
+   "fin": 34.16,
+   "corte": false
+  },
+  {
+   "texto": "barato,",
+   "inicio": 34.16,
+   "fin": 34.49,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.49,
+   "fin": 34.92,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.92,
+   "fin": 35.08,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 35.08,
+   "fin": 35.41,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.41,
+   "fin": 35.58,
+   "corte": false
+  },
+  {
+   "texto": "cartas",
+   "inicio": 35.58,
+   "fin": 35.91,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 35.91,
+   "fin": 36.08,
+   "corte": false
+  },
+  {
+   "texto": "disparó.",
+   "inicio": 36.08,
+   "fin": 36.45,
+   "corte": true
+  },
+  {
+   "texto": "Muy",
+   "inicio": 36.96,
+   "fin": 37.19,
+   "corte": false
+  },
+  {
+   "texto": "pronto,",
+   "inicio": 37.19,
+   "fin": 37.56,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 37.56,
+   "fin": 38.03,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 38.03,
+   "fin": 38.4,
+   "corte": false
+  },
+  {
+   "texto": "copiaron",
+   "inicio": 38.4,
+   "fin": 38.86,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 38.86,
+   "fin": 39.05,
+   "corte": false
+  },
+  {
+   "texto": "idea.",
+   "inicio": 39.05,
+   "fin": 39.32,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 39.83,
+   "fin": 40.07,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 40.07,
+   "fin": 40.35,
+   "corte": false
+  },
+  {
+   "texto": "simple",
+   "inicio": 40.35,
+   "fin": 40.73,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 40.73,
+   "fin": 41.07,
+   "corte": false
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 41.07,
+   "fin": 41.5,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 41.5,
+   "fin": 41.69,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 41.69,
+   "fin": 42.11,
+   "corte": false
+  },
+  {
+   "texto": "entero.",
+   "inicio": 42.11,
+   "fin": 42.49,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuándo",
+   "inicio": 43.07,
+   "fin": 43.37,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 43.37,
+   "fin": 43.56,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.56,
+   "fin": 43.71,
+   "corte": false
+  },
+  {
+   "texto": "última",
+   "inicio": 43.71,
+   "fin": 44.01,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 44.01,
+   "fin": 44.19,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 44.19,
+   "fin": 44.38,
+   "corte": false
+  },
+  {
+   "texto": "enviaste",
+   "inicio": 44.38,
+   "fin": 44.76,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 44.76,
+   "fin": 44.94,
+   "corte": false
+  },
+  {
+   "texto": "carta?",
+   "inicio": 44.95,
+   "fin": 45.4,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Antes de los sellos, las cartas las pagaba quien las recibía.",
+   "inicio": 0.0,
+   "fin": 3.44
+  },
+  {
+   "texto": "Y el precio dependía de la distancia y del número de hojas.",
+   "inicio": 3.9,
+   "fin": 7.11
+  },
+  {
+   "texto": "Era caro y complicado, y mucha gente rechazaba las cartas para no pagar.",
+   "inicio": 7.51,
+   "fin": 11.76
+  },
+  {
+   "texto": "Incluso había trucos: marcar señales en el sobre para mandar mensajes sin abrirlo.",
+   "inicio": 12.27,
+   "fin": 17.0
+  },
+  {
+   "texto": "En Reino Unido, el profesor Rowland Hill propuso una idea sencilla.",
+   "inicio": 17.68,
+   "fin": 21.56
+  },
+  {
+   "texto": "Un precio fijo de un penique, pagado por quien envía, con un papelito pegado.",
+   "inicio": 22.06,
+   "fin": 26.49
+  },
+  {
+   "texto": "Así nació el Penny Black, el primer sello de la historia, en 1840.",
+   "inicio": 27.02,
+   "fin": 32.59
+  },
+  {
+   "texto": "El correo se volvió barato, y el número de cartas se disparó.",
+   "inicio": 33.17,
+   "fin": 36.45
+  },
+  {
+   "texto": "Muy pronto, otros países copiaron la idea.",
+   "inicio": 36.96,
+   "fin": 39.32
+  },
+  {
+   "texto": "Una idea simple puede cambiar un negocio entero.",
+   "inicio": 39.83,
+   "fin": 42.49
+  },
+  {
+   "texto": "¿Cuándo fue la última vez que enviaste una carta?",
+   "inicio": 43.07,
+   "fin": 45.4
+  }
+ ],
+ "duracion": 45.4,
+ "voz": "narraciones/primer-sello.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Pagaba",
+    "quien RECIBÍA"
+   ],
+   "resaltar": "RECIBÍA",
+   "img": {
+    "src": "ia/fd/carta-antigua.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/carta-antigua.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Precio según",
+   "sub": "distancia y hojas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/g-hombre-enfadado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Caro",
+   "sub": "y lo rechazaban"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/m-lupa-letra.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Trucos:",
+   "sub": "mensajes en el sobre"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/a-escribiendo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Rowland Hill",
+   "sub": "una idea sencilla"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/sello-negro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un penique fijo",
+   "sub": "lo paga quien envía"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Nace el Penny Black en",
+   "valor": 1840,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "el primer sello",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/sello-negro.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/cartero-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Correo barato",
+   "sub": "cartas disparadas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-mapa-europa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Otros países",
+   "sub": "lo copian"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/m-bombilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una idea simple",
+   "sub": "cambia un negocio"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuándo enviaste tu última carta?"
+  }
+ ]
+}

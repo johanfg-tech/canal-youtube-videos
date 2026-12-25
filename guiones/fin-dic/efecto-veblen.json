@@ -1,0 +1,889 @@
+{
+ "palabras": [
+  {
+   "texto": "Hay",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "cosas",
+   "inicio": 0.2,
+   "fin": 0.47,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.47,
+   "fin": 0.66,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 0.67,
+   "fin": 0.82,
+   "corte": false
+  },
+  {
+   "texto": "venden",
+   "inicio": 0.82,
+   "fin": 1.13,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 1.13,
+   "fin": 1.33,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 1.33,
+   "fin": 1.64,
+   "corte": false
+  },
+  {
+   "texto": "suben",
+   "inicio": 1.64,
+   "fin": 1.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.92,
+   "fin": 2.07,
+   "corte": false
+  },
+  {
+   "texto": "precio.",
+   "inicio": 2.07,
+   "fin": 2.38,
+   "corte": true
+  },
+  {
+   "texto": "Normalmente,",
+   "inicio": 2.67,
+   "fin": 3.33,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 3.33,
+   "fin": 3.53,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 3.53,
+   "fin": 3.84,
+   "corte": false
+  },
+  {
+   "texto": "sube,",
+   "inicio": 3.84,
+   "fin": 4.14,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 4.14,
+   "fin": 4.58,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 4.58,
+   "fin": 4.93,
+   "corte": false
+  },
+  {
+   "texto": "compra",
+   "inicio": 4.93,
+   "fin": 5.34,
+   "corte": false
+  },
+  {
+   "texto": "menos.",
+   "inicio": 5.34,
+   "fin": 5.69,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 5.96,
+   "fin": 6.2,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 6.2,
+   "fin": 6.4,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 6.4,
+   "fin": 6.77,
+   "corte": false
+  },
+  {
+   "texto": "productos",
+   "inicio": 6.77,
+   "fin": 7.21,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.21,
+   "fin": 7.37,
+   "corte": false
+  },
+  {
+   "texto": "lujo,",
+   "inicio": 7.37,
+   "fin": 7.78,
+   "corte": false
+  },
+  {
+   "texto": "pasa",
+   "inicio": 7.78,
+   "fin": 8.02,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 8.02,
+   "fin": 8.18,
+   "corte": false
+  },
+  {
+   "texto": "contrario.",
+   "inicio": 8.18,
+   "fin": 8.63,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 8.88,
+   "fin": 9.09,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 9.09,
+   "fin": 9.45,
+   "corte": false
+  },
+  {
+   "texto": "efecto",
+   "inicio": 9.45,
+   "fin": 9.87,
+   "corte": false
+  },
+  {
+   "texto": "Veblen,",
+   "inicio": 9.87,
+   "fin": 10.28,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 10.28,
+   "fin": 10.54,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 10.54,
+   "fin": 11.03,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 11.03,
+   "fin": 11.65,
+   "corte": false
+  },
+  {
+   "texto": "Thorstein",
+   "inicio": 11.65,
+   "fin": 12.22,
+   "corte": false
+  },
+  {
+   "texto": "Veblen.",
+   "inicio": 12.22,
+   "fin": 12.63,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 12.84,
+   "fin": 13.05,
+   "corte": false
+  },
+  {
+   "texto": "1899",
+   "inicio": 13.05,
+   "fin": 13.69,
+   "corte": false
+  },
+  {
+   "texto": "habló",
+   "inicio": 13.69,
+   "fin": 14.06,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 14.06,
+   "fin": 14.33,
+   "corte": false
+  },
+  {
+   "texto": "consumo",
+   "inicio": 14.33,
+   "fin": 14.8,
+   "corte": false
+  },
+  {
+   "texto": "ostentoso:",
+   "inicio": 14.8,
+   "fin": 15.39,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 15.39,
+   "fin": 15.86,
+   "corte": false
+  },
+  {
+   "texto": "cosas",
+   "inicio": 15.86,
+   "fin": 16.67,
+   "corte": false
+  },
+  {
+   "texto": "caras",
+   "inicio": 16.67,
+   "fin": 17.04,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 17.04,
+   "fin": 17.36,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 17.36,
+   "fin": 17.63,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 17.63,
+   "fin": 17.89,
+   "corte": false
+  },
+  {
+   "texto": "demás",
+   "inicio": 17.89,
+   "fin": 18.26,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 18.26,
+   "fin": 18.47,
+   "corte": false
+  },
+  {
+   "texto": "vean.",
+   "inicio": 18.47,
+   "fin": 18.79,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 19.12,
+   "fin": 19.32,
+   "corte": false
+  },
+  {
+   "texto": "bolso,",
+   "inicio": 19.32,
+   "fin": 19.67,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 19.67,
+   "fin": 19.87,
+   "corte": false
+  },
+  {
+   "texto": "reloj",
+   "inicio": 19.87,
+   "fin": 20.21,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 20.21,
+   "fin": 20.36,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 20.36,
+   "fin": 20.56,
+   "corte": false
+  },
+  {
+   "texto": "coche",
+   "inicio": 20.56,
+   "fin": 20.9,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.91,
+   "fin": 21.1,
+   "corte": false
+  },
+  {
+   "texto": "lujo",
+   "inicio": 21.1,
+   "fin": 21.4,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 21.4,
+   "fin": 21.6,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 21.6,
+   "fin": 21.8,
+   "corte": false
+  },
+  {
+   "texto": "compran",
+   "inicio": 21.8,
+   "fin": 22.24,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 22.24,
+   "fin": 22.54,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 22.54,
+   "fin": 22.79,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 22.79,
+   "fin": 22.98,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 22.99,
+   "fin": 23.23,
+   "corte": false
+  },
+  {
+   "texto": "hacen.",
+   "inicio": 23.23,
+   "fin": 23.58,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 23.8,
+   "fin": 24.05,
+   "corte": false
+  },
+  {
+   "texto": "compran",
+   "inicio": 24.05,
+   "fin": 24.6,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 24.6,
+   "fin": 25.08,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 25.09,
+   "fin": 25.39,
+   "corte": false
+  },
+  {
+   "texto": "caros,",
+   "inicio": 25.39,
+   "fin": 25.96,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.96,
+   "fin": 26.14,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 26.14,
+   "fin": 26.44,
+   "corte": false
+  },
+  {
+   "texto": "da",
+   "inicio": 26.45,
+   "fin": 26.69,
+   "corte": false
+  },
+  {
+   "texto": "estatus.",
+   "inicio": 26.69,
+   "fin": 27.24,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 27.48,
+   "fin": 27.66,
+   "corte": false
+  },
+  {
+   "texto": "bajaran",
+   "inicio": 27.66,
+   "fin": 28.06,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 28.06,
+   "fin": 28.37,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.37,
+   "fin": 28.55,
+   "corte": false
+  },
+  {
+   "texto": "precio,",
+   "inicio": 28.55,
+   "fin": 28.9,
+   "corte": false
+  },
+  {
+   "texto": "dejarían",
+   "inicio": 28.9,
+   "fin": 29.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.35,
+   "fin": 29.52,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 29.52,
+   "fin": 29.74,
+   "corte": false
+  },
+  {
+   "texto": "exclusivos.",
+   "inicio": 29.75,
+   "fin": 30.28,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 30.51,
+   "fin": 30.76,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 30.76,
+   "fin": 31.01,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 31.01,
+   "fin": 31.41,
+   "corte": false
+  },
+  {
+   "texto": "marcas",
+   "inicio": 31.41,
+   "fin": 31.81,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.81,
+   "fin": 32.01,
+   "corte": false
+  },
+  {
+   "texto": "lujo",
+   "inicio": 32.01,
+   "fin": 32.3,
+   "corte": false
+  },
+  {
+   "texto": "destruyen",
+   "inicio": 32.31,
+   "fin": 32.85,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 32.85,
+   "fin": 33.0,
+   "corte": false
+  },
+  {
+   "texto": "retiran",
+   "inicio": 33.0,
+   "fin": 33.45,
+   "corte": false
+  },
+  {
+   "texto": "productos",
+   "inicio": 33.45,
+   "fin": 34.0,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 34.0,
+   "fin": 34.35,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.35,
+   "fin": 34.6,
+   "corte": false
+  },
+  {
+   "texto": "rebajarlos.",
+   "inicio": 34.6,
+   "fin": 35.2,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 35.4,
+   "fin": 35.56,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 35.57,
+   "fin": 35.9,
+   "corte": false
+  },
+  {
+   "texto": "alto",
+   "inicio": 35.91,
+   "fin": 36.16,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 36.16,
+   "fin": 36.33,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 36.33,
+   "fin": 36.63,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.63,
+   "fin": 36.95,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 36.95,
+   "fin": 37.12,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 37.12,
+   "fin": 37.33,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 37.33,
+   "fin": 37.5,
+   "corte": false
+  },
+  {
+   "texto": "vende.",
+   "inicio": 37.5,
+   "fin": 37.8,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 38.17,
+   "fin": 38.36,
+   "corte": false
+  },
+  {
+   "texto": "pagarías",
+   "inicio": 38.36,
+   "fin": 38.84,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 38.84,
+   "fin": 39.08,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 39.08,
+   "fin": 39.32,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 39.32,
+   "fin": 39.56,
+   "corte": false
+  },
+  {
+   "texto": "marca?",
+   "inicio": 39.56,
+   "fin": 39.89,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Hay cosas que se venden más cuando suben de precio.",
+   "inicio": 0.0,
+   "fin": 2.38
+  },
+  {
+   "texto": "Normalmente, si algo sube, la gente compra menos.",
+   "inicio": 2.67,
+   "fin": 5.69
+  },
+  {
+   "texto": "Pero con algunos productos de lujo, pasa lo contrario.",
+   "inicio": 5.96,
+   "fin": 8.63
+  },
+  {
+   "texto": "Se llama efecto Veblen, por el economista Thorstein Veblen.",
+   "inicio": 8.88,
+   "fin": 12.63
+  },
+  {
+   "texto": "En 1899 habló del consumo ostentoso: comprar cosas caras para que los demás lo vean.",
+   "inicio": 12.84,
+   "fin": 18.79
+  },
+  {
+   "texto": "Un bolso, un reloj o un coche de lujo no se compran solo por lo que hacen.",
+   "inicio": 19.12,
+   "fin": 23.58
+  },
+  {
+   "texto": "Se compran porque son caros, y eso da estatus.",
+   "inicio": 23.8,
+   "fin": 27.24
+  },
+  {
+   "texto": "Si bajaran mucho de precio, dejarían de ser exclusivos.",
+   "inicio": 27.48,
+   "fin": 30.28
+  },
+  {
+   "texto": "Por eso muchas marcas de lujo destruyen o retiran productos antes que rebajarlos.",
+   "inicio": 30.51,
+   "fin": 35.2
+  },
+  {
+   "texto": "El precio alto es parte de lo que se vende.",
+   "inicio": 35.4,
+   "fin": 37.8
+  },
+  {
+   "texto": "¿Tú pagarías más por una marca?",
+   "inicio": 38.17,
+   "fin": 39.89
+  }
+ ],
+ "duracion": 39.89,
+ "voz": "narraciones/efecto-veblen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Más caro,",
+    "MÁS ventas"
+   ],
+   "resaltar": "MÁS",
+   "img": {
+    "src": "ia/s16/bolsa-lujo.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Normalmente",
+   "sub": "sube el precio, bajan ventas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/bolsa-lujo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Con el lujo",
+   "sub": "pasa lo contrario"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/a-escribiendo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Efecto Veblen",
+   "sub": "Thorstein Veblen"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Consumo ostentoso,",
+   "valor": 1899,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "comprar para que te vean",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/reloj-lujo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "lista",
+   "frase": 5,
+   "titulo": "No se compran por lo que hacen",
+   "items": [
+    {
+     "texto": "Un bolso",
+     "img": "ia/s16/bolsa-lujo.png",
+     "en": 0.2
+    },
+    {
+     "texto": "Un reloj",
+     "img": "ia/fd/reloj-lujo.png",
+     "en": 1.0
+    },
+    {
+     "texto": "Un coche",
+     "img": "ia/s16/k-coche-rojo.png",
+     "en": 2.2
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/reloj-lujo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Caro",
+   "sub": "= estatus"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/a-billete-encoge.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Si bajara",
+   "sub": "ya no sería exclusivo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-papelera-billetes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Antes destruir",
+   "sub": "que rebajar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El precio",
+   "sub": "es parte del producto"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Pagarías más por una marca?"
+  }
+ ]
+}

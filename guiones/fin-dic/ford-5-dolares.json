@@ -1,0 +1,954 @@
+{
+ "palabras": [
+  {
+   "texto": "Henry",
+   "inicio": 0.0,
+   "fin": 0.37,
+   "corte": false
+  },
+  {
+   "texto": "Ford",
+   "inicio": 0.37,
+   "fin": 0.69,
+   "corte": false
+  },
+  {
+   "texto": "duplicó",
+   "inicio": 0.69,
+   "fin": 1.17,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 1.17,
+   "fin": 1.39,
+   "corte": false
+  },
+  {
+   "texto": "sueldo",
+   "inicio": 1.39,
+   "fin": 1.81,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.81,
+   "fin": 2.03,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 2.03,
+   "fin": 2.29,
+   "corte": false
+  },
+  {
+   "texto": "obreros,",
+   "inicio": 2.29,
+   "fin": 3.07,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 3.07,
+   "fin": 3.23,
+   "corte": false
+  },
+  {
+   "texto": "ganó",
+   "inicio": 3.23,
+   "fin": 3.55,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 3.55,
+   "fin": 3.81,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 3.81,
+   "fin": 4.24,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 4.79,
+   "fin": 5.01,
+   "corte": false
+  },
+  {
+   "texto": "1913,",
+   "inicio": 5.01,
+   "fin": 5.69,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 5.69,
+   "fin": 5.97,
+   "corte": false
+  },
+  {
+   "texto": "fábricas",
+   "inicio": 5.97,
+   "fin": 6.67,
+   "corte": false
+  },
+  {
+   "texto": "tenían",
+   "inicio": 6.67,
+   "fin": 7.12,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 7.12,
+   "fin": 7.35,
+   "corte": false
+  },
+  {
+   "texto": "problema",
+   "inicio": 7.35,
+   "fin": 8.03,
+   "corte": false
+  },
+  {
+   "texto": "enorme:",
+   "inicio": 8.04,
+   "fin": 8.49,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 8.49,
+   "fin": 9.11,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 9.11,
+   "fin": 9.51,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 9.51,
+   "fin": 9.73,
+   "corte": false
+  },
+  {
+   "texto": "iba.",
+   "inicio": 9.73,
+   "fin": 10.02,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 10.45,
+   "fin": 10.63,
+   "corte": false
+  },
+  {
+   "texto": "trabajo",
+   "inicio": 10.63,
+   "fin": 11.04,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 11.04,
+   "fin": 11.22,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.22,
+   "fin": 11.4,
+   "corte": false
+  },
+  {
+   "texto": "cadena",
+   "inicio": 11.4,
+   "fin": 11.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.77,
+   "fin": 11.95,
+   "corte": false
+  },
+  {
+   "texto": "montaje",
+   "inicio": 11.95,
+   "fin": 12.36,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 12.36,
+   "fin": 12.59,
+   "corte": false
+  },
+  {
+   "texto": "duro",
+   "inicio": 12.59,
+   "fin": 12.86,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 12.86,
+   "fin": 13.0,
+   "corte": false
+  },
+  {
+   "texto": "aburrido,",
+   "inicio": 13.0,
+   "fin": 13.45,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.45,
+   "fin": 13.84,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 13.84,
+   "fin": 14.16,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.16,
+   "fin": 14.39,
+   "corte": false
+  },
+  {
+   "texto": "contratar",
+   "inicio": 14.39,
+   "fin": 14.89,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 14.89,
+   "fin": 15.12,
+   "corte": false
+  },
+  {
+   "texto": "parar.",
+   "inicio": 15.12,
+   "fin": 15.44,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 15.86,
+   "fin": 16.12,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.13,
+   "fin": 16.39,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 16.39,
+   "fin": 16.6,
+   "corte": false
+  },
+  {
+   "texto": "1914,",
+   "inicio": 16.6,
+   "fin": 17.24,
+   "corte": false
+  },
+  {
+   "texto": "Ford",
+   "inicio": 17.24,
+   "fin": 17.56,
+   "corte": false
+  },
+  {
+   "texto": "anunció",
+   "inicio": 17.56,
+   "fin": 18.33,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.33,
+   "fin": 18.54,
+   "corte": false
+  },
+  {
+   "texto": "sueldo",
+   "inicio": 18.54,
+   "fin": 18.96,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.97,
+   "fin": 19.18,
+   "corte": false
+  },
+  {
+   "texto": "5",
+   "inicio": 19.18,
+   "fin": 19.66,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 19.66,
+   "fin": 20.14,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 20.14,
+   "fin": 20.35,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 20.35,
+   "fin": 20.62,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 20.95,
+   "fin": 21.16,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 21.16,
+   "fin": 21.42,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 21.42,
+   "fin": 21.59,
+   "corte": false
+  },
+  {
+   "texto": "doble",
+   "inicio": 21.59,
+   "fin": 21.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.89,
+   "fin": 22.06,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 22.07,
+   "fin": 22.24,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 22.24,
+   "fin": 22.45,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 22.45,
+   "fin": 22.62,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 22.62,
+   "fin": 22.97,
+   "corte": false
+  },
+  {
+   "texto": "entonces.",
+   "inicio": 22.97,
+   "fin": 23.4,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 23.66,
+   "fin": 23.82,
+   "corte": false
+  },
+  {
+   "texto": "además",
+   "inicio": 23.82,
+   "fin": 24.24,
+   "corte": false
+  },
+  {
+   "texto": "redujo",
+   "inicio": 24.24,
+   "fin": 24.66,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.66,
+   "fin": 24.87,
+   "corte": false
+  },
+  {
+   "texto": "jornada",
+   "inicio": 24.88,
+   "fin": 25.35,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 25.35,
+   "fin": 25.51,
+   "corte": false
+  },
+  {
+   "texto": "8",
+   "inicio": 25.51,
+   "fin": 25.98,
+   "corte": false
+  },
+  {
+   "texto": "horas.",
+   "inicio": 25.98,
+   "fin": 26.35,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 26.71,
+   "fin": 26.89,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 26.89,
+   "fin": 27.12,
+   "corte": false
+  },
+  {
+   "texto": "siguiente,",
+   "inicio": 27.12,
+   "fin": 27.78,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 27.78,
+   "fin": 28.1,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.1,
+   "fin": 28.28,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 28.28,
+   "fin": 28.74,
+   "corte": false
+  },
+  {
+   "texto": "hicieron",
+   "inicio": 28.74,
+   "fin": 29.2,
+   "corte": false
+  },
+  {
+   "texto": "cola",
+   "inicio": 29.2,
+   "fin": 29.48,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 29.48,
+   "fin": 29.75,
+   "corte": false
+  },
+  {
+   "texto": "trabajar",
+   "inicio": 29.75,
+   "fin": 30.21,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.21,
+   "fin": 30.39,
+   "corte": false
+  },
+  {
+   "texto": "Ford.",
+   "inicio": 30.39,
+   "fin": 30.67,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 31.03,
+   "fin": 31.21,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 31.21,
+   "fin": 31.53,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 31.54,
+   "fin": 31.81,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.81,
+   "fin": 32.0,
+   "corte": false
+  },
+  {
+   "texto": "irse,",
+   "inicio": 32.0,
+   "fin": 32.53,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 32.53,
+   "fin": 32.67,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 32.67,
+   "fin": 32.86,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 32.86,
+   "fin": 33.27,
+   "corte": false
+  },
+  {
+   "texto": "ahorró",
+   "inicio": 33.27,
+   "fin": 33.64,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 33.64,
+   "fin": 33.97,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.97,
+   "fin": 34.15,
+   "corte": false
+  },
+  {
+   "texto": "formar",
+   "inicio": 34.15,
+   "fin": 34.52,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 34.52,
+   "fin": 34.66,
+   "corte": false
+  },
+  {
+   "texto": "nuevos",
+   "inicio": 34.66,
+   "fin": 35.03,
+   "corte": false
+  },
+  {
+   "texto": "trabajadores.",
+   "inicio": 35.03,
+   "fin": 35.68,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 35.98,
+   "fin": 36.11,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 36.11,
+   "fin": 36.33,
+   "corte": false
+  },
+  {
+   "texto": "mejores",
+   "inicio": 36.33,
+   "fin": 36.72,
+   "corte": false
+  },
+  {
+   "texto": "sueldos,",
+   "inicio": 36.72,
+   "fin": 37.3,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 37.3,
+   "fin": 37.52,
+   "corte": false
+  },
+  {
+   "texto": "obreros",
+   "inicio": 37.52,
+   "fin": 37.91,
+   "corte": false
+  },
+  {
+   "texto": "pudieron",
+   "inicio": 37.91,
+   "fin": 38.35,
+   "corte": false
+  },
+  {
+   "texto": "comprarse",
+   "inicio": 38.35,
+   "fin": 38.83,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 38.83,
+   "fin": 39.01,
+   "corte": false
+  },
+  {
+   "texto": "coche.",
+   "inicio": 39.01,
+   "fin": 39.31,
+   "corte": true
+  },
+  {
+   "texto": "Pagar",
+   "inicio": 39.65,
+   "fin": 39.97,
+   "corte": false
+  },
+  {
+   "texto": "bien",
+   "inicio": 39.97,
+   "fin": 40.25,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 40.25,
+   "fin": 40.78,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 40.78,
+   "fin": 41.1,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 41.11,
+   "fin": 41.33,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 41.33,
+   "fin": 41.52,
+   "corte": false
+  },
+  {
+   "texto": "buen",
+   "inicio": 41.52,
+   "fin": 41.79,
+   "corte": false
+  },
+  {
+   "texto": "negocio.",
+   "inicio": 41.79,
+   "fin": 42.2,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 42.63,
+   "fin": 42.8,
+   "corte": false
+  },
+  {
+   "texto": "cambiarías",
+   "inicio": 42.8,
+   "fin": 43.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 43.31,
+   "fin": 43.48,
+   "corte": false
+  },
+  {
+   "texto": "trabajo",
+   "inicio": 43.48,
+   "fin": 43.86,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 43.86,
+   "fin": 44.07,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 44.07,
+   "fin": 44.24,
+   "corte": false
+  },
+  {
+   "texto": "doble",
+   "inicio": 44.24,
+   "fin": 44.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.53,
+   "fin": 44.7,
+   "corte": false
+  },
+  {
+   "texto": "sueldo?",
+   "inicio": 44.7,
+   "fin": 45.04,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Henry Ford duplicó el sueldo de sus obreros, y ganó más dinero.",
+   "inicio": 0.0,
+   "fin": 4.24
+  },
+  {
+   "texto": "En 1913, sus fábricas tenían un problema enorme: la gente se iba.",
+   "inicio": 4.79,
+   "fin": 10.02
+  },
+  {
+   "texto": "El trabajo en la cadena de montaje era duro y aburrido, y había que contratar sin parar.",
+   "inicio": 10.45,
+   "fin": 15.44
+  },
+  {
+   "texto": "Así que en 1914, Ford anunció un sueldo de 5 dólares al día.",
+   "inicio": 15.86,
+   "fin": 20.62
+  },
+  {
+   "texto": "Era casi el doble de lo que se pagaba entonces.",
+   "inicio": 20.95,
+   "fin": 23.4
+  },
+  {
+   "texto": "Y además redujo la jornada a 8 horas.",
+   "inicio": 23.66,
+   "fin": 26.35
+  },
+  {
+   "texto": "Al día siguiente, miles de personas hicieron cola para trabajar en Ford.",
+   "inicio": 26.71,
+   "fin": 30.67
+  },
+  {
+   "texto": "La gente dejó de irse, y la empresa ahorró mucho en formar a nuevos trabajadores.",
+   "inicio": 31.03,
+   "fin": 35.68
+  },
+  {
+   "texto": "Y con mejores sueldos, más obreros pudieron comprarse un coche.",
+   "inicio": 35.98,
+   "fin": 39.31
+  },
+  {
+   "texto": "Pagar bien también puede ser un buen negocio.",
+   "inicio": 39.65,
+   "fin": 42.2
+  },
+  {
+   "texto": "¿Tú cambiarías de trabajo por el doble de sueldo?",
+   "inicio": 42.63,
+   "fin": 45.04
+  }
+ ],
+ "duracion": 45.24,
+ "voz": "narraciones/ford-5-dolares.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Duplicó sueldos",
+    "y GANÓ más"
+   ],
+   "resaltar": "GANÓ",
+   "img": {
+    "src": "ia/fd/coche-modelo-t.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Fábricas de Ford,",
+   "valor": 1913,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "la gente se iba",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/cadena-montaje.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/cadena-montaje.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Trabajo duro",
+   "sub": "y aburrido"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Sueldo al día en 1914",
+   "valor": 5,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-montana-dolares.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Casi",
+   "sub": "el doble"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Jornada de",
+   "valor": 8,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " h",
+   "etiqueta": "horas",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/k-reloj-pared.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/cola-obreros.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Miles",
+   "sub": "hacen cola"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Menos rotación",
+   "sub": "menos costes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/coche-modelo-t.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los obreros",
+   "sub": "compran coches"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pagar bien",
+   "sub": "puede ser negocio"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cambiarías por el doble?"
+  }
+ ]
+}

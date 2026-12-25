@@ -1,0 +1,139 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "De todos…",
+   "y de NADIE"
+  ],
+  "resaltar": "NADIE",
+  "img": {
+   "src": "ia/fd/prado-vacas.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/prado-vacas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un prado",
+  "sub": "gratis para todos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/vaca-trigo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una vaca más",
+  "sub": "ganancia para mí"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/prado-seco.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El daño",
+  "sub": "lo pagan todos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/prado-seco.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sin",
+  "sub": "hierba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todos",
+  "sub": "pierden"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Garrett Hardin,",
+  "valor": 1968,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "la tragedia de los comunes",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "lista",
+  "frase": 7,
+  "titulo": "Pasa con",
+  "items": [
+   {
+    "texto": "La pesca",
+    "img": "ia/fd/barco-pesca.png",
+    "enFrase": 7,
+    "mas": 0.2
+   },
+   {
+    "texto": "El agua",
+    "img": "ia/s16/vaso-agua.png",
+    "enFrase": 7,
+    "mas": 1.0
+   },
+   {
+    "texto": "El aire",
+    "img": "ia/s16/nube-rayo.png",
+    "enFrase": 7,
+    "mas": 1.8
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Elinor Ostrom",
+  "sub": "Nobel por las soluciones"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/n-balanza-justicia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo común",
+  "sub": "necesita reglas"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Ves algún ejemplo cerca?"
+ }
+]

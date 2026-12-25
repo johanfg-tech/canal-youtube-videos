@@ -1,0 +1,1025 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 0.21,
+   "fin": 0.73,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 0.74,
+   "fin": 0.84,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.84,
+   "fin": 1.05,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 1.05,
+   "fin": 1.31,
+   "corte": false
+  },
+  {
+   "texto": "causas",
+   "inicio": 1.31,
+   "fin": 1.86,
+   "corte": false
+  },
+  {
+   "texto": "produce",
+   "inicio": 1.86,
+   "fin": 2.33,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 2.33,
+   "fin": 2.54,
+   "corte": false
+  },
+  {
+   "texto": "80",
+   "inicio": 2.54,
+   "fin": 3.06,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 3.07,
+   "fin": 3.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.17,
+   "fin": 3.38,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 3.38,
+   "fin": 3.64,
+   "corte": false
+  },
+  {
+   "texto": "resultados.",
+   "inicio": 3.64,
+   "fin": 4.27,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 4.52,
+   "fin": 4.72,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 4.72,
+   "fin": 5.07,
+   "corte": false
+  },
+  {
+   "texto": "principio",
+   "inicio": 5.07,
+   "fin": 5.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.61,
+   "fin": 5.81,
+   "corte": false
+  },
+  {
+   "texto": "Pareto,",
+   "inicio": 5.81,
+   "fin": 6.21,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 6.21,
+   "fin": 6.63,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 6.64,
+   "fin": 6.83,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 6.83,
+   "fin": 7.43,
+   "corte": false
+  },
+  {
+   "texto": "italiano",
+   "inicio": 7.43,
+   "fin": 7.92,
+   "corte": false
+  },
+  {
+   "texto": "Vilfredo",
+   "inicio": 7.92,
+   "fin": 8.42,
+   "corte": false
+  },
+  {
+   "texto": "Pareto.",
+   "inicio": 8.42,
+   "fin": 8.82,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 9.09,
+   "fin": 9.22,
+   "corte": false
+  },
+  {
+   "texto": "finales",
+   "inicio": 9.23,
+   "fin": 9.64,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 9.64,
+   "fin": 9.88,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 9.88,
+   "fin": 10.2,
+   "corte": false
+  },
+  {
+   "texto": "diecinueve,",
+   "inicio": 10.2,
+   "fin": 10.76,
+   "corte": false
+  },
+  {
+   "texto": "Pareto",
+   "inicio": 10.76,
+   "fin": 11.3,
+   "corte": false
+  },
+  {
+   "texto": "vio",
+   "inicio": 11.3,
+   "fin": 11.54,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.54,
+   "fin": 11.77,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 11.77,
+   "fin": 11.95,
+   "corte": false
+  },
+  {
+   "texto": "80",
+   "inicio": 11.96,
+   "fin": 12.42,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 12.42,
+   "fin": 12.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.51,
+   "fin": 12.7,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.7,
+   "fin": 12.89,
+   "corte": false
+  },
+  {
+   "texto": "tierra",
+   "inicio": 12.89,
+   "fin": 13.26,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 13.26,
+   "fin": 13.44,
+   "corte": false
+  },
+  {
+   "texto": "Italia",
+   "inicio": 13.45,
+   "fin": 13.95,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 13.95,
+   "fin": 14.19,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 14.19,
+   "fin": 14.42,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 14.42,
+   "fin": 14.88,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 14.88,
+   "fin": 14.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.98,
+   "fin": 15.16,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.16,
+   "fin": 15.35,
+   "corte": false
+  },
+  {
+   "texto": "población.",
+   "inicio": 15.35,
+   "fin": 15.86,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 16.15,
+   "fin": 16.28,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.28,
+   "fin": 16.45,
+   "corte": false
+  },
+  {
+   "texto": "dice",
+   "inicio": 16.45,
+   "fin": 16.7,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.7,
+   "fin": 16.91,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 16.91,
+   "fin": 17.29,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 17.29,
+   "fin": 17.46,
+   "corte": false
+  },
+  {
+   "texto": "notó",
+   "inicio": 17.46,
+   "fin": 17.72,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 17.72,
+   "fin": 17.89,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 17.89,
+   "fin": 18.06,
+   "corte": false
+  },
+  {
+   "texto": "huerto:",
+   "inicio": 18.06,
+   "fin": 18.89,
+   "corte": false
+  },
+  {
+   "texto": "pocas",
+   "inicio": 18.9,
+   "fin": 19.19,
+   "corte": false
+  },
+  {
+   "texto": "plantas",
+   "inicio": 19.19,
+   "fin": 19.57,
+   "corte": false
+  },
+  {
+   "texto": "daban",
+   "inicio": 19.57,
+   "fin": 19.87,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.87,
+   "fin": 20.04,
+   "corte": false
+  },
+  {
+   "texto": "mayoría",
+   "inicio": 20.04,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.42,
+   "fin": 20.59,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 20.59,
+   "fin": 20.8,
+   "corte": false
+  },
+  {
+   "texto": "guisantes.",
+   "inicio": 20.81,
+   "fin": 21.27,
+   "corte": true
+  },
+  {
+   "texto": "Años",
+   "inicio": 21.83,
+   "fin": 22.1,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 22.1,
+   "fin": 22.51,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 22.51,
+   "fin": 23.04,
+   "corte": false
+  },
+  {
+   "texto": "vieron",
+   "inicio": 23.04,
+   "fin": 23.41,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 23.41,
+   "fin": 23.63,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 23.63,
+   "fin": 23.86,
+   "corte": false
+  },
+  {
+   "texto": "proporción",
+   "inicio": 23.86,
+   "fin": 24.41,
+   "corte": false
+  },
+  {
+   "texto": "aparece",
+   "inicio": 24.41,
+   "fin": 24.82,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.82,
+   "fin": 25.0,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 25.0,
+   "fin": 25.36,
+   "corte": false
+  },
+  {
+   "texto": "sitios.",
+   "inicio": 25.36,
+   "fin": 25.73,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 26.16,
+   "fin": 26.32,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 26.32,
+   "fin": 26.52,
+   "corte": false
+  },
+  {
+   "texto": "empresa,",
+   "inicio": 26.52,
+   "fin": 27.17,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 27.17,
+   "fin": 27.45,
+   "corte": false
+  },
+  {
+   "texto": "clientes",
+   "inicio": 27.45,
+   "fin": 27.84,
+   "corte": false
+  },
+  {
+   "texto": "suelen",
+   "inicio": 27.84,
+   "fin": 28.16,
+   "corte": false
+  },
+  {
+   "texto": "dar",
+   "inicio": 28.16,
+   "fin": 28.36,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.36,
+   "fin": 28.52,
+   "corte": false
+  },
+  {
+   "texto": "mayoría",
+   "inicio": 28.52,
+   "fin": 28.88,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.88,
+   "fin": 29.03,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 29.04,
+   "fin": 29.23,
+   "corte": false
+  },
+  {
+   "texto": "ventas.",
+   "inicio": 29.23,
+   "fin": 29.55,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 29.94,
+   "fin": 30.1,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 30.1,
+   "fin": 30.31,
+   "corte": false
+  },
+  {
+   "texto": "gastos,",
+   "inicio": 30.31,
+   "fin": 30.63,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 30.63,
+   "fin": 31.27,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 31.27,
+   "fin": 31.55,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 31.55,
+   "fin": 31.71,
+   "corte": false
+  },
+  {
+   "texto": "llevan",
+   "inicio": 31.71,
+   "fin": 32.04,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 32.04,
+   "fin": 32.2,
+   "corte": false
+  },
+  {
+   "texto": "mayor",
+   "inicio": 32.2,
+   "fin": 32.48,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 32.48,
+   "fin": 32.77,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 32.77,
+   "fin": 32.97,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 32.97,
+   "fin": 33.29,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 33.63,
+   "fin": 33.8,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 33.8,
+   "fin": 34.19,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 34.19,
+   "fin": 34.36,
+   "corte": false
+  },
+  {
+   "texto": "exactamente",
+   "inicio": 34.36,
+   "fin": 34.91,
+   "corte": false
+  },
+  {
+   "texto": "80",
+   "inicio": 34.91,
+   "fin": 35.34,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 35.34,
+   "fin": 35.47,
+   "corte": false
+  },
+  {
+   "texto": "20,",
+   "inicio": 35.47,
+   "fin": 35.89,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 35.89,
+   "fin": 36.46,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.47,
+   "fin": 36.64,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 36.64,
+   "fin": 36.89,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 36.89,
+   "fin": 37.06,
+   "corte": false
+  },
+  {
+   "texto": "repite.",
+   "inicio": 37.06,
+   "fin": 37.4,
+   "corte": true
+  },
+  {
+   "texto": "Truco:",
+   "inicio": 37.97,
+   "fin": 38.28,
+   "corte": false
+  },
+  {
+   "texto": "busca",
+   "inicio": 38.28,
+   "fin": 39.05,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 39.05,
+   "fin": 39.4,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 39.41,
+   "fin": 39.71,
+   "corte": false
+  },
+  {
+   "texto": "gastos",
+   "inicio": 39.71,
+   "fin": 40.07,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 40.07,
+   "fin": 40.24,
+   "corte": false
+  },
+  {
+   "texto": "cuestan",
+   "inicio": 40.24,
+   "fin": 40.64,
+   "corte": false
+  },
+  {
+   "texto": "más,",
+   "inicio": 40.64,
+   "fin": 40.86,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 40.86,
+   "fin": 41.22,
+   "corte": false
+  },
+  {
+   "texto": "empieza",
+   "inicio": 41.23,
+   "fin": 41.62,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 41.62,
+   "fin": 41.84,
+   "corte": false
+  },
+  {
+   "texto": "ahí.",
+   "inicio": 41.84,
+   "fin": 42.06,
+   "corte": true
+  },
+  {
+   "texto": "Pequeños",
+   "inicio": 42.35,
+   "fin": 42.83,
+   "corte": false
+  },
+  {
+   "texto": "cambios",
+   "inicio": 42.84,
+   "fin": 43.27,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 43.27,
+   "fin": 43.46,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 43.47,
+   "fin": 43.66,
+   "corte": false
+  },
+  {
+   "texto": "importante",
+   "inicio": 43.66,
+   "fin": 44.24,
+   "corte": false
+  },
+  {
+   "texto": "dan",
+   "inicio": 44.24,
+   "fin": 44.48,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 44.48,
+   "fin": 44.92,
+   "corte": false
+  },
+  {
+   "texto": "resultados.",
+   "inicio": 44.92,
+   "fin": 45.5,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuál",
+   "inicio": 45.75,
+   "fin": 46.15,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 46.16,
+   "fin": 46.34,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 46.34,
+   "fin": 46.52,
+   "corte": false
+  },
+  {
+   "texto": "mayor",
+   "inicio": 46.52,
+   "fin": 46.83,
+   "corte": false
+  },
+  {
+   "texto": "gasto",
+   "inicio": 46.83,
+   "fin": 47.15,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 47.15,
+   "fin": 47.37,
+   "corte": false
+  },
+  {
+   "texto": "mes?",
+   "inicio": 47.37,
+   "fin": 47.6,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El 20 % de las causas produce el 80 % de los resultados.",
+   "inicio": 0.0,
+   "fin": 4.27
+  },
+  {
+   "texto": "Se llama principio de Pareto, por el economista italiano Vilfredo Pareto.",
+   "inicio": 4.52,
+   "fin": 8.82
+  },
+  {
+   "texto": "A finales del siglo diecinueve, Pareto vio que el 80 % de la tierra en Italia era del 20 % de la población.",
+   "inicio": 9.09,
+   "fin": 15.86
+  },
+  {
+   "texto": "Y se dice que también lo notó en su huerto: pocas plantas daban la mayoría de los guisantes.",
+   "inicio": 16.15,
+   "fin": 21.27
+  },
+  {
+   "texto": "Años después, otros vieron que esa proporción aparece en muchos sitios.",
+   "inicio": 21.83,
+   "fin": 25.73
+  },
+  {
+   "texto": "En una empresa, pocos clientes suelen dar la mayoría de las ventas.",
+   "inicio": 26.16,
+   "fin": 29.55
+  },
+  {
+   "texto": "En tus gastos, unos pocos se llevan la mayor parte del dinero.",
+   "inicio": 29.94,
+   "fin": 33.29
+  },
+  {
+   "texto": "No siempre es exactamente 80 y 20, pero la idea se repite.",
+   "inicio": 33.63,
+   "fin": 37.4
+  },
+  {
+   "texto": "Truco: busca qué pocos gastos te cuestan más, y empieza por ahí.",
+   "inicio": 37.97,
+   "fin": 42.06
+  },
+  {
+   "texto": "Pequeños cambios en lo importante dan grandes resultados.",
+   "inicio": 42.35,
+   "fin": 45.5
+  },
+  {
+   "texto": "¿Cuál es tu mayor gasto del mes?",
+   "inicio": 45.75,
+   "fin": 47.6
+  }
+ ],
+ "duracion": 47.73,
+ "voz": "narraciones/pareto-80-20.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El 20 % hace",
+    "el 80 %"
+   ],
+   "resaltar": "80 %",
+   "img": {
+    "src": "ia/fd/vaina-guisantes.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/a-escribiendo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Vilfredo Pareto",
+   "sub": "economista italiano"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 2,
+   "titulo": "Tierra en Italia",
+   "a": {
+    "etiqueta": "20 % de la gente",
+    "valor": "80 % tierra",
+    "altura": 0.8,
+    "color": "#ffd23f",
+    "img": "ia/s16/k-campesino-tierra.png"
+   },
+   "b": {
+    "etiqueta": "80 % de la gente",
+    "valor": "20 % tierra",
+    "altura": 0.2,
+    "color": "#ff5d5d",
+    "img": "ia/s16/k-aldea-pobre.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/vaina-guisantes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Su huerto:",
+   "sub": "pocas plantas, muchos guisantes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/huerto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La proporción",
+   "sub": "se repite"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-montana-dolares.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pocos clientes",
+   "sub": "la mayoría de las ventas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/cartera-gastos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pocos gastos",
+   "sub": "casi todo tu dinero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/a-balanza-duda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No siempre",
+   "sub": "80 y 20 exactos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Truco:",
+   "sub": "empieza por los grandes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-planta-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Poco cambio",
+   "sub": "gran resultado"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuál es tu mayor gasto?"
+  }
+ ]
+}

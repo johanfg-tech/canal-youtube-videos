@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Zara empezó",
+   "con BATAS"
+  ],
+  "resaltar": "BATAS",
+  "img": {
+   "src": "ia/fd/bata-casa.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/k-joven-pensativo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Amancio Ortega",
+  "sub": "chico de los recados"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Taller en La Coruña,",
+  "valor": 1963,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "batas de casa",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/taller-costura.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Primera tienda Zara en",
+  "valor": 1975,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/tienda-ropa.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-reloj-rapido.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Moda rápida",
+  "sub": "en pocas semanas"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "Cambiar la ropa",
+  "a": {
+   "etiqueta": "Otras marcas",
+   "valor": "meses",
+   "altura": 0.8,
+   "color": "#ff5d5d",
+   "img": "ia/fd/calendario-enero.png"
+  },
+  "b": {
+   "etiqueta": "Zara",
+   "valor": "días",
+   "altura": 0.25,
+   "color": "#2ee59d",
+   "img": "ia/fd/tienda-ropa.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Inditex",
+  "sub": "el mayor grupo de moda"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/m-yate.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Uno de los más ricos",
+  "sub": "del planeta"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/bata-casa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todo empezó",
+  "sub": "con unas batas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/taller-costura.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las grandes ideas",
+  "sub": "nacen pequeñas"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Compras en Zara?"
+ }
+]

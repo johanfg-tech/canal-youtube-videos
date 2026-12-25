@@ -1,0 +1,1147 @@
+{
+ "palabras": [
+  {
+   "texto": "Los",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "gimnasios",
+   "inicio": 0.21,
+   "fin": 0.67,
+   "corte": false
+  },
+  {
+   "texto": "ganan",
+   "inicio": 0.67,
+   "fin": 0.96,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 0.96,
+   "fin": 1.3,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 1.3,
+   "fin": 1.5,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.5,
+   "fin": 1.67,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 1.67,
+   "fin": 2.26,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.26,
+   "fin": 2.47,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 2.47,
+   "fin": 2.64,
+   "corte": false
+  },
+  {
+   "texto": "va.",
+   "inicio": 2.64,
+   "fin": 2.81,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.09,
+   "fin": 3.26,
+   "corte": false
+  },
+  {
+   "texto": "enero",
+   "inicio": 3.26,
+   "fin": 3.55,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 3.55,
+   "fin": 3.72,
+   "corte": false
+  },
+  {
+   "texto": "apuntan",
+   "inicio": 3.72,
+   "fin": 4.09,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 4.1,
+   "fin": 4.62,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.62,
+   "fin": 4.79,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 4.79,
+   "fin": 5.21,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 5.21,
+   "fin": 5.42,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.42,
+   "fin": 5.58,
+   "corte": false
+  },
+  {
+   "texto": "propósito",
+   "inicio": 5.58,
+   "fin": 6.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.04,
+   "fin": 6.21,
+   "corte": false
+  },
+  {
+   "texto": "Año",
+   "inicio": 6.21,
+   "fin": 6.42,
+   "corte": false
+  },
+  {
+   "texto": "Nuevo.",
+   "inicio": 6.42,
+   "fin": 6.71,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 6.86,
+   "fin": 7.19,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.19,
+   "fin": 7.41,
+   "corte": false
+  },
+  {
+   "texto": "pocas",
+   "inicio": 7.41,
+   "fin": 7.8,
+   "corte": false
+  },
+  {
+   "texto": "semanas",
+   "inicio": 7.8,
+   "fin": 8.3,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 8.3,
+   "fin": 8.75,
+   "corte": false
+  },
+  {
+   "texto": "dejan",
+   "inicio": 8.75,
+   "fin": 9.13,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.13,
+   "fin": 9.36,
+   "corte": false
+  },
+  {
+   "texto": "ir…",
+   "inicio": 9.36,
+   "fin": 9.58,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 9.58,
+   "fin": 10.08,
+   "corte": false
+  },
+  {
+   "texto": "siguen",
+   "inicio": 10.08,
+   "fin": 10.52,
+   "corte": false
+  },
+  {
+   "texto": "pagando.",
+   "inicio": 10.52,
+   "fin": 11.02,
+   "corte": true
+  },
+  {
+   "texto": "Dos",
+   "inicio": 11.17,
+   "fin": 11.41,
+   "corte": false
+  },
+  {
+   "texto": "economistas,",
+   "inicio": 11.41,
+   "fin": 12.21,
+   "corte": false
+  },
+  {
+   "texto": "DellaVigna",
+   "inicio": 12.21,
+   "fin": 12.8,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 12.8,
+   "fin": 12.95,
+   "corte": false
+  },
+  {
+   "texto": "Malmendier,",
+   "inicio": 12.95,
+   "fin": 13.53,
+   "corte": false
+  },
+  {
+   "texto": "estudiaron",
+   "inicio": 13.53,
+   "fin": 14.12,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 14.12,
+   "fin": 14.27,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 14.27,
+   "fin": 14.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.61,
+   "fin": 15.32,
+   "corte": false
+  },
+  {
+   "texto": "socios",
+   "inicio": 15.33,
+   "fin": 15.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.86,
+   "fin": 16.05,
+   "corte": false
+  },
+  {
+   "texto": "gimnasios",
+   "inicio": 16.05,
+   "fin": 16.59,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 16.59,
+   "fin": 16.78,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 16.79,
+   "fin": 17.22,
+   "corte": false
+  },
+  {
+   "texto": "Unidos.",
+   "inicio": 17.23,
+   "fin": 17.62,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 17.77,
+   "fin": 18.02,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 18.02,
+   "fin": 18.27,
+   "corte": false
+  },
+  {
+   "texto": "pagaban",
+   "inicio": 18.27,
+   "fin": 18.72,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 18.73,
+   "fin": 18.93,
+   "corte": false
+  },
+  {
+   "texto": "cuota",
+   "inicio": 18.93,
+   "fin": 19.77,
+   "corte": false
+  },
+  {
+   "texto": "mensual,",
+   "inicio": 19.77,
+   "fin": 20.22,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.22,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 20.42,
+   "fin": 20.67,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.67,
+   "fin": 21.01,
+   "corte": false
+  },
+  {
+   "texto": "70",
+   "inicio": 21.01,
+   "fin": 21.64,
+   "corte": false
+  },
+  {
+   "texto": "dólares,",
+   "inicio": 21.64,
+   "fin": 22.09,
+   "corte": false
+  },
+  {
+   "texto": "iban",
+   "inicio": 22.09,
+   "fin": 22.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.39,
+   "fin": 22.59,
+   "corte": false
+  },
+  {
+   "texto": "media",
+   "inicio": 22.59,
+   "fin": 22.94,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 22.94,
+   "fin": 23.24,
+   "corte": false
+  },
+  {
+   "texto": "4",
+   "inicio": 23.24,
+   "fin": 24.04,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 24.05,
+   "fin": 24.55,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 24.55,
+   "fin": 24.75,
+   "corte": false
+  },
+  {
+   "texto": "mes.",
+   "inicio": 24.75,
+   "fin": 25.0,
+   "corte": true
+  },
+  {
+   "texto": "Eso",
+   "inicio": 25.33,
+   "fin": 25.63,
+   "corte": false
+  },
+  {
+   "texto": "salía",
+   "inicio": 25.63,
+   "fin": 26.05,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 26.05,
+   "fin": 26.22,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 26.23,
+   "fin": 26.52,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.52,
+   "fin": 26.76,
+   "corte": false
+  },
+  {
+   "texto": "17",
+   "inicio": 26.76,
+   "fin": 27.36,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 27.36,
+   "fin": 28.16,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 28.16,
+   "fin": 28.46,
+   "corte": false
+  },
+  {
+   "texto": "visita.",
+   "inicio": 28.46,
+   "fin": 28.94,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 29.16,
+   "fin": 29.44,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.44,
+   "fin": 29.67,
+   "corte": false
+  },
+  {
+   "texto": "bono",
+   "inicio": 29.67,
+   "fin": 30.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.01,
+   "fin": 30.24,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 30.24,
+   "fin": 31.12,
+   "corte": false
+  },
+  {
+   "texto": "visitas",
+   "inicio": 31.12,
+   "fin": 31.63,
+   "corte": false
+  },
+  {
+   "texto": "habrían",
+   "inicio": 31.63,
+   "fin": 32.14,
+   "corte": false
+  },
+  {
+   "texto": "pagado",
+   "inicio": 32.15,
+   "fin": 32.6,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 32.6,
+   "fin": 32.94,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 32.95,
+   "fin": 33.51,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 33.52,
+   "fin": 34.03,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 34.03,
+   "fin": 34.31,
+   "corte": false
+  },
+  {
+   "texto": "visita.",
+   "inicio": 34.32,
+   "fin": 34.77,
+   "corte": true
+  },
+  {
+   "texto": "8",
+   "inicio": 35.08,
+   "fin": 35.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.47,
+   "fin": 35.64,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 35.64,
+   "fin": 35.89,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 35.89,
+   "fin": 36.53,
+   "corte": false
+  },
+  {
+   "texto": "habrían",
+   "inicio": 36.53,
+   "fin": 36.91,
+   "corte": false
+  },
+  {
+   "texto": "ahorrado",
+   "inicio": 36.91,
+   "fin": 37.33,
+   "corte": false
+  },
+  {
+   "texto": "pagando",
+   "inicio": 37.33,
+   "fin": 37.72,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 37.72,
+   "fin": 37.93,
+   "corte": false
+  },
+  {
+   "texto": "entrada.",
+   "inicio": 37.93,
+   "fin": 38.31,
+   "corte": true
+  },
+  {
+   "texto": "¿Por",
+   "inicio": 38.47,
+   "fin": 38.85,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 38.85,
+   "fin": 39.22,
+   "corte": false
+  },
+  {
+   "texto": "pasa?",
+   "inicio": 39.22,
+   "fin": 39.67,
+   "corte": true
+  },
+  {
+   "texto": "Porque",
+   "inicio": 40.06,
+   "fin": 40.44,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 40.44,
+   "fin": 40.79,
+   "corte": false
+  },
+  {
+   "texto": "apuntarnos",
+   "inicio": 40.79,
+   "fin": 41.36,
+   "corte": false
+  },
+  {
+   "texto": "pensamos",
+   "inicio": 41.36,
+   "fin": 41.84,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 41.84,
+   "fin": 42.03,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 42.03,
+   "fin": 42.22,
+   "corte": false
+  },
+  {
+   "texto": "persona",
+   "inicio": 42.22,
+   "fin": 42.8,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.8,
+   "fin": 43.03,
+   "corte": false
+  },
+  {
+   "texto": "queremos",
+   "inicio": 43.04,
+   "fin": 43.51,
+   "corte": false
+  },
+  {
+   "texto": "ser,",
+   "inicio": 43.51,
+   "fin": 43.75,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 43.75,
+   "fin": 43.94,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 43.94,
+   "fin": 44.13,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 44.13,
+   "fin": 44.32,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 44.32,
+   "fin": 44.56,
+   "corte": false
+  },
+  {
+   "texto": "somos.",
+   "inicio": 44.56,
+   "fin": 44.9,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 45.2,
+   "fin": 45.58,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 45.58,
+   "fin": 45.95,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 45.95,
+   "fin": 46.32,
+   "corte": false
+  },
+  {
+   "texto": "gimnasios",
+   "inicio": 46.32,
+   "fin": 47.14,
+   "corte": false
+  },
+  {
+   "texto": "ponen",
+   "inicio": 47.14,
+   "fin": 47.66,
+   "corte": false
+  },
+  {
+   "texto": "altas",
+   "inicio": 47.66,
+   "fin": 48.18,
+   "corte": false
+  },
+  {
+   "texto": "fáciles",
+   "inicio": 48.18,
+   "fin": 48.85,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 48.86,
+   "fin": 49.08,
+   "corte": false
+  },
+  {
+   "texto": "bajas",
+   "inicio": 49.08,
+   "fin": 49.6,
+   "corte": false
+  },
+  {
+   "texto": "difíciles.",
+   "inicio": 49.6,
+   "fin": 50.42,
+   "corte": true
+  },
+  {
+   "texto": "Antes",
+   "inicio": 50.63,
+   "fin": 51.02,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 51.02,
+   "fin": 51.24,
+   "corte": false
+  },
+  {
+   "texto": "apuntarte,",
+   "inicio": 51.24,
+   "fin": 51.85,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 51.85,
+   "fin": 52.29,
+   "corte": false
+  },
+  {
+   "texto": "cuántas",
+   "inicio": 52.29,
+   "fin": 52.79,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 52.79,
+   "fin": 53.18,
+   "corte": false
+  },
+  {
+   "texto": "fuiste",
+   "inicio": 53.18,
+   "fin": 53.62,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 53.62,
+   "fin": 53.84,
+   "corte": false
+  },
+  {
+   "texto": "mes",
+   "inicio": 53.85,
+   "fin": 54.12,
+   "corte": false
+  },
+  {
+   "texto": "pasado,",
+   "inicio": 54.12,
+   "fin": 54.92,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 54.92,
+   "fin": 55.09,
+   "corte": false
+  },
+  {
+   "texto": "paga",
+   "inicio": 55.09,
+   "fin": 55.42,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 55.42,
+   "fin": 55.81,
+   "corte": false
+  },
+  {
+   "texto": "eso.",
+   "inicio": 55.81,
+   "fin": 56.08,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 56.43,
+   "fin": 56.78,
+   "corte": false
+  },
+  {
+   "texto": "pagas",
+   "inicio": 56.78,
+   "fin": 57.18,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 57.18,
+   "fin": 57.41,
+   "corte": false
+  },
+  {
+   "texto": "gimnasio",
+   "inicio": 57.41,
+   "fin": 58.2,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 58.2,
+   "fin": 58.43,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 58.43,
+   "fin": 58.71,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 58.71,
+   "fin": 58.94,
+   "corte": false
+  },
+  {
+   "texto": "vas?",
+   "inicio": 58.94,
+   "fin": 59.4,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Los gimnasios ganan dinero con la gente que no va.",
+   "inicio": 0.0,
+   "fin": 2.81
+  },
+  {
+   "texto": "En enero se apuntan miles de personas con el propósito de Año Nuevo.",
+   "inicio": 3.09,
+   "fin": 6.71
+  },
+  {
+   "texto": "Pero en pocas semanas muchos dejan de ir… y siguen pagando.",
+   "inicio": 6.86,
+   "fin": 11.02
+  },
+  {
+   "texto": "Dos economistas, DellaVigna y Malmendier, estudiaron a miles de socios de gimnasios en Estados Unidos.",
+   "inicio": 11.17,
+   "fin": 17.62
+  },
+  {
+   "texto": "Los que pagaban la cuota mensual, de más de 70 dólares, iban de media unas 4 veces al mes.",
+   "inicio": 17.77,
+   "fin": 25.0
+  },
+  {
+   "texto": "Eso salía a más de 17 dólares por visita.",
+   "inicio": 25.33,
+   "fin": 28.94
+  },
+  {
+   "texto": "Con el bono de 10 visitas habrían pagado solo 10 dólares por visita.",
+   "inicio": 29.16,
+   "fin": 34.77
+  },
+  {
+   "texto": "8 de cada 10 habrían ahorrado pagando por entrada.",
+   "inicio": 35.08,
+   "fin": 38.31
+  },
+  {
+   "texto": "¿Por qué pasa?",
+   "inicio": 38.47,
+   "fin": 39.67
+  },
+  {
+   "texto": "Porque al apuntarnos pensamos en la persona que queremos ser, no en la que somos.",
+   "inicio": 40.06,
+   "fin": 44.9
+  },
+  {
+   "texto": "Por eso los gimnasios ponen altas fáciles y bajas difíciles.",
+   "inicio": 45.2,
+   "fin": 50.42
+  },
+  {
+   "texto": "Antes de apuntarte, cuenta cuántas veces fuiste el mes pasado, y paga según eso.",
+   "inicio": 50.63,
+   "fin": 56.08
+  },
+  {
+   "texto": "¿Tú pagas un gimnasio al que no vas?",
+   "inicio": 56.43,
+   "fin": 59.4
+  }
+ ],
+ "duracion": 59.4,
+ "voz": "narraciones/gimnasios.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Ganan con los",
+    "que NO VAN"
+   ],
+   "resaltar": "NO VAN",
+   "img": {
+    "src": "ia/fd/cinta-correr.png",
+    "size": 640,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/pesas.png|ia/fd/tarjeta-gym.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Enero",
+   "sub": "propósito de Año Nuevo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/sofa.png",
+    "size": 740,
+    "y": 820
+   },
+   "texto": "Dejan de ir…",
+   "sub": "y siguen pagando"
+  },
+  {
+   "tipo": "lista",
+   "frase": 3,
+   "titulo": "El estudio",
+   "items": [
+    {
+     "texto": "DellaVigna y Malmendier",
+     "img": "ia/s16/a-economistas.png",
+     "en": 0.5
+    },
+    {
+     "texto": "Miles de socios en EE. UU.",
+     "img": "ia/fd/tarjeta-gym.png",
+     "en": 3.5
+    }
+   ]
+  },
+  {
+   "tipo": "comparar",
+   "frase": 4,
+   "titulo": "Cuota mensual",
+   "a": {
+    "etiqueta": "Pagaban",
+    "valor": "+$70",
+    "altura": 1,
+    "color": "#ff5d5d"
+   },
+   "b": {
+    "etiqueta": "Visitas al mes",
+    "valor": "~4",
+    "altura": 0.3,
+    "color": "#4da3ff"
+   },
+   "pie": "de media"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Cada visita salía a",
+   "valor": 17,
+   "prefijo": "+$",
+   "etiqueta": "por entrenamiento",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/cinta-correr.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "barras",
+   "frase": 6,
+   "titulo": "Precio por visita",
+   "max": 17,
+   "items": [
+    {
+     "etiqueta": "Cuota mensual",
+     "valor": 17,
+     "texto": "+$17",
+     "color": "#ff5d5d",
+     "img": "ia/fd/tarjeta-gym.png"
+    },
+    {
+     "etiqueta": "Bono de 10 visitas",
+     "valor": 10,
+     "texto": "$10",
+     "color": "#2ee59d",
+     "img": "ia/fd/pesas.png"
+    }
+   ],
+   "pie": "lo mismo, más barato"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Habrían ahorrado",
+   "valor": 8,
+   "sufijo": " de 10",
+   "etiqueta": "pagando por entrada",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/frasco-monedas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "titulo",
+   "frase": 8,
+   "lineas": [
+    "¿Por qué",
+    "PASA?"
+   ],
+   "resaltar": "PASA?",
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 9,
+   "titulo": "Al apuntarnos",
+   "a": {
+    "etiqueta": "Quien queremos ser",
+    "img": "ia/fd/pesas.png",
+    "color": "#2ee59d"
+   },
+   "b": {
+    "etiqueta": "Quien somos",
+    "img": "ia/fd/sofa.png",
+    "color": "#ff5d5d"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/fd/contrato.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Altas fáciles",
+   "sub": "bajas difíciles"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 11,
+   "img": {
+    "src": "ia/s16/m-calendario-verde.png|ia/fd/tarjeta-gym.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Cuenta tus visitas",
+   "sub": "y paga según eso"
+  },
+  {
+   "tipo": "remate",
+   "frase": 12,
+   "pregunta": "¿Pagas un gym al que no vas?"
+  }
+ ]
+}

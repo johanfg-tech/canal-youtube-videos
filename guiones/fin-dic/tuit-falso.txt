@@ -1,0 +1,13 @@
+Un solo tuit falso borró 136.000 millones de dólares en unos 3 minutos.
+Pasó el 23 de abril de 2013.
+Alguien hackeó la cuenta de Twitter de la agencia de noticias Associated Press.
+Y publicó: dos explosiones en la Casa Blanca, el presidente está herido.
+Era mentira, pero los robots de la bolsa no lo sabían.
+Muchos programas compran y venden leyendo noticias en milisegundos.
+En un instante, empezaron a vender sin parar.
+El Dow Jones cayó unos 143 puntos, y el S&P 500 perdió unos 136.000 millones de dólares en valor.
+Minutos después, la agencia desmintió el mensaje.
+Y en menos de diez minutos, la bolsa ya se había recuperado.
+La lección: un dato falso puede viajar más rápido que la verdad.
+Antes de compartir una noticia que asusta, comprueba la fuente.
+¿Tú te habrías creído ese tuit?

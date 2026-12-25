@@ -1,0 +1,209 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿La profesión",
+   "MEJOR pagada?"
+  ],
+  "resaltar": "MEJOR",
+  "img": {
+   "src": "ia/fd/libros-medicina.png",
+   "size": 600,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/portatil-codigo.png",
+   "size": 720,
+   "y": 820
+  },
+  "texto": "No es programador",
+  "sub": "spoiler"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/birrete.png|ia/fd/estetoscopio.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Ranking oficial de EE. UU.",
+  "sub": "sueldo medio anual 2025"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "5. Anestesiólogo",
+  "valor": 391490,
+  "prefijo": "$",
+  "etiqueta": "al año",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/anestesia.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "4. Otros cirujanos",
+  "valor": 414010,
+  "prefijo": "$",
+  "etiqueta": "al año",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/estetoscopio.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "3. Radiólogo",
+  "valor": 420860,
+  "prefijo": "$",
+  "etiqueta": "al año",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/radiografia.png",
+   "size": 540,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "2. Cardiólogo",
+  "valor": 496010,
+  "prefijo": "$",
+  "etiqueta": "al año",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/corazon.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "1. Cirujano pediátrico",
+  "valor": 559030,
+  "prefijo": "$",
+  "etiqueta": "al año: +$46.000 al mes",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/cirujano.png",
+   "size": 600,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "barras",
+  "frase": 8,
+  "titulo": "Los 20 primeros: SALUD",
+  "items": [
+   {
+    "etiqueta": "Cirujano pediátrico",
+    "valor": 559,
+    "texto": "$559 mil",
+    "color": "#2ee59d",
+    "img": "ia/fd/cirujano.png"
+   },
+   {
+    "etiqueta": "Cardiólogo",
+    "valor": 496,
+    "texto": "$496 mil",
+    "color": "#ffd23f",
+    "img": "ia/fd/corazon.png"
+   },
+   {
+    "etiqueta": "Radiólogo",
+    "valor": 421,
+    "texto": "$421 mil",
+    "color": "#ffd23f",
+    "img": "ia/fd/radiografia.png"
+   },
+   {
+    "etiqueta": "Otros cirujanos",
+    "valor": 414,
+    "texto": "$414 mil",
+    "color": "#4da3ff",
+    "img": "ia/fd/estetoscopio.png"
+   },
+   {
+    "etiqueta": "Anestesiólogo",
+    "valor": 391,
+    "texto": "$391 mil",
+    "color": "#4da3ff",
+    "img": "ia/fd/anestesia.png"
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/libros-medicina.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "+12 años de formación",
+  "sub": "y sueldos de EE. UU."
+ },
+ {
+  "tipo": "cifra",
+  "frase": 10,
+  "antes": "México · medicina general",
+  "valor": 25732,
+  "prefijo": "$",
+  "sufijo": " MXN",
+  "etiqueta": "al mes (IMCO)",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/medica.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "barras",
+  "frase": 11,
+  "titulo": "México: las mejor pagadas",
+  "items": [
+   {
+    "etiqueta": "Tecnologías de la información",
+    "valor": 25761,
+    "texto": "$25.761",
+    "color": "#2ee59d",
+    "img": "ia/fd/portatil-codigo.png"
+   },
+   {
+    "etiqueta": "Medicina general",
+    "valor": 25732,
+    "texto": "$25.732",
+    "color": "#ffd23f",
+    "img": "ia/fd/medica.png"
+   },
+   {
+    "etiqueta": "Administración pública",
+    "valor": 25678,
+    "texto": "$25.678",
+    "color": "#4da3ff"
+   }
+  ],
+  "pie": "pesos al mes (IMCO)"
+ },
+ {
+  "tipo": "remate",
+  "frase": 12,
+  "pregunta": "¿Qué carrera estudiaste?"
+ }
+]

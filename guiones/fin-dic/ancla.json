@@ -1,0 +1,1080 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.29,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.3,
+   "fin": 0.59,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 0.59,
+   "fin": 0.88,
+   "corte": false
+  },
+  {
+   "texto": "camisa",
+   "inicio": 0.88,
+   "fin": 1.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.35,
+   "fin": 1.59,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 1.59,
+   "fin": 2.24,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 2.24,
+   "fin": 2.77,
+   "corte": false
+  },
+  {
+   "texto": "rebajada",
+   "inicio": 2.77,
+   "fin": 3.35,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 3.36,
+   "fin": 3.8,
+   "corte": false
+  },
+  {
+   "texto": "50",
+   "inicio": 3.8,
+   "fin": 4.39,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 4.39,
+   "fin": 4.62,
+   "corte": false
+  },
+  {
+   "texto": "parece",
+   "inicio": 4.62,
+   "fin": 5.09,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 5.09,
+   "fin": 5.39,
+   "corte": false
+  },
+  {
+   "texto": "ganga?",
+   "inicio": 5.39,
+   "fin": 5.8,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 6.03,
+   "fin": 6.2,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 6.2,
+   "fin": 6.48,
+   "corte": false
+  },
+  {
+   "texto": "efecto",
+   "inicio": 6.49,
+   "fin": 6.81,
+   "corte": false
+  },
+  {
+   "texto": "ancla.",
+   "inicio": 6.82,
+   "fin": 7.1,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 7.39,
+   "fin": 7.6,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 7.6,
+   "fin": 8.02,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 8.02,
+   "fin": 8.44,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 8.44,
+   "fin": 8.7,
+   "corte": false
+  },
+  {
+   "texto": "ves",
+   "inicio": 8.7,
+   "fin": 8.97,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 8.97,
+   "fin": 9.18,
+   "corte": false
+  },
+  {
+   "texto": "queda",
+   "inicio": 9.18,
+   "fin": 9.55,
+   "corte": false
+  },
+  {
+   "texto": "clavado",
+   "inicio": 9.55,
+   "fin": 10.02,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 10.02,
+   "fin": 10.42,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 10.42,
+   "fin": 10.63,
+   "corte": false
+  },
+  {
+   "texto": "cabeza,",
+   "inicio": 10.63,
+   "fin": 11.05,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.05,
+   "fin": 11.21,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 11.21,
+   "fin": 11.52,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 11.52,
+   "fin": 11.73,
+   "corte": false
+  },
+  {
+   "texto": "demás",
+   "inicio": 11.73,
+   "fin": 12.1,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 12.1,
+   "fin": 12.31,
+   "corte": false
+  },
+  {
+   "texto": "comparas",
+   "inicio": 12.31,
+   "fin": 13.2,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 13.2,
+   "fin": 13.47,
+   "corte": false
+  },
+  {
+   "texto": "él.",
+   "inicio": 13.47,
+   "fin": 13.68,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 13.82,
+   "fin": 14.1,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 14.11,
+   "fin": 14.39,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 14.39,
+   "fin": 14.68,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 14.68,
+   "fin": 15.2,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 15.2,
+   "fin": 15.43,
+   "corte": false
+  },
+  {
+   "texto": "muestran",
+   "inicio": 15.43,
+   "fin": 16.0,
+   "corte": false
+  },
+  {
+   "texto": "primero",
+   "inicio": 16.01,
+   "fin": 16.52,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 16.52,
+   "fin": 16.75,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 16.75,
+   "fin": 17.21,
+   "corte": false
+  },
+  {
+   "texto": "tachado.",
+   "inicio": 17.21,
+   "fin": 17.73,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 17.97,
+   "fin": 18.18,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.18,
+   "fin": 18.4,
+   "corte": false
+  },
+  {
+   "texto": "experimento",
+   "inicio": 18.4,
+   "fin": 19.29,
+   "corte": false
+  },
+  {
+   "texto": "famoso,",
+   "inicio": 19.29,
+   "fin": 19.72,
+   "corte": false
+  },
+  {
+   "texto": "Kahneman",
+   "inicio": 19.72,
+   "fin": 20.26,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.26,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "Tversky",
+   "inicio": 20.42,
+   "fin": 21.2,
+   "corte": false
+  },
+  {
+   "texto": "hacían",
+   "inicio": 21.2,
+   "fin": 21.63,
+   "corte": false
+  },
+  {
+   "texto": "girar",
+   "inicio": 21.63,
+   "fin": 22.01,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 22.01,
+   "fin": 22.27,
+   "corte": false
+  },
+  {
+   "texto": "rueda",
+   "inicio": 22.28,
+   "fin": 22.65,
+   "corte": false
+  },
+  {
+   "texto": "trucada",
+   "inicio": 22.65,
+   "fin": 23.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 23.13,
+   "fin": 23.4,
+   "corte": false
+  },
+  {
+   "texto": "caía",
+   "inicio": 23.4,
+   "fin": 23.73,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 23.73,
+   "fin": 23.94,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 23.94,
+   "fin": 24.48,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 24.48,
+   "fin": 24.64,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.64,
+   "fin": 24.85,
+   "corte": false
+  },
+  {
+   "texto": "65.",
+   "inicio": 24.85,
+   "fin": 25.39,
+   "corte": true
+  },
+  {
+   "texto": "Luego",
+   "inicio": 25.66,
+   "fin": 26.02,
+   "corte": false
+  },
+  {
+   "texto": "preguntaban",
+   "inicio": 26.02,
+   "fin": 26.67,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 26.68,
+   "fin": 26.93,
+   "corte": false
+  },
+  {
+   "texto": "porcentaje",
+   "inicio": 26.93,
+   "fin": 27.54,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.54,
+   "fin": 27.74,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 27.74,
+   "fin": 27.99,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 27.99,
+   "fin": 28.4,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.4,
+   "fin": 28.6,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.6,
+   "fin": 28.8,
+   "corte": false
+  },
+  {
+   "texto": "ONU",
+   "inicio": 28.8,
+   "fin": 29.06,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 29.06,
+   "fin": 29.36,
+   "corte": false
+  },
+  {
+   "texto": "africanos.",
+   "inicio": 29.36,
+   "fin": 29.92,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 30.2,
+   "fin": 30.64,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 30.64,
+   "fin": 30.94,
+   "corte": false
+  },
+  {
+   "texto": "vieron",
+   "inicio": 30.94,
+   "fin": 31.41,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 31.41,
+   "fin": 31.65,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 31.65,
+   "fin": 32.24,
+   "corte": false
+  },
+  {
+   "texto": "respondieron,",
+   "inicio": 32.25,
+   "fin": 33.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.47,
+   "fin": 33.7,
+   "corte": false
+  },
+  {
+   "texto": "media,",
+   "inicio": 33.7,
+   "fin": 34.12,
+   "corte": false
+  },
+  {
+   "texto": "25",
+   "inicio": 34.12,
+   "fin": 34.71,
+   "corte": false
+  },
+  {
+   "texto": "%;",
+   "inicio": 34.71,
+   "fin": 34.83,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 34.83,
+   "fin": 35.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.13,
+   "fin": 35.42,
+   "corte": false
+  },
+  {
+   "texto": "vieron",
+   "inicio": 35.43,
+   "fin": 35.9,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.9,
+   "fin": 36.14,
+   "corte": false
+  },
+  {
+   "texto": "65,",
+   "inicio": 36.14,
+   "fin": 36.85,
+   "corte": false
+  },
+  {
+   "texto": "45",
+   "inicio": 36.85,
+   "fin": 37.45,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 37.45,
+   "fin": 37.57,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 38.02,
+   "fin": 38.31,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 38.31,
+   "fin": 38.89,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 38.89,
+   "fin": 39.19,
+   "corte": false
+  },
+  {
+   "texto": "azar",
+   "inicio": 39.19,
+   "fin": 39.62,
+   "corte": false
+  },
+  {
+   "texto": "cambió",
+   "inicio": 39.62,
+   "fin": 40.21,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 40.21,
+   "fin": 40.5,
+   "corte": false
+  },
+  {
+   "texto": "respuesta.",
+   "inicio": 40.5,
+   "fin": 41.3,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 41.52,
+   "fin": 41.72,
+   "corte": false
+  },
+  {
+   "texto": "restaurantes",
+   "inicio": 41.72,
+   "fin": 42.27,
+   "corte": false
+  },
+  {
+   "texto": "hacen",
+   "inicio": 42.27,
+   "fin": 42.54,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 42.55,
+   "fin": 42.7,
+   "corte": false
+  },
+  {
+   "texto": "mismo:",
+   "inicio": 42.7,
+   "fin": 42.98,
+   "corte": false
+  },
+  {
+   "texto": "ponen",
+   "inicio": 42.98,
+   "fin": 43.25,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 43.25,
+   "fin": 43.41,
+   "corte": false
+  },
+  {
+   "texto": "plato",
+   "inicio": 43.41,
+   "fin": 43.69,
+   "corte": false
+  },
+  {
+   "texto": "carísimo",
+   "inicio": 43.69,
+   "fin": 44.08,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 44.08,
+   "fin": 44.24,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 44.24,
+   "fin": 44.39,
+   "corte": false
+  },
+  {
+   "texto": "carta",
+   "inicio": 44.39,
+   "fin": 44.67,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 44.67,
+   "fin": 44.9,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 44.9,
+   "fin": 45.1,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 45.1,
+   "fin": 45.3,
+   "corte": false
+  },
+  {
+   "texto": "demás",
+   "inicio": 45.3,
+   "fin": 45.57,
+   "corte": false
+  },
+  {
+   "texto": "parezcan",
+   "inicio": 45.57,
+   "fin": 45.97,
+   "corte": false
+  },
+  {
+   "texto": "baratos.",
+   "inicio": 45.97,
+   "fin": 46.32,
+   "corte": true
+  },
+  {
+   "texto": "¿Cómo",
+   "inicio": 46.78,
+   "fin": 46.88,
+   "corte": false
+  },
+  {
+   "texto": "defenderte?",
+   "inicio": 46.88,
+   "fin": 47.09,
+   "corte": true
+  },
+  {
+   "texto": "Antes",
+   "inicio": 47.33,
+   "fin": 47.69,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 47.69,
+   "fin": 47.9,
+   "corte": false
+  },
+  {
+   "texto": "comprar,",
+   "inicio": 47.9,
+   "fin": 48.36,
+   "corte": false
+  },
+  {
+   "texto": "decide",
+   "inicio": 48.36,
+   "fin": 49.08,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 49.08,
+   "fin": 49.49,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 49.49,
+   "fin": 49.8,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 49.8,
+   "fin": 50.23,
+   "corte": false
+  },
+  {
+   "texto": "ti,",
+   "inicio": 50.23,
+   "fin": 50.44,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 50.44,
+   "fin": 50.7,
+   "corte": false
+  },
+  {
+   "texto": "mirar",
+   "inicio": 50.7,
+   "fin": 51.05,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 51.06,
+   "fin": 51.26,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 51.26,
+   "fin": 51.8,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 51.8,
+   "fin": 52.01,
+   "corte": false
+  },
+  {
+   "texto": "antes.",
+   "inicio": 52.01,
+   "fin": 52.37,
+   "corte": true
+  },
+  {
+   "texto": "¿Te",
+   "inicio": 52.67,
+   "fin": 53.01,
+   "corte": false
+  },
+  {
+   "texto": "ha",
+   "inicio": 53.01,
+   "fin": 53.22,
+   "corte": false
+  },
+  {
+   "texto": "pasado",
+   "inicio": 53.22,
+   "fin": 53.65,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 53.65,
+   "fin": 53.91,
+   "corte": false
+  },
+  {
+   "texto": "alguna",
+   "inicio": 53.91,
+   "fin": 54.33,
+   "corte": false
+  },
+  {
+   "texto": "rebaja?",
+   "inicio": 54.33,
+   "fin": 54.75,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué una camisa de 100 dólares rebajada a 50 te parece una ganga?",
+   "inicio": 0.0,
+   "fin": 5.8
+  },
+  {
+   "texto": "Se llama efecto ancla.",
+   "inicio": 6.03,
+   "fin": 7.1
+  },
+  {
+   "texto": "El primer número que ves se queda clavado en tu cabeza, y todo lo demás lo comparas con él.",
+   "inicio": 7.39,
+   "fin": 13.68
+  },
+  {
+   "texto": "Por eso las tiendas te muestran primero el precio tachado.",
+   "inicio": 13.82,
+   "fin": 17.73
+  },
+  {
+   "texto": "En un experimento famoso, Kahneman y Tversky hacían girar una rueda trucada que caía en 10 o en 65.",
+   "inicio": 17.97,
+   "fin": 25.39
+  },
+  {
+   "texto": "Luego preguntaban qué porcentaje de los países de la ONU eran africanos.",
+   "inicio": 25.66,
+   "fin": 29.92
+  },
+  {
+   "texto": "Los que vieron el 10 respondieron, de media, 25 %; los que vieron el 65, 45 %.",
+   "inicio": 30.2,
+   "fin": 37.57
+  },
+  {
+   "texto": "Un número al azar cambió su respuesta.",
+   "inicio": 38.02,
+   "fin": 41.3
+  },
+  {
+   "texto": "Los restaurantes hacen lo mismo: ponen un plato carísimo en la carta para que los demás parezcan baratos.",
+   "inicio": 41.52,
+   "fin": 46.32
+  },
+  {
+   "texto": "¿Cómo defenderte?",
+   "inicio": 46.78,
+   "fin": 47.09
+  },
+  {
+   "texto": "Antes de comprar, decide cuánto vale para ti, sin mirar el precio de antes.",
+   "inicio": 47.33,
+   "fin": 52.37
+  },
+  {
+   "texto": "¿Te ha pasado con alguna rebaja?",
+   "inicio": 52.67,
+   "fin": 54.75
+  }
+ ],
+ "duracion": 54.75,
+ "voz": "narraciones/ancla.mp3",
+ "escenas": [
+  {
+   "tipo": "comparar",
+   "frase": 0,
+   "titulo": "La camisa",
+   "a": {
+    "etiqueta": "Antes",
+    "valor": "$100",
+    "altura": 1,
+    "color": "#ff5d5d"
+   },
+   "b": {
+    "etiqueta": "Ahora",
+    "valor": "$50",
+    "altura": 0.5,
+    "color": "#2ee59d"
+   },
+   "pie": "¿ganga?"
+  },
+  {
+   "tipo": "titulo",
+   "frase": 1,
+   "lineas": [
+    "Efecto",
+    "ANCLA"
+   ],
+   "resaltar": "ANCLA",
+   "img": {
+    "src": "ia/fd/etiqueta-precio.png",
+    "size": 600,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El primer número",
+   "sub": "se queda clavado"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/lupa-etiqueta.png|ia/fd/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El precio tachado",
+   "sub": "es el ancla"
+  },
+  {
+   "tipo": "lista",
+   "frase": 4,
+   "titulo": "El experimento",
+   "items": [
+    {
+     "texto": "Kahneman y Tversky",
+     "img": "ia/s16/a-economistas.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Rueda trucada: 10 o 65",
+     "img": "ia/s16/c-moneda-gira.png",
+     "en": 3.0
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/a-mundo-sorprendido.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "¿% de países de la ONU",
+   "sub": "que son africanos?"
+  },
+  {
+   "tipo": "barras",
+   "frase": 6,
+   "titulo": "Respuesta media",
+   "max": 50,
+   "items": [
+    {
+     "etiqueta": "Vieron el 10",
+     "valor": 25,
+     "texto": "25 %",
+     "color": "#4da3ff"
+    },
+    {
+     "etiqueta": "Vieron el 65",
+     "valor": 45,
+     "texto": "45 %",
+     "color": "#ff5d5d"
+    }
+   ],
+   "pie": "mismo dato, distinto número"
+  },
+  {
+   "tipo": "titulo",
+   "frase": 7,
+   "lineas": [
+    "Un número al AZAR",
+    "cambió la respuesta"
+   ],
+   "resaltar": "AZAR",
+   "img": {
+    "src": "ia/s16/a-brujula-loca.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-cafe-elegante.png|ia/hamburguesa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El plato carísimo",
+   "sub": "hace ver barato lo demás"
+  },
+  {
+   "tipo": "titulo",
+   "frase": 9,
+   "lineas": [
+    "¿Cómo",
+    "DEFENDERTE?"
+   ],
+   "resaltar": "DEFENDERTE?",
+   "img": {
+    "src": "ia/s16/casco-defensa.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/calculadora.png|ia/fd/ticket-super.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Decide tu precio",
+   "sub": "antes de mirar el de antes"
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿Te ha pasado con una rebaja?"
+  }
+ ]
+}

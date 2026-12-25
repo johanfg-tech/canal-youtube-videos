@@ -1,0 +1,171 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "La moneda más",
+   "VALIOSA del mundo"
+  ],
+  "resaltar": "VALIOSA",
+  "img": {
+   "src": "ia/s16/cajon-monedas.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-mundo-sorprendido.png|ia/s16/billetes-montana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Top 5",
+  "sub": "cuántos dólares vale 1 unidad"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "5. Libra esterlina",
+  "valor": 1.3,
+  "decimales": 1,
+  "prefijo": "~$",
+  "etiqueta": "por libra",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/billete-100.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "4. Dinar jordano",
+  "valor": 1.41,
+  "decimales": 2,
+  "prefijo": "$",
+  "etiqueta": "por dinar",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/fajo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "3. Rial omaní",
+  "valor": 2.6,
+  "decimales": 2,
+  "prefijo": "~$",
+  "etiqueta": "por rial",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/desierto.png",
+   "size": 540,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "2. Dinar de Baréin",
+  "valor": 2.65,
+  "decimales": 2,
+  "prefijo": "$",
+  "etiqueta": "por dinar",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/isla.png",
+   "size": 540,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "barras",
+  "frase": 7,
+  "titulo": "N.º 1: dinar kuwaití",
+  "items": [
+   {
+    "etiqueta": "Dinar kuwaití",
+    "valor": 3.25,
+    "texto": "~$3,25",
+    "color": "#2ee59d"
+   },
+   {
+    "etiqueta": "Dinar de Baréin",
+    "valor": 2.65,
+    "texto": "$2,65",
+    "color": "#ffd23f"
+   },
+   {
+    "etiqueta": "Rial omaní",
+    "valor": 2.6,
+    "texto": "~$2,60",
+    "color": "#ffd23f"
+   },
+   {
+    "etiqueta": "Dinar jordano",
+    "valor": 1.41,
+    "texto": "$1,41",
+    "color": "#4da3ff"
+   },
+   {
+    "etiqueta": "Libra",
+    "valor": 1.3,
+    "texto": "~$1,30",
+    "color": "#4da3ff"
+   }
+  ],
+  "pie": "dólares por unidad"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/barril.png|ia/s16/k-petroleo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Mucho petróleo",
+  "sub": "y poca población"
+ },
+ {
+  "tipo": "titulo",
+  "frase": 9,
+  "lineas": [
+   "Moneda cara ≠",
+   "economía MEJOR"
+  ],
+  "resaltar": "MEJOR",
+  "img": {
+   "src": "ia/s16/balanza.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 10,
+  "antes": "Yen japonés",
+  "valor": 0.6,
+  "decimales": 1,
+  "sufijo": " centavos",
+  "etiqueta": "por yen: menos de 1 centavo",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s24/taxi-japon.png",
+   "size": 540,
+   "y": 1080
+  },
+  "prefijo": "~"
+ },
+ {
+  "tipo": "remate",
+  "frase": 11,
+  "pregunta": "¿Sabías que el dólar no está?"
+ }
+]

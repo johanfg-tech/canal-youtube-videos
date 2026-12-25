@@ -1,0 +1,1065 @@
+{
+ "palabras": [
+  {
+   "texto": "Un",
+   "inicio": 0.0,
+   "fin": 0.26,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 0.26,
+   "fin": 0.66,
+   "corte": false
+  },
+  {
+   "texto": "tuit",
+   "inicio": 0.66,
+   "fin": 1.06,
+   "corte": false
+  },
+  {
+   "texto": "falso",
+   "inicio": 1.06,
+   "fin": 1.52,
+   "corte": false
+  },
+  {
+   "texto": "borró",
+   "inicio": 1.52,
+   "fin": 1.98,
+   "corte": false
+  },
+  {
+   "texto": "136.000",
+   "inicio": 1.98,
+   "fin": 3.18,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 3.18,
+   "fin": 3.84,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.84,
+   "fin": 4.11,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 4.11,
+   "fin": 4.7,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 4.7,
+   "fin": 4.96,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 4.97,
+   "fin": 5.36,
+   "corte": false
+  },
+  {
+   "texto": "3",
+   "inicio": 5.36,
+   "fin": 5.95,
+   "corte": false
+  },
+  {
+   "texto": "minutos.",
+   "inicio": 5.95,
+   "fin": 6.55,
+   "corte": true
+  },
+  {
+   "texto": "Pasó",
+   "inicio": 6.75,
+   "fin": 7.18,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 7.18,
+   "fin": 7.47,
+   "corte": false
+  },
+  {
+   "texto": "23",
+   "inicio": 7.47,
+   "fin": 8.2,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.2,
+   "fin": 8.49,
+   "corte": false
+  },
+  {
+   "texto": "abril",
+   "inicio": 8.49,
+   "fin": 8.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.99,
+   "fin": 9.61,
+   "corte": false
+  },
+  {
+   "texto": "2013.",
+   "inicio": 9.61,
+   "fin": 10.48,
+   "corte": true
+  },
+  {
+   "texto": "Alguien",
+   "inicio": 10.76,
+   "fin": 11.31,
+   "corte": false
+  },
+  {
+   "texto": "hackeó",
+   "inicio": 11.31,
+   "fin": 11.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.8,
+   "fin": 12.05,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 12.05,
+   "fin": 12.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.54,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "Twitter",
+   "inicio": 12.78,
+   "fin": 13.33,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.33,
+   "fin": 13.57,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 13.57,
+   "fin": 13.82,
+   "corte": false
+  },
+  {
+   "texto": "agencia",
+   "inicio": 13.82,
+   "fin": 14.37,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.37,
+   "fin": 14.61,
+   "corte": false
+  },
+  {
+   "texto": "noticias",
+   "inicio": 14.61,
+   "fin": 15.22,
+   "corte": false
+  },
+  {
+   "texto": "Associated",
+   "inicio": 15.22,
+   "fin": 15.96,
+   "corte": false
+  },
+  {
+   "texto": "Press.",
+   "inicio": 15.96,
+   "fin": 16.38,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 16.81,
+   "fin": 16.95,
+   "corte": false
+  },
+  {
+   "texto": "publicó:",
+   "inicio": 16.96,
+   "fin": 17.4,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 17.41,
+   "fin": 17.65,
+   "corte": false
+  },
+  {
+   "texto": "explosiones",
+   "inicio": 17.66,
+   "fin": 18.3,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 18.31,
+   "fin": 18.5,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 18.51,
+   "fin": 18.7,
+   "corte": false
+  },
+  {
+   "texto": "Casa",
+   "inicio": 18.71,
+   "fin": 19.0,
+   "corte": false
+  },
+  {
+   "texto": "Blanca,",
+   "inicio": 19.01,
+   "fin": 19.4,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 19.41,
+   "fin": 19.6,
+   "corte": false
+  },
+  {
+   "texto": "presidente",
+   "inicio": 19.61,
+   "fin": 20.2,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 20.21,
+   "fin": 20.5,
+   "corte": false
+  },
+  {
+   "texto": "herido.",
+   "inicio": 20.51,
+   "fin": 20.9,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 21.04,
+   "fin": 21.12,
+   "corte": false
+  },
+  {
+   "texto": "mentira,",
+   "inicio": 21.13,
+   "fin": 21.27,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 21.27,
+   "fin": 21.37,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 21.37,
+   "fin": 21.45,
+   "corte": false
+  },
+  {
+   "texto": "robots",
+   "inicio": 21.46,
+   "fin": 21.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.59,
+   "fin": 21.65,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.65,
+   "fin": 21.72,
+   "corte": false
+  },
+  {
+   "texto": "bolsa",
+   "inicio": 21.72,
+   "fin": 21.83,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 21.83,
+   "fin": 21.9,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 21.9,
+   "fin": 21.97,
+   "corte": false
+  },
+  {
+   "texto": "sabían.",
+   "inicio": 21.97,
+   "fin": 22.1,
+   "corte": true
+  },
+  {
+   "texto": "Muchos",
+   "inicio": 22.33,
+   "fin": 22.62,
+   "corte": false
+  },
+  {
+   "texto": "programas",
+   "inicio": 22.62,
+   "fin": 23.03,
+   "corte": false
+  },
+  {
+   "texto": "compran",
+   "inicio": 23.03,
+   "fin": 23.37,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.37,
+   "fin": 23.48,
+   "corte": false
+  },
+  {
+   "texto": "venden",
+   "inicio": 23.48,
+   "fin": 23.78,
+   "corte": false
+  },
+  {
+   "texto": "leyendo",
+   "inicio": 23.78,
+   "fin": 24.11,
+   "corte": false
+  },
+  {
+   "texto": "noticias",
+   "inicio": 24.11,
+   "fin": 24.48,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.48,
+   "fin": 24.63,
+   "corte": false
+  },
+  {
+   "texto": "milisegundos.",
+   "inicio": 24.63,
+   "fin": 25.15,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 25.43,
+   "fin": 25.74,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 25.74,
+   "fin": 26.05,
+   "corte": false
+  },
+  {
+   "texto": "instante,",
+   "inicio": 26.05,
+   "fin": 26.82,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 26.82,
+   "fin": 27.67,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 27.68,
+   "fin": 27.91,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 27.91,
+   "fin": 28.53,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 28.53,
+   "fin": 28.91,
+   "corte": false
+  },
+  {
+   "texto": "parar.",
+   "inicio": 28.91,
+   "fin": 29.45,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 29.72,
+   "fin": 30.18,
+   "corte": false
+  },
+  {
+   "texto": "Dow",
+   "inicio": 30.18,
+   "fin": 30.43,
+   "corte": false
+  },
+  {
+   "texto": "Jones",
+   "inicio": 30.43,
+   "fin": 30.78,
+   "corte": false
+  },
+  {
+   "texto": "cayó",
+   "inicio": 30.78,
+   "fin": 31.09,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 31.09,
+   "fin": 31.39,
+   "corte": false
+  },
+  {
+   "texto": "143",
+   "inicio": 31.39,
+   "fin": 31.94,
+   "corte": false
+  },
+  {
+   "texto": "puntos,",
+   "inicio": 31.94,
+   "fin": 32.34,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 32.34,
+   "fin": 32.49,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 32.5,
+   "fin": 32.7,
+   "corte": false
+  },
+  {
+   "texto": "S&P",
+   "inicio": 32.7,
+   "fin": 32.9,
+   "corte": false
+  },
+  {
+   "texto": "500",
+   "inicio": 32.9,
+   "fin": 33.91,
+   "corte": false
+  },
+  {
+   "texto": "perdió",
+   "inicio": 33.91,
+   "fin": 34.56,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 34.56,
+   "fin": 34.86,
+   "corte": false
+  },
+  {
+   "texto": "136.000",
+   "inicio": 34.86,
+   "fin": 35.57,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 35.57,
+   "fin": 36.07,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.07,
+   "fin": 36.27,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 36.27,
+   "fin": 36.72,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 36.72,
+   "fin": 36.92,
+   "corte": false
+  },
+  {
+   "texto": "valor.",
+   "inicio": 36.93,
+   "fin": 37.28,
+   "corte": true
+  },
+  {
+   "texto": "Minutos",
+   "inicio": 37.59,
+   "fin": 37.76,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 37.76,
+   "fin": 37.92,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.92,
+   "fin": 37.99,
+   "corte": false
+  },
+  {
+   "texto": "agencia",
+   "inicio": 38.0,
+   "fin": 38.16,
+   "corte": false
+  },
+  {
+   "texto": "desmintió",
+   "inicio": 38.16,
+   "fin": 38.36,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 38.36,
+   "fin": 38.44,
+   "corte": false
+  },
+  {
+   "texto": "mensaje.",
+   "inicio": 38.44,
+   "fin": 38.85,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 39.0,
+   "fin": 39.14,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 39.14,
+   "fin": 39.33,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 39.33,
+   "fin": 39.66,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.66,
+   "fin": 39.85,
+   "corte": false
+  },
+  {
+   "texto": "diez",
+   "inicio": 39.85,
+   "fin": 40.13,
+   "corte": false
+  },
+  {
+   "texto": "minutos,",
+   "inicio": 40.13,
+   "fin": 40.55,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 40.55,
+   "fin": 40.74,
+   "corte": false
+  },
+  {
+   "texto": "bolsa",
+   "inicio": 40.74,
+   "fin": 41.07,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 41.07,
+   "fin": 41.26,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 41.26,
+   "fin": 41.45,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 41.45,
+   "fin": 41.78,
+   "corte": false
+  },
+  {
+   "texto": "recuperado.",
+   "inicio": 41.78,
+   "fin": 42.34,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 42.57,
+   "fin": 42.64,
+   "corte": false
+  },
+  {
+   "texto": "lección:",
+   "inicio": 42.64,
+   "fin": 42.78,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 42.78,
+   "fin": 42.84,
+   "corte": false
+  },
+  {
+   "texto": "dato",
+   "inicio": 42.84,
+   "fin": 42.94,
+   "corte": false
+  },
+  {
+   "texto": "falso",
+   "inicio": 42.94,
+   "fin": 43.05,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 43.05,
+   "fin": 43.17,
+   "corte": false
+  },
+  {
+   "texto": "viajar",
+   "inicio": 43.17,
+   "fin": 43.29,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 43.29,
+   "fin": 43.37,
+   "corte": false
+  },
+  {
+   "texto": "rápido",
+   "inicio": 43.37,
+   "fin": 43.5,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.5,
+   "fin": 43.58,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.58,
+   "fin": 43.65,
+   "corte": false
+  },
+  {
+   "texto": "verdad.",
+   "inicio": 43.65,
+   "fin": 43.78,
+   "corte": true
+  },
+  {
+   "texto": "Antes",
+   "inicio": 43.9,
+   "fin": 44.2,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.2,
+   "fin": 44.37,
+   "corte": false
+  },
+  {
+   "texto": "compartir",
+   "inicio": 44.37,
+   "fin": 44.83,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 44.83,
+   "fin": 45.05,
+   "corte": false
+  },
+  {
+   "texto": "noticia",
+   "inicio": 45.05,
+   "fin": 45.43,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 45.43,
+   "fin": 45.64,
+   "corte": false
+  },
+  {
+   "texto": "asusta,",
+   "inicio": 45.64,
+   "fin": 46.22,
+   "corte": false
+  },
+  {
+   "texto": "comprueba",
+   "inicio": 46.22,
+   "fin": 46.68,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 46.68,
+   "fin": 46.85,
+   "corte": false
+  },
+  {
+   "texto": "fuente.",
+   "inicio": 46.85,
+   "fin": 47.53,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 47.68,
+   "fin": 47.86,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 47.86,
+   "fin": 48.03,
+   "corte": false
+  },
+  {
+   "texto": "habrías",
+   "inicio": 48.03,
+   "fin": 48.42,
+   "corte": false
+  },
+  {
+   "texto": "creído",
+   "inicio": 48.42,
+   "fin": 48.77,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 48.77,
+   "fin": 48.99,
+   "corte": false
+  },
+  {
+   "texto": "tuit?",
+   "inicio": 48.99,
+   "fin": 49.25,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Un solo tuit falso borró 136.000 millones de dólares en unos 3 minutos.",
+   "inicio": 0.0,
+   "fin": 6.55
+  },
+  {
+   "texto": "Pasó el 23 de abril de 2013.",
+   "inicio": 6.75,
+   "fin": 10.48
+  },
+  {
+   "texto": "Alguien hackeó la cuenta de Twitter de la agencia de noticias Associated Press.",
+   "inicio": 10.76,
+   "fin": 16.38
+  },
+  {
+   "texto": "Y publicó: dos explosiones en la Casa Blanca, el presidente está herido.",
+   "inicio": 16.81,
+   "fin": 20.9
+  },
+  {
+   "texto": "Era mentira, pero los robots de la bolsa no lo sabían.",
+   "inicio": 21.04,
+   "fin": 22.1
+  },
+  {
+   "texto": "Muchos programas compran y venden leyendo noticias en milisegundos.",
+   "inicio": 22.33,
+   "fin": 25.15
+  },
+  {
+   "texto": "En un instante, empezaron a vender sin parar.",
+   "inicio": 25.43,
+   "fin": 29.45
+  },
+  {
+   "texto": "El Dow Jones cayó unos 143 puntos, y el S&P 500 perdió unos 136.000 millones de dólares en valor.",
+   "inicio": 29.72,
+   "fin": 37.28
+  },
+  {
+   "texto": "Minutos después, la agencia desmintió el mensaje.",
+   "inicio": 37.59,
+   "fin": 38.85
+  },
+  {
+   "texto": "Y en menos de diez minutos, la bolsa ya se había recuperado.",
+   "inicio": 39.0,
+   "fin": 42.34
+  },
+  {
+   "texto": "La lección: un dato falso puede viajar más rápido que la verdad.",
+   "inicio": 42.57,
+   "fin": 43.78
+  },
+  {
+   "texto": "Antes de compartir una noticia que asusta, comprueba la fuente.",
+   "inicio": 43.9,
+   "fin": 47.53
+  },
+  {
+   "texto": "¿Tú te habrías creído ese tuit?",
+   "inicio": 47.68,
+   "fin": 49.25
+  }
+ ],
+ "duracion": 49.4,
+ "voz": "narraciones/tuit-falso.mp3",
+ "escenas": [
+  {
+   "tipo": "cifra",
+   "frase": 0,
+   "antes": "Un solo tuit falso",
+   "valor": 136000,
+   "prefijo": "-$",
+   "sufijo": " M",
+   "etiqueta": "en unos 3 minutos",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/m-movil-red.png",
+    "size": 540,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "titulo",
+   "frase": 1,
+   "lineas": [
+    "23 de abril",
+    "de 2013"
+   ],
+   "resaltar": "2013",
+   "img": {
+    "src": "ia/s16/m-calendario-vuela.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/movil-candado.png|ia/s16/g-movil-candado.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Cuenta hackeada",
+   "sub": "Associated Press"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/g-noticias-tv.png|ia/s16/g-alarma-roja.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "«Dos explosiones…»",
+   "sub": "era mentira"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/n-robot.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Los robots de la bolsa",
+   "sub": "no lo sabían"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/n-robot.png|ia/s16/m-bolsa-pantallas.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Leen noticias",
+   "sub": "en milisegundos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-bolsa-panico.png|ia/s16/g-flecha-roja-rompe.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "¡A vender!",
+   "sub": "sin parar"
+  },
+  {
+   "tipo": "lista",
+   "frase": 7,
+   "titulo": "En minutos",
+   "items": [
+    {
+     "texto": "Dow Jones: -143 puntos",
+     "img": "ia/s16/c-flecha-roja-cae.png",
+     "en": 0.3
+    },
+    {
+     "texto": "S&P 500: -$136.000 millones",
+     "img": "ia/s16/k-bolsa-crash.png",
+     "en": 3.5
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-prensa-ejecutivo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La agencia lo desmiente",
+   "sub": "era un hackeo"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Recuperado en menos de",
+   "valor": 10,
+   "sufijo": " min",
+   "etiqueta": "la bolsa vuelve a subir",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/g-cohete-sube.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "titulo",
+   "frase": 10,
+   "lineas": [
+    "Lo falso viaja",
+    "MÁS RÁPIDO"
+   ],
+   "resaltar": "MÁS RÁPIDO",
+   "img": {
+    "src": "ia/s16/c-reloj-rapido.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 11,
+   "img": {
+    "src": "ia/s16/g-lupa-descubre.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Comprueba la fuente",
+   "sub": "antes de compartir"
+  },
+  {
+   "tipo": "remate",
+   "frase": 12,
+   "pregunta": "¿Te habrías creído el tuit?"
+  }
+ ]
+}

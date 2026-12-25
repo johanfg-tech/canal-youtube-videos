@@ -1,0 +1,160 @@
+[
+ {
+  "tipo": "cifra",
+  "frase": 0,
+  "antes": "Un solo tuit falso",
+  "valor": 136000,
+  "prefijo": "-$",
+  "sufijo": " M",
+  "etiqueta": "en unos 3 minutos",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/m-movil-red.png",
+   "size": 540,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "titulo",
+  "frase": 1,
+  "lineas": [
+   "23 de abril",
+   "de 2013"
+  ],
+  "resaltar": "2013",
+  "img": {
+   "src": "ia/s16/m-calendario-vuela.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/movil-candado.png|ia/s16/g-movil-candado.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Cuenta hackeada",
+  "sub": "Associated Press"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/g-noticias-tv.png|ia/s16/g-alarma-roja.png",
+   "size": 720,
+   "y": 820
+  },
+  "texto": "«Dos explosiones…»",
+  "sub": "era mentira"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/n-robot.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Los robots de la bolsa",
+  "sub": "no lo sabían"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/n-robot.png|ia/s16/m-bolsa-pantallas.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Leen noticias",
+  "sub": "en milisegundos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-bolsa-panico.png|ia/s16/g-flecha-roja-rompe.png",
+   "size": 720,
+   "y": 820
+  },
+  "texto": "¡A vender!",
+  "sub": "sin parar"
+ },
+ {
+  "tipo": "lista",
+  "frase": 7,
+  "titulo": "En minutos",
+  "items": [
+   {
+    "texto": "Dow Jones: -143 puntos",
+    "img": "ia/s16/c-flecha-roja-cae.png",
+    "enFrase": 7,
+    "mas": 0.3
+   },
+   {
+    "texto": "S&P 500: -$136.000 millones",
+    "img": "ia/s16/k-bolsa-crash.png",
+    "enFrase": 7,
+    "mas": 3.5
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/g-prensa-ejecutivo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La agencia lo desmiente",
+  "sub": "era un hackeo"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "Recuperado en menos de",
+  "valor": 10,
+  "sufijo": " min",
+  "etiqueta": "la bolsa vuelve a subir",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/g-cohete-sube.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "titulo",
+  "frase": 10,
+  "lineas": [
+   "Lo falso viaja",
+   "MÁS RÁPIDO"
+  ],
+  "resaltar": "MÁS RÁPIDO",
+  "img": {
+   "src": "ia/s16/c-reloj-rapido.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 11,
+  "img": {
+   "src": "ia/s16/g-lupa-descubre.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Comprueba la fuente",
+  "sub": "antes de compartir"
+ },
+ {
+  "tipo": "remate",
+  "frase": 12,
+  "pregunta": "¿Te habrías creído el tuit?"
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "tipo": "comparar",
+  "frase": 0,
+  "titulo": "La camisa",
+  "a": {
+   "etiqueta": "Antes",
+   "valor": "$100",
+   "altura": 1,
+   "color": "#ff5d5d"
+  },
+  "b": {
+   "etiqueta": "Ahora",
+   "valor": "$50",
+   "altura": 0.5,
+   "color": "#2ee59d"
+  },
+  "pie": "¿ganga?"
+ },
+ {
+  "tipo": "titulo",
+  "frase": 1,
+  "lineas": [
+   "Efecto",
+   "ANCLA"
+  ],
+  "resaltar": "ANCLA",
+  "img": {
+   "src": "ia/fd/etiqueta-precio.png",
+   "size": 600,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El primer número",
+  "sub": "se queda clavado"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/lupa-etiqueta.png|ia/fd/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El precio tachado",
+  "sub": "es el ancla"
+ },
+ {
+  "tipo": "lista",
+  "frase": 4,
+  "titulo": "El experimento",
+  "items": [
+   {
+    "texto": "Kahneman y Tversky",
+    "img": "ia/s16/a-economistas.png",
+    "enFrase": 4,
+    "mas": 0.3
+   },
+   {
+    "texto": "Rueda trucada: 10 o 65",
+    "img": "ia/s16/c-moneda-gira.png",
+    "enFrase": 4,
+    "mas": 3.0
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/a-mundo-sorprendido.png",
+   "size": 720,
+   "y": 820
+  },
+  "texto": "¿% de países de la ONU",
+  "sub": "que son africanos?"
+ },
+ {
+  "tipo": "barras",
+  "frase": 6,
+  "titulo": "Respuesta media",
+  "max": 50,
+  "items": [
+   {
+    "etiqueta": "Vieron el 10",
+    "valor": 25,
+    "texto": "25 %",
+    "color": "#4da3ff"
+   },
+   {
+    "etiqueta": "Vieron el 65",
+    "valor": 45,
+    "texto": "45 %",
+    "color": "#ff5d5d"
+   }
+  ],
+  "pie": "mismo dato, distinto número"
+ },
+ {
+  "tipo": "titulo",
+  "frase": 7,
+  "lineas": [
+   "Un número al AZAR",
+   "cambió la respuesta"
+  ],
+  "resaltar": "AZAR",
+  "img": {
+   "src": "ia/s16/a-brujula-loca.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-cafe-elegante.png|ia/hamburguesa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El plato carísimo",
+  "sub": "hace ver barato lo demás"
+ },
+ {
+  "tipo": "titulo",
+  "frase": 9,
+  "lineas": [
+   "¿Cómo",
+   "DEFENDERTE?"
+  ],
+  "resaltar": "DEFENDERTE?",
+  "img": {
+   "src": "ia/s16/casco-defensa.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 10,
+  "img": {
+   "src": "ia/calculadora.png|ia/fd/ticket-super.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Decide tu precio",
+  "sub": "antes de mirar el de antes"
+ },
+ {
+  "tipo": "remate",
+  "frase": 11,
+  "pregunta": "¿Te ha pasado con una rebaja?"
+ }
+]

@@ -1,0 +1,1054 @@
+{
+ "palabras": [
+  {
+   "texto": "¿En",
+   "inicio": 0.0,
+   "fin": 0.15,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.15,
+   "fin": 0.33,
+   "corte": false
+  },
+  {
+   "texto": "país",
+   "inicio": 0.34,
+   "fin": 0.56,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.56,
+   "fin": 0.71,
+   "corte": false
+  },
+  {
+   "texto": "Latinoamérica",
+   "inicio": 0.71,
+   "fin": 1.26,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 1.26,
+   "fin": 1.41,
+   "corte": false
+  },
+  {
+   "texto": "gana",
+   "inicio": 1.41,
+   "fin": 1.63,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 1.64,
+   "fin": 1.78,
+   "corte": false
+  },
+  {
+   "texto": "salario",
+   "inicio": 1.78,
+   "fin": 2.12,
+   "corte": false
+  },
+  {
+   "texto": "mínimo",
+   "inicio": 2.12,
+   "fin": 2.41,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 2.42,
+   "fin": 2.6,
+   "corte": false
+  },
+  {
+   "texto": "alto?",
+   "inicio": 2.6,
+   "fin": 2.82,
+   "corte": true
+  },
+  {
+   "texto": "Este",
+   "inicio": 3.44,
+   "fin": 3.7,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 3.7,
+   "fin": 3.87,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 3.87,
+   "fin": 4.05,
+   "corte": false
+  },
+  {
+   "texto": "ranking",
+   "inicio": 4.05,
+   "fin": 4.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.43,
+   "fin": 4.99,
+   "corte": false
+  },
+  {
+   "texto": "2026,",
+   "inicio": 4.99,
+   "fin": 5.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.51,
+   "fin": 5.68,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 5.68,
+   "fin": 6.07,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 6.07,
+   "fin": 6.24,
+   "corte": false
+  },
+  {
+   "texto": "mes.",
+   "inicio": 6.24,
+   "fin": 6.45,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 6.7,
+   "fin": 6.89,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 6.89,
+   "fin": 7.08,
+   "corte": false
+  },
+  {
+   "texto": "último",
+   "inicio": 7.08,
+   "fin": 7.45,
+   "corte": false
+  },
+  {
+   "texto": "puesto",
+   "inicio": 7.45,
+   "fin": 7.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.82,
+   "fin": 8.01,
+   "corte": false
+  },
+  {
+   "texto": "esta",
+   "inicio": 8.01,
+   "fin": 8.29,
+   "corte": false
+  },
+  {
+   "texto": "lista",
+   "inicio": 8.29,
+   "fin": 8.62,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 8.62,
+   "fin": 9.31,
+   "corte": false
+  },
+  {
+   "texto": "Argentina:",
+   "inicio": 9.31,
+   "fin": 9.82,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 9.83,
+   "fin": 10.1,
+   "corte": false
+  },
+  {
+   "texto": "233",
+   "inicio": 10.11,
+   "fin": 10.62,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 10.62,
+   "fin": 11.04,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 11.42,
+   "fin": 11.61,
+   "corte": false
+  },
+  {
+   "texto": "poco",
+   "inicio": 11.61,
+   "fin": 11.89,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 11.89,
+   "fin": 12.13,
+   "corte": false
+  },
+  {
+   "texto": "arriba,",
+   "inicio": 12.13,
+   "fin": 12.5,
+   "corte": false
+  },
+  {
+   "texto": "Perú",
+   "inicio": 12.5,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 12.79,
+   "fin": 13.02,
+   "corte": false
+  },
+  {
+   "texto": "335",
+   "inicio": 13.02,
+   "fin": 13.77,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.77,
+   "fin": 13.91,
+   "corte": false
+  },
+  {
+   "texto": "Bolivia",
+   "inicio": 13.91,
+   "fin": 14.33,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 14.33,
+   "fin": 14.57,
+   "corte": false
+  },
+  {
+   "texto": "344.",
+   "inicio": 14.57,
+   "fin": 15.08,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 15.42,
+   "fin": 15.62,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.63,
+   "fin": 15.83,
+   "corte": false
+  },
+  {
+   "texto": "mitad,",
+   "inicio": 15.83,
+   "fin": 16.2,
+   "corte": false
+  },
+  {
+   "texto": "Paraguay",
+   "inicio": 16.2,
+   "fin": 16.72,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 16.72,
+   "fin": 16.98,
+   "corte": false
+  },
+  {
+   "texto": "428,",
+   "inicio": 16.98,
+   "fin": 17.76,
+   "corte": false
+  },
+  {
+   "texto": "Colombia",
+   "inicio": 17.76,
+   "fin": 18.61,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 18.61,
+   "fin": 18.88,
+   "corte": false
+  },
+  {
+   "texto": "446",
+   "inicio": 18.88,
+   "fin": 19.45,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.45,
+   "fin": 19.61,
+   "corte": false
+  },
+  {
+   "texto": "Ecuador",
+   "inicio": 19.61,
+   "fin": 20.08,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 20.08,
+   "fin": 20.34,
+   "corte": false
+  },
+  {
+   "texto": "482.",
+   "inicio": 20.34,
+   "fin": 21.04,
+   "corte": true
+  },
+  {
+   "texto": "México",
+   "inicio": 21.33,
+   "fin": 21.76,
+   "corte": false
+  },
+  {
+   "texto": "sube",
+   "inicio": 21.77,
+   "fin": 22.09,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.09,
+   "fin": 22.26,
+   "corte": false
+  },
+  {
+   "texto": "533,",
+   "inicio": 22.26,
+   "fin": 22.86,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 22.86,
+   "fin": 23.49,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.49,
+   "fin": 24.02,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 24.02,
+   "fin": 24.24,
+   "corte": false
+  },
+  {
+   "texto": "aumento",
+   "inicio": 24.24,
+   "fin": 24.73,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 24.73,
+   "fin": 25.01,
+   "corte": false
+  },
+  {
+   "texto": "13",
+   "inicio": 25.01,
+   "fin": 25.71,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 25.72,
+   "fin": 25.82,
+   "corte": true
+  },
+  {
+   "texto": "Chile",
+   "inicio": 25.96,
+   "fin": 26.35,
+   "corte": false
+  },
+  {
+   "texto": "alcanza",
+   "inicio": 26.35,
+   "fin": 26.86,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 26.86,
+   "fin": 27.2,
+   "corte": false
+  },
+  {
+   "texto": "597",
+   "inicio": 27.21,
+   "fin": 27.83,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 27.83,
+   "fin": 28.34,
+   "corte": true
+  },
+  {
+   "texto": "Panamá",
+   "inicio": 28.73,
+   "fin": 29.13,
+   "corte": false
+  },
+  {
+   "texto": "ronda",
+   "inicio": 29.13,
+   "fin": 29.49,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 29.49,
+   "fin": 29.75,
+   "corte": false
+  },
+  {
+   "texto": "636,",
+   "inicio": 29.75,
+   "fin": 30.31,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 30.31,
+   "fin": 30.72,
+   "corte": false
+  },
+  {
+   "texto": "allí",
+   "inicio": 30.72,
+   "fin": 31.25,
+   "corte": false
+  },
+  {
+   "texto": "cambia",
+   "inicio": 31.25,
+   "fin": 31.66,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 31.66,
+   "fin": 32.02,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 32.02,
+   "fin": 32.22,
+   "corte": false
+  },
+  {
+   "texto": "sector",
+   "inicio": 32.22,
+   "fin": 32.63,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 32.63,
+   "fin": 32.78,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 32.78,
+   "fin": 32.99,
+   "corte": false
+  },
+  {
+   "texto": "región.",
+   "inicio": 32.99,
+   "fin": 33.4,
+   "corte": true
+  },
+  {
+   "texto": "Uruguay,",
+   "inicio": 33.66,
+   "fin": 34.01,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 34.01,
+   "fin": 34.16,
+   "corte": false
+  },
+  {
+   "texto": "segundo",
+   "inicio": 34.17,
+   "fin": 34.73,
+   "corte": false
+  },
+  {
+   "texto": "lugar,",
+   "inicio": 34.73,
+   "fin": 35.0,
+   "corte": false
+  },
+  {
+   "texto": "llega",
+   "inicio": 35.0,
+   "fin": 35.28,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 35.28,
+   "fin": 35.39,
+   "corte": false
+  },
+  {
+   "texto": "648.",
+   "inicio": 35.39,
+   "fin": 35.82,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 35.98,
+   "fin": 36.12,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 36.12,
+   "fin": 36.31,
+   "corte": false
+  },
+  {
+   "texto": "primero",
+   "inicio": 36.31,
+   "fin": 36.73,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 36.73,
+   "fin": 36.92,
+   "corte": false
+  },
+  {
+   "texto": "Costa",
+   "inicio": 36.92,
+   "fin": 37.25,
+   "corte": false
+  },
+  {
+   "texto": "Rica:",
+   "inicio": 37.25,
+   "fin": 37.99,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 38.0,
+   "fin": 38.28,
+   "corte": false
+  },
+  {
+   "texto": "751",
+   "inicio": 38.28,
+   "fin": 39.18,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 39.18,
+   "fin": 39.6,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 39.6,
+   "fin": 39.79,
+   "corte": false
+  },
+  {
+   "texto": "mes.",
+   "inicio": 39.79,
+   "fin": 40.02,
+   "corte": true
+  },
+  {
+   "texto": "Ojo:",
+   "inicio": 40.3,
+   "fin": 40.48,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.49,
+   "fin": 40.63,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 40.63,
+   "fin": 40.96,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 40.96,
+   "fin": 41.11,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 41.11,
+   "fin": 41.26,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 41.26,
+   "fin": 41.4,
+   "corte": false
+  },
+  {
+   "texto": "todo,",
+   "inicio": 41.4,
+   "fin": 41.62,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 41.62,
+   "fin": 41.92,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 41.92,
+   "fin": 42.4,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.41,
+   "fin": 42.59,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 42.59,
+   "fin": 42.88,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 42.88,
+   "fin": 43.03,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 43.03,
+   "fin": 43.32,
+   "corte": false
+  },
+  {
+   "texto": "alcanza",
+   "inicio": 43.32,
+   "fin": 43.81,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 43.81,
+   "fin": 44.0,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 44.0,
+   "fin": 44.18,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 44.18,
+   "fin": 44.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.51,
+   "fin": 44.66,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 44.66,
+   "fin": 44.88,
+   "corte": false
+  },
+  {
+   "texto": "país.",
+   "inicio": 44.88,
+   "fin": 45.1,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuánto",
+   "inicio": 45.51,
+   "fin": 46.01,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 46.01,
+   "fin": 46.26,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 46.26,
+   "fin": 46.51,
+   "corte": false
+  },
+  {
+   "texto": "salario",
+   "inicio": 46.51,
+   "fin": 47.07,
+   "corte": false
+  },
+  {
+   "texto": "mínimo",
+   "inicio": 47.07,
+   "fin": 47.57,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 47.57,
+   "fin": 48.01,
+   "corte": false
+  },
+  {
+   "texto": "vives?",
+   "inicio": 48.01,
+   "fin": 48.45,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿En qué país de Latinoamérica se gana el salario mínimo más alto?",
+   "inicio": 0.0,
+   "fin": 2.82
+  },
+  {
+   "texto": "Este es el ranking de 2026, en dólares al mes.",
+   "inicio": 3.44,
+   "fin": 6.45
+  },
+  {
+   "texto": "En el último puesto de esta lista está Argentina: unos 233 dólares.",
+   "inicio": 6.7,
+   "fin": 11.04
+  },
+  {
+   "texto": "Un poco más arriba, Perú con 335 y Bolivia con 344.",
+   "inicio": 11.42,
+   "fin": 15.08
+  },
+  {
+   "texto": "En la mitad, Paraguay con 428, Colombia con 446 y Ecuador con 482.",
+   "inicio": 15.42,
+   "fin": 21.04
+  },
+  {
+   "texto": "México sube a 533, después de un aumento del 13 %.",
+   "inicio": 21.33,
+   "fin": 25.82
+  },
+  {
+   "texto": "Chile alcanza unos 597 dólares.",
+   "inicio": 25.96,
+   "fin": 28.34
+  },
+  {
+   "texto": "Panamá ronda los 636, aunque allí cambia según el sector y la región.",
+   "inicio": 28.73,
+   "fin": 33.4
+  },
+  {
+   "texto": "Uruguay, en segundo lugar, llega a 648.",
+   "inicio": 33.66,
+   "fin": 35.82
+  },
+  {
+   "texto": "Y el primero es Costa Rica: unos 751 dólares al mes.",
+   "inicio": 35.98,
+   "fin": 40.02
+  },
+  {
+   "texto": "Ojo: en dólares no lo es todo, porque lo que cuenta es cuánto alcanza con los precios de cada país.",
+   "inicio": 40.3,
+   "fin": 45.1
+  },
+  {
+   "texto": "¿Cuánto es el salario mínimo donde vives?",
+   "inicio": 45.51,
+   "fin": 48.45
+  }
+ ],
+ "duracion": 48.67,
+ "voz": "narraciones/salario-latam.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Dónde se gana",
+    "MÁS en Latam?"
+   ],
+   "resaltar": "MÁS",
+   "img": {
+    "src": "ia/s16/a-mapa-latam-luces.png",
+    "size": 680,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/a-saco-dinero.png|ia/s16/billetes-montana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Salario mínimo 2026",
+   "sub": "en dólares al mes"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Último puesto: Argentina",
+   "valor": 233,
+   "prefijo": "$",
+   "etiqueta": "al mes",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "barras",
+   "frase": 3,
+   "titulo": "La parte baja",
+   "max": 751,
+   "items": [
+    {
+     "etiqueta": "Argentina",
+     "valor": 233,
+     "texto": "$233",
+     "color": "#ff5d5d"
+    },
+    {
+     "etiqueta": "Perú",
+     "valor": 335,
+     "texto": "$335",
+     "color": "#ff5d5d"
+    },
+    {
+     "etiqueta": "Bolivia",
+     "valor": 344,
+     "texto": "$344",
+     "color": "#ff5d5d"
+    }
+   ],
+   "pie": "dólares al mes"
+  },
+  {
+   "tipo": "barras",
+   "frase": 4,
+   "titulo": "La mitad de la tabla",
+   "max": 751,
+   "items": [
+    {
+     "etiqueta": "Paraguay",
+     "valor": 428,
+     "texto": "$428",
+     "color": "#ffd23f"
+    },
+    {
+     "etiqueta": "Colombia",
+     "valor": 446,
+     "texto": "$446",
+     "color": "#ffd23f"
+    },
+    {
+     "etiqueta": "Ecuador",
+     "valor": 482,
+     "texto": "$482",
+     "color": "#ffd23f"
+    }
+   ],
+   "pie": "dólares al mes"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "México",
+   "valor": 533,
+   "prefijo": "$",
+   "etiqueta": "tras subir un 13 %",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/a-precios-suben.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Chile",
+   "valor": 597,
+   "prefijo": "$",
+   "etiqueta": "al mes",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/c-trabajador-carga.png",
+    "size": 540,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Panamá (promedio)",
+   "valor": 636,
+   "prefijo": "~$",
+   "etiqueta": "varía por sector y región",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/c-trabajador-carga.png|ia/s16/a-saco-dinero.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "barras",
+   "frase": 8,
+   "titulo": "El podio",
+   "max": 751,
+   "items": [
+    {
+     "etiqueta": "Chile",
+     "valor": 597,
+     "texto": "$597",
+     "color": "#4da3ff"
+    },
+    {
+     "etiqueta": "Panamá",
+     "valor": 636,
+     "texto": "~$636",
+     "color": "#4da3ff"
+    },
+    {
+     "etiqueta": "Uruguay",
+     "valor": 648,
+     "texto": "$648",
+     "color": "#2ee59d"
+    }
+   ],
+   "pie": "y falta el número 1…"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "N.º 1: Costa Rica",
+   "valor": 751,
+   "prefijo": "$",
+   "etiqueta": "al mes",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/billetes-montana.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/s16/c-cartel-precio.png|ia/s16/etiqueta-precio.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Lo que importa",
+   "sub": "cuánto alcanza con los precios"
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿Cuánto es donde vives?"
+  }
+ ]
+}

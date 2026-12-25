@@ -1,0 +1,182 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Ganan con los",
+   "que NO VAN"
+  ],
+  "resaltar": "NO VAN",
+  "img": {
+   "src": "ia/fd/cinta-correr.png",
+   "size": 640,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/pesas.png|ia/fd/tarjeta-gym.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Enero",
+  "sub": "propósito de Año Nuevo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/sofa.png",
+   "size": 740,
+   "y": 820
+  },
+  "texto": "Dejan de ir…",
+  "sub": "y siguen pagando"
+ },
+ {
+  "tipo": "lista",
+  "frase": 3,
+  "titulo": "El estudio",
+  "items": [
+   {
+    "texto": "DellaVigna y Malmendier",
+    "img": "ia/s16/a-economistas.png",
+    "enFrase": 3,
+    "mas": 0.5
+   },
+   {
+    "texto": "Miles de socios en EE. UU.",
+    "img": "ia/fd/tarjeta-gym.png",
+    "enFrase": 3,
+    "mas": 3.5
+   }
+  ]
+ },
+ {
+  "tipo": "comparar",
+  "frase": 4,
+  "titulo": "Cuota mensual",
+  "a": {
+   "etiqueta": "Pagaban",
+   "valor": "+$70",
+   "altura": 1,
+   "color": "#ff5d5d"
+  },
+  "b": {
+   "etiqueta": "Visitas al mes",
+   "valor": "~4",
+   "altura": 0.3,
+   "color": "#4da3ff"
+  },
+  "pie": "de media"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Cada visita salía a",
+  "valor": 17,
+  "prefijo": "+$",
+  "etiqueta": "por entrenamiento",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/cinta-correr.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "barras",
+  "frase": 6,
+  "titulo": "Precio por visita",
+  "max": 17,
+  "items": [
+   {
+    "etiqueta": "Cuota mensual",
+    "valor": 17,
+    "texto": "+$17",
+    "color": "#ff5d5d",
+    "img": "ia/fd/tarjeta-gym.png"
+   },
+   {
+    "etiqueta": "Bono de 10 visitas",
+    "valor": 10,
+    "texto": "$10",
+    "color": "#2ee59d",
+    "img": "ia/fd/pesas.png"
+   }
+  ],
+  "pie": "lo mismo, más barato"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Habrían ahorrado",
+  "valor": 8,
+  "sufijo": " de 10",
+  "etiqueta": "pagando por entrada",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/frasco-monedas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "titulo",
+  "frase": 8,
+  "lineas": [
+   "¿Por qué",
+   "PASA?"
+  ],
+  "resaltar": "PASA?",
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 9,
+  "titulo": "Al apuntarnos",
+  "a": {
+   "etiqueta": "Quien queremos ser",
+   "img": "ia/fd/pesas.png",
+   "color": "#2ee59d"
+  },
+  "b": {
+   "etiqueta": "Quien somos",
+   "img": "ia/fd/sofa.png",
+   "color": "#ff5d5d"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 10,
+  "img": {
+   "src": "ia/fd/contrato.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Altas fáciles",
+  "sub": "bajas difíciles"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 11,
+  "img": {
+   "src": "ia/s16/m-calendario-verde.png|ia/fd/tarjeta-gym.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Cuenta tus visitas",
+  "sub": "y paga según eso"
+ },
+ {
+  "tipo": "remate",
+  "frase": 12,
+  "pregunta": "¿Pagas un gym al que no vas?"
+ }
+]

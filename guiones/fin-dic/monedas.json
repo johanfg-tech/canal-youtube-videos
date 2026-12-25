@@ -1,0 +1,983 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Cuál",
+   "inicio": 0.0,
+   "fin": 0.29,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 0.29,
+   "fin": 0.49,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 0.49,
+   "fin": 0.69,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 0.69,
+   "fin": 1.08,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 1.08,
+   "fin": 1.32,
+   "corte": false
+  },
+  {
+   "texto": "valiosa",
+   "inicio": 1.32,
+   "fin": 1.76,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 1.76,
+   "fin": 2.01,
+   "corte": false
+  },
+  {
+   "texto": "mundo?",
+   "inicio": 2.01,
+   "fin": 2.35,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 2.79,
+   "fin": 2.91,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 2.91,
+   "fin": 3.02,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 3.02,
+   "fin": 3.13,
+   "corte": false
+  },
+  {
+   "texto": "dólar,",
+   "inicio": 3.13,
+   "fin": 3.33,
+   "corte": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 3.33,
+   "fin": 3.45,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 3.45,
+   "fin": 3.56,
+   "corte": false
+  },
+  {
+   "texto": "euro.",
+   "inicio": 3.56,
+   "fin": 3.73,
+   "corte": true
+  },
+  {
+   "texto": "Este",
+   "inicio": 4.16,
+   "fin": 4.4,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 4.4,
+   "fin": 4.56,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.56,
+   "fin": 4.72,
+   "corte": false
+  },
+  {
+   "texto": "ranking",
+   "inicio": 4.72,
+   "fin": 5.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.09,
+   "fin": 5.25,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 5.25,
+   "fin": 5.61,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 5.61,
+   "fin": 5.89,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 5.89,
+   "fin": 6.71,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 6.71,
+   "fin": 6.95,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 6.95,
+   "fin": 7.19,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 7.19,
+   "fin": 7.39,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.39,
+   "fin": 7.55,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 7.55,
+   "fin": 7.91,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 8.26,
+   "fin": 8.46,
+   "corte": false
+  },
+  {
+   "texto": "quinto",
+   "inicio": 8.47,
+   "fin": 8.88,
+   "corte": false
+  },
+  {
+   "texto": "lugar,",
+   "inicio": 8.88,
+   "fin": 9.25,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 9.25,
+   "fin": 9.46,
+   "corte": false
+  },
+  {
+   "texto": "libra",
+   "inicio": 9.46,
+   "fin": 9.82,
+   "corte": false
+  },
+  {
+   "texto": "esterlina:",
+   "inicio": 9.82,
+   "fin": 10.39,
+   "corte": false
+  },
+  {
+   "texto": "alrededor",
+   "inicio": 10.4,
+   "fin": 11.28,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.29,
+   "fin": 11.49,
+   "corte": false
+  },
+  {
+   "texto": "1,3",
+   "inicio": 11.49,
+   "fin": 12.01,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 12.02,
+   "fin": 12.48,
+   "corte": true
+  },
+  {
+   "texto": "Cuarto,",
+   "inicio": 12.86,
+   "fin": 13.33,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.33,
+   "fin": 13.57,
+   "corte": false
+  },
+  {
+   "texto": "dinar",
+   "inicio": 13.57,
+   "fin": 13.98,
+   "corte": false
+  },
+  {
+   "texto": "jordano:",
+   "inicio": 13.98,
+   "fin": 14.71,
+   "corte": false
+  },
+  {
+   "texto": "1,41",
+   "inicio": 14.71,
+   "fin": 15.55,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 15.55,
+   "fin": 16.08,
+   "corte": true
+  },
+  {
+   "texto": "Tercero,",
+   "inicio": 16.42,
+   "fin": 16.82,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 16.82,
+   "fin": 16.99,
+   "corte": false
+  },
+  {
+   "texto": "rial",
+   "inicio": 16.99,
+   "fin": 17.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.26,
+   "fin": 17.43,
+   "corte": false
+  },
+  {
+   "texto": "Omán:",
+   "inicio": 17.43,
+   "fin": 17.69,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 17.69,
+   "fin": 17.96,
+   "corte": false
+  },
+  {
+   "texto": "2,60",
+   "inicio": 17.96,
+   "fin": 18.44,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 18.44,
+   "fin": 18.83,
+   "corte": true
+  },
+  {
+   "texto": "Segundo,",
+   "inicio": 19.18,
+   "fin": 19.92,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 19.92,
+   "fin": 20.25,
+   "corte": false
+  },
+  {
+   "texto": "dinar",
+   "inicio": 20.25,
+   "fin": 20.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.83,
+   "fin": 21.16,
+   "corte": false
+  },
+  {
+   "texto": "Baréin:",
+   "inicio": 21.16,
+   "fin": 21.82,
+   "corte": false
+  },
+  {
+   "texto": "2,65",
+   "inicio": 21.83,
+   "fin": 22.73,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 22.74,
+   "fin": 23.48,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 23.78,
+   "fin": 23.99,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 23.99,
+   "fin": 24.27,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 24.27,
+   "fin": 24.83,
+   "corte": false
+  },
+  {
+   "texto": "lugar,",
+   "inicio": 24.83,
+   "fin": 25.47,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 25.47,
+   "fin": 25.75,
+   "corte": false
+  },
+  {
+   "texto": "dinar",
+   "inicio": 25.75,
+   "fin": 26.24,
+   "corte": false
+  },
+  {
+   "texto": "kuwaití:",
+   "inicio": 26.24,
+   "fin": 26.87,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 26.87,
+   "fin": 27.3,
+   "corte": false
+  },
+  {
+   "texto": "3,25",
+   "inicio": 27.3,
+   "fin": 28.45,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 28.46,
+   "fin": 29.09,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 29.09,
+   "fin": 29.51,
+   "corte": false
+  },
+  {
+   "texto": "uno.",
+   "inicio": 29.51,
+   "fin": 29.86,
+   "corte": true
+  },
+  {
+   "texto": "Kuwait",
+   "inicio": 30.18,
+   "fin": 30.5,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 30.5,
+   "fin": 30.78,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 30.78,
+   "fin": 31.06,
+   "corte": false
+  },
+  {
+   "texto": "petróleo",
+   "inicio": 31.06,
+   "fin": 31.46,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.46,
+   "fin": 31.73,
+   "corte": false
+  },
+  {
+   "texto": "poca",
+   "inicio": 31.74,
+   "fin": 31.97,
+   "corte": false
+  },
+  {
+   "texto": "población,",
+   "inicio": 31.98,
+   "fin": 32.86,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 32.86,
+   "fin": 32.98,
+   "corte": false
+  },
+  {
+   "texto": "mantiene",
+   "inicio": 32.98,
+   "fin": 33.38,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 33.38,
+   "fin": 33.54,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 33.54,
+   "fin": 33.86,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 33.86,
+   "fin": 34.06,
+   "corte": false
+  },
+  {
+   "texto": "fuerte.",
+   "inicio": 34.06,
+   "fin": 34.38,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 34.77,
+   "fin": 35.03,
+   "corte": false
+  },
+  {
+   "texto": "ojo:",
+   "inicio": 35.03,
+   "fin": 35.25,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 35.25,
+   "fin": 35.47,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 35.47,
+   "fin": 35.98,
+   "corte": false
+  },
+  {
+   "texto": "cara",
+   "inicio": 35.98,
+   "fin": 36.24,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 36.24,
+   "fin": 36.41,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 36.41,
+   "fin": 36.89,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 36.89,
+   "fin": 37.24,
+   "corte": false
+  },
+  {
+   "texto": "economía",
+   "inicio": 37.24,
+   "fin": 37.68,
+   "corte": false
+  },
+  {
+   "texto": "mejor.",
+   "inicio": 37.68,
+   "fin": 37.98,
+   "corte": true
+  },
+  {
+   "texto": "Solo",
+   "inicio": 38.37,
+   "fin": 38.68,
+   "corte": false
+  },
+  {
+   "texto": "dice",
+   "inicio": 38.68,
+   "fin": 38.99,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 38.99,
+   "fin": 39.41,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 39.41,
+   "fin": 39.72,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 39.73,
+   "fin": 40.04,
+   "corte": false
+  },
+  {
+   "texto": "unidad:",
+   "inicio": 40.04,
+   "fin": 40.45,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 40.46,
+   "fin": 40.66,
+   "corte": false
+  },
+  {
+   "texto": "yen",
+   "inicio": 40.66,
+   "fin": 41.25,
+   "corte": false
+  },
+  {
+   "texto": "japonés",
+   "inicio": 41.25,
+   "fin": 41.72,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 41.72,
+   "fin": 42.03,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 42.03,
+   "fin": 42.52,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.52,
+   "fin": 42.73,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 42.73,
+   "fin": 42.94,
+   "corte": false
+  },
+  {
+   "texto": "centavo,",
+   "inicio": 42.94,
+   "fin": 43.41,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 43.41,
+   "fin": 43.57,
+   "corte": false
+  },
+  {
+   "texto": "Japón",
+   "inicio": 43.57,
+   "fin": 43.93,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 43.93,
+   "fin": 44.14,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 44.14,
+   "fin": 44.4,
+   "corte": false
+  },
+  {
+   "texto": "potencia.",
+   "inicio": 44.4,
+   "fin": 44.92,
+   "corte": true
+  },
+  {
+   "texto": "¿Sabías",
+   "inicio": 45.35,
+   "fin": 45.61,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 45.61,
+   "fin": 45.77,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 45.77,
+   "fin": 45.9,
+   "corte": false
+  },
+  {
+   "texto": "dólar",
+   "inicio": 45.9,
+   "fin": 46.12,
+   "corte": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 46.13,
+   "fin": 46.25,
+   "corte": false
+  },
+  {
+   "texto": "siquiera",
+   "inicio": 46.25,
+   "fin": 46.58,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 46.58,
+   "fin": 46.77,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 46.77,
+   "fin": 46.9,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 46.9,
+   "fin": 47.03,
+   "corte": false
+  },
+  {
+   "texto": "top",
+   "inicio": 47.03,
+   "fin": 47.19,
+   "corte": false
+  },
+  {
+   "texto": "5?",
+   "inicio": 47.19,
+   "fin": 47.65,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Cuál es la moneda más valiosa del mundo?",
+   "inicio": 0.0,
+   "fin": 2.35
+  },
+  {
+   "texto": "No es el dólar, ni el euro.",
+   "inicio": 2.79,
+   "fin": 3.73
+  },
+  {
+   "texto": "Este es el ranking de monedas según cuánto vale cada una en dólares.",
+   "inicio": 4.16,
+   "fin": 7.91
+  },
+  {
+   "texto": "En quinto lugar, la libra esterlina: alrededor de 1,3 dólares.",
+   "inicio": 8.26,
+   "fin": 12.48
+  },
+  {
+   "texto": "Cuarto, el dinar jordano: 1,41 dólares.",
+   "inicio": 12.86,
+   "fin": 16.08
+  },
+  {
+   "texto": "Tercero, el rial de Omán: unos 2,60 dólares.",
+   "inicio": 16.42,
+   "fin": 18.83
+  },
+  {
+   "texto": "Segundo, el dinar de Baréin: 2,65 dólares.",
+   "inicio": 19.18,
+   "fin": 23.48
+  },
+  {
+   "texto": "Y en primer lugar, el dinar kuwaití: unos 3,25 dólares cada uno.",
+   "inicio": 23.78,
+   "fin": 29.86
+  },
+  {
+   "texto": "Kuwait tiene mucho petróleo y poca población, y mantiene su moneda muy fuerte.",
+   "inicio": 30.18,
+   "fin": 34.38
+  },
+  {
+   "texto": "Pero ojo: una moneda cara no significa una economía mejor.",
+   "inicio": 34.77,
+   "fin": 37.98
+  },
+  {
+   "texto": "Solo dice cuánto vale cada unidad: el yen japonés vale menos de un centavo, y Japón es una potencia.",
+   "inicio": 38.37,
+   "fin": 44.92
+  },
+  {
+   "texto": "¿Sabías que el dólar ni siquiera está en el top 5?",
+   "inicio": 45.35,
+   "fin": 47.65
+  }
+ ],
+ "duracion": 47.65,
+ "voz": "narraciones/monedas.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La moneda más",
+    "VALIOSA del mundo"
+   ],
+   "resaltar": "VALIOSA",
+   "img": {
+    "src": "ia/s16/cajon-monedas.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-mundo-sorprendido.png|ia/s16/billetes-montana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Top 5",
+   "sub": "cuántos dólares vale 1 unidad"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "5. Libra esterlina",
+   "valor": 1.3,
+   "decimales": 1,
+   "prefijo": "~$",
+   "etiqueta": "por libra",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/billete-100.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "4. Dinar jordano",
+   "valor": 1.41,
+   "decimales": 2,
+   "prefijo": "$",
+   "etiqueta": "por dinar",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "3. Rial omaní",
+   "valor": 2.6,
+   "decimales": 2,
+   "prefijo": "~$",
+   "etiqueta": "por rial",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/desierto.png",
+    "size": 540,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "2. Dinar de Baréin",
+   "valor": 2.65,
+   "decimales": 2,
+   "prefijo": "$",
+   "etiqueta": "por dinar",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/isla.png",
+    "size": 540,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "barras",
+   "frase": 7,
+   "titulo": "N.º 1: dinar kuwaití",
+   "items": [
+    {
+     "etiqueta": "Dinar kuwaití",
+     "valor": 3.25,
+     "texto": "~$3,25",
+     "color": "#2ee59d"
+    },
+    {
+     "etiqueta": "Dinar de Baréin",
+     "valor": 2.65,
+     "texto": "$2,65",
+     "color": "#ffd23f"
+    },
+    {
+     "etiqueta": "Rial omaní",
+     "valor": 2.6,
+     "texto": "~$2,60",
+     "color": "#ffd23f"
+    },
+    {
+     "etiqueta": "Dinar jordano",
+     "valor": 1.41,
+     "texto": "$1,41",
+     "color": "#4da3ff"
+    },
+    {
+     "etiqueta": "Libra",
+     "valor": 1.3,
+     "texto": "~$1,30",
+     "color": "#4da3ff"
+    }
+   ],
+   "pie": "dólares por unidad"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/barril.png|ia/s16/k-petroleo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Mucho petróleo",
+   "sub": "y poca población"
+  },
+  {
+   "tipo": "titulo",
+   "frase": 9,
+   "lineas": [
+    "Moneda cara ≠",
+    "economía MEJOR"
+   ],
+   "resaltar": "MEJOR",
+   "img": {
+    "src": "ia/s16/balanza.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 10,
+   "antes": "Yen japonés",
+   "valor": 0.6,
+   "decimales": 1,
+   "sufijo": " centavos",
+   "etiqueta": "por yen: menos de 1 centavo",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s24/taxi-japon.png",
+    "size": 540,
+    "y": 1080
+   },
+   "prefijo": "~"
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿Sabías que el dólar no está?"
+  }
+ ]
+}

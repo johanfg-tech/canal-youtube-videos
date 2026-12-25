@@ -23,7 +23,7 @@ export type EscenaDatos =
   | { tipo: "titulo"; frase: number; lineas: string[]; resaltar?: string; color?: string; img?: Img_; sub?: string }
   | { tipo: "cifra"; frase: number; antes?: string; valor: number; desdeValor?: number; decimales?: number; prefijo?: string; sufijo?: string; etiqueta?: string; color?: string; img?: Img_; dur?: number }
   | { tipo: "comparar"; frase: number; titulo?: string; a: Lado; b: Lado; pie?: string }
-  | { tipo: "barras"; frase: number; titulo?: string; items: { etiqueta: string; valor: number; texto: string; color?: string; img?: string }[]; pie?: string }
+  | { tipo: "barras"; frase: number; titulo?: string; items: { etiqueta: string; valor: number; texto: string; color?: string; img?: string }[]; pie?: string; max?: number }
   | { tipo: "lista"; frase: number; titulo?: string; items: { texto: string; img?: string; emoji?: string; color?: string; en?: number }[] }
   | { tipo: "tarjeta"; frase: number; cabecera?: string; titulo: string; lineas?: string[]; img?: Img_; color?: string }
   | { tipo: "imagen"; frase: number; img: Img_; texto?: string; sub?: string; color?: string }
@@ -185,9 +185,9 @@ const Comparar: React.FC<Extract<EscenaDatos, { tipo: "comparar" }>> = ({ titulo
   );
 };
 
-const Barras: React.FC<Extract<EscenaDatos, { tipo: "barras" }>> = ({ titulo, items, pie }) => {
+const Barras: React.FC<Extract<EscenaDatos, { tipo: "barras" }>> = ({ titulo, items, pie, max: maxFijo }) => {
   const frame = useCurrentFrame();
-  const max = Math.max(...items.map((i) => i.valor));
+  const max = maxFijo ?? Math.max(...items.map((i) => i.valor));
   const t = useEntrada(0.05);
   return (
     <>

@@ -1,0 +1,1092 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Cuál",
+   "inicio": 0.0,
+   "fin": 0.31,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 0.31,
+   "fin": 0.51,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 0.51,
+   "fin": 0.71,
+   "corte": false
+  },
+  {
+   "texto": "profesión",
+   "inicio": 0.72,
+   "fin": 1.28,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 1.28,
+   "fin": 1.63,
+   "corte": false
+  },
+  {
+   "texto": "pagada?",
+   "inicio": 1.63,
+   "fin": 2.04,
+   "corte": true
+  },
+  {
+   "texto": "Spoiler:",
+   "inicio": 2.53,
+   "fin": 3.19,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 3.19,
+   "fin": 3.49,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 3.49,
+   "fin": 3.78,
+   "corte": false
+  },
+  {
+   "texto": "programador.",
+   "inicio": 3.78,
+   "fin": 4.74,
+   "corte": true
+  },
+  {
+   "texto": "Este",
+   "inicio": 4.95,
+   "fin": 5.25,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 5.25,
+   "fin": 5.45,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.45,
+   "fin": 5.65,
+   "corte": false
+  },
+  {
+   "texto": "ranking",
+   "inicio": 5.65,
+   "fin": 6.57,
+   "corte": false
+  },
+  {
+   "texto": "oficial",
+   "inicio": 6.58,
+   "fin": 7.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.03,
+   "fin": 7.23,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 7.23,
+   "fin": 8.05,
+   "corte": false
+  },
+  {
+   "texto": "Unidos,",
+   "inicio": 8.05,
+   "fin": 8.45,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 8.45,
+   "fin": 8.7,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 8.7,
+   "fin": 8.96,
+   "corte": false
+  },
+  {
+   "texto": "sueldos",
+   "inicio": 8.96,
+   "fin": 9.41,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.41,
+   "fin": 9.61,
+   "corte": false
+  },
+  {
+   "texto": "2025",
+   "inicio": 9.61,
+   "fin": 10.21,
+   "corte": false
+  },
+  {
+   "texto": "publicados",
+   "inicio": 10.21,
+   "fin": 10.82,
+   "corte": false
+  },
+  {
+   "texto": "este",
+   "inicio": 10.82,
+   "fin": 11.12,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 11.12,
+   "fin": 11.37,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 11.81,
+   "fin": 12.08,
+   "corte": false
+  },
+  {
+   "texto": "quinto",
+   "inicio": 12.08,
+   "fin": 12.61,
+   "corte": false
+  },
+  {
+   "texto": "lugar,",
+   "inicio": 12.61,
+   "fin": 13.07,
+   "corte": false
+  },
+  {
+   "texto": "anestesiólogo:",
+   "inicio": 13.07,
+   "fin": 14.06,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 14.06,
+   "fin": 14.72,
+   "corte": false
+  },
+  {
+   "texto": "391.000",
+   "inicio": 14.72,
+   "fin": 15.65,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 15.65,
+   "fin": 16.25,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 16.25,
+   "fin": 16.51,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 16.51,
+   "fin": 16.84,
+   "corte": true
+  },
+  {
+   "texto": "Cuarto,",
+   "inicio": 17.26,
+   "fin": 17.76,
+   "corte": false
+  },
+  {
+   "texto": "cirujanos",
+   "inicio": 17.76,
+   "fin": 18.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.45,
+   "fin": 19.16,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 19.16,
+   "fin": 19.6,
+   "corte": false
+  },
+  {
+   "texto": "especialidades:",
+   "inicio": 19.6,
+   "fin": 20.72,
+   "corte": false
+  },
+  {
+   "texto": "414.000.",
+   "inicio": 20.72,
+   "fin": 21.59,
+   "corte": true
+  },
+  {
+   "texto": "Tercero,",
+   "inicio": 22.03,
+   "fin": 22.62,
+   "corte": false
+  },
+  {
+   "texto": "radiólogo:",
+   "inicio": 22.62,
+   "fin": 23.61,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 23.61,
+   "fin": 24.0,
+   "corte": false
+  },
+  {
+   "texto": "421.000",
+   "inicio": 24.0,
+   "fin": 25.07,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 25.07,
+   "fin": 25.66,
+   "corte": true
+  },
+  {
+   "texto": "Segundo,",
+   "inicio": 26.03,
+   "fin": 26.77,
+   "corte": false
+  },
+  {
+   "texto": "cardiólogo:",
+   "inicio": 26.77,
+   "fin": 27.76,
+   "corte": false
+  },
+  {
+   "texto": "496.000",
+   "inicio": 27.76,
+   "fin": 29.17,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 29.17,
+   "fin": 29.91,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 29.91,
+   "fin": 30.24,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 30.24,
+   "fin": 30.65,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 31.04,
+   "fin": 31.19,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.2,
+   "fin": 31.4,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 31.4,
+   "fin": 31.81,
+   "corte": false
+  },
+  {
+   "texto": "lugar,",
+   "inicio": 31.81,
+   "fin": 32.17,
+   "corte": false
+  },
+  {
+   "texto": "cirujano",
+   "inicio": 32.17,
+   "fin": 32.68,
+   "corte": false
+  },
+  {
+   "texto": "pediátrico:",
+   "inicio": 32.68,
+   "fin": 33.6,
+   "corte": false
+  },
+  {
+   "texto": "559.000",
+   "inicio": 33.6,
+   "fin": 34.32,
+   "corte": false
+  },
+  {
+   "texto": "dólares,",
+   "inicio": 34.32,
+   "fin": 34.78,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 34.78,
+   "fin": 35.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.04,
+   "fin": 35.24,
+   "corte": false
+  },
+  {
+   "texto": "46.000",
+   "inicio": 35.24,
+   "fin": 35.91,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 35.91,
+   "fin": 36.12,
+   "corte": false
+  },
+  {
+   "texto": "mes.",
+   "inicio": 36.12,
+   "fin": 36.37,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 36.78,
+   "fin": 36.99,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 36.99,
+   "fin": 37.26,
+   "corte": false
+  },
+  {
+   "texto": "curioso:",
+   "inicio": 37.26,
+   "fin": 37.73,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 37.73,
+   "fin": 37.99,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 37.99,
+   "fin": 38.52,
+   "corte": false
+  },
+  {
+   "texto": "primeros",
+   "inicio": 38.52,
+   "fin": 39.05,
+   "corte": false
+  },
+  {
+   "texto": "puestos",
+   "inicio": 39.05,
+   "fin": 39.96,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.96,
+   "fin": 40.17,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 40.17,
+   "fin": 40.38,
+   "corte": false
+  },
+  {
+   "texto": "lista",
+   "inicio": 40.38,
+   "fin": 41.15,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 41.15,
+   "fin": 41.41,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 41.41,
+   "fin": 41.78,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 41.78,
+   "fin": 42.04,
+   "corte": false
+  },
+  {
+   "texto": "área",
+   "inicio": 42.05,
+   "fin": 42.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.36,
+   "fin": 42.57,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 42.57,
+   "fin": 42.78,
+   "corte": false
+  },
+  {
+   "texto": "salud.",
+   "inicio": 42.78,
+   "fin": 43.15,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 43.45,
+   "fin": 43.7,
+   "corte": false
+  },
+  {
+   "texto": "ojo:",
+   "inicio": 43.71,
+   "fin": 43.92,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 43.92,
+   "fin": 44.14,
+   "corte": false
+  },
+  {
+   "texto": "sueldos",
+   "inicio": 44.14,
+   "fin": 44.88,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.88,
+   "fin": 45.05,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 45.05,
+   "fin": 45.44,
+   "corte": false
+  },
+  {
+   "texto": "Unidos,",
+   "inicio": 45.44,
+   "fin": 45.78,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 45.78,
+   "fin": 45.91,
+   "corte": false
+  },
+  {
+   "texto": "detrás",
+   "inicio": 45.91,
+   "fin": 46.44,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 46.44,
+   "fin": 46.66,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 46.66,
+   "fin": 46.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 46.87,
+   "fin": 47.04,
+   "corte": false
+  },
+  {
+   "texto": "12",
+   "inicio": 47.04,
+   "fin": 47.47,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 47.48,
+   "fin": 47.73,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 47.73,
+   "fin": 47.9,
+   "corte": false
+  },
+  {
+   "texto": "formación.",
+   "inicio": 47.91,
+   "fin": 48.38,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 48.75,
+   "fin": 48.95,
+   "corte": false
+  },
+  {
+   "texto": "México,",
+   "inicio": 48.95,
+   "fin": 49.37,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 49.37,
+   "fin": 49.73,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 49.73,
+   "fin": 49.93,
+   "corte": false
+  },
+  {
+   "texto": "IMCO,",
+   "inicio": 49.93,
+   "fin": 50.63,
+   "corte": false
+  },
+  {
+   "texto": "medicina",
+   "inicio": 50.63,
+   "fin": 51.15,
+   "corte": false
+  },
+  {
+   "texto": "general",
+   "inicio": 51.15,
+   "fin": 51.82,
+   "corte": false
+  },
+  {
+   "texto": "ronda",
+   "inicio": 51.82,
+   "fin": 52.18,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 52.19,
+   "fin": 52.44,
+   "corte": false
+  },
+  {
+   "texto": "25.700",
+   "inicio": 52.44,
+   "fin": 53.11,
+   "corte": false
+  },
+  {
+   "texto": "pesos",
+   "inicio": 53.11,
+   "fin": 53.47,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 53.48,
+   "fin": 53.68,
+   "corte": false
+  },
+  {
+   "texto": "mes.",
+   "inicio": 53.68,
+   "fin": 54.08,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 54.45,
+   "fin": 54.62,
+   "corte": false
+  },
+  {
+   "texto": "allí",
+   "inicio": 54.62,
+   "fin": 54.94,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 54.94,
+   "fin": 55.16,
+   "corte": false
+  },
+  {
+   "texto": "carrera",
+   "inicio": 55.16,
+   "fin": 55.65,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 55.65,
+   "fin": 56.03,
+   "corte": false
+  },
+  {
+   "texto": "pagada",
+   "inicio": 56.03,
+   "fin": 56.46,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 56.46,
+   "fin": 56.81,
+   "corte": false
+  },
+  {
+   "texto": "tecnologías",
+   "inicio": 56.81,
+   "fin": 57.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 57.89,
+   "fin": 58.1,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 58.1,
+   "fin": 58.32,
+   "corte": false
+  },
+  {
+   "texto": "información,",
+   "inicio": 58.32,
+   "fin": 59.03,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 59.03,
+   "fin": 59.35,
+   "corte": false
+  },
+  {
+   "texto": "empatada",
+   "inicio": 59.35,
+   "fin": 59.89,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 59.89,
+   "fin": 60.16,
+   "corte": false
+  },
+  {
+   "texto": "medicina.",
+   "inicio": 60.17,
+   "fin": 60.71,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 61.15,
+   "fin": 61.31,
+   "corte": false
+  },
+  {
+   "texto": "carrera",
+   "inicio": 61.31,
+   "fin": 61.61,
+   "corte": false
+  },
+  {
+   "texto": "estudiaste",
+   "inicio": 61.61,
+   "fin": 62.01,
+   "corte": false
+  },
+  {
+   "texto": "tú,",
+   "inicio": 62.01,
+   "fin": 62.14,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 62.14,
+   "fin": 62.24,
+   "corte": false
+  },
+  {
+   "texto": "cuál",
+   "inicio": 62.24,
+   "fin": 62.44,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 62.44,
+   "fin": 62.57,
+   "corte": false
+  },
+  {
+   "texto": "gustaría",
+   "inicio": 62.57,
+   "fin": 62.9,
+   "corte": false
+  },
+  {
+   "texto": "estudiar?",
+   "inicio": 62.91,
+   "fin": 63.24,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Cuál es la profesión mejor pagada?",
+   "inicio": 0.0,
+   "fin": 2.04
+  },
+  {
+   "texto": "Spoiler: no es programador.",
+   "inicio": 2.53,
+   "fin": 4.74
+  },
+  {
+   "texto": "Este es el ranking oficial de Estados Unidos, con los sueldos de 2025 publicados este año.",
+   "inicio": 4.95,
+   "fin": 11.37
+  },
+  {
+   "texto": "En quinto lugar, anestesiólogo: unos 391.000 dólares al año.",
+   "inicio": 11.81,
+   "fin": 16.84
+  },
+  {
+   "texto": "Cuarto, cirujanos de otras especialidades: 414.000.",
+   "inicio": 17.26,
+   "fin": 21.59
+  },
+  {
+   "texto": "Tercero, radiólogo: casi 421.000 dólares.",
+   "inicio": 22.03,
+   "fin": 25.66
+  },
+  {
+   "texto": "Segundo, cardiólogo: 496.000 dólares al año.",
+   "inicio": 26.03,
+   "fin": 30.65
+  },
+  {
+   "texto": "Y en primer lugar, cirujano pediátrico: 559.000 dólares, más de 46.000 al mes.",
+   "inicio": 31.04,
+   "fin": 36.37
+  },
+  {
+   "texto": "Lo más curioso: los 20 primeros puestos de la lista son todos del área de la salud.",
+   "inicio": 36.78,
+   "fin": 43.15
+  },
+  {
+   "texto": "Pero ojo: son sueldos de Estados Unidos, y detrás hay más de 12 años de formación.",
+   "inicio": 43.45,
+   "fin": 48.38
+  },
+  {
+   "texto": "En México, según el IMCO, medicina general ronda los 25.700 pesos al mes.",
+   "inicio": 48.75,
+   "fin": 54.08
+  },
+  {
+   "texto": "Y allí la carrera mejor pagada es tecnologías de la información, casi empatada con medicina.",
+   "inicio": 54.45,
+   "fin": 60.71
+  },
+  {
+   "texto": "¿Qué carrera estudiaste tú, o cuál te gustaría estudiar?",
+   "inicio": 61.15,
+   "fin": 63.24
+  }
+ ],
+ "duracion": 63.48,
+ "voz": "narraciones/carreras.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿La profesión",
+    "MEJOR pagada?"
+   ],
+   "resaltar": "MEJOR",
+   "img": {
+    "src": "ia/fd/libros-medicina.png",
+    "size": 600,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/portatil-codigo.png",
+    "size": 720,
+    "y": 820
+   },
+   "texto": "No es programador",
+   "sub": "spoiler"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/birrete.png|ia/fd/estetoscopio.png",
+    "size": 680,
+    "y": 820
+   },
+   "texto": "Ranking oficial de EE. UU.",
+   "sub": "sueldo medio anual 2025"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "5. Anestesiólogo",
+   "valor": 391490,
+   "prefijo": "$",
+   "etiqueta": "al año",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/anestesia.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "4. Otros cirujanos",
+   "valor": 414010,
+   "prefijo": "$",
+   "etiqueta": "al año",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/estetoscopio.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "3. Radiólogo",
+   "valor": 420860,
+   "prefijo": "$",
+   "etiqueta": "al año",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/radiografia.png",
+    "size": 540,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "2. Cardiólogo",
+   "valor": 496010,
+   "prefijo": "$",
+   "etiqueta": "al año",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/corazon.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "1. Cirujano pediátrico",
+   "valor": 559030,
+   "prefijo": "$",
+   "etiqueta": "al año: +$46.000 al mes",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/cirujano.png",
+    "size": 600,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "barras",
+   "frase": 8,
+   "titulo": "Los 20 primeros: SALUD",
+   "items": [
+    {
+     "etiqueta": "Cirujano pediátrico",
+     "valor": 559,
+     "texto": "$559 mil",
+     "color": "#2ee59d",
+     "img": "ia/fd/cirujano.png"
+    },
+    {
+     "etiqueta": "Cardiólogo",
+     "valor": 496,
+     "texto": "$496 mil",
+     "color": "#ffd23f",
+     "img": "ia/fd/corazon.png"
+    },
+    {
+     "etiqueta": "Radiólogo",
+     "valor": 421,
+     "texto": "$421 mil",
+     "color": "#ffd23f",
+     "img": "ia/fd/radiografia.png"
+    },
+    {
+     "etiqueta": "Otros cirujanos",
+     "valor": 414,
+     "texto": "$414 mil",
+     "color": "#4da3ff",
+     "img": "ia/fd/estetoscopio.png"
+    },
+    {
+     "etiqueta": "Anestesiólogo",
+     "valor": 391,
+     "texto": "$391 mil",
+     "color": "#4da3ff",
+     "img": "ia/fd/anestesia.png"
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/libros-medicina.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "+12 años de formación",
+   "sub": "y sueldos de EE. UU."
+  },
+  {
+   "tipo": "cifra",
+   "frase": 10,
+   "antes": "México · medicina general",
+   "valor": 25732,
+   "prefijo": "$",
+   "sufijo": " MXN",
+   "etiqueta": "al mes (IMCO)",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/medica.png",
+    "size": 560,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "barras",
+   "frase": 11,
+   "titulo": "México: las mejor pagadas",
+   "items": [
+    {
+     "etiqueta": "Tecnologías de la información",
+     "valor": 25761,
+     "texto": "$25.761",
+     "color": "#2ee59d",
+     "img": "ia/fd/portatil-codigo.png"
+    },
+    {
+     "etiqueta": "Medicina general",
+     "valor": 25732,
+     "texto": "$25.732",
+     "color": "#ffd23f",
+     "img": "ia/fd/medica.png"
+    },
+    {
+     "etiqueta": "Administración pública",
+     "valor": 25678,
+     "texto": "$25.678",
+     "color": "#4da3ff"
+    }
+   ],
+   "pie": "pesos al mes (IMCO)"
+  },
+  {
+   "tipo": "remate",
+   "frase": 12,
+   "pregunta": "¿Qué carrera estudiaste?"
+  }
+ ]
+}

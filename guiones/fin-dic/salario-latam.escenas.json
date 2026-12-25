@@ -1,0 +1,194 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Dónde se gana",
+   "MÁS en Latam?"
+  ],
+  "resaltar": "MÁS",
+  "img": {
+   "src": "ia/s16/a-mapa-latam-luces.png",
+   "size": 680,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/a-saco-dinero.png|ia/s16/billetes-montana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Salario mínimo 2026",
+  "sub": "en dólares al mes"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Último puesto: Argentina",
+  "valor": 233,
+  "prefijo": "$",
+  "etiqueta": "al mes",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "barras",
+  "frase": 3,
+  "titulo": "La parte baja",
+  "max": 751,
+  "items": [
+   {
+    "etiqueta": "Argentina",
+    "valor": 233,
+    "texto": "$233",
+    "color": "#ff5d5d"
+   },
+   {
+    "etiqueta": "Perú",
+    "valor": 335,
+    "texto": "$335",
+    "color": "#ff5d5d"
+   },
+   {
+    "etiqueta": "Bolivia",
+    "valor": 344,
+    "texto": "$344",
+    "color": "#ff5d5d"
+   }
+  ],
+  "pie": "dólares al mes"
+ },
+ {
+  "tipo": "barras",
+  "frase": 4,
+  "titulo": "La mitad de la tabla",
+  "max": 751,
+  "items": [
+   {
+    "etiqueta": "Paraguay",
+    "valor": 428,
+    "texto": "$428",
+    "color": "#ffd23f"
+   },
+   {
+    "etiqueta": "Colombia",
+    "valor": 446,
+    "texto": "$446",
+    "color": "#ffd23f"
+   },
+   {
+    "etiqueta": "Ecuador",
+    "valor": 482,
+    "texto": "$482",
+    "color": "#ffd23f"
+   }
+  ],
+  "pie": "dólares al mes"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "México",
+  "valor": 533,
+  "prefijo": "$",
+  "etiqueta": "tras subir un 13 %",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/a-precios-suben.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Chile",
+  "valor": 597,
+  "prefijo": "$",
+  "etiqueta": "al mes",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/c-trabajador-carga.png",
+   "size": 540,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Panamá (promedio)",
+  "valor": 636,
+  "prefijo": "~$",
+  "etiqueta": "varía por sector y región",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/c-trabajador-carga.png|ia/s16/a-saco-dinero.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "barras",
+  "frase": 8,
+  "titulo": "El podio",
+  "max": 751,
+  "items": [
+   {
+    "etiqueta": "Chile",
+    "valor": 597,
+    "texto": "$597",
+    "color": "#4da3ff"
+   },
+   {
+    "etiqueta": "Panamá",
+    "valor": 636,
+    "texto": "~$636",
+    "color": "#4da3ff"
+   },
+   {
+    "etiqueta": "Uruguay",
+    "valor": 648,
+    "texto": "$648",
+    "color": "#2ee59d"
+   }
+  ],
+  "pie": "y falta el número 1…"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "N.º 1: Costa Rica",
+  "valor": 751,
+  "prefijo": "$",
+  "etiqueta": "al mes",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/billetes-montana.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 10,
+  "img": {
+   "src": "ia/s16/c-cartel-precio.png|ia/s16/etiqueta-precio.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Lo que importa",
+  "sub": "cuánto alcanza con los precios"
+ },
+ {
+  "tipo": "remate",
+  "frase": 11,
+  "pregunta": "¿Cuánto es donde vives?"
+ }
+]

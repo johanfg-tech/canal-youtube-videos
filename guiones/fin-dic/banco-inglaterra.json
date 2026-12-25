@@ -1,0 +1,917 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "Banco",
+   "inicio": 0.19,
+   "fin": 0.52,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.52,
+   "fin": 0.71,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra",
+   "inicio": 0.71,
+   "fin": 1.28,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 1.28,
+   "fin": 1.61,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 1.61,
+   "fin": 1.9,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 1.9,
+   "fin": 2.23,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 2.23,
+   "fin": 2.47,
+   "corte": false
+  },
+  {
+   "texto": "guerra.",
+   "inicio": 2.47,
+   "fin": 2.84,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.26,
+   "fin": 3.5,
+   "corte": false
+  },
+  {
+   "texto": "1694,",
+   "inicio": 3.5,
+   "fin": 4.21,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.21,
+   "fin": 4.45,
+   "corte": false
+  },
+  {
+   "texto": "rey",
+   "inicio": 4.45,
+   "fin": 4.75,
+   "corte": false
+  },
+  {
+   "texto": "Guillermo",
+   "inicio": 4.75,
+   "fin": 5.55,
+   "corte": false
+  },
+  {
+   "texto": "III",
+   "inicio": 5.55,
+   "fin": 5.85,
+   "corte": false
+  },
+  {
+   "texto": "necesitaba",
+   "inicio": 5.85,
+   "fin": 6.56,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 6.56,
+   "fin": 7.04,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 7.04,
+   "fin": 7.4,
+   "corte": false
+  },
+  {
+   "texto": "luchar",
+   "inicio": 7.4,
+   "fin": 7.87,
+   "corte": false
+  },
+  {
+   "texto": "contra",
+   "inicio": 7.87,
+   "fin": 8.35,
+   "corte": false
+  },
+  {
+   "texto": "Francia.",
+   "inicio": 8.35,
+   "fin": 8.88,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 9.26,
+   "fin": 9.4,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 9.4,
+   "fin": 9.6,
+   "corte": false
+  },
+  {
+   "texto": "Estado",
+   "inicio": 9.6,
+   "fin": 10.0,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 10.0,
+   "fin": 10.2,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 10.2,
+   "fin": 10.39,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 10.4,
+   "fin": 10.74,
+   "corte": false
+  },
+  {
+   "texto": "pedir",
+   "inicio": 10.74,
+   "fin": 11.09,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 11.09,
+   "fin": 11.34,
+   "corte": false
+  },
+  {
+   "texto": "prestado.",
+   "inicio": 11.34,
+   "fin": 11.83,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 12.3,
+   "fin": 12.49,
+   "corte": false
+  },
+  {
+   "texto": "grupo",
+   "inicio": 12.49,
+   "fin": 12.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.82,
+   "fin": 13.01,
+   "corte": false
+  },
+  {
+   "texto": "comerciantes",
+   "inicio": 13.02,
+   "fin": 13.69,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 13.69,
+   "fin": 13.88,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 13.88,
+   "fin": 14.17,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 14.17,
+   "fin": 14.41,
+   "corte": false
+  },
+  {
+   "texto": "oferta:",
+   "inicio": 14.41,
+   "fin": 15.15,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 15.15,
+   "fin": 15.34,
+   "corte": false
+  },
+  {
+   "texto": "prestarían",
+   "inicio": 15.34,
+   "fin": 16.04,
+   "corte": false
+  },
+  {
+   "texto": "1,2",
+   "inicio": 16.04,
+   "fin": 16.52,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 16.52,
+   "fin": 17.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.0,
+   "fin": 17.19,
+   "corte": false
+  },
+  {
+   "texto": "libras.",
+   "inicio": 17.19,
+   "fin": 17.58,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 17.9,
+   "fin": 18.04,
+   "corte": false
+  },
+  {
+   "texto": "cambio,",
+   "inicio": 18.04,
+   "fin": 18.41,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.41,
+   "fin": 18.8,
+   "corte": false
+  },
+  {
+   "texto": "rey",
+   "inicio": 18.8,
+   "fin": 19.03,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 19.03,
+   "fin": 19.26,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 19.26,
+   "fin": 19.54,
+   "corte": false
+  },
+  {
+   "texto": "crear",
+   "inicio": 19.54,
+   "fin": 19.86,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 19.87,
+   "fin": 20.05,
+   "corte": false
+  },
+  {
+   "texto": "banco.",
+   "inicio": 20.05,
+   "fin": 20.37,
+   "corte": true
+  },
+  {
+   "texto": "Cobraban",
+   "inicio": 20.76,
+   "fin": 21.23,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 21.24,
+   "fin": 21.56,
+   "corte": false
+  },
+  {
+   "texto": "8",
+   "inicio": 21.56,
+   "fin": 21.99,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 21.99,
+   "fin": 22.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.08,
+   "fin": 22.27,
+   "corte": false
+  },
+  {
+   "texto": "interés",
+   "inicio": 22.28,
+   "fin": 22.7,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 22.7,
+   "fin": 22.89,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 22.9,
+   "fin": 23.13,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 23.5,
+   "fin": 23.65,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.65,
+   "fin": 23.83,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 23.84,
+   "fin": 24.17,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 24.17,
+   "fin": 24.55,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 24.55,
+   "fin": 24.69,
+   "corte": false
+  },
+  {
+   "texto": "emitir",
+   "inicio": 24.69,
+   "fin": 25.07,
+   "corte": false
+  },
+  {
+   "texto": "billetes,",
+   "inicio": 25.07,
+   "fin": 25.8,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 25.8,
+   "fin": 25.99,
+   "corte": false
+  },
+  {
+   "texto": "principio",
+   "inicio": 25.99,
+   "fin": 26.51,
+   "corte": false
+  },
+  {
+   "texto": "escritos",
+   "inicio": 26.51,
+   "fin": 26.98,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 26.99,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "mano.",
+   "inicio": 27.13,
+   "fin": 27.41,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 27.8,
+   "fin": 28.02,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 28.02,
+   "fin": 28.24,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 28.24,
+   "fin": 28.5,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 28.5,
+   "fin": 28.67,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 28.67,
+   "fin": 29.15,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.15,
+   "fin": 29.32,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.32,
+   "fin": 29.5,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 29.5,
+   "fin": 29.8,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 29.8,
+   "fin": 30.02,
+   "corte": false
+  },
+  {
+   "texto": "Gobierno.",
+   "inicio": 30.02,
+   "fin": 30.45,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 30.82,
+   "fin": 31.06,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 31.06,
+   "fin": 31.26,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 31.26,
+   "fin": 31.46,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 31.46,
+   "fin": 31.81,
+   "corte": false
+  },
+  {
+   "texto": "central",
+   "inicio": 31.81,
+   "fin": 32.26,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 32.26,
+   "fin": 32.51,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 32.51,
+   "fin": 32.86,
+   "corte": false
+  },
+  {
+   "texto": "Unido",
+   "inicio": 32.86,
+   "fin": 33.2,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 33.21,
+   "fin": 33.35,
+   "corte": false
+  },
+  {
+   "texto": "decide",
+   "inicio": 33.35,
+   "fin": 33.75,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.75,
+   "fin": 34.0,
+   "corte": false
+  },
+  {
+   "texto": "tipos",
+   "inicio": 34.0,
+   "fin": 34.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.35,
+   "fin": 34.55,
+   "corte": false
+  },
+  {
+   "texto": "interés.",
+   "inicio": 34.55,
+   "fin": 35.0,
+   "corte": true
+  },
+  {
+   "texto": "Más",
+   "inicio": 35.33,
+   "fin": 35.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.66,
+   "fin": 35.91,
+   "corte": false
+  },
+  {
+   "texto": "330",
+   "inicio": 35.91,
+   "fin": 36.62,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 36.62,
+   "fin": 37.0,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 37.0,
+   "fin": 37.58,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 37.58,
+   "fin": 38.24,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 38.24,
+   "fin": 38.5,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 38.5,
+   "fin": 38.75,
+   "corte": false
+  },
+  {
+   "texto": "misma",
+   "inicio": 38.76,
+   "fin": 39.2,
+   "corte": false
+  },
+  {
+   "texto": "calle",
+   "inicio": 39.21,
+   "fin": 39.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.66,
+   "fin": 39.91,
+   "corte": false
+  },
+  {
+   "texto": "Londres",
+   "inicio": 39.91,
+   "fin": 40.49,
+   "corte": false
+  },
+  {
+   "texto": "desde",
+   "inicio": 40.49,
+   "fin": 40.94,
+   "corte": false
+  },
+  {
+   "texto": "1734.",
+   "inicio": 40.94,
+   "fin": 41.71,
+   "corte": true
+  },
+  {
+   "texto": "¿Sabías",
+   "inicio": 42.13,
+   "fin": 42.51,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.51,
+   "fin": 42.74,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 42.74,
+   "fin": 42.93,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 42.93,
+   "fin": 43.26,
+   "corte": false
+  },
+  {
+   "texto": "central",
+   "inicio": 43.26,
+   "fin": 43.68,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 43.68,
+   "fin": 44.01,
+   "corte": false
+  },
+  {
+   "texto": "nacer",
+   "inicio": 44.01,
+   "fin": 44.34,
+   "corte": false
+  },
+  {
+   "texto": "así?",
+   "inicio": 44.34,
+   "fin": 44.58,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El Banco de Inglaterra nació para pagar una guerra.",
+   "inicio": 0.0,
+   "fin": 2.84
+  },
+  {
+   "texto": "En 1694, el rey Guillermo III necesitaba dinero para luchar contra Francia.",
+   "inicio": 3.26,
+   "fin": 8.88
+  },
+  {
+   "texto": "Y el Estado ya no podía pedir más prestado.",
+   "inicio": 9.26,
+   "fin": 11.83
+  },
+  {
+   "texto": "Un grupo de comerciantes le hizo una oferta: le prestarían 1,2 millones de libras.",
+   "inicio": 12.3,
+   "fin": 17.58
+  },
+  {
+   "texto": "A cambio, el rey les dejó crear un banco.",
+   "inicio": 17.9,
+   "fin": 20.37
+  },
+  {
+   "texto": "Cobraban un 8 % de interés al año.",
+   "inicio": 20.76,
+   "fin": 23.13
+  },
+  {
+   "texto": "Y el banco empezó a emitir billetes, al principio escritos a mano.",
+   "inicio": 23.5,
+   "fin": 27.41
+  },
+  {
+   "texto": "Con los años, se convirtió en el banco del Gobierno.",
+   "inicio": 27.8,
+   "fin": 30.45
+  },
+  {
+   "texto": "Hoy es el banco central del Reino Unido y decide los tipos de interés.",
+   "inicio": 30.82,
+   "fin": 35.0
+  },
+  {
+   "texto": "Más de 330 años después, sigue en la misma calle de Londres desde 1734.",
+   "inicio": 35.33,
+   "fin": 41.71
+  },
+  {
+   "texto": "¿Sabías que un banco central podía nacer así?",
+   "inicio": 42.13,
+   "fin": 44.58
+  }
+ ],
+ "duracion": 44.75,
+ "voz": "narraciones/banco-inglaterra.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Un banco nacido",
+    "para una GUERRA"
+   ],
+   "resaltar": "GUERRA",
+   "img": {
+    "src": "ia/fd/banco-inglaterra.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "El rey necesita dinero en",
+   "valor": 1694,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "guerra contra Francia",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/n-rey-deudas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-banco-cerrado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nadie quería",
+   "sub": "prestar más"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Préstamo al rey",
+   "valor": 1.2,
+   "decimales": 1,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "millones de libras",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/banco-inglaterra.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "A cambio:",
+   "sub": "su propio banco"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Interés anual",
+   "valor": 8,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "por ciento",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/billete-manuscrito.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Billetes",
+   "sub": "escritos a mano"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/n-parlamento.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El banco",
+   "sub": "del Gobierno"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-banco-gigante.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Banco central",
+   "sub": "del Reino Unido"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "En la misma calle desde",
+   "valor": 1734,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Londres",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/banco-inglaterra.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Sabías que nació así?"
+  }
+ ]
+}

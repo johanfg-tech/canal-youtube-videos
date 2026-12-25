@@ -1,0 +1,139 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Un chocolate",
+   "que da SUERTE"
+  ],
+  "resaltar": "SUERTE",
+  "img": {
+   "src": "ia/fd/chocolate-barra.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/chocolate-barra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Suena a",
+  "sub": "«seguro que ganas»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/estudiante-examen.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Regalo",
+  "sub": "antes del examen"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-megafono.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nestlé lo convirtió",
+  "sub": "en campaña"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/cartero-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Enviado",
+  "sub": "por correo"
+ },
+ {
+  "tipo": "lista",
+  "frase": 5,
+  "titulo": "Sabores locales",
+  "items": [
+   {
+    "texto": "Té verde",
+    "img": "ia/fd/chocolate-barra.png",
+    "enFrase": 5,
+    "mas": 0.3
+   },
+   {
+    "texto": "Boniato",
+    "img": "ia/fd/chocolate-barra.png",
+    "enFrase": 5,
+    "mas": 1.2
+   },
+   {
+    "texto": "Wasabi",
+    "img": "ia/fd/chocolate-barra.png",
+    "enFrase": 5,
+    "mas": 2.4
+   }
+  ]
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Sabores en Japón",
+  "valor": 300,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": "",
+  "etiqueta": "cientos, más de",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/chocolate-barra.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/cerezo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Solo en",
+  "sub": "una región"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/chocolate-barra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un regalo",
+  "sub": "especial"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/k-balanza-paises.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Adaptarse",
+  "sub": "a cada país"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué sabor probarías?"
+ }
+]

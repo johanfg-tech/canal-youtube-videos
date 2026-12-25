@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Juan Valdez",
+   "es INVENTADO"
+  ],
+  "resaltar": "INVENTADO",
+  "img": {
+   "src": "ia/fd/caficultor-mula.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Café de Colombia,",
+  "valor": 1958,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "mucha competencia",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/cafetal.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/k-cafe-granos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nadie sabía",
+  "sub": "de dónde venía"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/m-bandera-colombia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Federación",
+  "sub": "de Cafeteros"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-megafono.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Con una agencia",
+  "sub": "de publicidad"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/caficultor-mula.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sombrero, poncho",
+  "sub": "y la mula Conchita"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/caficultor-mula.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Varios actores",
+  "sub": "con los años"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Café colombiano",
+  "valor": 100,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "por cien",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/cafetal.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/cafe.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pagar más",
+  "sub": "por café de Colombia"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "Tiendas Juan Valdez desde",
+  "valor": 2002,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/cafe.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Sabías que no era real?"
+ }
+]

@@ -1,0 +1,928 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.21,
+   "fin": 0.41,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 0.41,
+   "fin": 0.61,
+   "corte": false
+  },
+  {
+   "texto": "gasolineras",
+   "inicio": 0.61,
+   "fin": 1.14,
+   "corte": false
+  },
+  {
+   "texto": "suelen",
+   "inicio": 1.14,
+   "fin": 1.47,
+   "corte": false
+  },
+  {
+   "texto": "estar",
+   "inicio": 1.47,
+   "fin": 1.88,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 1.89,
+   "fin": 2.09,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 2.09,
+   "fin": 2.25,
+   "corte": false
+  },
+  {
+   "texto": "lado",
+   "inicio": 2.25,
+   "fin": 2.5,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.5,
+   "fin": 2.66,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 2.66,
+   "fin": 2.82,
+   "corte": false
+  },
+  {
+   "texto": "otra?",
+   "inicio": 2.83,
+   "fin": 3.07,
+   "corte": true
+  },
+  {
+   "texto": "Imagina",
+   "inicio": 3.4,
+   "fin": 3.82,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 3.82,
+   "fin": 4.05,
+   "corte": false
+  },
+  {
+   "texto": "playa",
+   "inicio": 4.05,
+   "fin": 4.37,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 4.37,
+   "fin": 4.6,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 4.6,
+   "fin": 4.83,
+   "corte": false
+  },
+  {
+   "texto": "vendedores",
+   "inicio": 4.83,
+   "fin": 5.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.39,
+   "fin": 5.57,
+   "corte": false
+  },
+  {
+   "texto": "helados.",
+   "inicio": 5.57,
+   "fin": 5.98,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 6.36,
+   "fin": 6.51,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 6.52,
+   "fin": 6.79,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 6.8,
+   "fin": 7.03,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 7.03,
+   "fin": 7.23,
+   "corte": false
+  },
+  {
+   "texto": "bañistas",
+   "inicio": 7.23,
+   "fin": 7.63,
+   "corte": false
+  },
+  {
+   "texto": "sería",
+   "inicio": 7.63,
+   "fin": 7.91,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 7.91,
+   "fin": 8.24,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 8.24,
+   "fin": 8.48,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 8.48,
+   "fin": 8.68,
+   "corte": false
+  },
+  {
+   "texto": "estuviera",
+   "inicio": 8.68,
+   "fin": 9.12,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.12,
+   "fin": 9.28,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 9.28,
+   "fin": 9.48,
+   "corte": false
+  },
+  {
+   "texto": "mitad.",
+   "inicio": 9.48,
+   "fin": 10.01,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 10.14,
+   "fin": 10.52,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 10.53,
+   "fin": 10.77,
+   "corte": false
+  },
+  {
+   "texto": "vendedor",
+   "inicio": 10.77,
+   "fin": 11.19,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 11.19,
+   "fin": 11.35,
+   "corte": false
+  },
+  {
+   "texto": "acerca",
+   "inicio": 11.36,
+   "fin": 11.69,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 11.69,
+   "fin": 11.85,
+   "corte": false
+  },
+  {
+   "texto": "poco",
+   "inicio": 11.85,
+   "fin": 12.1,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 12.1,
+   "fin": 12.27,
+   "corte": false
+  },
+  {
+   "texto": "centro",
+   "inicio": 12.27,
+   "fin": 12.6,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 12.6,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "quitarle",
+   "inicio": 12.85,
+   "fin": 13.26,
+   "corte": false
+  },
+  {
+   "texto": "clientes",
+   "inicio": 13.26,
+   "fin": 13.68,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 13.68,
+   "fin": 13.84,
+   "corte": false
+  },
+  {
+   "texto": "otro.",
+   "inicio": 13.84,
+   "fin": 14.09,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 14.32,
+   "fin": 14.46,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 14.46,
+   "fin": 14.64,
+   "corte": false
+  },
+  {
+   "texto": "final,",
+   "inicio": 14.65,
+   "fin": 14.97,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 14.97,
+   "fin": 15.35,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 15.35,
+   "fin": 15.58,
+   "corte": false
+  },
+  {
+   "texto": "acaban",
+   "inicio": 15.58,
+   "fin": 15.95,
+   "corte": false
+  },
+  {
+   "texto": "juntos",
+   "inicio": 15.95,
+   "fin": 16.32,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 16.32,
+   "fin": 16.5,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 16.5,
+   "fin": 16.68,
+   "corte": false
+  },
+  {
+   "texto": "medio.",
+   "inicio": 16.69,
+   "fin": 17.01,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 17.32,
+   "fin": 17.55,
+   "corte": false
+  },
+  {
+   "texto": "explicó",
+   "inicio": 17.55,
+   "fin": 18.07,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.07,
+   "fin": 18.29,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 18.3,
+   "fin": 18.98,
+   "corte": false
+  },
+  {
+   "texto": "Harold",
+   "inicio": 18.98,
+   "fin": 19.44,
+   "corte": false
+  },
+  {
+   "texto": "Hotelling",
+   "inicio": 19.44,
+   "fin": 20.07,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.07,
+   "fin": 20.3,
+   "corte": false
+  },
+  {
+   "texto": "1929.",
+   "inicio": 20.3,
+   "fin": 20.98,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 21.23,
+   "fin": 21.45,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 21.45,
+   "fin": 21.66,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 21.66,
+   "fin": 21.88,
+   "corte": false
+  },
+  {
+   "texto": "calles",
+   "inicio": 21.88,
+   "fin": 22.22,
+   "corte": false
+  },
+  {
+   "texto": "llenas",
+   "inicio": 22.23,
+   "fin": 22.57,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.57,
+   "fin": 22.74,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 22.74,
+   "fin": 23.13,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.13,
+   "fin": 23.31,
+   "corte": false
+  },
+  {
+   "texto": "móviles,",
+   "inicio": 23.31,
+   "fin": 23.69,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 23.7,
+   "fin": 23.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.82,
+   "fin": 24.0,
+   "corte": false
+  },
+  {
+   "texto": "bancos,",
+   "inicio": 24.0,
+   "fin": 24.34,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 24.34,
+   "fin": 24.81,
+   "corte": false
+  },
+  {
+   "texto": "junto",
+   "inicio": 24.81,
+   "fin": 25.11,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 25.11,
+   "fin": 25.24,
+   "corte": false
+  },
+  {
+   "texto": "otro.",
+   "inicio": 25.24,
+   "fin": 25.5,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 25.71,
+   "fin": 25.84,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 25.84,
+   "fin": 26.06,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 26.06,
+   "fin": 26.27,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 26.27,
+   "fin": 26.66,
+   "corte": false
+  },
+  {
+   "texto": "productos",
+   "inicio": 26.66,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "acaban",
+   "inicio": 27.14,
+   "fin": 27.48,
+   "corte": false
+  },
+  {
+   "texto": "siendo",
+   "inicio": 27.48,
+   "fin": 27.82,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 27.83,
+   "fin": 28.04,
+   "corte": false
+  },
+  {
+   "texto": "parecidos",
+   "inicio": 28.04,
+   "fin": 28.51,
+   "corte": false
+  },
+  {
+   "texto": "entre",
+   "inicio": 28.52,
+   "fin": 28.82,
+   "corte": false
+  },
+  {
+   "texto": "sí.",
+   "inicio": 28.82,
+   "fin": 28.99,
+   "corte": true
+  },
+  {
+   "texto": "Incluso",
+   "inicio": 29.24,
+   "fin": 29.65,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.65,
+   "fin": 29.83,
+   "corte": false
+  },
+  {
+   "texto": "usa",
+   "inicio": 29.83,
+   "fin": 30.06,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 30.06,
+   "fin": 30.33,
+   "corte": false
+  },
+  {
+   "texto": "explicar",
+   "inicio": 30.34,
+   "fin": 30.79,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 30.79,
+   "fin": 31.02,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 31.02,
+   "fin": 31.24,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 31.24,
+   "fin": 31.65,
+   "corte": false
+  },
+  {
+   "texto": "partidos",
+   "inicio": 31.65,
+   "fin": 32.11,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 32.11,
+   "fin": 32.29,
+   "corte": false
+  },
+  {
+   "texto": "parecen",
+   "inicio": 32.29,
+   "fin": 32.7,
+   "corte": false
+  },
+  {
+   "texto": "tanto.",
+   "inicio": 32.7,
+   "fin": 33.02,
+   "corte": true
+  },
+  {
+   "texto": "Competir",
+   "inicio": 33.33,
+   "fin": 33.93,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 33.93,
+   "fin": 34.06,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 34.06,
+   "fin": 34.37,
+   "corte": false
+  },
+  {
+   "texto": "hace",
+   "inicio": 34.37,
+   "fin": 34.64,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.64,
+   "fin": 34.86,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 34.86,
+   "fin": 35.34,
+   "corte": false
+  },
+  {
+   "texto": "terminen",
+   "inicio": 35.34,
+   "fin": 35.79,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 35.79,
+   "fin": 35.97,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.97,
+   "fin": 36.14,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 36.15,
+   "fin": 36.46,
+   "corte": false
+  },
+  {
+   "texto": "sitio.",
+   "inicio": 36.46,
+   "fin": 36.77,
+   "corte": true
+  },
+  {
+   "texto": "¿En",
+   "inicio": 37.07,
+   "fin": 37.25,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 37.25,
+   "fin": 37.43,
+   "corte": false
+  },
+  {
+   "texto": "ciudad",
+   "inicio": 37.43,
+   "fin": 37.78,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 37.78,
+   "fin": 38.01,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 38.01,
+   "fin": 38.23,
+   "corte": false
+  },
+  {
+   "texto": "calle",
+   "inicio": 38.23,
+   "fin": 38.54,
+   "corte": false
+  },
+  {
+   "texto": "así?",
+   "inicio": 38.54,
+   "fin": 38.92,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué las gasolineras suelen estar una al lado de la otra?",
+   "inicio": 0.0,
+   "fin": 3.07
+  },
+  {
+   "texto": "Imagina una playa con dos vendedores de helados.",
+   "inicio": 3.4,
+   "fin": 5.98
+  },
+  {
+   "texto": "Lo mejor para los bañistas sería que cada uno estuviera en una mitad.",
+   "inicio": 6.36,
+   "fin": 10.01
+  },
+  {
+   "texto": "Pero cada vendedor se acerca un poco al centro para quitarle clientes al otro.",
+   "inicio": 10.14,
+   "fin": 14.09
+  },
+  {
+   "texto": "Y al final, los dos acaban juntos en el medio.",
+   "inicio": 14.32,
+   "fin": 17.01
+  },
+  {
+   "texto": "Lo explicó el economista Harold Hotelling en 1929.",
+   "inicio": 17.32,
+   "fin": 20.98
+  },
+  {
+   "texto": "Por eso hay calles llenas de tiendas de móviles, o de bancos, uno junto a otro.",
+   "inicio": 21.23,
+   "fin": 25.5
+  },
+  {
+   "texto": "Y por eso algunos productos acaban siendo muy parecidos entre sí.",
+   "inicio": 25.71,
+   "fin": 28.99
+  },
+  {
+   "texto": "Incluso se usa para explicar por qué algunos partidos se parecen tanto.",
+   "inicio": 29.24,
+   "fin": 33.02
+  },
+  {
+   "texto": "Competir a veces hace que todos terminen en el mismo sitio.",
+   "inicio": 33.33,
+   "fin": 36.77
+  },
+  {
+   "texto": "¿En tu ciudad hay una calle así?",
+   "inicio": 37.07,
+   "fin": 38.92
+  }
+ ],
+ "duracion": 38.92,
+ "voz": "narraciones/heladeros-playa.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Por qué están",
+    "JUNTAS?"
+   ],
+   "resaltar": "JUNTAS",
+   "img": {
+    "src": "ia/fd/gasolineras.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/vendedor-helados.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una playa",
+   "sub": "dos heladeros"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 2,
+   "titulo": "Lo ideal",
+   "a": {
+    "etiqueta": "Izquierda",
+    "valor": "uno",
+    "altura": 0.5,
+    "color": "#2ee59d",
+    "img": "ia/fd/vendedor-helados.png"
+   },
+   "b": {
+    "etiqueta": "Derecha",
+    "valor": "otro",
+    "altura": 0.5,
+    "color": "#2ee59d",
+    "img": "ia/fd/vendedor-helados.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/vendedor-helados.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cada uno",
+   "sub": "se acerca al centro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/vendedor-helados.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Acaban",
+   "sub": "juntos en medio"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Harold Hotelling,",
+   "valor": 1929,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/gasolineras.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Tiendas y bancos",
+   "sub": "uno junto a otro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/movil-accesorios.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Productos",
+   "sub": "muy parecidos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-debate-acalorado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Incluso",
+   "sub": "los partidos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/gasolineras.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Competir",
+   "sub": "acerca a todos"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Hay una calle así en tu ciudad?"
+  }
+ ]
+}

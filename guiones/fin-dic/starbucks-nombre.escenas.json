@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Starbucks no vendía",
+   "CAFÉ para tomar"
+  ],
+  "resaltar": "CAFÉ",
+  "img": {
+   "src": "ia/s16/cafe.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Seattle,",
+  "valor": 1971,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "granos y cafeteras",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/k-cafe-granos.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/barco-ballenero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un nombre",
+  "sub": "de Moby Dick"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/barco-ballenero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Casi",
+  "sub": "Pequod"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Howard Schultz viaja a Milán en",
+  "valor": 1983,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/bar-espresso.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/bar-espresso.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Bares de café",
+  "sub": "por todas partes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los dueños",
+  "sub": "no se convencen"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/vaso-cafe.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Su propia",
+  "sub": "cafetería"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Compra Starbucks en",
+  "valor": 1987,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/vaso-cafe.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/sofa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No solo café:",
+  "sub": "un lugar"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Pagarías más por eso?"
+ }
+]

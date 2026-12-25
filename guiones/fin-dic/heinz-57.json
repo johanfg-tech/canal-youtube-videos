@@ -1,0 +1,894 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "famoso",
+   "inicio": 0.21,
+   "fin": 0.63,
+   "corte": false
+  },
+  {
+   "texto": "57",
+   "inicio": 0.64,
+   "fin": 1.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.16,
+   "fin": 1.37,
+   "corte": false
+  },
+  {
+   "texto": "Heinz",
+   "inicio": 1.38,
+   "fin": 1.75,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 1.75,
+   "fin": 1.96,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.96,
+   "fin": 2.17,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 2.17,
+   "fin": 2.59,
+   "corte": false
+  },
+  {
+   "texto": "inventado.",
+   "inicio": 2.59,
+   "fin": 3.17,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.42,
+   "fin": 3.63,
+   "corte": false
+  },
+  {
+   "texto": "1896,",
+   "inicio": 3.64,
+   "fin": 4.28,
+   "corte": false
+  },
+  {
+   "texto": "Henry",
+   "inicio": 4.28,
+   "fin": 4.66,
+   "corte": false
+  },
+  {
+   "texto": "Heinz",
+   "inicio": 4.66,
+   "fin": 5.03,
+   "corte": false
+  },
+  {
+   "texto": "viajaba",
+   "inicio": 5.03,
+   "fin": 5.75,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.75,
+   "fin": 5.96,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.96,
+   "fin": 6.18,
+   "corte": false
+  },
+  {
+   "texto": "tren",
+   "inicio": 6.18,
+   "fin": 6.5,
+   "corte": false
+  },
+  {
+   "texto": "elevado",
+   "inicio": 6.5,
+   "fin": 6.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.98,
+   "fin": 7.2,
+   "corte": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 7.2,
+   "fin": 7.57,
+   "corte": false
+  },
+  {
+   "texto": "York.",
+   "inicio": 7.57,
+   "fin": 7.89,
+   "corte": true
+  },
+  {
+   "texto": "Vio",
+   "inicio": 8.13,
+   "fin": 8.37,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.37,
+   "fin": 8.56,
+   "corte": false
+  },
+  {
+   "texto": "anuncio",
+   "inicio": 8.56,
+   "fin": 8.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.99,
+   "fin": 9.18,
+   "corte": false
+  },
+  {
+   "texto": "zapatos",
+   "inicio": 9.18,
+   "fin": 9.61,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 9.61,
+   "fin": 9.85,
+   "corte": false
+  },
+  {
+   "texto": "presumía",
+   "inicio": 9.85,
+   "fin": 10.33,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.33,
+   "fin": 10.52,
+   "corte": false
+  },
+  {
+   "texto": "21",
+   "inicio": 10.53,
+   "fin": 11.0,
+   "corte": false
+  },
+  {
+   "texto": "estilos.",
+   "inicio": 11.01,
+   "fin": 11.44,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 11.69,
+   "fin": 11.82,
+   "corte": false
+  },
+  {
+   "texto": "pensó",
+   "inicio": 11.82,
+   "fin": 12.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 12.13,
+   "fin": 12.34,
+   "corte": false
+  },
+  {
+   "texto": "él",
+   "inicio": 12.35,
+   "fin": 12.52,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 12.52,
+   "fin": 12.91,
+   "corte": false
+  },
+  {
+   "texto": "necesitaba",
+   "inicio": 12.91,
+   "fin": 13.44,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.44,
+   "fin": 13.61,
+   "corte": false
+  },
+  {
+   "texto": "número.",
+   "inicio": 13.61,
+   "fin": 14.22,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 14.4,
+   "fin": 14.58,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 14.58,
+   "fin": 14.98,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 14.98,
+   "fin": 15.16,
+   "corte": false
+  },
+  {
+   "texto": "vendía",
+   "inicio": 15.16,
+   "fin": 15.52,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 15.52,
+   "fin": 15.75,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.75,
+   "fin": 15.93,
+   "corte": false
+  },
+  {
+   "texto": "60",
+   "inicio": 15.93,
+   "fin": 16.38,
+   "corte": false
+  },
+  {
+   "texto": "productos.",
+   "inicio": 16.38,
+   "fin": 16.88,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 17.13,
+   "fin": 17.36,
+   "corte": false
+  },
+  {
+   "texto": "eligió",
+   "inicio": 17.36,
+   "fin": 17.67,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.67,
+   "fin": 17.83,
+   "corte": false
+  },
+  {
+   "texto": "57,",
+   "inicio": 17.83,
+   "fin": 18.22,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 18.22,
+   "fin": 18.53,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.53,
+   "fin": 19.01,
+   "corte": false
+  },
+  {
+   "texto": "5",
+   "inicio": 19.01,
+   "fin": 19.36,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 19.36,
+   "fin": 19.52,
+   "corte": false
+  },
+  {
+   "texto": "gustaba",
+   "inicio": 19.52,
+   "fin": 19.87,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 19.87,
+   "fin": 19.98,
+   "corte": false
+  },
+  {
+   "texto": "él",
+   "inicio": 19.99,
+   "fin": 20.14,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.14,
+   "fin": 20.26,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.26,
+   "fin": 20.59,
+   "corte": false
+  },
+  {
+   "texto": "7",
+   "inicio": 20.59,
+   "fin": 20.94,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 20.94,
+   "fin": 21.06,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 21.06,
+   "fin": 21.21,
+   "corte": false
+  },
+  {
+   "texto": "esposa.",
+   "inicio": 21.21,
+   "fin": 21.52,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 21.77,
+   "fin": 21.97,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 21.97,
+   "fin": 22.21,
+   "corte": false
+  },
+  {
+   "texto": "siguiente,",
+   "inicio": 22.21,
+   "fin": 22.74,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 22.74,
+   "fin": 22.93,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 22.93,
+   "fin": 23.31,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 23.32,
+   "fin": 23.51,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 23.51,
+   "fin": 23.89,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 23.89,
+   "fin": 24.08,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 24.09,
+   "fin": 24.33,
+   "corte": false
+  },
+  {
+   "texto": "anuncios.",
+   "inicio": 24.33,
+   "fin": 24.81,
+   "corte": true
+  },
+  {
+   "texto": "Nunca",
+   "inicio": 25.05,
+   "fin": 25.33,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 25.34,
+   "fin": 25.58,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 25.58,
+   "fin": 25.79,
+   "corte": false
+  },
+  {
+   "texto": "ver",
+   "inicio": 25.79,
+   "fin": 25.99,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 25.99,
+   "fin": 26.2,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.2,
+   "fin": 26.36,
+   "corte": false
+  },
+  {
+   "texto": "cantidad",
+   "inicio": 26.36,
+   "fin": 26.77,
+   "corte": false
+  },
+  {
+   "texto": "real",
+   "inicio": 26.77,
+   "fin": 27.02,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.02,
+   "fin": 27.18,
+   "corte": false
+  },
+  {
+   "texto": "productos.",
+   "inicio": 27.19,
+   "fin": 27.64,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 28.03,
+   "fin": 28.28,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 28.28,
+   "fin": 28.49,
+   "corte": false
+  },
+  {
+   "texto": "fácil",
+   "inicio": 28.49,
+   "fin": 28.78,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.78,
+   "fin": 28.94,
+   "corte": false
+  },
+  {
+   "texto": "recordar,",
+   "inicio": 28.94,
+   "fin": 29.65,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.65,
+   "fin": 29.77,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 29.77,
+   "fin": 29.98,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 29.98,
+   "fin": 30.18,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 30.18,
+   "fin": 30.35,
+   "corte": false
+  },
+  {
+   "texto": "importante.",
+   "inicio": 30.35,
+   "fin": 30.84,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 31.09,
+   "fin": 31.34,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 31.34,
+   "fin": 31.53,
+   "corte": false
+  },
+  {
+   "texto": "57",
+   "inicio": 31.54,
+   "fin": 32.03,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 32.03,
+   "fin": 32.38,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.38,
+   "fin": 32.58,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.58,
+   "fin": 32.83,
+   "corte": false
+  },
+  {
+   "texto": "botellas",
+   "inicio": 32.83,
+   "fin": 33.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.32,
+   "fin": 33.52,
+   "corte": false
+  },
+  {
+   "texto": "kétchup,",
+   "inicio": 33.52,
+   "fin": 34.18,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 34.18,
+   "fin": 34.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.43,
+   "fin": 34.63,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 34.63,
+   "fin": 34.83,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 34.83,
+   "fin": 35.18,
+   "corte": false
+  },
+  {
+   "texto": "después.",
+   "inicio": 35.18,
+   "fin": 35.62,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 35.96,
+   "fin": 36.29,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 36.29,
+   "fin": 36.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.59,
+   "fin": 36.74,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 36.74,
+   "fin": 36.93,
+   "corte": false
+  },
+  {
+   "texto": "marca",
+   "inicio": 36.93,
+   "fin": 37.2,
+   "corte": false
+  },
+  {
+   "texto": "recuerdas",
+   "inicio": 37.2,
+   "fin": 37.61,
+   "corte": false
+  },
+  {
+   "texto": "tú?",
+   "inicio": 37.62,
+   "fin": 37.77,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El famoso 57 de Heinz es un número inventado.",
+   "inicio": 0.0,
+   "fin": 3.17
+  },
+  {
+   "texto": "En 1896, Henry Heinz viajaba en un tren elevado de Nueva York.",
+   "inicio": 3.42,
+   "fin": 7.89
+  },
+  {
+   "texto": "Vio un anuncio de zapatos que presumía de 21 estilos.",
+   "inicio": 8.13,
+   "fin": 11.44
+  },
+  {
+   "texto": "Y pensó que él también necesitaba un número.",
+   "inicio": 11.69,
+   "fin": 14.22
+  },
+  {
+   "texto": "Su empresa ya vendía más de 60 productos.",
+   "inicio": 14.4,
+   "fin": 16.88
+  },
+  {
+   "texto": "Pero eligió el 57, porque el 5 le gustaba a él y el 7 a su esposa.",
+   "inicio": 17.13,
+   "fin": 21.52
+  },
+  {
+   "texto": "Al día siguiente, el número ya estaba en sus anuncios.",
+   "inicio": 21.77,
+   "fin": 24.81
+  },
+  {
+   "texto": "Nunca tuvo que ver con la cantidad real de productos.",
+   "inicio": 25.05,
+   "fin": 27.64
+  },
+  {
+   "texto": "Pero era fácil de recordar, y eso era lo importante.",
+   "inicio": 28.03,
+   "fin": 30.84
+  },
+  {
+   "texto": "Hoy el 57 sigue en las botellas de kétchup, más de un siglo después.",
+   "inicio": 31.09,
+   "fin": 35.62
+  },
+  {
+   "texto": "¿Qué número de una marca recuerdas tú?",
+   "inicio": 35.96,
+   "fin": 37.77
+  }
+ ],
+ "duracion": 37.96,
+ "voz": "narraciones/heinz-57.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El 57 de Heinz",
+    "es INVENTADO"
+   ],
+   "resaltar": "INVENTADO",
+   "img": {
+    "src": "ia/fd/botella-ketchup.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Nueva York,",
+   "valor": 1896,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Henry Heinz en el tren",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/tren-elevado.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Un anuncio de zapatos:",
+   "valor": 21,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "estilos",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/anuncio-zapatos.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Yo también",
+   "sub": "necesito un número»"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Productos que ya vendía",
+   "valor": 60,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": "",
+   "etiqueta": "más de",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/botella-ketchup.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "lista",
+   "frase": 5,
+   "titulo": "¿Por qué 57?",
+   "items": [
+    {
+     "texto": "El 5, el suyo",
+     "img": "ia/fd/botella-ketchup.png",
+     "en": 0.4
+    },
+    {
+     "texto": "El 7, el de su esposa",
+     "img": "ia/fd/botella-ketchup.png",
+     "en": 2.0
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/anuncio-zapatos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Al día siguiente",
+   "sub": "ya en los anuncios"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No era",
+   "sub": "la cifra real"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/k-cerebro-brilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Fácil",
+   "sub": "de recordar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/botella-ketchup.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Más de un siglo",
+   "sub": "después"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué número de marca recuerdas?"
+  }
+ ]
+}

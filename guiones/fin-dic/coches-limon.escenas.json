@@ -1,0 +1,147 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El mercado",
+   "de los LIMONES"
+  ],
+  "resaltar": "LIMONES",
+  "img": {
+   "src": "ia/fd/limon.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "George Akerlof,",
+  "valor": 1970,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/coche-usado-humo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Coche malo",
+  "sub": "= limón"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 3,
+  "titulo": "Quién sabe qué",
+  "a": {
+   "etiqueta": "Vendedor",
+   "valor": "lo sabe",
+   "altura": 0.8,
+   "color": "#2ee59d",
+   "img": "ia/fd/coche-usado-humo.png"
+  },
+  "b": {
+   "etiqueta": "Comprador",
+   "valor": "no",
+   "altura": 0.3,
+   "color": "#ff5d5d",
+   "img": "ia/fd/limon.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Solo ofrece",
+  "sub": "un precio medio"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/k-coche-rojo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El coche bueno",
+  "sub": "no se vende barato"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/coche-usado-humo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Quedan",
+  "sub": "los malos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Información asimétrica",
+  "sub": "Nobel"
+ },
+ {
+  "tipo": "lista",
+  "frase": 8,
+  "titulo": "Soluciones",
+  "items": [
+   {
+    "texto": "Garantías",
+    "img": "ia/s16/contrato.png",
+    "enFrase": 8,
+    "mas": 0.4
+   },
+   {
+    "texto": "Revisiones",
+    "img": "ia/s16/lupa.png",
+    "enFrase": 8,
+    "mas": 1.2
+   },
+   {
+    "texto": "Opiniones",
+    "img": "ia/fd/encuesta.png",
+    "enFrase": 8,
+    "mas": 2.0
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Truco:",
+  "sub": "que lo revise alguien de confianza"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Compraste algún limón?"
+ }
+]

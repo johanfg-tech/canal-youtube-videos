@@ -1,0 +1,807 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.24,
+   "corte": false
+  },
+  {
+   "texto": "Costco,",
+   "inicio": 0.24,
+   "fin": 0.73,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 0.73,
+   "fin": 0.97,
+   "corte": false
+  },
+  {
+   "texto": "perrito",
+   "inicio": 0.98,
+   "fin": 1.52,
+   "corte": false
+  },
+  {
+   "texto": "caliente",
+   "inicio": 1.52,
+   "fin": 2.13,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 2.13,
+   "fin": 2.44,
+   "corte": false
+  },
+  {
+   "texto": "refresco",
+   "inicio": 2.44,
+   "fin": 3.04,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 3.05,
+   "fin": 3.53,
+   "corte": false
+  },
+  {
+   "texto": "1,50",
+   "inicio": 3.53,
+   "fin": 4.2,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 4.2,
+   "fin": 4.75,
+   "corte": false
+  },
+  {
+   "texto": "desde",
+   "inicio": 4.75,
+   "fin": 5.18,
+   "corte": false
+  },
+  {
+   "texto": "1985.",
+   "inicio": 5.18,
+   "fin": 5.91,
+   "corte": true
+  },
+  {
+   "texto": "Han",
+   "inicio": 6.15,
+   "fin": 6.4,
+   "corte": false
+  },
+  {
+   "texto": "pasado",
+   "inicio": 6.4,
+   "fin": 6.8,
+   "corte": false
+  },
+  {
+   "texto": "décadas",
+   "inicio": 6.8,
+   "fin": 7.25,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.25,
+   "fin": 7.45,
+   "corte": false
+  },
+  {
+   "texto": "inflación,",
+   "inicio": 7.45,
+   "fin": 8.0,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.0,
+   "fin": 8.15,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 8.15,
+   "fin": 8.35,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 8.35,
+   "fin": 8.74,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 8.75,
+   "fin": 8.94,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 8.94,
+   "fin": 9.14,
+   "corte": false
+  },
+  {
+   "texto": "ha",
+   "inicio": 9.14,
+   "fin": 9.34,
+   "corte": false
+  },
+  {
+   "texto": "movido.",
+   "inicio": 9.34,
+   "fin": 9.74,
+   "corte": true
+  },
+  {
+   "texto": "Cuenta",
+   "inicio": 10.08,
+   "fin": 10.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 10.42,
+   "fin": 10.58,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 10.58,
+   "fin": 10.99,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 10.99,
+   "fin": 11.2,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 11.2,
+   "fin": 11.37,
+   "corte": false
+  },
+  {
+   "texto": "directivo",
+   "inicio": 11.37,
+   "fin": 11.82,
+   "corte": false
+  },
+  {
+   "texto": "propuso",
+   "inicio": 11.82,
+   "fin": 12.19,
+   "corte": false
+  },
+  {
+   "texto": "subirlo.",
+   "inicio": 12.2,
+   "fin": 12.79,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 12.94,
+   "fin": 13.08,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.08,
+   "fin": 13.27,
+   "corte": false
+  },
+  {
+   "texto": "cofundador,",
+   "inicio": 13.27,
+   "fin": 13.83,
+   "corte": false
+  },
+  {
+   "texto": "Jim",
+   "inicio": 13.83,
+   "fin": 14.06,
+   "corte": false
+  },
+  {
+   "texto": "Sinegal,",
+   "inicio": 14.06,
+   "fin": 14.48,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 14.49,
+   "fin": 14.67,
+   "corte": false
+  },
+  {
+   "texto": "dijo",
+   "inicio": 14.67,
+   "fin": 14.95,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.95,
+   "fin": 15.19,
+   "corte": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 15.19,
+   "fin": 15.38,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 15.38,
+   "fin": 15.56,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 15.56,
+   "fin": 15.75,
+   "corte": false
+  },
+  {
+   "texto": "ocurriera.",
+   "inicio": 15.75,
+   "fin": 16.27,
+   "corte": true
+  },
+  {
+   "texto": "¿Por",
+   "inicio": 16.69,
+   "fin": 16.85,
+   "corte": false
+  },
+  {
+   "texto": "qué?",
+   "inicio": 16.86,
+   "fin": 17.02,
+   "corte": true
+  },
+  {
+   "texto": "Porque",
+   "inicio": 17.24,
+   "fin": 17.57,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.57,
+   "fin": 17.74,
+   "corte": false
+  },
+  {
+   "texto": "perrito",
+   "inicio": 17.74,
+   "fin": 18.11,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 18.11,
+   "fin": 18.28,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 18.28,
+   "fin": 18.53,
+   "corte": false
+  },
+  {
+   "texto": "ahí",
+   "inicio": 18.53,
+   "fin": 18.73,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 18.73,
+   "fin": 18.98,
+   "corte": false
+  },
+  {
+   "texto": "ganar",
+   "inicio": 18.98,
+   "fin": 19.27,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 19.27,
+   "fin": 19.6,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 19.95,
+   "fin": 20.12,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 20.12,
+   "fin": 20.3,
+   "corte": false
+  },
+  {
+   "texto": "gancho:",
+   "inicio": 20.3,
+   "fin": 20.65,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.65,
+   "fin": 21.12,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 21.12,
+   "fin": 21.43,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 21.43,
+   "fin": 21.61,
+   "corte": false
+  },
+  {
+   "texto": "recuerda",
+   "inicio": 21.61,
+   "fin": 22.05,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.05,
+   "fin": 22.18,
+   "corte": false
+  },
+  {
+   "texto": "vuelve",
+   "inicio": 22.18,
+   "fin": 22.54,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.54,
+   "fin": 22.67,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.67,
+   "fin": 22.85,
+   "corte": false
+  },
+  {
+   "texto": "tienda.",
+   "inicio": 22.85,
+   "fin": 23.2,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 23.46,
+   "fin": 23.58,
+   "corte": false
+  },
+  {
+   "texto": "mientras",
+   "inicio": 23.58,
+   "fin": 24.0,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 24.0,
+   "fin": 24.24,
+   "corte": false
+  },
+  {
+   "texto": "allí,",
+   "inicio": 24.25,
+   "fin": 24.65,
+   "corte": false
+  },
+  {
+   "texto": "llena",
+   "inicio": 24.65,
+   "fin": 24.94,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 24.94,
+   "fin": 25.11,
+   "corte": false
+  },
+  {
+   "texto": "carrito",
+   "inicio": 25.11,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 25.48,
+   "fin": 25.69,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 25.69,
+   "fin": 25.98,
+   "corte": false
+  },
+  {
+   "texto": "cosas.",
+   "inicio": 25.98,
+   "fin": 26.27,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 26.56,
+   "fin": 26.75,
+   "corte": false
+  },
+  {
+   "texto": "economía",
+   "inicio": 26.76,
+   "fin": 27.23,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 27.24,
+   "fin": 27.43,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 27.43,
+   "fin": 27.89,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 27.89,
+   "fin": 28.37,
+   "corte": false
+  },
+  {
+   "texto": "gancho.",
+   "inicio": 28.37,
+   "fin": 28.76,
+   "corte": true
+  },
+  {
+   "texto": "Pasa",
+   "inicio": 29.22,
+   "fin": 29.44,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 29.45,
+   "fin": 29.78,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 29.78,
+   "fin": 29.97,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.97,
+   "fin": 30.12,
+   "corte": false
+  },
+  {
+   "texto": "leche",
+   "inicio": 30.12,
+   "fin": 30.38,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 30.38,
+   "fin": 30.53,
+   "corte": false
+  },
+  {
+   "texto": "fondo",
+   "inicio": 30.53,
+   "fin": 30.79,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 30.79,
+   "fin": 30.98,
+   "corte": false
+  },
+  {
+   "texto": "súper",
+   "inicio": 30.98,
+   "fin": 31.24,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 31.24,
+   "fin": 31.35,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 31.35,
+   "fin": 31.54,
+   "corte": false
+  },
+  {
+   "texto": "impresoras",
+   "inicio": 31.54,
+   "fin": 31.98,
+   "corte": false
+  },
+  {
+   "texto": "baratas.",
+   "inicio": 31.98,
+   "fin": 32.32,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 32.65,
+   "fin": 32.82,
+   "corte": false
+  },
+  {
+   "texto": "has",
+   "inicio": 32.82,
+   "fin": 33.02,
+   "corte": false
+  },
+  {
+   "texto": "caído",
+   "inicio": 33.02,
+   "fin": 33.31,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.31,
+   "fin": 33.48,
+   "corte": false
+  },
+  {
+   "texto": "algún",
+   "inicio": 33.48,
+   "fin": 33.77,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 33.77,
+   "fin": 34.18,
+   "corte": false
+  },
+  {
+   "texto": "gancho?",
+   "inicio": 34.18,
+   "fin": 34.51,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En Costco, el perrito caliente con refresco cuesta 1,50 dólares desde 1985.",
+   "inicio": 0.0,
+   "fin": 5.91
+  },
+  {
+   "texto": "Han pasado décadas de inflación, y el precio no se ha movido.",
+   "inicio": 6.15,
+   "fin": 9.74
+  },
+  {
+   "texto": "Cuenta la historia que un directivo propuso subirlo.",
+   "inicio": 10.08,
+   "fin": 12.79
+  },
+  {
+   "texto": "Y el cofundador, Jim Sinegal, le dijo que ni se le ocurriera.",
+   "inicio": 12.94,
+   "fin": 16.27
+  },
+  {
+   "texto": "¿Por qué?",
+   "inicio": 16.69,
+   "fin": 17.02
+  },
+  {
+   "texto": "Porque el perrito no está ahí para ganar dinero.",
+   "inicio": 17.24,
+   "fin": 19.6
+  },
+  {
+   "texto": "Es un gancho: la gente lo recuerda y vuelve a la tienda.",
+   "inicio": 19.95,
+   "fin": 23.2
+  },
+  {
+   "texto": "Y mientras está allí, llena el carrito con otras cosas.",
+   "inicio": 23.46,
+   "fin": 26.27
+  },
+  {
+   "texto": "En economía se llama producto gancho.",
+   "inicio": 26.56,
+   "fin": 28.76
+  },
+  {
+   "texto": "Pasa también con la leche al fondo del súper o las impresoras baratas.",
+   "inicio": 29.22,
+   "fin": 32.32
+  },
+  {
+   "texto": "¿Tú has caído en algún producto gancho?",
+   "inicio": 32.65,
+   "fin": 34.51
+  }
+ ],
+ "duracion": 34.51,
+ "voz": "narraciones/costco-hotdog.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El perrito",
+    "que NUNCA sube"
+   ],
+   "resaltar": "NUNCA",
+   "img": {
+    "src": "ia/fd/perrito-caliente.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/a-precios-suben.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Décadas",
+   "sub": "de inflación"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un directivo",
+   "sub": "quiso subirlo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-mazo-juez.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El cofundador:",
+   "sub": "«ni se te ocurra»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/m-interrogacion.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Por",
+   "sub": "qué?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/perrito-caliente.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No está ahí",
+   "sub": "para ganar dinero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/perrito-caliente.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Es",
+   "sub": "un gancho"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/carrito.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Llenas",
+   "sub": "el carrito"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Producto",
+   "sub": "gancho"
+  },
+  {
+   "tipo": "lista",
+   "frase": 9,
+   "titulo": "Otros ganchos",
+   "items": [
+    {
+     "texto": "Leche al fondo",
+     "img": "ia/fd/leche.png",
+     "en": 0.4
+    },
+    {
+     "texto": "Impresora barata",
+     "img": "ia/fd/impresora.png",
+     "en": 1.6
+    }
+   ]
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Has caído en alguno?"
+  }
+ ]
+}

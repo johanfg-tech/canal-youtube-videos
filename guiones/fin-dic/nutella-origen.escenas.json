@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "La Nutella nació",
+   "por AHORRAR"
+  ],
+  "resaltar": "AHORRAR",
+  "img": {
+   "src": "ia/fd/tarro-crema.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/granos-cacao.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Tras la guerra",
+  "sub": "el cacao escaseaba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/artesano-joven.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pietro Ferrero",
+  "sub": "pastelero en Alba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/avellanas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo que sobraba:",
+  "sub": "avellanas"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Primera mezcla en",
+  "valor": 1946,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "avellanas, azúcar y cacao",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/avellanas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/chocolate.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un bloque",
+  "sub": "que se cortaba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Rendía más",
+  "sub": "y costaba menos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/tarro-crema.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Después:",
+  "sub": "versión para untar"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Se llama Nutella desde",
+  "valor": 1964,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/tarro-crema.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "De ahorro",
+  "sub": "a éxito mundial"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Nutella u otra crema?"
+ }
+]

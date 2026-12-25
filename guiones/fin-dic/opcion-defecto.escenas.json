@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Lo marcado",
+   "decide por TI"
+  ],
+  "resaltar": "TI",
+  "img": {
+   "src": "ia/fd/casilla-marcada.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/casilla-marcada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Alemania:",
+  "sub": "hay que apuntarse"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Donantes en Alemania",
+  "valor": 12,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "por ciento",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/corazon.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/casilla-marcada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Austria:",
+  "sub": "todos, salvo que digan no"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Donantes en Austria",
+  "valor": 99,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "por ciento",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/corazon.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "Países parecidos",
+  "a": {
+   "etiqueta": "Alemania",
+   "valor": "12 %",
+   "altura": 0.15,
+   "color": "#ff5d5d",
+   "img": "ia/fd/casilla-marcada.png"
+  },
+  "b": {
+   "etiqueta": "Austria",
+   "valor": "99 %",
+   "altura": 0.95,
+   "color": "#2ee59d",
+   "img": "ia/fd/casilla-marcada.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ahorro",
+  "sub": "para la jubilación"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Apuntados de entrada:",
+  "sub": "muchos más ahorran"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cambiar",
+  "sub": "cuesta un esfuerzo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Revisa",
+  "sub": "lo que aceptaste"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué aceptaste sin mirar?"
+ }
+]

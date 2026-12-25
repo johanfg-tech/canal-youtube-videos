@@ -1,0 +1,887 @@
+{
+ "palabras": [
+  {
+   "texto": "¿De",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "verdad",
+   "inicio": 0.19,
+   "fin": 0.57,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 0.57,
+   "fin": 0.71,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 0.71,
+   "fin": 0.95,
+   "corte": false
+  },
+  {
+   "texto": "soldados",
+   "inicio": 0.95,
+   "fin": 1.42,
+   "corte": false
+  },
+  {
+   "texto": "romanos",
+   "inicio": 1.42,
+   "fin": 1.85,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 1.85,
+   "fin": 2.09,
+   "corte": false
+  },
+  {
+   "texto": "pagaban",
+   "inicio": 2.09,
+   "fin": 2.51,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 2.51,
+   "fin": 2.75,
+   "corte": false
+  },
+  {
+   "texto": "sal?",
+   "inicio": 2.75,
+   "fin": 2.99,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 3.58,
+   "fin": 3.78,
+   "corte": false
+  },
+  {
+   "texto": "palabra",
+   "inicio": 3.78,
+   "fin": 4.23,
+   "corte": false
+  },
+  {
+   "texto": "salario",
+   "inicio": 4.23,
+   "fin": 4.68,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 4.68,
+   "fin": 5.03,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 5.03,
+   "fin": 5.28,
+   "corte": false
+  },
+  {
+   "texto": "latín",
+   "inicio": 5.28,
+   "fin": 5.63,
+   "corte": false
+  },
+  {
+   "texto": "salarium,",
+   "inicio": 5.63,
+   "fin": 6.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 6.13,
+   "fin": 6.38,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 6.38,
+   "fin": 6.93,
+   "corte": false
+  },
+  {
+   "texto": "relacionada",
+   "inicio": 6.93,
+   "fin": 7.58,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 7.58,
+   "fin": 7.83,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 7.83,
+   "fin": 8.03,
+   "corte": false
+  },
+  {
+   "texto": "sal.",
+   "inicio": 8.03,
+   "fin": 8.28,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 8.87,
+   "fin": 9.06,
+   "corte": false
+  },
+  {
+   "texto": "sal",
+   "inicio": 9.06,
+   "fin": 9.3,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 9.3,
+   "fin": 9.54,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 9.54,
+   "fin": 9.78,
+   "corte": false
+  },
+  {
+   "texto": "valiosa:",
+   "inicio": 9.78,
+   "fin": 10.21,
+   "corte": false
+  },
+  {
+   "texto": "servía",
+   "inicio": 10.21,
+   "fin": 10.94,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 10.94,
+   "fin": 11.22,
+   "corte": false
+  },
+  {
+   "texto": "conservar",
+   "inicio": 11.23,
+   "fin": 11.75,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.75,
+   "fin": 11.95,
+   "corte": false
+  },
+  {
+   "texto": "comida.",
+   "inicio": 11.95,
+   "fin": 12.33,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 12.91,
+   "fin": 13.11,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 13.11,
+   "fin": 13.31,
+   "corte": false
+  },
+  {
+   "texto": "mucha",
+   "inicio": 13.31,
+   "fin": 13.6,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 13.6,
+   "fin": 13.88,
+   "corte": false
+  },
+  {
+   "texto": "cree",
+   "inicio": 13.88,
+   "fin": 14.12,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.12,
+   "fin": 14.33,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 14.33,
+   "fin": 14.45,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 14.45,
+   "fin": 14.65,
+   "corte": false
+  },
+  {
+   "texto": "soldados",
+   "inicio": 14.65,
+   "fin": 15.06,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 15.06,
+   "fin": 15.22,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 15.22,
+   "fin": 15.42,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 15.42,
+   "fin": 15.75,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 15.75,
+   "fin": 15.95,
+   "corte": false
+  },
+  {
+   "texto": "sal.",
+   "inicio": 15.95,
+   "fin": 16.15,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 16.62,
+   "fin": 16.88,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 16.88,
+   "fin": 17.05,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 17.05,
+   "fin": 17.27,
+   "corte": false
+  },
+  {
+   "texto": "pruebas",
+   "inicio": 17.27,
+   "fin": 17.66,
+   "corte": false
+  },
+  {
+   "texto": "claras",
+   "inicio": 17.66,
+   "fin": 18.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.01,
+   "fin": 18.18,
+   "corte": false
+  },
+  {
+   "texto": "eso.",
+   "inicio": 18.18,
+   "fin": 18.4,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 18.86,
+   "fin": 19.09,
+   "corte": false
+  },
+  {
+   "texto": "historiadores",
+   "inicio": 19.09,
+   "fin": 19.77,
+   "corte": false
+  },
+  {
+   "texto": "creen",
+   "inicio": 19.77,
+   "fin": 20.09,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.09,
+   "fin": 20.31,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.31,
+   "fin": 20.49,
+   "corte": false
+  },
+  {
+   "texto": "salarium",
+   "inicio": 20.49,
+   "fin": 20.95,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 20.95,
+   "fin": 21.17,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 21.17,
+   "fin": 21.53,
+   "corte": true
+  },
+  {
+   "texto": "Quizá",
+   "inicio": 21.97,
+   "fin": 22.33,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 22.33,
+   "fin": 22.6,
+   "corte": false
+  },
+  {
+   "texto": "ayuda",
+   "inicio": 22.6,
+   "fin": 22.97,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 22.97,
+   "fin": 23.28,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 23.28,
+   "fin": 23.75,
+   "corte": false
+  },
+  {
+   "texto": "sal,",
+   "inicio": 23.76,
+   "fin": 24.02,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 24.02,
+   "fin": 24.18,
+   "corte": false
+  },
+  {
+   "texto": "quizá",
+   "inicio": 24.18,
+   "fin": 24.54,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 24.55,
+   "fin": 24.91,
+   "corte": false
+  },
+  {
+   "texto": "otro",
+   "inicio": 24.91,
+   "fin": 25.23,
+   "corte": false
+  },
+  {
+   "texto": "origen.",
+   "inicio": 25.23,
+   "fin": 25.65,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 26.1,
+   "fin": 26.31,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 26.31,
+   "fin": 26.56,
+   "corte": false
+  },
+  {
+   "texto": "sí",
+   "inicio": 26.56,
+   "fin": 26.76,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 26.76,
+   "fin": 26.97,
+   "corte": false
+  },
+  {
+   "texto": "cierto",
+   "inicio": 26.97,
+   "fin": 27.51,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 27.51,
+   "fin": 27.71,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.71,
+   "fin": 27.96,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.96,
+   "fin": 28.17,
+   "corte": false
+  },
+  {
+   "texto": "sal",
+   "inicio": 28.17,
+   "fin": 28.42,
+   "corte": false
+  },
+  {
+   "texto": "movió",
+   "inicio": 28.42,
+   "fin": 28.78,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 28.78,
+   "fin": 29.13,
+   "corte": false
+  },
+  {
+   "texto": "comercio",
+   "inicio": 29.13,
+   "fin": 29.64,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.64,
+   "fin": 29.79,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 29.79,
+   "fin": 30.2,
+   "corte": false
+  },
+  {
+   "texto": "impuestos.",
+   "inicio": 30.2,
+   "fin": 30.76,
+   "corte": true
+  },
+  {
+   "texto": "Hasta",
+   "inicio": 31.18,
+   "fin": 31.51,
+   "corte": false
+  },
+  {
+   "texto": "hubo",
+   "inicio": 31.51,
+   "fin": 31.79,
+   "corte": false
+  },
+  {
+   "texto": "caminos",
+   "inicio": 31.79,
+   "fin": 32.2,
+   "corte": false
+  },
+  {
+   "texto": "romanos",
+   "inicio": 32.2,
+   "fin": 32.62,
+   "corte": false
+  },
+  {
+   "texto": "dedicados",
+   "inicio": 32.62,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 33.13,
+   "fin": 33.27,
+   "corte": false
+  },
+  {
+   "texto": "transportarla.",
+   "inicio": 33.27,
+   "fin": 33.97,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 34.47,
+   "fin": 34.69,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.69,
+   "fin": 34.91,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 34.91,
+   "fin": 35.09,
+   "corte": false
+  },
+  {
+   "texto": "palabra",
+   "inicio": 35.09,
+   "fin": 35.5,
+   "corte": false
+  },
+  {
+   "texto": "sí",
+   "inicio": 35.5,
+   "fin": 35.68,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 35.68,
+   "fin": 35.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.99,
+   "fin": 36.17,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.17,
+   "fin": 36.35,
+   "corte": false
+  },
+  {
+   "texto": "sal,",
+   "inicio": 36.35,
+   "fin": 36.93,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 36.93,
+   "fin": 37.29,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 37.29,
+   "fin": 37.47,
+   "corte": false
+  },
+  {
+   "texto": "pago",
+   "inicio": 37.47,
+   "fin": 37.74,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 37.74,
+   "fin": 37.92,
+   "corte": false
+  },
+  {
+   "texto": "sal",
+   "inicio": 37.92,
+   "fin": 38.29,
+   "corte": false
+  },
+  {
+   "texto": "probablemente",
+   "inicio": 38.29,
+   "fin": 38.97,
+   "corte": false
+  },
+  {
+   "texto": "sea",
+   "inicio": 38.97,
+   "fin": 39.19,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 39.19,
+   "fin": 39.37,
+   "corte": false
+  },
+  {
+   "texto": "mito.",
+   "inicio": 39.37,
+   "fin": 39.64,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 40.21,
+   "fin": 40.39,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 40.39,
+   "fin": 40.56,
+   "corte": false
+  },
+  {
+   "texto": "creías?",
+   "inicio": 40.56,
+   "fin": 40.9,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿De verdad a los soldados romanos les pagaban con sal?",
+   "inicio": 0.0,
+   "fin": 2.99
+  },
+  {
+   "texto": "La palabra salario viene del latín salarium, que está relacionada con la sal.",
+   "inicio": 3.58,
+   "fin": 8.28
+  },
+  {
+   "texto": "La sal era muy valiosa: servía para conservar la comida.",
+   "inicio": 8.87,
+   "fin": 12.33
+  },
+  {
+   "texto": "Por eso mucha gente cree que a los soldados se les pagaba con sal.",
+   "inicio": 12.91,
+   "fin": 16.15
+  },
+  {
+   "texto": "Pero no hay pruebas claras de eso.",
+   "inicio": 16.62,
+   "fin": 18.4
+  },
+  {
+   "texto": "Los historiadores creen que el salarium era dinero.",
+   "inicio": 18.86,
+   "fin": 21.53
+  },
+  {
+   "texto": "Quizá una ayuda para comprar sal, o quizá tenía otro origen.",
+   "inicio": 21.97,
+   "fin": 25.65
+  },
+  {
+   "texto": "Lo que sí es cierto es que la sal movió mucho comercio y muchos impuestos.",
+   "inicio": 26.1,
+   "fin": 30.76
+  },
+  {
+   "texto": "Hasta hubo caminos romanos dedicados a transportarla.",
+   "inicio": 31.18,
+   "fin": 33.97
+  },
+  {
+   "texto": "Así que la palabra sí viene de la sal, aunque el pago en sal probablemente sea un mito.",
+   "inicio": 34.47,
+   "fin": 39.64
+  },
+  {
+   "texto": "¿Tú lo creías?",
+   "inicio": 40.21,
+   "fin": 40.9
+  }
+ ],
+ "duracion": 41.09,
+ "voz": "narraciones/salario-sal.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Pagados",
+    "con SAL?"
+   ],
+   "resaltar": "SAL",
+   "img": {
+    "src": "ia/fd/soldado-romano.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/sal-mano.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Salario",
+   "sub": "viene de la sal"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/sal-mano.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La sal",
+   "sub": "conservaba la comida"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/soldado-romano.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Se dice que",
+   "sub": "les pagaban con sal"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sin pruebas",
+   "sub": "claras"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/moneda-romana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Probablemente",
+   "sub": "era dinero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/m-interrogacion.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Para comprar sal?",
+   "sub": "quizá"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/playa-sal.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Mucho comercio",
+   "sub": "y muchos impuestos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/caminante-sal.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Caminos",
+   "sub": "de la sal"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 9,
+   "titulo": "Veredicto",
+   "a": {
+    "etiqueta": "La palabra",
+    "valor": "cierto",
+    "altura": 0.8,
+    "color": "#2ee59d",
+    "img": "ia/fd/sal-mano.png"
+   },
+   "b": {
+    "etiqueta": "Pago en sal",
+    "valor": "mito",
+    "altura": 0.3,
+    "color": "#ff5d5d",
+    "img": "ia/fd/soldado-romano.png"
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tú lo creías?"
+  }
+ ]
+}

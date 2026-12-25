@@ -1,0 +1,125 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Una montaña",
+   "llena de PLATA"
+  ],
+  "resaltar": "PLATA",
+  "img": {
+   "src": "ia/fd/montana-roja.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Cerro Rico de Potosí,",
+  "valor": 1545,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "actual Bolivia",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/montana-roja.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/mina-plata.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "De los más ricos",
+  "sub": "de la historia"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/n-londres-1700.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una de las ciudades",
+  "sub": "más grandes del mundo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/real-ocho.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Vale",
+  "sub": "un Potosí»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/nube-rayo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un coste",
+  "sub": "terrible"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/mina-plata.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Trabajo forzado",
+  "sub": "muchas muertes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/n-galeon-espanol.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La plata",
+  "sub": "cruzó el océano"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-precios-suben.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En Europa",
+  "sub": "subieron los precios"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/real-ocho.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más dinero",
+  "sub": "no es más riqueza"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Conocías la expresión?"
+ }
+]

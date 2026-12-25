@@ -1,0 +1,900 @@
+{
+ "palabras": [
+  {
+   "texto": "Una",
+   "inicio": 0.0,
+   "fin": 0.26,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 0.26,
+   "fin": 0.56,
+   "corte": false
+  },
+  {
+   "texto": "económica",
+   "inicio": 0.57,
+   "fin": 1.13,
+   "corte": false
+  },
+  {
+   "texto": "famosa",
+   "inicio": 1.13,
+   "fin": 1.54,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 1.54,
+   "fin": 1.75,
+   "corte": false
+  },
+  {
+   "texto": "dibujó",
+   "inicio": 1.75,
+   "fin": 2.16,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 2.16,
+   "fin": 2.36,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 2.36,
+   "fin": 2.62,
+   "corte": false
+  },
+  {
+   "texto": "servilleta.",
+   "inicio": 2.62,
+   "fin": 3.23,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.52,
+   "fin": 3.76,
+   "corte": false
+  },
+  {
+   "texto": "1974,",
+   "inicio": 3.76,
+   "fin": 4.47,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.47,
+   "fin": 4.71,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 4.71,
+   "fin": 5.42,
+   "corte": false
+  },
+  {
+   "texto": "Arthur",
+   "inicio": 5.42,
+   "fin": 5.89,
+   "corte": false
+  },
+  {
+   "texto": "Laffer",
+   "inicio": 5.89,
+   "fin": 6.37,
+   "corte": false
+  },
+  {
+   "texto": "cenaba",
+   "inicio": 6.37,
+   "fin": 6.84,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 6.84,
+   "fin": 7.26,
+   "corte": false
+  },
+  {
+   "texto": "Washington",
+   "inicio": 7.26,
+   "fin": 7.97,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 7.97,
+   "fin": 8.27,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 8.27,
+   "fin": 8.57,
+   "corte": false
+  },
+  {
+   "texto": "políticos.",
+   "inicio": 8.57,
+   "fin": 9.22,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 9.51,
+   "fin": 9.8,
+   "corte": false
+  },
+  {
+   "texto": "explicarse,",
+   "inicio": 9.8,
+   "fin": 10.38,
+   "corte": false
+  },
+  {
+   "texto": "dibujó",
+   "inicio": 10.38,
+   "fin": 10.77,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.77,
+   "fin": 11.01,
+   "corte": false
+  },
+  {
+   "texto": "curva",
+   "inicio": 11.01,
+   "fin": 11.35,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 11.35,
+   "fin": 11.55,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 11.55,
+   "fin": 11.79,
+   "corte": false
+  },
+  {
+   "texto": "servilleta.",
+   "inicio": 11.79,
+   "fin": 12.37,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 12.83,
+   "fin": 13.02,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.02,
+   "fin": 13.21,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 13.21,
+   "fin": 13.68,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 13.68,
+   "fin": 13.87,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 13.87,
+   "fin": 14.1,
+   "corte": false
+  },
+  {
+   "texto": "0",
+   "inicio": 14.1,
+   "fin": 14.53,
+   "corte": false
+  },
+  {
+   "texto": "%,",
+   "inicio": 14.53,
+   "fin": 14.85,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 14.85,
+   "fin": 15.04,
+   "corte": false
+  },
+  {
+   "texto": "Estado",
+   "inicio": 15.04,
+   "fin": 15.42,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 15.42,
+   "fin": 15.61,
+   "corte": false
+  },
+  {
+   "texto": "recauda",
+   "inicio": 15.61,
+   "fin": 16.03,
+   "corte": false
+  },
+  {
+   "texto": "nada.",
+   "inicio": 16.03,
+   "fin": 16.31,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 16.56,
+   "fin": 16.72,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 16.72,
+   "fin": 16.92,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 16.92,
+   "fin": 17.13,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 17.13,
+   "fin": 17.38,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 17.38,
+   "fin": 17.94,
+   "corte": false
+  },
+  {
+   "texto": "%,",
+   "inicio": 17.94,
+   "fin": 18.05,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 18.05,
+   "fin": 18.64,
+   "corte": false
+  },
+  {
+   "texto": "querría",
+   "inicio": 18.64,
+   "fin": 19.1,
+   "corte": false
+  },
+  {
+   "texto": "trabajar,",
+   "inicio": 19.1,
+   "fin": 19.61,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.61,
+   "fin": 19.96,
+   "corte": false
+  },
+  {
+   "texto": "tampoco",
+   "inicio": 19.96,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "recauda",
+   "inicio": 20.42,
+   "fin": 20.88,
+   "corte": false
+  },
+  {
+   "texto": "nada.",
+   "inicio": 20.88,
+   "fin": 21.19,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 21.46,
+   "fin": 21.7,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.7,
+   "fin": 21.95,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 21.95,
+   "fin": 22.14,
+   "corte": false
+  },
+  {
+   "texto": "algún",
+   "inicio": 22.14,
+   "fin": 22.48,
+   "corte": false
+  },
+  {
+   "texto": "punto",
+   "inicio": 22.48,
+   "fin": 22.83,
+   "corte": false
+  },
+  {
+   "texto": "intermedio",
+   "inicio": 22.83,
+   "fin": 23.41,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 23.41,
+   "fin": 23.61,
+   "corte": false
+  },
+  {
+   "texto": "recauda",
+   "inicio": 23.61,
+   "fin": 24.05,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 24.05,
+   "fin": 24.24,
+   "corte": false
+  },
+  {
+   "texto": "máximo.",
+   "inicio": 24.24,
+   "fin": 24.63,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 25.01,
+   "fin": 25.19,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 25.19,
+   "fin": 25.45,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 25.45,
+   "fin": 25.62,
+   "corte": false
+  },
+  {
+   "texto": "sí",
+   "inicio": 25.62,
+   "fin": 25.8,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 25.8,
+   "fin": 25.97,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 25.97,
+   "fin": 26.19,
+   "corte": false
+  },
+  {
+   "texto": "nueva,",
+   "inicio": 26.19,
+   "fin": 26.81,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 26.81,
+   "fin": 27.07,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 27.07,
+   "fin": 27.25,
+   "corte": false
+  },
+  {
+   "texto": "dibujo",
+   "inicio": 27.25,
+   "fin": 27.6,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.6,
+   "fin": 27.77,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 27.77,
+   "fin": 28.03,
+   "corte": false
+  },
+  {
+   "texto": "famosa.",
+   "inicio": 28.04,
+   "fin": 28.38,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 28.61,
+   "fin": 28.76,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 28.76,
+   "fin": 29.18,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.18,
+   "fin": 29.33,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.33,
+   "fin": 29.61,
+   "corte": false
+  },
+  {
+   "texto": "curva",
+   "inicio": 29.61,
+   "fin": 29.88,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.88,
+   "fin": 30.03,
+   "corte": false
+  },
+  {
+   "texto": "Laffer.",
+   "inicio": 30.03,
+   "fin": 30.34,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 30.7,
+   "fin": 30.88,
+   "corte": false
+  },
+  {
+   "texto": "gran",
+   "inicio": 30.88,
+   "fin": 31.15,
+   "corte": false
+  },
+  {
+   "texto": "debate",
+   "inicio": 31.15,
+   "fin": 31.52,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 31.52,
+   "fin": 31.7,
+   "corte": false
+  },
+  {
+   "texto": "dónde",
+   "inicio": 31.71,
+   "fin": 32.03,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 32.03,
+   "fin": 32.3,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 32.3,
+   "fin": 32.53,
+   "corte": false
+  },
+  {
+   "texto": "punto,",
+   "inicio": 32.53,
+   "fin": 32.85,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 32.85,
+   "fin": 32.99,
+   "corte": false
+  },
+  {
+   "texto": "ahí",
+   "inicio": 32.99,
+   "fin": 33.4,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.4,
+   "fin": 33.63,
+   "corte": false
+  },
+  {
+   "texto": "economistas",
+   "inicio": 33.63,
+   "fin": 34.23,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 34.23,
+   "fin": 34.41,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 34.41,
+   "fin": 34.59,
+   "corte": false
+  },
+  {
+   "texto": "ponen",
+   "inicio": 34.59,
+   "fin": 34.91,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.92,
+   "fin": 35.1,
+   "corte": false
+  },
+  {
+   "texto": "acuerdo.",
+   "inicio": 35.1,
+   "fin": 35.51,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 36.02,
+   "fin": 36.23,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 36.23,
+   "fin": 36.44,
+   "corte": false
+  },
+  {
+   "texto": "servilleta",
+   "inicio": 36.44,
+   "fin": 36.95,
+   "corte": false
+  },
+  {
+   "texto": "firmada",
+   "inicio": 36.95,
+   "fin": 37.33,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 37.33,
+   "fin": 37.5,
+   "corte": false
+  },
+  {
+   "texto": "guarda",
+   "inicio": 37.5,
+   "fin": 37.83,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 37.84,
+   "fin": 38.0,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 38.0,
+   "fin": 38.17,
+   "corte": false
+  },
+  {
+   "texto": "museo",
+   "inicio": 38.17,
+   "fin": 38.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.47,
+   "fin": 38.64,
+   "corte": false
+  },
+  {
+   "texto": "Washington.",
+   "inicio": 38.64,
+   "fin": 39.46,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 39.65,
+   "fin": 39.82,
+   "corte": false
+  },
+  {
+   "texto": "dónde",
+   "inicio": 39.82,
+   "fin": 40.11,
+   "corte": false
+  },
+  {
+   "texto": "pondrías",
+   "inicio": 40.11,
+   "fin": 40.52,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 40.52,
+   "fin": 40.73,
+   "corte": false
+  },
+  {
+   "texto": "punto?",
+   "inicio": 40.73,
+   "fin": 41.02,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Una idea económica famosa se dibujó en una servilleta.",
+   "inicio": 0.0,
+   "fin": 3.23
+  },
+  {
+   "texto": "En 1974, el economista Arthur Laffer cenaba en Washington con dos políticos.",
+   "inicio": 3.52,
+   "fin": 9.22
+  },
+  {
+   "texto": "Para explicarse, dibujó una curva en una servilleta.",
+   "inicio": 9.51,
+   "fin": 12.37
+  },
+  {
+   "texto": "Si el impuesto es del 0 %, el Estado no recauda nada.",
+   "inicio": 12.83,
+   "fin": 16.31
+  },
+  {
+   "texto": "Y si es del 100 %, nadie querría trabajar, y tampoco recauda nada.",
+   "inicio": 16.56,
+   "fin": 21.19
+  },
+  {
+   "texto": "Así que en algún punto intermedio se recauda lo máximo.",
+   "inicio": 21.46,
+   "fin": 24.63
+  },
+  {
+   "texto": "La idea en sí no era nueva, pero el dibujo la hizo famosa.",
+   "inicio": 25.01,
+   "fin": 28.38
+  },
+  {
+   "texto": "Se convirtió en la curva de Laffer.",
+   "inicio": 28.61,
+   "fin": 30.34
+  },
+  {
+   "texto": "El gran debate es dónde está ese punto, y ahí los economistas no se ponen de acuerdo.",
+   "inicio": 30.7,
+   "fin": 35.51
+  },
+  {
+   "texto": "Hoy una servilleta firmada se guarda en un museo de Washington.",
+   "inicio": 36.02,
+   "fin": 39.46
+  },
+  {
+   "texto": "¿Tú dónde pondrías ese punto?",
+   "inicio": 39.65,
+   "fin": 41.02
+  }
+ ],
+ "duracion": 41.17,
+ "voz": "narraciones/curva-laffer.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Una idea",
+    "en una SERVILLETA"
+   ],
+   "resaltar": "SERVILLETA",
+   "img": {
+    "src": "ia/fd/servilleta-curva.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Cena en Washington,",
+   "valor": 1974,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Arthur Laffer",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/c-capitolio.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/servilleta-curva.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Dibuja",
+   "sub": "una curva"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Impuesto del",
+   "valor": 0,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "recauda nada",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Impuesto del",
+   "valor": 100,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "nadie trabaja",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/c-fabrica-cerrada.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/servilleta-curva.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En medio",
+   "sub": "el máximo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No era nueva",
+   "sub": "el dibujo la hizo famosa"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/servilleta-curva.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La curva",
+   "sub": "de Laffer"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-debate-acalorado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Dónde está",
+   "sub": "ese punto?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-capitolio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En un museo",
+   "sub": "de Washington"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Dónde lo pondrías tú?"
+  }
+ ]
+}

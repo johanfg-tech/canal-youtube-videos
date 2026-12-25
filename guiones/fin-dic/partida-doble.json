@@ -1,0 +1,897 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "contabilidad",
+   "inicio": 0.19,
+   "fin": 0.86,
+   "corte": false
+  },
+  {
+   "texto": "moderna",
+   "inicio": 0.86,
+   "fin": 1.29,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.29,
+   "fin": 1.48,
+   "corte": false
+  },
+  {
+   "texto": "explicó",
+   "inicio": 1.48,
+   "fin": 1.9,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.9,
+   "fin": 2.09,
+   "corte": false
+  },
+  {
+   "texto": "amigo",
+   "inicio": 2.1,
+   "fin": 2.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.43,
+   "fin": 2.62,
+   "corte": false
+  },
+  {
+   "texto": "Leonardo",
+   "inicio": 2.62,
+   "fin": 3.09,
+   "corte": false
+  },
+  {
+   "texto": "da",
+   "inicio": 3.09,
+   "fin": 3.28,
+   "corte": false
+  },
+  {
+   "texto": "Vinci.",
+   "inicio": 3.28,
+   "fin": 3.62,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 4.03,
+   "fin": 4.25,
+   "corte": false
+  },
+  {
+   "texto": "llamaba",
+   "inicio": 4.25,
+   "fin": 4.73,
+   "corte": false
+  },
+  {
+   "texto": "Luca",
+   "inicio": 4.73,
+   "fin": 5.05,
+   "corte": false
+  },
+  {
+   "texto": "Pacioli",
+   "inicio": 5.06,
+   "fin": 5.54,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 5.54,
+   "fin": 5.92,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 5.92,
+   "fin": 6.19,
+   "corte": false
+  },
+  {
+   "texto": "fraile",
+   "inicio": 6.19,
+   "fin": 6.62,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 6.62,
+   "fin": 6.78,
+   "corte": false
+  },
+  {
+   "texto": "matemático.",
+   "inicio": 6.78,
+   "fin": 7.43,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 7.97,
+   "fin": 8.24,
+   "corte": false
+  },
+  {
+   "texto": "1494",
+   "inicio": 8.24,
+   "fin": 9.04,
+   "corte": false
+  },
+  {
+   "texto": "publicó",
+   "inicio": 9.04,
+   "fin": 9.63,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.64,
+   "fin": 9.9,
+   "corte": false
+  },
+  {
+   "texto": "Venecia",
+   "inicio": 9.9,
+   "fin": 10.5,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 10.5,
+   "fin": 10.76,
+   "corte": false
+  },
+  {
+   "texto": "gran",
+   "inicio": 10.76,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "libro",
+   "inicio": 11.16,
+   "fin": 11.63,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.63,
+   "fin": 11.89,
+   "corte": false
+  },
+  {
+   "texto": "matemáticas.",
+   "inicio": 11.89,
+   "fin": 12.76,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 13.18,
+   "fin": 13.33,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 13.33,
+   "fin": 13.52,
+   "corte": false
+  },
+  {
+   "texto": "él",
+   "inicio": 13.53,
+   "fin": 13.72,
+   "corte": false
+  },
+  {
+   "texto": "explicó",
+   "inicio": 13.72,
+   "fin": 14.16,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 14.16,
+   "fin": 14.36,
+   "corte": false
+  },
+  {
+   "texto": "método",
+   "inicio": 14.36,
+   "fin": 14.75,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.75,
+   "fin": 14.95,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 14.95,
+   "fin": 15.19,
+   "corte": false
+  },
+  {
+   "texto": "mercaderes",
+   "inicio": 15.19,
+   "fin": 15.78,
+   "corte": false
+  },
+  {
+   "texto": "venecianos:",
+   "inicio": 15.78,
+   "fin": 16.69,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 16.69,
+   "fin": 16.89,
+   "corte": false
+  },
+  {
+   "texto": "partida",
+   "inicio": 16.89,
+   "fin": 17.46,
+   "corte": false
+  },
+  {
+   "texto": "doble.",
+   "inicio": 17.46,
+   "fin": 17.8,
+   "corte": true
+  },
+  {
+   "texto": "Cada",
+   "inicio": 18.31,
+   "fin": 18.58,
+   "corte": false
+  },
+  {
+   "texto": "operación",
+   "inicio": 18.58,
+   "fin": 19.07,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 19.07,
+   "fin": 19.25,
+   "corte": false
+  },
+  {
+   "texto": "apunta",
+   "inicio": 19.25,
+   "fin": 19.61,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 19.61,
+   "fin": 19.83,
+   "corte": false
+  },
+  {
+   "texto": "veces:",
+   "inicio": 19.83,
+   "fin": 20.15,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.15,
+   "fin": 20.32,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.33,
+   "fin": 20.81,
+   "corte": false
+  },
+  {
+   "texto": "debe",
+   "inicio": 20.81,
+   "fin": 21.08,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 21.08,
+   "fin": 21.21,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 21.22,
+   "fin": 21.57,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 21.57,
+   "fin": 21.75,
+   "corte": false
+  },
+  {
+   "texto": "haber.",
+   "inicio": 21.75,
+   "fin": 22.06,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 22.49,
+   "fin": 22.68,
+   "corte": false
+  },
+  {
+   "texto": "compras",
+   "inicio": 22.68,
+   "fin": 23.12,
+   "corte": false
+  },
+  {
+   "texto": "mercancía,",
+   "inicio": 23.13,
+   "fin": 23.66,
+   "corte": false
+  },
+  {
+   "texto": "sale",
+   "inicio": 23.67,
+   "fin": 23.96,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 23.96,
+   "fin": 24.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.35,
+   "fin": 24.55,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.55,
+   "fin": 24.74,
+   "corte": false
+  },
+  {
+   "texto": "caja",
+   "inicio": 24.74,
+   "fin": 25.04,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.04,
+   "fin": 25.33,
+   "corte": false
+  },
+  {
+   "texto": "entra",
+   "inicio": 25.33,
+   "fin": 25.68,
+   "corte": false
+  },
+  {
+   "texto": "mercancía",
+   "inicio": 25.68,
+   "fin": 26.22,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 26.22,
+   "fin": 26.41,
+   "corte": false
+  },
+  {
+   "texto": "almacén.",
+   "inicio": 26.41,
+   "fin": 26.85,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 27.3,
+   "fin": 27.47,
+   "corte": false
+  },
+  {
+   "texto": "final,",
+   "inicio": 27.47,
+   "fin": 27.78,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 27.78,
+   "fin": 28.28,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 28.28,
+   "fin": 28.5,
+   "corte": false
+  },
+  {
+   "texto": "columnas",
+   "inicio": 28.5,
+   "fin": 28.94,
+   "corte": false
+  },
+  {
+   "texto": "tienen",
+   "inicio": 28.95,
+   "fin": 29.42,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 29.42,
+   "fin": 29.64,
+   "corte": false
+  },
+  {
+   "texto": "cuadrar.",
+   "inicio": 29.65,
+   "fin": 30.05,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 30.42,
+   "fin": 30.59,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 30.59,
+   "fin": 30.75,
+   "corte": false
+  },
+  {
+   "texto": "cuadran,",
+   "inicio": 30.75,
+   "fin": 31.12,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 31.12,
+   "fin": 31.52,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 31.52,
+   "fin": 31.68,
+   "corte": false
+  },
+  {
+   "texto": "error,",
+   "inicio": 31.68,
+   "fin": 32.32,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 32.32,
+   "fin": 32.44,
+   "corte": false
+  },
+  {
+   "texto": "alguien",
+   "inicio": 32.44,
+   "fin": 32.81,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 32.81,
+   "fin": 33.06,
+   "corte": false
+  },
+  {
+   "texto": "haciendo",
+   "inicio": 33.06,
+   "fin": 33.47,
+   "corte": false
+  },
+  {
+   "texto": "trampa.",
+   "inicio": 33.47,
+   "fin": 33.8,
+   "corte": true
+  },
+  {
+   "texto": "Pacioli",
+   "inicio": 34.38,
+   "fin": 34.77,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 34.78,
+   "fin": 34.95,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 34.95,
+   "fin": 35.13,
+   "corte": false
+  },
+  {
+   "texto": "inventó,",
+   "inicio": 35.13,
+   "fin": 35.53,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 35.53,
+   "fin": 36.14,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 36.14,
+   "fin": 36.32,
+   "corte": false
+  },
+  {
+   "texto": "libro",
+   "inicio": 36.32,
+   "fin": 36.63,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 36.63,
+   "fin": 36.81,
+   "corte": false
+  },
+  {
+   "texto": "difundió",
+   "inicio": 36.81,
+   "fin": 37.26,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 37.26,
+   "fin": 37.65,
+   "corte": false
+  },
+  {
+   "texto": "toda",
+   "inicio": 37.65,
+   "fin": 37.91,
+   "corte": false
+  },
+  {
+   "texto": "Europa.",
+   "inicio": 37.92,
+   "fin": 38.27,
+   "corte": true
+  },
+  {
+   "texto": "Más",
+   "inicio": 38.71,
+   "fin": 38.94,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.95,
+   "fin": 39.14,
+   "corte": false
+  },
+  {
+   "texto": "500",
+   "inicio": 39.14,
+   "fin": 39.66,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 39.66,
+   "fin": 39.94,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 39.94,
+   "fin": 40.37,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 40.37,
+   "fin": 40.82,
+   "corte": false
+  },
+  {
+   "texto": "empresas",
+   "inicio": 40.82,
+   "fin": 41.3,
+   "corte": false
+  },
+  {
+   "texto": "siguen",
+   "inicio": 41.3,
+   "fin": 41.68,
+   "corte": false
+  },
+  {
+   "texto": "usando",
+   "inicio": 41.68,
+   "fin": 42.06,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 42.06,
+   "fin": 42.25,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 42.25,
+   "fin": 42.58,
+   "corte": false
+  },
+  {
+   "texto": "sistema.",
+   "inicio": 42.58,
+   "fin": 43.01,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 43.56,
+   "fin": 43.77,
+   "corte": false
+  },
+  {
+   "texto": "apuntas",
+   "inicio": 43.77,
+   "fin": 44.23,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 44.23,
+   "fin": 44.48,
+   "corte": false
+  },
+  {
+   "texto": "gastos?",
+   "inicio": 44.49,
+   "fin": 45.09,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La contabilidad moderna la explicó un amigo de Leonardo da Vinci.",
+   "inicio": 0.0,
+   "fin": 3.62
+  },
+  {
+   "texto": "Se llamaba Luca Pacioli y era fraile y matemático.",
+   "inicio": 4.03,
+   "fin": 7.43
+  },
+  {
+   "texto": "En 1494 publicó en Venecia un gran libro de matemáticas.",
+   "inicio": 7.97,
+   "fin": 12.76
+  },
+  {
+   "texto": "Y en él explicó el método de los mercaderes venecianos: la partida doble.",
+   "inicio": 13.18,
+   "fin": 17.8
+  },
+  {
+   "texto": "Cada operación se apunta dos veces: en el debe y en el haber.",
+   "inicio": 18.31,
+   "fin": 22.06
+  },
+  {
+   "texto": "Si compras mercancía, sale dinero de la caja y entra mercancía al almacén.",
+   "inicio": 22.49,
+   "fin": 26.85
+  },
+  {
+   "texto": "Al final, las dos columnas tienen que cuadrar.",
+   "inicio": 27.3,
+   "fin": 30.05
+  },
+  {
+   "texto": "Si no cuadran, hay un error, o alguien está haciendo trampa.",
+   "inicio": 30.42,
+   "fin": 33.8
+  },
+  {
+   "texto": "Pacioli no lo inventó, pero su libro lo difundió por toda Europa.",
+   "inicio": 34.38,
+   "fin": 38.27
+  },
+  {
+   "texto": "Más de 500 años después, las empresas siguen usando el mismo sistema.",
+   "inicio": 38.71,
+   "fin": 43.01
+  },
+  {
+   "texto": "¿Tú apuntas tus gastos?",
+   "inicio": 43.56,
+   "fin": 45.09
+  }
+ ],
+ "duracion": 45.09,
+ "voz": "narraciones/partida-doble.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La contabilidad",
+    "de un amigo de LEONARDO"
+   ],
+   "resaltar": "LEONARDO",
+   "img": {
+    "src": "ia/fd/libro-contable.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/fraile-matematico.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Luca Pacioli",
+   "sub": "fraile y matemático"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Publica en Venecia en",
+   "valor": 1494,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "un libro de matemáticas",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/fraile-matematico.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/barco-holandes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El método",
+   "sub": "de los mercaderes"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 4,
+   "titulo": "Cada operación, dos veces",
+   "a": {
+    "etiqueta": "Debe",
+    "valor": "entra",
+    "altura": 0.6,
+    "color": "#2ee59d",
+    "img": "ia/fd/libro-contable.png"
+   },
+   "b": {
+    "etiqueta": "Haber",
+    "valor": "sale",
+    "altura": 0.6,
+    "color": "#ff5d5d",
+    "img": "ia/fd/libro-contable.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/sacos-especias.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sale dinero",
+   "sub": "entra mercancía"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/balanza.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las columnas",
+   "sub": "deben cuadrar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Si no cuadra:",
+   "sub": "error o trampa"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/libro-contable.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Su libro",
+   "sub": "lo difundió"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Años usando el mismo sistema",
+   "valor": 500,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": "",
+   "etiqueta": "más de",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/libro-contable.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Apuntas tus gastos?"
+  }
+ ]
+}

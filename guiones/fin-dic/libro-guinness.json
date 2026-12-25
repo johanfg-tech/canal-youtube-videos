@@ -1,0 +1,889 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "Libro",
+   "inicio": 0.19,
+   "fin": 0.53,
+   "corte": false
+  },
+  {
+   "texto": "Guinness",
+   "inicio": 0.53,
+   "fin": 1.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.0,
+   "fin": 1.2,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 1.2,
+   "fin": 1.43,
+   "corte": false
+  },
+  {
+   "texto": "récords",
+   "inicio": 1.44,
+   "fin": 1.86,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 1.87,
+   "fin": 2.2,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.2,
+   "fin": 2.39,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 2.39,
+   "fin": 2.63,
+   "corte": false
+  },
+  {
+   "texto": "discusión.",
+   "inicio": 2.63,
+   "fin": 3.16,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.73,
+   "fin": 3.95,
+   "corte": false
+  },
+  {
+   "texto": "1951,",
+   "inicio": 3.95,
+   "fin": 4.59,
+   "corte": false
+  },
+  {
+   "texto": "Hugh",
+   "inicio": 4.59,
+   "fin": 4.91,
+   "corte": false
+  },
+  {
+   "texto": "Beaver,",
+   "inicio": 4.92,
+   "fin": 5.34,
+   "corte": false
+  },
+  {
+   "texto": "director",
+   "inicio": 5.35,
+   "fin": 6.06,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.06,
+   "fin": 6.43,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 6.43,
+   "fin": 6.64,
+   "corte": false
+  },
+  {
+   "texto": "cervecera",
+   "inicio": 6.64,
+   "fin": 7.23,
+   "corte": false
+  },
+  {
+   "texto": "Guinness,",
+   "inicio": 7.23,
+   "fin": 7.77,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 7.77,
+   "fin": 8.49,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.49,
+   "fin": 8.7,
+   "corte": false
+  },
+  {
+   "texto": "cacería",
+   "inicio": 8.7,
+   "fin": 9.18,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.19,
+   "fin": 9.4,
+   "corte": false
+  },
+  {
+   "texto": "Irlanda.",
+   "inicio": 9.4,
+   "fin": 9.88,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 10.3,
+   "fin": 10.44,
+   "corte": false
+  },
+  {
+   "texto": "discutió",
+   "inicio": 10.44,
+   "fin": 10.9,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 10.9,
+   "fin": 11.13,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 11.13,
+   "fin": 11.36,
+   "corte": false
+  },
+  {
+   "texto": "amigos",
+   "inicio": 11.36,
+   "fin": 11.86,
+   "corte": false
+  },
+  {
+   "texto": "cuál",
+   "inicio": 11.86,
+   "fin": 12.14,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 12.14,
+   "fin": 12.37,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 12.37,
+   "fin": 12.56,
+   "corte": false
+  },
+  {
+   "texto": "ave",
+   "inicio": 12.56,
+   "fin": 12.79,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.79,
+   "fin": 12.97,
+   "corte": false
+  },
+  {
+   "texto": "caza",
+   "inicio": 12.97,
+   "fin": 13.25,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 13.25,
+   "fin": 13.48,
+   "corte": false
+  },
+  {
+   "texto": "rápida",
+   "inicio": 13.48,
+   "fin": 13.85,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.85,
+   "fin": 14.03,
+   "corte": false
+  },
+  {
+   "texto": "Europa.",
+   "inicio": 14.04,
+   "fin": 14.4,
+   "corte": true
+  },
+  {
+   "texto": "Buscaron",
+   "inicio": 14.79,
+   "fin": 15.23,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.23,
+   "fin": 15.4,
+   "corte": false
+  },
+  {
+   "texto": "respuesta",
+   "inicio": 15.4,
+   "fin": 15.89,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 15.89,
+   "fin": 16.06,
+   "corte": false
+  },
+  {
+   "texto": "libros,",
+   "inicio": 16.06,
+   "fin": 16.68,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 16.69,
+   "fin": 16.82,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 16.82,
+   "fin": 16.99,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 16.99,
+   "fin": 17.17,
+   "corte": false
+  },
+  {
+   "texto": "encontraron.",
+   "inicio": 17.17,
+   "fin": 17.74,
+   "corte": true
+  },
+  {
+   "texto": "Beaver",
+   "inicio": 18.14,
+   "fin": 18.5,
+   "corte": false
+  },
+  {
+   "texto": "pensó",
+   "inicio": 18.5,
+   "fin": 18.82,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 18.82,
+   "fin": 19.05,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 19.05,
+   "fin": 19.23,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 19.23,
+   "fin": 19.46,
+   "corte": false
+  },
+  {
+   "texto": "bares",
+   "inicio": 19.46,
+   "fin": 19.91,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.92,
+   "fin": 20.1,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 20.1,
+   "fin": 20.37,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.37,
+   "fin": 20.55,
+   "corte": false
+  },
+  {
+   "texto": "país",
+   "inicio": 20.56,
+   "fin": 20.83,
+   "corte": false
+  },
+  {
+   "texto": "habría",
+   "inicio": 20.83,
+   "fin": 21.19,
+   "corte": false
+  },
+  {
+   "texto": "discusiones",
+   "inicio": 21.2,
+   "fin": 21.79,
+   "corte": false
+  },
+  {
+   "texto": "parecidas.",
+   "inicio": 21.79,
+   "fin": 22.29,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 22.62,
+   "fin": 22.84,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 22.84,
+   "fin": 23.06,
+   "corte": false
+  },
+  {
+   "texto": "encargó",
+   "inicio": 23.06,
+   "fin": 23.47,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 23.47,
+   "fin": 23.64,
+   "corte": false
+  },
+  {
+   "texto": "libro",
+   "inicio": 23.65,
+   "fin": 23.96,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.96,
+   "fin": 24.14,
+   "corte": false
+  },
+  {
+   "texto": "récords",
+   "inicio": 24.14,
+   "fin": 24.54,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 24.54,
+   "fin": 24.67,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 24.67,
+   "fin": 24.9,
+   "corte": false
+  },
+  {
+   "texto": "hermanos",
+   "inicio": 24.9,
+   "fin": 25.34,
+   "corte": false
+  },
+  {
+   "texto": "gemelos,",
+   "inicio": 25.35,
+   "fin": 25.98,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 25.98,
+   "fin": 26.21,
+   "corte": false
+  },
+  {
+   "texto": "McWhirter.",
+   "inicio": 26.21,
+   "fin": 26.7,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 27.14,
+   "fin": 27.41,
+   "corte": false
+  },
+  {
+   "texto": "primera",
+   "inicio": 27.41,
+   "fin": 28.02,
+   "corte": false
+  },
+  {
+   "texto": "edición",
+   "inicio": 28.02,
+   "fin": 28.64,
+   "corte": false
+  },
+  {
+   "texto": "salió",
+   "inicio": 28.64,
+   "fin": 29.12,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.12,
+   "fin": 29.39,
+   "corte": false
+  },
+  {
+   "texto": "1955.",
+   "inicio": 29.39,
+   "fin": 30.21,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 30.54,
+   "fin": 30.69,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 30.69,
+   "fin": 31.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.03,
+   "fin": 31.23,
+   "corte": false
+  },
+  {
+   "texto": "Navidad",
+   "inicio": 31.23,
+   "fin": 31.67,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 31.67,
+   "fin": 31.86,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 31.86,
+   "fin": 32.1,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 32.11,
+   "fin": 32.3,
+   "corte": false
+  },
+  {
+   "texto": "libro",
+   "inicio": 32.3,
+   "fin": 32.64,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 32.64,
+   "fin": 32.89,
+   "corte": false
+  },
+  {
+   "texto": "vendido",
+   "inicio": 32.89,
+   "fin": 33.33,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 33.33,
+   "fin": 33.57,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 33.57,
+   "fin": 33.91,
+   "corte": false
+  },
+  {
+   "texto": "Unido.",
+   "inicio": 33.91,
+   "fin": 34.25,
+   "corte": true
+  },
+  {
+   "texto": "Era,",
+   "inicio": 34.61,
+   "fin": 34.86,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 34.86,
+   "fin": 35.06,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.06,
+   "fin": 35.26,
+   "corte": false
+  },
+  {
+   "texto": "fondo,",
+   "inicio": 35.26,
+   "fin": 35.61,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 35.61,
+   "fin": 35.99,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 35.99,
+   "fin": 36.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.29,
+   "fin": 36.49,
+   "corte": false
+  },
+  {
+   "texto": "marketing",
+   "inicio": 36.49,
+   "fin": 37.04,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 37.04,
+   "fin": 37.34,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 37.34,
+   "fin": 37.59,
+   "corte": false
+  },
+  {
+   "texto": "cerveza.",
+   "inicio": 37.59,
+   "fin": 38.04,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 38.46,
+   "fin": 38.72,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 38.72,
+   "fin": 38.93,
+   "corte": false
+  },
+  {
+   "texto": "publica",
+   "inicio": 38.93,
+   "fin": 39.4,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 39.4,
+   "fin": 39.61,
+   "corte": false
+  },
+  {
+   "texto": "decenas",
+   "inicio": 39.61,
+   "fin": 40.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.09,
+   "fin": 40.29,
+   "corte": false
+  },
+  {
+   "texto": "idiomas.",
+   "inicio": 40.3,
+   "fin": 40.77,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 41.18,
+   "fin": 41.41,
+   "corte": false
+  },
+  {
+   "texto": "récord",
+   "inicio": 41.41,
+   "fin": 41.77,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 41.77,
+   "fin": 41.95,
+   "corte": false
+  },
+  {
+   "texto": "gustaría",
+   "inicio": 41.95,
+   "fin": 42.4,
+   "corte": false
+  },
+  {
+   "texto": "batir?",
+   "inicio": 42.4,
+   "fin": 42.71,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El Libro Guinness de los récords nació de una discusión.",
+   "inicio": 0.0,
+   "fin": 3.16
+  },
+  {
+   "texto": "En 1951, Hugh Beaver, director de la cervecera Guinness, estaba de cacería en Irlanda.",
+   "inicio": 3.73,
+   "fin": 9.88
+  },
+  {
+   "texto": "Y discutió con sus amigos cuál era el ave de caza más rápida de Europa.",
+   "inicio": 10.3,
+   "fin": 14.4
+  },
+  {
+   "texto": "Buscaron la respuesta en libros, y no la encontraron.",
+   "inicio": 14.79,
+   "fin": 17.74
+  },
+  {
+   "texto": "Beaver pensó que en los bares de todo el país habría discusiones parecidas.",
+   "inicio": 18.14,
+   "fin": 22.29
+  },
+  {
+   "texto": "Así que encargó un libro de récords a dos hermanos gemelos, los McWhirter.",
+   "inicio": 22.62,
+   "fin": 26.7
+  },
+  {
+   "texto": "La primera edición salió en 1955.",
+   "inicio": 27.14,
+   "fin": 30.21
+  },
+  {
+   "texto": "Y antes de Navidad ya era el libro más vendido del Reino Unido.",
+   "inicio": 30.54,
+   "fin": 34.25
+  },
+  {
+   "texto": "Era, en el fondo, una idea de marketing para una cerveza.",
+   "inicio": 34.61,
+   "fin": 38.04
+  },
+  {
+   "texto": "Hoy se publica en decenas de idiomas.",
+   "inicio": 38.46,
+   "fin": 40.77
+  },
+  {
+   "texto": "¿Qué récord te gustaría batir?",
+   "inicio": 41.18,
+   "fin": 42.71
+  }
+ ],
+ "duracion": 42.92,
+ "voz": "narraciones/libro-guinness.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El libro de récords",
+    "nació de una DISCUSIÓN"
+   ],
+   "resaltar": "DISCUSIÓN",
+   "img": {
+    "src": "ia/fd/libro-records.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Irlanda,",
+   "valor": 1951,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Hugh Beaver, de la cervecera",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/jarra-cerveza.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/ave-rapida.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿El ave",
+   "sub": "más rápida?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/n-libros.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No estaba",
+   "sub": "en ningún libro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/jarra-cerveza.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Discusiones",
+   "sub": "en todos los bares"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/gemelos-1950.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los gemelos",
+   "sub": "McWhirter"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Primera edición",
+   "valor": 1955,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/libro-records.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Antes de Navidad",
+   "sub": "el más vendido"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-megafono.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una idea",
+   "sub": "de marketing"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/libro-records.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Decenas",
+   "sub": "de idiomas"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué récord batirías?"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El 57 de Heinz",
+   "es INVENTADO"
+  ],
+  "resaltar": "INVENTADO",
+  "img": {
+   "src": "ia/fd/botella-ketchup.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Nueva York,",
+  "valor": 1896,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Henry Heinz en el tren",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/tren-elevado.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Un anuncio de zapatos:",
+  "valor": 21,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "estilos",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/anuncio-zapatos.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Yo también",
+  "sub": "necesito un número»"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Productos que ya vendía",
+  "valor": 60,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": "",
+  "etiqueta": "más de",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/botella-ketchup.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "lista",
+  "frase": 5,
+  "titulo": "¿Por qué 57?",
+  "items": [
+   {
+    "texto": "El 5, el suyo",
+    "img": "ia/fd/botella-ketchup.png",
+    "enFrase": 5,
+    "mas": 0.4
+   },
+   {
+    "texto": "El 7, el de su esposa",
+    "img": "ia/fd/botella-ketchup.png",
+    "enFrase": 5,
+    "mas": 2.0
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/anuncio-zapatos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Al día siguiente",
+  "sub": "ya en los anuncios"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No era",
+  "sub": "la cifra real"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/k-cerebro-brilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Fácil",
+  "sub": "de recordar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/botella-ketchup.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más de un siglo",
+  "sub": "después"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué número de marca recuerdas?"
+ }
+]

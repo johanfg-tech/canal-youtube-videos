@@ -1,0 +1,136 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Un rey no pagó",
+   "y QUEBRARON"
+  ],
+  "resaltar": "QUEBRARON",
+  "img": {
+   "src": "ia/fd/banquero-florentino.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/banquero-florentino.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Siglo XIV:",
+  "sub": "banqueros de Florencia"
+ },
+ {
+  "tipo": "lista",
+  "frase": 2,
+  "titulo": "Dos familias",
+  "items": [
+   {
+    "texto": "Bardi",
+    "img": "ia/fd/banquero-florentino.png",
+    "enFrase": 2,
+    "mas": 0.5
+   },
+   {
+    "texto": "Peruzzi",
+    "img": "ia/fd/banquero-florentino.png",
+    "enFrase": 2,
+    "mas": 1.4
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/n-rey-deudas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Préstamos a",
+  "sub": "Eduardo III"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/n-cañones.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Para la guerra",
+  "sub": "contra Francia"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/saco-lana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "A cambio:",
+  "sub": "lana inglesa"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El rey",
+  "sub": "dejó de pagar"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 7,
+  "titulo": "Quiebras",
+  "a": {
+   "etiqueta": "Peruzzi",
+   "valor": "1343",
+   "altura": 0.5,
+   "color": "#ff5d5d",
+   "img": "ia/fd/banquero-florentino.png"
+  },
+  "b": {
+   "etiqueta": "Bardi",
+   "valor": "1346",
+   "altura": 0.5,
+   "color": "#ff5d5d",
+   "img": "ia/fd/banquero-florentino.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/n-banco-quiebra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Florencia",
+  "sub": "en crisis"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/a-balanza-duda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nunca prestes todo",
+  "sub": "a un solo cliente"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Prestarías a un rey?"
+ }
+]

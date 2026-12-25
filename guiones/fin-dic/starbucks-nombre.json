@@ -1,0 +1,852 @@
+{
+ "palabras": [
+  {
+   "texto": "Starbucks",
+   "inicio": 0.0,
+   "fin": 0.57,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 0.57,
+   "fin": 0.78,
+   "corte": false
+  },
+  {
+   "texto": "principio",
+   "inicio": 0.78,
+   "fin": 1.35,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 1.35,
+   "fin": 1.55,
+   "corte": false
+  },
+  {
+   "texto": "vendía",
+   "inicio": 1.56,
+   "fin": 1.97,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 1.97,
+   "fin": 2.28,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 2.28,
+   "fin": 2.59,
+   "corte": false
+  },
+  {
+   "texto": "tomar.",
+   "inicio": 2.59,
+   "fin": 2.95,
+   "corte": true
+  },
+  {
+   "texto": "Abrió",
+   "inicio": 3.42,
+   "fin": 3.84,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.84,
+   "fin": 4.08,
+   "corte": false
+  },
+  {
+   "texto": "1971",
+   "inicio": 4.08,
+   "fin": 4.8,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 4.81,
+   "fin": 5.04,
+   "corte": false
+  },
+  {
+   "texto": "Seattle,",
+   "inicio": 5.05,
+   "fin": 5.59,
+   "corte": false
+  },
+  {
+   "texto": "vendiendo",
+   "inicio": 5.59,
+   "fin": 6.5,
+   "corte": false
+  },
+  {
+   "texto": "granos",
+   "inicio": 6.5,
+   "fin": 6.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.98,
+   "fin": 7.22,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 7.22,
+   "fin": 7.58,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 7.58,
+   "fin": 7.76,
+   "corte": false
+  },
+  {
+   "texto": "cafeteras.",
+   "inicio": 7.76,
+   "fin": 8.42,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 8.83,
+   "fin": 9.01,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 9.01,
+   "fin": 9.36,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 9.36,
+   "fin": 9.67,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.67,
+   "fin": 9.84,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 9.84,
+   "fin": 10.02,
+   "corte": false
+  },
+  {
+   "texto": "personaje",
+   "inicio": 10.02,
+   "fin": 10.5,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.5,
+   "fin": 10.68,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 10.68,
+   "fin": 10.85,
+   "corte": false
+  },
+  {
+   "texto": "novela",
+   "inicio": 10.85,
+   "fin": 11.2,
+   "corte": false
+  },
+  {
+   "texto": "Moby",
+   "inicio": 11.2,
+   "fin": 11.47,
+   "corte": false
+  },
+  {
+   "texto": "Dick.",
+   "inicio": 11.47,
+   "fin": 11.73,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 12.14,
+   "fin": 12.41,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 12.41,
+   "fin": 12.67,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 12.67,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 12.85,
+   "fin": 13.15,
+   "corte": false
+  },
+  {
+   "texto": "Pequod,",
+   "inicio": 13.15,
+   "fin": 13.5,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 13.5,
+   "fin": 13.99,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.99,
+   "fin": 14.16,
+   "corte": false
+  },
+  {
+   "texto": "barco",
+   "inicio": 14.16,
+   "fin": 14.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.47,
+   "fin": 14.64,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 14.64,
+   "fin": 14.86,
+   "corte": false
+  },
+  {
+   "texto": "novela.",
+   "inicio": 14.86,
+   "fin": 15.21,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 15.76,
+   "fin": 16.03,
+   "corte": false
+  },
+  {
+   "texto": "1983,",
+   "inicio": 16.03,
+   "fin": 16.85,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 16.85,
+   "fin": 17.12,
+   "corte": false
+  },
+  {
+   "texto": "empleado,",
+   "inicio": 17.13,
+   "fin": 17.93,
+   "corte": false
+  },
+  {
+   "texto": "Howard",
+   "inicio": 17.93,
+   "fin": 18.48,
+   "corte": false
+  },
+  {
+   "texto": "Schultz,",
+   "inicio": 18.48,
+   "fin": 19.09,
+   "corte": false
+  },
+  {
+   "texto": "viajó",
+   "inicio": 19.09,
+   "fin": 19.57,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 19.57,
+   "fin": 19.78,
+   "corte": false
+  },
+  {
+   "texto": "Milán.",
+   "inicio": 19.78,
+   "fin": 20.25,
+   "corte": true
+  },
+  {
+   "texto": "Allí",
+   "inicio": 20.65,
+   "fin": 20.94,
+   "corte": false
+  },
+  {
+   "texto": "vio",
+   "inicio": 20.94,
+   "fin": 21.18,
+   "corte": false
+  },
+  {
+   "texto": "bares",
+   "inicio": 21.18,
+   "fin": 21.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.51,
+   "fin": 21.7,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 21.7,
+   "fin": 21.98,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 21.98,
+   "fin": 22.35,
+   "corte": false
+  },
+  {
+   "texto": "todas",
+   "inicio": 22.35,
+   "fin": 22.68,
+   "corte": false
+  },
+  {
+   "texto": "partes,",
+   "inicio": 22.68,
+   "fin": 23.06,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 23.06,
+   "fin": 23.39,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.4,
+   "fin": 23.58,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 23.59,
+   "fin": 23.92,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 23.92,
+   "fin": 24.11,
+   "corte": false
+  },
+  {
+   "texto": "reunía.",
+   "inicio": 24.11,
+   "fin": 24.49,
+   "corte": true
+  },
+  {
+   "texto": "Quiso",
+   "inicio": 24.92,
+   "fin": 25.24,
+   "corte": false
+  },
+  {
+   "texto": "copiar",
+   "inicio": 25.24,
+   "fin": 25.61,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 25.61,
+   "fin": 25.79,
+   "corte": false
+  },
+  {
+   "texto": "idea,",
+   "inicio": 25.79,
+   "fin": 26.31,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 26.31,
+   "fin": 26.59,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 26.59,
+   "fin": 26.82,
+   "corte": false
+  },
+  {
+   "texto": "dueños",
+   "inicio": 26.82,
+   "fin": 27.19,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 27.19,
+   "fin": 27.37,
+   "corte": false
+  },
+  {
+   "texto": "estaban",
+   "inicio": 27.38,
+   "fin": 27.79,
+   "corte": false
+  },
+  {
+   "texto": "convencidos.",
+   "inicio": 27.79,
+   "fin": 28.39,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 28.69,
+   "fin": 28.93,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 28.94,
+   "fin": 29.18,
+   "corte": false
+  },
+  {
+   "texto": "montó",
+   "inicio": 29.18,
+   "fin": 29.51,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 29.51,
+   "fin": 29.7,
+   "corte": false
+  },
+  {
+   "texto": "propia",
+   "inicio": 29.71,
+   "fin": 30.09,
+   "corte": false
+  },
+  {
+   "texto": "cafetería.",
+   "inicio": 30.09,
+   "fin": 30.62,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 30.95,
+   "fin": 31.17,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.17,
+   "fin": 31.47,
+   "corte": false
+  },
+  {
+   "texto": "1987",
+   "inicio": 31.47,
+   "fin": 32.36,
+   "corte": false
+  },
+  {
+   "texto": "compró",
+   "inicio": 32.36,
+   "fin": 33.1,
+   "corte": false
+  },
+  {
+   "texto": "Starbucks.",
+   "inicio": 33.1,
+   "fin": 33.92,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 34.3,
+   "fin": 34.48,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.49,
+   "fin": 34.72,
+   "corte": false
+  },
+  {
+   "texto": "vendían",
+   "inicio": 34.72,
+   "fin": 35.14,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 35.14,
+   "fin": 35.32,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 35.33,
+   "fin": 35.51,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 35.51,
+   "fin": 35.74,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 35.75,
+   "fin": 36.02,
+   "corte": false
+  },
+  {
+   "texto": "café,",
+   "inicio": 36.03,
+   "fin": 36.56,
+   "corte": false
+  },
+  {
+   "texto": "sino",
+   "inicio": 36.56,
+   "fin": 36.84,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 36.84,
+   "fin": 37.02,
+   "corte": false
+  },
+  {
+   "texto": "lugar",
+   "inicio": 37.02,
+   "fin": 37.35,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 37.35,
+   "fin": 37.68,
+   "corte": false
+  },
+  {
+   "texto": "pasar",
+   "inicio": 37.68,
+   "fin": 38.0,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 38.0,
+   "fin": 38.19,
+   "corte": false
+  },
+  {
+   "texto": "rato.",
+   "inicio": 38.19,
+   "fin": 38.47,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 38.98,
+   "fin": 39.17,
+   "corte": false
+  },
+  {
+   "texto": "pagarías",
+   "inicio": 39.17,
+   "fin": 39.63,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 39.63,
+   "fin": 39.87,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 39.87,
+   "fin": 40.1,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 40.1,
+   "fin": 40.29,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 40.29,
+   "fin": 40.57,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.57,
+   "fin": 40.75,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 40.75,
+   "fin": 40.98,
+   "corte": false
+  },
+  {
+   "texto": "cafetería",
+   "inicio": 40.99,
+   "fin": 41.5,
+   "corte": false
+  },
+  {
+   "texto": "así?",
+   "inicio": 41.5,
+   "fin": 41.73,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Starbucks al principio no vendía café para tomar.",
+   "inicio": 0.0,
+   "fin": 2.95
+  },
+  {
+   "texto": "Abrió en 1971 en Seattle, vendiendo granos de café y cafeteras.",
+   "inicio": 3.42,
+   "fin": 8.42
+  },
+  {
+   "texto": "Su nombre viene de un personaje de la novela Moby Dick.",
+   "inicio": 8.83,
+   "fin": 11.73
+  },
+  {
+   "texto": "Y casi se llama Pequod, como el barco de esa novela.",
+   "inicio": 12.14,
+   "fin": 15.21
+  },
+  {
+   "texto": "En 1983, un empleado, Howard Schultz, viajó a Milán.",
+   "inicio": 15.76,
+   "fin": 20.25
+  },
+  {
+   "texto": "Allí vio bares de café por todas partes, donde la gente se reunía.",
+   "inicio": 20.65,
+   "fin": 24.49
+  },
+  {
+   "texto": "Quiso copiar la idea, pero los dueños no estaban convencidos.",
+   "inicio": 24.92,
+   "fin": 28.39
+  },
+  {
+   "texto": "Así que montó su propia cafetería.",
+   "inicio": 28.69,
+   "fin": 30.62
+  },
+  {
+   "texto": "Y en 1987 compró Starbucks.",
+   "inicio": 30.95,
+   "fin": 33.92
+  },
+  {
+   "texto": "Lo que vendían ya no era solo café, sino un lugar donde pasar el rato.",
+   "inicio": 34.3,
+   "fin": 38.47
+  },
+  {
+   "texto": "¿Tú pagarías más por un café en una cafetería así?",
+   "inicio": 38.98,
+   "fin": 41.73
+  }
+ ],
+ "duracion": 41.95,
+ "voz": "narraciones/starbucks-nombre.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Starbucks no vendía",
+    "CAFÉ para tomar"
+   ],
+   "resaltar": "CAFÉ",
+   "img": {
+    "src": "ia/s16/cafe.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Seattle,",
+   "valor": 1971,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "granos y cafeteras",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/k-cafe-granos.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/barco-ballenero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un nombre",
+   "sub": "de Moby Dick"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/barco-ballenero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Casi",
+   "sub": "Pequod"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Howard Schultz viaja a Milán en",
+   "valor": 1983,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/bar-espresso.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/bar-espresso.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Bares de café",
+   "sub": "por todas partes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los dueños",
+   "sub": "no se convencen"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/vaso-cafe.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Su propia",
+   "sub": "cafetería"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Compra Starbucks en",
+   "valor": 1987,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/vaso-cafe.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/sofa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No solo café:",
+   "sub": "un lugar"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Pagarías más por eso?"
+  }
+ ]
+}

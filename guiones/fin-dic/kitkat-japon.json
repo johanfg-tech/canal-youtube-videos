@@ -1,0 +1,913 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "Japón,",
+   "inicio": 0.2,
+   "fin": 0.55,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 0.56,
+   "fin": 0.96,
+   "corte": false
+  },
+  {
+   "texto": "Kit",
+   "inicio": 0.96,
+   "fin": 1.22,
+   "corte": false
+  },
+  {
+   "texto": "Kat",
+   "inicio": 1.22,
+   "fin": 1.47,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 1.47,
+   "fin": 1.67,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.67,
+   "fin": 1.87,
+   "corte": false
+  },
+  {
+   "texto": "amuleto",
+   "inicio": 1.87,
+   "fin": 2.32,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 2.33,
+   "fin": 2.63,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 2.63,
+   "fin": 2.88,
+   "corte": false
+  },
+  {
+   "texto": "exámenes.",
+   "inicio": 2.88,
+   "fin": 3.38,
+   "corte": true
+  },
+  {
+   "texto": "Allí",
+   "inicio": 3.68,
+   "fin": 4.0,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 4.0,
+   "fin": 4.21,
+   "corte": false
+  },
+  {
+   "texto": "marca",
+   "inicio": 4.21,
+   "fin": 4.57,
+   "corte": false
+  },
+  {
+   "texto": "suena",
+   "inicio": 4.57,
+   "fin": 4.94,
+   "corte": false
+  },
+  {
+   "texto": "parecido",
+   "inicio": 4.94,
+   "fin": 5.46,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 5.46,
+   "fin": 5.62,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 5.62,
+   "fin": 5.88,
+   "corte": false
+  },
+  {
+   "texto": "frase",
+   "inicio": 5.88,
+   "fin": 6.25,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 6.25,
+   "fin": 6.51,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 6.51,
+   "fin": 7.25,
+   "corte": false
+  },
+  {
+   "texto": "«seguro",
+   "inicio": 7.25,
+   "fin": 7.67,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 7.67,
+   "fin": 7.93,
+   "corte": false
+  },
+  {
+   "texto": "ganas».",
+   "inicio": 7.93,
+   "fin": 8.3,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 8.6,
+   "fin": 8.83,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 8.83,
+   "fin": 9.06,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 9.06,
+   "fin": 9.29,
+   "corte": false
+  },
+  {
+   "texto": "estudiantes",
+   "inicio": 9.29,
+   "fin": 9.89,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 9.89,
+   "fin": 10.4,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 10.4,
+   "fin": 10.53,
+   "corte": false
+  },
+  {
+   "texto": "regalárselo",
+   "inicio": 10.54,
+   "fin": 11.28,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 11.29,
+   "fin": 11.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.61,
+   "fin": 11.79,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 11.79,
+   "fin": 12.02,
+   "corte": false
+  },
+  {
+   "texto": "exámenes.",
+   "inicio": 12.02,
+   "fin": 12.48,
+   "corte": true
+  },
+  {
+   "texto": "Nestlé",
+   "inicio": 12.91,
+   "fin": 13.28,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 13.28,
+   "fin": 13.46,
+   "corte": false
+  },
+  {
+   "texto": "dio",
+   "inicio": 13.46,
+   "fin": 13.69,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 13.69,
+   "fin": 14.06,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 14.06,
+   "fin": 14.2,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 14.2,
+   "fin": 14.38,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 14.38,
+   "fin": 14.88,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.89,
+   "fin": 15.07,
+   "corte": false
+  },
+  {
+   "texto": "campaña.",
+   "inicio": 15.07,
+   "fin": 15.48,
+   "corte": true
+  },
+  {
+   "texto": "Incluso",
+   "inicio": 15.82,
+   "fin": 16.22,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 16.22,
+   "fin": 16.57,
+   "corte": false
+  },
+  {
+   "texto": "Kit",
+   "inicio": 16.57,
+   "fin": 16.78,
+   "corte": false
+  },
+  {
+   "texto": "Kat",
+   "inicio": 16.79,
+   "fin": 17.0,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 17.0,
+   "fin": 17.18,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 17.18,
+   "fin": 17.4,
+   "corte": false
+  },
+  {
+   "texto": "oficinas",
+   "inicio": 17.4,
+   "fin": 17.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.83,
+   "fin": 18.01,
+   "corte": false
+  },
+  {
+   "texto": "correos,",
+   "inicio": 18.01,
+   "fin": 18.4,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 18.4,
+   "fin": 18.88,
+   "corte": false
+  },
+  {
+   "texto": "enviarlo",
+   "inicio": 18.88,
+   "fin": 19.31,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 19.31,
+   "fin": 19.58,
+   "corte": false
+  },
+  {
+   "texto": "postal.",
+   "inicio": 19.58,
+   "fin": 19.93,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 20.38,
+   "fin": 20.58,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 20.58,
+   "fin": 21.1,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 21.1,
+   "fin": 21.3,
+   "corte": false
+  },
+  {
+   "texto": "sacar",
+   "inicio": 21.3,
+   "fin": 21.76,
+   "corte": false
+  },
+  {
+   "texto": "sabores",
+   "inicio": 21.76,
+   "fin": 22.7,
+   "corte": false
+  },
+  {
+   "texto": "locales:",
+   "inicio": 22.7,
+   "fin": 23.29,
+   "corte": false
+  },
+  {
+   "texto": "té",
+   "inicio": 23.29,
+   "fin": 23.55,
+   "corte": false
+  },
+  {
+   "texto": "verde,",
+   "inicio": 23.55,
+   "fin": 24.01,
+   "corte": false
+  },
+  {
+   "texto": "boniato,",
+   "inicio": 24.01,
+   "fin": 24.6,
+   "corte": false
+  },
+  {
+   "texto": "sake,",
+   "inicio": 24.6,
+   "fin": 24.99,
+   "corte": false
+  },
+  {
+   "texto": "wasabi.",
+   "inicio": 24.99,
+   "fin": 25.51,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 26.04,
+   "fin": 26.27,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 26.27,
+   "fin": 26.49,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 26.49,
+   "fin": 26.76,
+   "corte": false
+  },
+  {
+   "texto": "ha",
+   "inicio": 26.76,
+   "fin": 26.94,
+   "corte": false
+  },
+  {
+   "texto": "habido",
+   "inicio": 26.94,
+   "fin": 27.3,
+   "corte": false
+  },
+  {
+   "texto": "cientos",
+   "inicio": 27.3,
+   "fin": 27.71,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.71,
+   "fin": 27.89,
+   "corte": false
+  },
+  {
+   "texto": "sabores",
+   "inicio": 27.89,
+   "fin": 28.29,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 28.29,
+   "fin": 28.47,
+   "corte": false
+  },
+  {
+   "texto": "Japón.",
+   "inicio": 28.47,
+   "fin": 28.79,
+   "corte": true
+  },
+  {
+   "texto": "Muchos",
+   "inicio": 29.27,
+   "fin": 29.61,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 29.61,
+   "fin": 29.86,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.86,
+   "fin": 30.03,
+   "corte": false
+  },
+  {
+   "texto": "venden",
+   "inicio": 30.03,
+   "fin": 30.37,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.37,
+   "fin": 30.54,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 30.54,
+   "fin": 30.75,
+   "corte": false
+  },
+  {
+   "texto": "región,",
+   "inicio": 30.75,
+   "fin": 31.09,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.09,
+   "fin": 31.22,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.22,
+   "fin": 31.64,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 31.64,
+   "fin": 31.94,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 31.94,
+   "fin": 32.15,
+   "corte": false
+  },
+  {
+   "texto": "compra",
+   "inicio": 32.15,
+   "fin": 32.49,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 32.49,
+   "fin": 32.75,
+   "corte": false
+  },
+  {
+   "texto": "recuerdo.",
+   "inicio": 32.75,
+   "fin": 33.17,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 33.66,
+   "fin": 33.91,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 33.91,
+   "fin": 34.11,
+   "corte": false
+  },
+  {
+   "texto": "simple",
+   "inicio": 34.11,
+   "fin": 34.51,
+   "corte": false
+  },
+  {
+   "texto": "chocolate",
+   "inicio": 34.51,
+   "fin": 35.05,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 35.05,
+   "fin": 35.25,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 35.25,
+   "fin": 35.8,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 35.8,
+   "fin": 36.0,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 36.0,
+   "fin": 36.2,
+   "corte": false
+  },
+  {
+   "texto": "regalo",
+   "inicio": 36.2,
+   "fin": 36.6,
+   "corte": false
+  },
+  {
+   "texto": "especial.",
+   "inicio": 36.6,
+   "fin": 37.1,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 37.58,
+   "fin": 37.76,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 37.76,
+   "fin": 37.94,
+   "corte": false
+  },
+  {
+   "texto": "ejemplo",
+   "inicio": 37.94,
+   "fin": 38.34,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.34,
+   "fin": 38.51,
+   "corte": false
+  },
+  {
+   "texto": "cómo",
+   "inicio": 38.51,
+   "fin": 38.78,
+   "corte": false
+  },
+  {
+   "texto": "adaptar",
+   "inicio": 38.78,
+   "fin": 39.18,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 39.18,
+   "fin": 39.35,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 39.35,
+   "fin": 39.92,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 39.92,
+   "fin": 40.05,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 40.05,
+   "fin": 40.32,
+   "corte": false
+  },
+  {
+   "texto": "país.",
+   "inicio": 40.32,
+   "fin": 40.58,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 41.1,
+   "fin": 41.32,
+   "corte": false
+  },
+  {
+   "texto": "sabor",
+   "inicio": 41.33,
+   "fin": 41.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.65,
+   "fin": 41.83,
+   "corte": false
+  },
+  {
+   "texto": "Kit",
+   "inicio": 41.83,
+   "fin": 42.06,
+   "corte": false
+  },
+  {
+   "texto": "Kat",
+   "inicio": 42.06,
+   "fin": 42.29,
+   "corte": false
+  },
+  {
+   "texto": "probarías?",
+   "inicio": 42.29,
+   "fin": 42.79,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En Japón, el Kit Kat es un amuleto para los exámenes.",
+   "inicio": 0.0,
+   "fin": 3.38
+  },
+  {
+   "texto": "Allí la marca suena parecido a una frase que significa «seguro que ganas».",
+   "inicio": 3.68,
+   "fin": 8.3
+  },
+  {
+   "texto": "Así que los estudiantes empezaron a regalárselo antes de los exámenes.",
+   "inicio": 8.6,
+   "fin": 12.48
+  },
+  {
+   "texto": "Nestlé se dio cuenta y lo convirtió en campaña.",
+   "inicio": 12.91,
+   "fin": 15.48
+  },
+  {
+   "texto": "Incluso vendió Kit Kat en las oficinas de correos, para enviarlo como postal.",
+   "inicio": 15.82,
+   "fin": 19.93
+  },
+  {
+   "texto": "Y empezó a sacar sabores locales: té verde, boniato, sake, wasabi.",
+   "inicio": 20.38,
+   "fin": 25.51
+  },
+  {
+   "texto": "Con los años ha habido cientos de sabores en Japón.",
+   "inicio": 26.04,
+   "fin": 28.79
+  },
+  {
+   "texto": "Muchos solo se venden en una región, y la gente los compra como recuerdo.",
+   "inicio": 29.27,
+   "fin": 33.17
+  },
+  {
+   "texto": "Así un simple chocolate se convirtió en un regalo especial.",
+   "inicio": 33.66,
+   "fin": 37.1
+  },
+  {
+   "texto": "Es un ejemplo de cómo adaptar un producto a cada país.",
+   "inicio": 37.58,
+   "fin": 40.58
+  },
+  {
+   "texto": "¿Qué sabor de Kit Kat probarías?",
+   "inicio": 41.1,
+   "fin": 42.79
+  }
+ ],
+ "duracion": 43.0,
+ "voz": "narraciones/kitkat-japon.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Un chocolate",
+    "que da SUERTE"
+   ],
+   "resaltar": "SUERTE",
+   "img": {
+    "src": "ia/fd/chocolate-barra.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/chocolate-barra.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Suena a",
+   "sub": "«seguro que ganas»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/estudiante-examen.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Regalo",
+   "sub": "antes del examen"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-megafono.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nestlé lo convirtió",
+   "sub": "en campaña"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/cartero-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Enviado",
+   "sub": "por correo"
+  },
+  {
+   "tipo": "lista",
+   "frase": 5,
+   "titulo": "Sabores locales",
+   "items": [
+    {
+     "texto": "Té verde",
+     "img": "ia/fd/chocolate-barra.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Boniato",
+     "img": "ia/fd/chocolate-barra.png",
+     "en": 1.2
+    },
+    {
+     "texto": "Wasabi",
+     "img": "ia/fd/chocolate-barra.png",
+     "en": 2.4
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Sabores en Japón",
+   "valor": 300,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": "",
+   "etiqueta": "cientos, más de",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/chocolate-barra.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/cerezo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Solo en",
+   "sub": "una región"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/chocolate-barra.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un regalo",
+   "sub": "especial"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/k-balanza-paises.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Adaptarse",
+   "sub": "a cada país"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué sabor probarías?"
+  }
+ ]
+}

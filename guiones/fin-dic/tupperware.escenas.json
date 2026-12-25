@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Tupperware triunfó",
+   "FUERA de las tiendas"
+  ],
+  "resaltar": "FUERA",
+  "img": {
+   "src": "ia/fd/recipiente-tapa.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Earl Tupper,",
+  "valor": 1946,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "tapa hermética",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/recipiente-tapa.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nadie entendía",
+  "sub": "cómo se cerraba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/g-tienda-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Se quedaban",
+  "sub": "en las estanterías"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/a-familia-compras.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Brownie Wise:",
+  "sub": "enseñarlos en casas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/reunion-salon.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Reuniones",
+  "sub": "con vecinas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-flecha-verde.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las ventas",
+  "sub": "se disparan"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Fuera de las tiendas en",
+  "valor": 1951,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "solo reuniones",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/reunion-salon.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/reunion-salon.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las fiestas",
+  "sub": "Tupperware"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "Se declara en quiebra en",
+  "valor": 2024,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/c-flecha-roja-cae.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tienes algún táper?"
+ }
+]

@@ -1,0 +1,963 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.22,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.22,
+   "fin": 0.44,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 0.44,
+   "fin": 0.66,
+   "corte": false
+  },
+  {
+   "texto": "coches",
+   "inicio": 0.66,
+   "fin": 1.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.01,
+   "fin": 1.19,
+   "corte": false
+  },
+  {
+   "texto": "segunda",
+   "inicio": 1.19,
+   "fin": 1.59,
+   "corte": false
+  },
+  {
+   "texto": "mano",
+   "inicio": 1.59,
+   "fin": 1.85,
+   "corte": false
+  },
+  {
+   "texto": "parecen",
+   "inicio": 1.85,
+   "fin": 2.38,
+   "corte": false
+  },
+  {
+   "texto": "tan",
+   "inicio": 2.38,
+   "fin": 2.6,
+   "corte": false
+  },
+  {
+   "texto": "caros",
+   "inicio": 2.6,
+   "fin": 2.91,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 2.91,
+   "fin": 3.04,
+   "corte": false
+  },
+  {
+   "texto": "tan",
+   "inicio": 3.04,
+   "fin": 3.26,
+   "corte": false
+  },
+  {
+   "texto": "malos?",
+   "inicio": 3.26,
+   "fin": 3.57,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.88,
+   "fin": 4.11,
+   "corte": false
+  },
+  {
+   "texto": "1970",
+   "inicio": 4.11,
+   "fin": 4.8,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 4.81,
+   "fin": 5.03,
+   "corte": false
+  },
+  {
+   "texto": "explicó",
+   "inicio": 5.04,
+   "fin": 5.55,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.55,
+   "fin": 5.78,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 5.79,
+   "fin": 6.48,
+   "corte": false
+  },
+  {
+   "texto": "George",
+   "inicio": 6.48,
+   "fin": 6.94,
+   "corte": false
+  },
+  {
+   "texto": "Akerlof.",
+   "inicio": 6.94,
+   "fin": 7.46,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 7.67,
+   "fin": 7.87,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 7.87,
+   "fin": 8.31,
+   "corte": false
+  },
+  {
+   "texto": "Unidos,",
+   "inicio": 8.31,
+   "fin": 8.7,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 8.7,
+   "fin": 8.99,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.99,
+   "fin": 9.18,
+   "corte": false
+  },
+  {
+   "texto": "coche",
+   "inicio": 9.18,
+   "fin": 9.53,
+   "corte": false
+  },
+  {
+   "texto": "malo",
+   "inicio": 9.53,
+   "fin": 9.82,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 9.82,
+   "fin": 10.02,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 10.02,
+   "fin": 10.21,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 10.22,
+   "fin": 10.56,
+   "corte": false
+  },
+  {
+   "texto": "limón.",
+   "inicio": 10.56,
+   "fin": 10.9,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 11.15,
+   "fin": 11.32,
+   "corte": false
+  },
+  {
+   "texto": "vendedor",
+   "inicio": 11.32,
+   "fin": 11.74,
+   "corte": false
+  },
+  {
+   "texto": "sabe",
+   "inicio": 11.75,
+   "fin": 12.0,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 12.0,
+   "fin": 12.17,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 12.17,
+   "fin": 12.34,
+   "corte": false
+  },
+  {
+   "texto": "coche",
+   "inicio": 12.34,
+   "fin": 12.64,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 12.64,
+   "fin": 12.81,
+   "corte": false
+  },
+  {
+   "texto": "bueno",
+   "inicio": 12.81,
+   "fin": 13.11,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 13.11,
+   "fin": 13.24,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 13.24,
+   "fin": 13.41,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.41,
+   "fin": 13.58,
+   "corte": false
+  },
+  {
+   "texto": "limón,",
+   "inicio": 13.58,
+   "fin": 13.88,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 13.88,
+   "fin": 14.42,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 14.42,
+   "fin": 14.59,
+   "corte": false
+  },
+  {
+   "texto": "comprador",
+   "inicio": 14.59,
+   "fin": 15.06,
+   "corte": false
+  },
+  {
+   "texto": "no.",
+   "inicio": 15.06,
+   "fin": 15.23,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 15.51,
+   "fin": 15.72,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.72,
+   "fin": 15.93,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 15.93,
+   "fin": 16.1,
+   "corte": false
+  },
+  {
+   "texto": "comprador",
+   "inicio": 16.1,
+   "fin": 16.56,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 16.56,
+   "fin": 16.81,
+   "corte": false
+  },
+  {
+   "texto": "ofrece",
+   "inicio": 16.81,
+   "fin": 17.15,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 17.15,
+   "fin": 17.31,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 17.31,
+   "fin": 17.65,
+   "corte": false
+  },
+  {
+   "texto": "medio.",
+   "inicio": 17.65,
+   "fin": 17.94,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 18.33,
+   "fin": 18.44,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.45,
+   "fin": 18.6,
+   "corte": false
+  },
+  {
+   "texto": "dueño",
+   "inicio": 18.6,
+   "fin": 18.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.86,
+   "fin": 19.01,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 19.01,
+   "fin": 19.16,
+   "corte": false
+  },
+  {
+   "texto": "coche",
+   "inicio": 19.17,
+   "fin": 19.43,
+   "corte": false
+  },
+  {
+   "texto": "bueno",
+   "inicio": 19.43,
+   "fin": 19.69,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 19.7,
+   "fin": 19.85,
+   "corte": false
+  },
+  {
+   "texto": "quiere",
+   "inicio": 19.85,
+   "fin": 20.15,
+   "corte": false
+  },
+  {
+   "texto": "venderlo",
+   "inicio": 20.15,
+   "fin": 20.53,
+   "corte": false
+  },
+  {
+   "texto": "tan",
+   "inicio": 20.53,
+   "fin": 20.72,
+   "corte": false
+  },
+  {
+   "texto": "barato.",
+   "inicio": 20.72,
+   "fin": 21.02,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 21.29,
+   "fin": 21.5,
+   "corte": false
+  },
+  {
+   "texto": "coches",
+   "inicio": 21.5,
+   "fin": 21.84,
+   "corte": false
+  },
+  {
+   "texto": "buenos",
+   "inicio": 21.84,
+   "fin": 22.18,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 22.18,
+   "fin": 22.35,
+   "corte": false
+  },
+  {
+   "texto": "retiran,",
+   "inicio": 22.35,
+   "fin": 22.73,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.73,
+   "fin": 23.13,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 23.13,
+   "fin": 23.3,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.3,
+   "fin": 23.47,
+   "corte": false
+  },
+  {
+   "texto": "mercado",
+   "inicio": 23.47,
+   "fin": 23.85,
+   "corte": false
+  },
+  {
+   "texto": "quedan",
+   "inicio": 23.85,
+   "fin": 24.19,
+   "corte": false
+  },
+  {
+   "texto": "sobre",
+   "inicio": 24.19,
+   "fin": 24.62,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 24.62,
+   "fin": 24.87,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 24.87,
+   "fin": 25.08,
+   "corte": false
+  },
+  {
+   "texto": "malos.",
+   "inicio": 25.09,
+   "fin": 25.38,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 25.59,
+   "fin": 25.79,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 25.79,
+   "fin": 26.13,
+   "corte": false
+  },
+  {
+   "texto": "información",
+   "inicio": 26.13,
+   "fin": 26.76,
+   "corte": false
+  },
+  {
+   "texto": "asimétrica,",
+   "inicio": 26.76,
+   "fin": 27.35,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 27.35,
+   "fin": 27.5,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 27.5,
+   "fin": 27.84,
+   "corte": false
+  },
+  {
+   "texto": "valió",
+   "inicio": 27.84,
+   "fin": 28.18,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 28.18,
+   "fin": 28.38,
+   "corte": false
+  },
+  {
+   "texto": "Nobel",
+   "inicio": 28.38,
+   "fin": 28.72,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.72,
+   "fin": 28.91,
+   "corte": false
+  },
+  {
+   "texto": "Economía.",
+   "inicio": 28.91,
+   "fin": 29.4,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 29.63,
+   "fin": 29.86,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 29.86,
+   "fin": 30.09,
+   "corte": false
+  },
+  {
+   "texto": "existen",
+   "inicio": 30.09,
+   "fin": 30.51,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 30.51,
+   "fin": 30.74,
+   "corte": false
+  },
+  {
+   "texto": "garantías,",
+   "inicio": 30.74,
+   "fin": 31.24,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 31.24,
+   "fin": 31.47,
+   "corte": false
+  },
+  {
+   "texto": "revisiones",
+   "inicio": 31.47,
+   "fin": 32.03,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 32.03,
+   "fin": 32.17,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.17,
+   "fin": 32.4,
+   "corte": false
+  },
+  {
+   "texto": "opiniones",
+   "inicio": 32.4,
+   "fin": 32.9,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.9,
+   "fin": 33.09,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 33.09,
+   "fin": 33.41,
+   "corte": false
+  },
+  {
+   "texto": "clientes.",
+   "inicio": 33.41,
+   "fin": 33.87,
+   "corte": true
+  },
+  {
+   "texto": "Truco:",
+   "inicio": 34.34,
+   "fin": 34.62,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 34.62,
+   "fin": 35.12,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.12,
+   "fin": 35.28,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 35.28,
+   "fin": 35.64,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 35.64,
+   "fin": 35.88,
+   "corte": false
+  },
+  {
+   "texto": "usado,",
+   "inicio": 35.88,
+   "fin": 36.16,
+   "corte": false
+  },
+  {
+   "texto": "pide",
+   "inicio": 36.16,
+   "fin": 36.68,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 36.68,
+   "fin": 36.88,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 36.88,
+   "fin": 37.04,
+   "corte": false
+  },
+  {
+   "texto": "revise",
+   "inicio": 37.04,
+   "fin": 37.36,
+   "corte": false
+  },
+  {
+   "texto": "alguien",
+   "inicio": 37.36,
+   "fin": 37.71,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.72,
+   "fin": 37.87,
+   "corte": false
+  },
+  {
+   "texto": "confianza.",
+   "inicio": 37.87,
+   "fin": 38.31,
+   "corte": true
+  },
+  {
+   "texto": "¿Has",
+   "inicio": 38.68,
+   "fin": 38.87,
+   "corte": false
+  },
+  {
+   "texto": "comprado",
+   "inicio": 38.87,
+   "fin": 39.24,
+   "corte": false
+  },
+  {
+   "texto": "alguna",
+   "inicio": 39.24,
+   "fin": 39.53,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 39.53,
+   "fin": 39.72,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 39.72,
+   "fin": 39.87,
+   "corte": false
+  },
+  {
+   "texto": "limón?",
+   "inicio": 39.87,
+   "fin": 40.28,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué los coches de segunda mano parecen tan caros o tan malos?",
+   "inicio": 0.0,
+   "fin": 3.57
+  },
+  {
+   "texto": "En 1970 lo explicó el economista George Akerlof.",
+   "inicio": 3.88,
+   "fin": 7.46
+  },
+  {
+   "texto": "En Estados Unidos, a un coche malo se le llama limón.",
+   "inicio": 7.67,
+   "fin": 10.9
+  },
+  {
+   "texto": "El vendedor sabe si su coche es bueno o es un limón, pero el comprador no.",
+   "inicio": 11.15,
+   "fin": 15.23
+  },
+  {
+   "texto": "Así que el comprador solo ofrece un precio medio.",
+   "inicio": 15.51,
+   "fin": 17.94
+  },
+  {
+   "texto": "Y el dueño de un coche bueno no quiere venderlo tan barato.",
+   "inicio": 18.33,
+   "fin": 21.02
+  },
+  {
+   "texto": "Los coches buenos se retiran, y en el mercado quedan sobre todo los malos.",
+   "inicio": 21.29,
+   "fin": 25.38
+  },
+  {
+   "texto": "Se llama información asimétrica, y le valió el Nobel de Economía.",
+   "inicio": 25.59,
+   "fin": 29.4
+  },
+  {
+   "texto": "Por eso existen las garantías, las revisiones y las opiniones de otros clientes.",
+   "inicio": 29.63,
+   "fin": 33.87
+  },
+  {
+   "texto": "Truco: antes de comprar algo usado, pide que lo revise alguien de confianza.",
+   "inicio": 34.34,
+   "fin": 38.31
+  },
+  {
+   "texto": "¿Has comprado alguna vez un limón?",
+   "inicio": 38.68,
+   "fin": 40.28
+  }
+ ],
+ "duracion": 40.28,
+ "voz": "narraciones/coches-limon.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El mercado",
+    "de los LIMONES"
+   ],
+   "resaltar": "LIMONES",
+   "img": {
+    "src": "ia/fd/limon.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "George Akerlof,",
+   "valor": 1970,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/coche-usado-humo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Coche malo",
+   "sub": "= limón"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 3,
+   "titulo": "Quién sabe qué",
+   "a": {
+    "etiqueta": "Vendedor",
+    "valor": "lo sabe",
+    "altura": 0.8,
+    "color": "#2ee59d",
+    "img": "ia/fd/coche-usado-humo.png"
+   },
+   "b": {
+    "etiqueta": "Comprador",
+    "valor": "no",
+    "altura": 0.3,
+    "color": "#ff5d5d",
+    "img": "ia/fd/limon.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Solo ofrece",
+   "sub": "un precio medio"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/k-coche-rojo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El coche bueno",
+   "sub": "no se vende barato"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/coche-usado-humo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Quedan",
+   "sub": "los malos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Información asimétrica",
+   "sub": "Nobel"
+  },
+  {
+   "tipo": "lista",
+   "frase": 8,
+   "titulo": "Soluciones",
+   "items": [
+    {
+     "texto": "Garantías",
+     "img": "ia/s16/contrato.png",
+     "en": 0.4
+    },
+    {
+     "texto": "Revisiones",
+     "img": "ia/s16/lupa.png",
+     "en": 1.2
+    },
+    {
+     "texto": "Opiniones",
+     "img": "ia/fd/encuesta.png",
+     "en": 2.0
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Truco:",
+   "sub": "que lo revise alguien de confianza"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Compraste algún limón?"
+  }
+ ]
+}

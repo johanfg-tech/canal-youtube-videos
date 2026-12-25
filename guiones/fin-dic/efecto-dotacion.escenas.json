@@ -1,0 +1,143 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Vale más",
+   "porque es TUYO"
+  ],
+  "resaltar": "TUYO",
+  "img": {
+   "src": "ia/fd/taza-blanca.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Experimento de las tazas,",
+  "valor": 1990,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/taza-blanca.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/estudiantes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "A la mitad",
+  "sub": "les regalan una taza"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/estudiantes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La otra mitad",
+  "sub": "puede comprarla"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Los dueños piden",
+  "valor": 7,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/taza-blanca.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Los compradores ofrecen",
+  "valor": 3,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "dólares, menos de",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/taza-blanca.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 6,
+  "titulo": "La misma taza",
+  "a": {
+   "etiqueta": "Dueño",
+   "valor": "7 $",
+   "altura": 0.8,
+   "color": "#2ee59d",
+   "img": "ia/fd/taza-blanca.png"
+  },
+  "b": {
+   "etiqueta": "Comprador",
+   "valor": "3 $",
+   "altura": 0.35,
+   "color": "#ff5d5d",
+   "img": "ia/fd/taza-blanca.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Efecto dotación",
+  "sub": "Richard Thaler, Nobel"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/garaje-cajas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nos cuesta",
+  "sub": "vender o tirar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pruébalo gratis:",
+  "sub": "luego cuesta devolverlo"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué guardas sin usar?"
+ }
+]

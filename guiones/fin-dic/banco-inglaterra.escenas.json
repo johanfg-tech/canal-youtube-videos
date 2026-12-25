@@ -1,0 +1,140 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Un banco nacido",
+   "para una GUERRA"
+  ],
+  "resaltar": "GUERRA",
+  "img": {
+   "src": "ia/fd/banco-inglaterra.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "El rey necesita dinero en",
+  "valor": 1694,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "guerra contra Francia",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/n-rey-deudas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-banco-cerrado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nadie quería",
+  "sub": "prestar más"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Préstamo al rey",
+  "valor": 1.2,
+  "decimales": 1,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "millones de libras",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/fajo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/banco-inglaterra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "A cambio:",
+  "sub": "su propio banco"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Interés anual",
+  "valor": 8,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "por ciento",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/billete-manuscrito.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Billetes",
+  "sub": "escritos a mano"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/n-parlamento.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El banco",
+  "sub": "del Gobierno"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-banco-gigante.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Banco central",
+  "sub": "del Reino Unido"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "En la misma calle desde",
+  "valor": 1734,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Londres",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/banco-inglaterra.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Sabías que nació así?"
+ }
+]

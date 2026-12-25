@@ -1,0 +1,930 @@
+{
+ "palabras": [
+  {
+   "texto": "Juan",
+   "inicio": 0.0,
+   "fin": 0.3,
+   "corte": false
+  },
+  {
+   "texto": "Valdez",
+   "inicio": 0.31,
+   "fin": 0.71,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 0.71,
+   "fin": 0.91,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.91,
+   "fin": 1.12,
+   "corte": false
+  },
+  {
+   "texto": "personaje",
+   "inicio": 1.12,
+   "fin": 1.67,
+   "corte": false
+  },
+  {
+   "texto": "inventado",
+   "inicio": 1.68,
+   "fin": 2.23,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 2.23,
+   "fin": 2.54,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 2.54,
+   "fin": 2.94,
+   "corte": false
+  },
+  {
+   "texto": "café.",
+   "inicio": 2.94,
+   "fin": 3.25,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.75,
+   "fin": 3.98,
+   "corte": false
+  },
+  {
+   "texto": "1958,",
+   "inicio": 3.98,
+   "fin": 4.69,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.69,
+   "fin": 4.92,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 4.93,
+   "fin": 5.28,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.28,
+   "fin": 5.64,
+   "corte": false
+  },
+  {
+   "texto": "Colombia",
+   "inicio": 5.64,
+   "fin": 6.23,
+   "corte": false
+  },
+  {
+   "texto": "competía",
+   "inicio": 6.23,
+   "fin": 6.82,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 6.82,
+   "fin": 7.11,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 7.11,
+   "fin": 7.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.35,
+   "fin": 7.59,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 7.59,
+   "fin": 8.06,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 8.06,
+   "fin": 8.47,
+   "corte": false
+  },
+  {
+   "texto": "países.",
+   "inicio": 8.47,
+   "fin": 9.18,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 9.37,
+   "fin": 9.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.51,
+   "fin": 9.7,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 9.71,
+   "fin": 10.14,
+   "corte": false
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 10.14,
+   "fin": 10.53,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 10.53,
+   "fin": 10.82,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 10.82,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "distinguía",
+   "inicio": 11.16,
+   "fin": 11.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.74,
+   "fin": 11.93,
+   "corte": false
+  },
+  {
+   "texto": "dónde",
+   "inicio": 11.93,
+   "fin": 12.27,
+   "corte": false
+  },
+  {
+   "texto": "venía",
+   "inicio": 12.27,
+   "fin": 12.61,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 12.61,
+   "fin": 12.8,
+   "corte": false
+  },
+  {
+   "texto": "café.",
+   "inicio": 12.8,
+   "fin": 13.09,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 13.54,
+   "fin": 13.72,
+   "corte": false
+  },
+  {
+   "texto": "Federación",
+   "inicio": 13.72,
+   "fin": 14.27,
+   "corte": false
+  },
+  {
+   "texto": "Nacional",
+   "inicio": 14.28,
+   "fin": 14.73,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.74,
+   "fin": 14.92,
+   "corte": false
+  },
+  {
+   "texto": "Cafeteros",
+   "inicio": 14.92,
+   "fin": 15.42,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 15.43,
+   "fin": 15.79,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.79,
+   "fin": 16.02,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.02,
+   "fin": 16.21,
+   "corte": false
+  },
+  {
+   "texto": "pidiera",
+   "inicio": 16.21,
+   "fin": 16.62,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 16.62,
+   "fin": 16.9,
+   "corte": false
+  },
+  {
+   "texto": "colombiano.",
+   "inicio": 16.9,
+   "fin": 17.45,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 17.87,
+   "fin": 18.11,
+   "corte": false
+  },
+  {
+   "texto": "que,",
+   "inicio": 18.11,
+   "fin": 18.36,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 18.36,
+   "fin": 18.76,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 18.76,
+   "fin": 19.0,
+   "corte": false
+  },
+  {
+   "texto": "agencia",
+   "inicio": 19.0,
+   "fin": 19.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.44,
+   "fin": 19.64,
+   "corte": false
+  },
+  {
+   "texto": "publicidad,",
+   "inicio": 19.64,
+   "fin": 20.38,
+   "corte": false
+  },
+  {
+   "texto": "crearon",
+   "inicio": 20.38,
+   "fin": 20.96,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 20.96,
+   "fin": 21.11,
+   "corte": false
+  },
+  {
+   "texto": "Juan",
+   "inicio": 21.11,
+   "fin": 21.4,
+   "corte": false
+  },
+  {
+   "texto": "Valdez.",
+   "inicio": 21.4,
+   "fin": 21.79,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 22.11,
+   "fin": 22.28,
+   "corte": false
+  },
+  {
+   "texto": "caficultor",
+   "inicio": 22.28,
+   "fin": 22.8,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 22.8,
+   "fin": 23.02,
+   "corte": false
+  },
+  {
+   "texto": "sombrero,",
+   "inicio": 23.02,
+   "fin": 23.45,
+   "corte": false
+  },
+  {
+   "texto": "poncho",
+   "inicio": 23.45,
+   "fin": 23.99,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.99,
+   "fin": 24.12,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 24.12,
+   "fin": 24.29,
+   "corte": false
+  },
+  {
+   "texto": "mula,",
+   "inicio": 24.29,
+   "fin": 24.68,
+   "corte": false
+  },
+  {
+   "texto": "Conchita.",
+   "inicio": 24.68,
+   "fin": 25.11,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 25.25,
+   "fin": 25.45,
+   "corte": false
+  },
+  {
+   "texto": "interpretaron",
+   "inicio": 25.46,
+   "fin": 26.6,
+   "corte": false
+  },
+  {
+   "texto": "varios",
+   "inicio": 26.6,
+   "fin": 27.01,
+   "corte": false
+  },
+  {
+   "texto": "actores",
+   "inicio": 27.01,
+   "fin": 27.47,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 27.47,
+   "fin": 27.62,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 27.62,
+   "fin": 27.82,
+   "corte": false
+  },
+  {
+   "texto": "largo",
+   "inicio": 27.83,
+   "fin": 28.18,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.18,
+   "fin": 28.38,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 28.39,
+   "fin": 28.64,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 28.64,
+   "fin": 29.25,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 29.38,
+   "fin": 29.54,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.54,
+   "fin": 29.76,
+   "corte": false
+  },
+  {
+   "texto": "mensaje",
+   "inicio": 29.77,
+   "fin": 30.26,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 30.27,
+   "fin": 30.54,
+   "corte": false
+  },
+  {
+   "texto": "simple:",
+   "inicio": 30.54,
+   "fin": 31.41,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 31.41,
+   "fin": 31.74,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 31.74,
+   "fin": 32.35,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 32.35,
+   "fin": 32.46,
+   "corte": false
+  },
+  {
+   "texto": "colombiano,",
+   "inicio": 32.46,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "cultivado",
+   "inicio": 33.13,
+   "fin": 34.0,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 34.0,
+   "fin": 34.17,
+   "corte": false
+  },
+  {
+   "texto": "mano.",
+   "inicio": 34.17,
+   "fin": 34.5,
+   "corte": true
+  },
+  {
+   "texto": "Ayudó",
+   "inicio": 34.92,
+   "fin": 35.21,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 35.21,
+   "fin": 35.33,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.33,
+   "fin": 35.54,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 35.54,
+   "fin": 35.75,
+   "corte": false
+  },
+  {
+   "texto": "consumidores",
+   "inicio": 35.75,
+   "fin": 36.33,
+   "corte": false
+  },
+  {
+   "texto": "pagaran",
+   "inicio": 36.33,
+   "fin": 36.7,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 36.7,
+   "fin": 36.91,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 36.91,
+   "fin": 37.11,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 37.12,
+   "fin": 37.28,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 37.28,
+   "fin": 37.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.53,
+   "fin": 37.69,
+   "corte": false
+  },
+  {
+   "texto": "Colombia.",
+   "inicio": 37.7,
+   "fin": 38.11,
+   "corte": true
+  },
+  {
+   "texto": "Desde",
+   "inicio": 38.5,
+   "fin": 38.81,
+   "corte": false
+  },
+  {
+   "texto": "2002,",
+   "inicio": 38.82,
+   "fin": 39.35,
+   "corte": false
+  },
+  {
+   "texto": "Juan",
+   "inicio": 39.35,
+   "fin": 39.9,
+   "corte": false
+  },
+  {
+   "texto": "Valdez",
+   "inicio": 39.9,
+   "fin": 40.26,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 40.26,
+   "fin": 40.66,
+   "corte": false
+  },
+  {
+   "texto": "da",
+   "inicio": 40.66,
+   "fin": 40.84,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 40.84,
+   "fin": 41.2,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 41.2,
+   "fin": 41.33,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 41.33,
+   "fin": 41.56,
+   "corte": false
+  },
+  {
+   "texto": "cadena",
+   "inicio": 41.56,
+   "fin": 41.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.92,
+   "fin": 42.1,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 42.1,
+   "fin": 42.5,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.5,
+   "fin": 42.68,
+   "corte": false
+  },
+  {
+   "texto": "café.",
+   "inicio": 42.68,
+   "fin": 42.95,
+   "corte": true
+  },
+  {
+   "texto": "¿Sabías",
+   "inicio": 43.58,
+   "fin": 44.03,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 44.03,
+   "fin": 44.31,
+   "corte": false
+  },
+  {
+   "texto": "Juan",
+   "inicio": 44.31,
+   "fin": 44.64,
+   "corte": false
+  },
+  {
+   "texto": "Valdez",
+   "inicio": 44.64,
+   "fin": 45.09,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 45.09,
+   "fin": 45.32,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 45.32,
+   "fin": 45.6,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 45.6,
+   "fin": 45.88,
+   "corte": false
+  },
+  {
+   "texto": "persona",
+   "inicio": 45.88,
+   "fin": 46.38,
+   "corte": false
+  },
+  {
+   "texto": "real?",
+   "inicio": 46.38,
+   "fin": 46.72,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Juan Valdez es un personaje inventado para vender café.",
+   "inicio": 0.0,
+   "fin": 3.25
+  },
+  {
+   "texto": "En 1958, el café de Colombia competía con el de muchos otros países.",
+   "inicio": 3.75,
+   "fin": 9.18
+  },
+  {
+   "texto": "Y en Estados Unidos casi nadie distinguía de dónde venía su café.",
+   "inicio": 9.37,
+   "fin": 13.09
+  },
+  {
+   "texto": "La Federación Nacional de Cafeteros quería que se pidiera café colombiano.",
+   "inicio": 13.54,
+   "fin": 17.45
+  },
+  {
+   "texto": "Así que, con una agencia de publicidad, crearon a Juan Valdez.",
+   "inicio": 17.87,
+   "fin": 21.79
+  },
+  {
+   "texto": "Un caficultor con sombrero, poncho y su mula, Conchita.",
+   "inicio": 22.11,
+   "fin": 25.11
+  },
+  {
+   "texto": "Lo interpretaron varios actores a lo largo de los años.",
+   "inicio": 25.25,
+   "fin": 29.25
+  },
+  {
+   "texto": "Y el mensaje era simple: café 100 % colombiano, cultivado a mano.",
+   "inicio": 29.38,
+   "fin": 34.5
+  },
+  {
+   "texto": "Ayudó a que los consumidores pagaran más por el café de Colombia.",
+   "inicio": 34.92,
+   "fin": 38.11
+  },
+  {
+   "texto": "Desde 2002, Juan Valdez también da nombre a una cadena de tiendas de café.",
+   "inicio": 38.5,
+   "fin": 42.95
+  },
+  {
+   "texto": "¿Sabías que Juan Valdez no era una persona real?",
+   "inicio": 43.58,
+   "fin": 46.72
+  }
+ ],
+ "duracion": 46.92,
+ "voz": "narraciones/juan-valdez.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Juan Valdez",
+    "es INVENTADO"
+   ],
+   "resaltar": "INVENTADO",
+   "img": {
+    "src": "ia/fd/caficultor-mula.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Café de Colombia,",
+   "valor": 1958,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "mucha competencia",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/cafetal.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/k-cafe-granos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nadie sabía",
+   "sub": "de dónde venía"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/m-bandera-colombia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Federación",
+   "sub": "de Cafeteros"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-megafono.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Con una agencia",
+   "sub": "de publicidad"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/caficultor-mula.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sombrero, poncho",
+   "sub": "y la mula Conchita"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/caficultor-mula.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Varios actores",
+   "sub": "con los años"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Café colombiano",
+   "valor": 100,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "por cien",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/cafetal.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/cafe.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pagar más",
+   "sub": "por café de Colombia"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Tiendas Juan Valdez desde",
+   "valor": 2002,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/cafe.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Sabías que no era real?"
+  }
+ ]
+}

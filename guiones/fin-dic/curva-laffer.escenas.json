@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Una idea",
+   "en una SERVILLETA"
+  ],
+  "resaltar": "SERVILLETA",
+  "img": {
+   "src": "ia/fd/servilleta-curva.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Cena en Washington,",
+  "valor": 1974,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Arthur Laffer",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/c-capitolio.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/servilleta-curva.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Dibuja",
+  "sub": "una curva"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Impuesto del",
+  "valor": 0,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "recauda nada",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Impuesto del",
+  "valor": 100,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "nadie trabaja",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/c-fabrica-cerrada.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/servilleta-curva.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En medio",
+  "sub": "el máximo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No era nueva",
+  "sub": "el dibujo la hizo famosa"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/servilleta-curva.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La curva",
+  "sub": "de Laffer"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-debate-acalorado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Dónde está",
+  "sub": "ese punto?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-capitolio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En un museo",
+  "sub": "de Washington"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Dónde lo pondrías tú?"
+ }
+]

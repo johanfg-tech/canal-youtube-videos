@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Una guía",
+   "para vender RUEDAS"
+  ],
+  "resaltar": "RUEDAS",
+  "img": {
+   "src": "ia/fd/guia-roja.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Francia,",
+  "valor": 1900,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "muy pocos coches",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/coche-1900.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/neumatico-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los hermanos",
+  "sub": "Michelin"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/coche-1900.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más viajes",
+  "sub": "más neumáticos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/guia-roja.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una guía",
+  "sub": "gratis"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/guia-roja.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Guías",
+  "sub": "calzando una mesa"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Empieza a venderse en",
+  "valor": 1920,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "lo gratis no se valora",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/guia-roja.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/cuenta-restaurante.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las estrellas",
+  "sub": "para restaurantes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/neumatico-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Viajar lejos",
+  "sub": "gasta ruedas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una estrella",
+  "sub": "cambia un restaurante"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Has comido en uno?"
+ }
+]

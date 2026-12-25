@@ -1,0 +1,125 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Inventada contra",
+   "los ROBOS"
+  ],
+  "resaltar": "ROBOS",
+  "img": {
+   "src": "ia/fd/caja-registradora-antigua.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Un bar en Dayton,",
+  "valor": 1879,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "James Ritty",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/bar-antiguo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/bar-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Camareros",
+  "sub": "que se quedaban dinero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/helice-barco.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un contador",
+  "sub": "de vueltas de hélice"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Y contar",
+  "sub": "las ventas?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/caja-registradora-antigua.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cada importe",
+  "sub": "a la vista"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/caja-registradora-antigua.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Y una",
+  "sub": "campanita"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/caja-registradora-antigua.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La cajera",
+  "sub": "incorruptible"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-empleados-cajas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No supo",
+  "sub": "venderla"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-inversores-mundo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Patterson y NCR",
+  "sub": "por todo el mundo"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Aún oyes la campanita?"
+ }
+]

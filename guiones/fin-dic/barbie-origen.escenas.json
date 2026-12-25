@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Barbie nació",
+   "viendo a su HIJA"
+  ],
+  "resaltar": "HIJA",
+  "img": {
+   "src": "ia/fd/muneca-moda.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/muneca-papel.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ruth Handler",
+  "sub": "y su hija Barbara"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/muneca-papel.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Muñecas",
+  "sub": "con vida de adulta"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-nina-peluche.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Casi todas",
+  "sub": "eran bebés"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/muneca-moda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Idea:",
+  "sub": "una muñeca adulta"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«No",
+  "sub": "se venderá»"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Feria del juguete de Nueva York,",
+  "valor": 1959,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "nace Barbie",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/muneca-moda.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Vendidas el primer año",
+  "valor": 300000,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "unas",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/muneca-moda.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-familia-1900.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ken",
+  "sub": "por su hijo Kenneth"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "De idea rechazada",
+  "sub": "a éxito histórico"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tuviste alguna?"
+ }
+]

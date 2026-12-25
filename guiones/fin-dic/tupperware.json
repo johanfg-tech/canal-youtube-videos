@@ -1,0 +1,858 @@
+{
+ "palabras": [
+  {
+   "texto": "Tupperware",
+   "inicio": 0.0,
+   "fin": 0.55,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 0.55,
+   "fin": 0.73,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 0.74,
+   "fin": 0.92,
+   "corte": false
+  },
+  {
+   "texto": "vendía",
+   "inicio": 0.92,
+   "fin": 1.28,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.29,
+   "fin": 1.47,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 1.47,
+   "fin": 1.7,
+   "corte": false
+  },
+  {
+   "texto": "tiendas,",
+   "inicio": 1.7,
+   "fin": 2.11,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 2.11,
+   "fin": 2.77,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.77,
+   "fin": 2.99,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 3.0,
+   "fin": 3.18,
+   "corte": false
+  },
+  {
+   "texto": "sacaron",
+   "inicio": 3.18,
+   "fin": 3.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.59,
+   "fin": 3.77,
+   "corte": false
+  },
+  {
+   "texto": "ellas.",
+   "inicio": 3.78,
+   "fin": 4.1,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 4.61,
+   "fin": 4.84,
+   "corte": false
+  },
+  {
+   "texto": "1946,",
+   "inicio": 4.84,
+   "fin": 5.54,
+   "corte": false
+  },
+  {
+   "texto": "Earl",
+   "inicio": 5.55,
+   "fin": 5.9,
+   "corte": false
+  },
+  {
+   "texto": "Tupper",
+   "inicio": 5.9,
+   "fin": 6.56,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 6.56,
+   "fin": 6.91,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 6.91,
+   "fin": 7.26,
+   "corte": false
+  },
+  {
+   "texto": "recipientes",
+   "inicio": 7.26,
+   "fin": 8.02,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.02,
+   "fin": 8.25,
+   "corte": false
+  },
+  {
+   "texto": "plástico",
+   "inicio": 8.25,
+   "fin": 8.84,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 8.84,
+   "fin": 9.13,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 9.13,
+   "fin": 9.42,
+   "corte": false
+  },
+  {
+   "texto": "tapa",
+   "inicio": 9.42,
+   "fin": 9.77,
+   "corte": false
+  },
+  {
+   "texto": "hermética.",
+   "inicio": 9.78,
+   "fin": 10.42,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 10.85,
+   "fin": 11.13,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 11.13,
+   "fin": 11.32,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 11.32,
+   "fin": 11.56,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 11.56,
+   "fin": 11.98,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 11.99,
+   "fin": 12.32,
+   "corte": false
+  },
+  {
+   "texto": "entendía",
+   "inicio": 12.32,
+   "fin": 12.79,
+   "corte": false
+  },
+  {
+   "texto": "cómo",
+   "inicio": 12.79,
+   "fin": 13.07,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 13.07,
+   "fin": 13.26,
+   "corte": false
+  },
+  {
+   "texto": "cerraban.",
+   "inicio": 13.26,
+   "fin": 13.73,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 14.03,
+   "fin": 14.16,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 14.16,
+   "fin": 14.33,
+   "corte": false
+  },
+  {
+   "texto": "quedaban",
+   "inicio": 14.33,
+   "fin": 14.76,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.76,
+   "fin": 14.94,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 14.94,
+   "fin": 15.15,
+   "corte": false
+  },
+  {
+   "texto": "estanterías.",
+   "inicio": 15.15,
+   "fin": 15.71,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 16.19,
+   "fin": 16.48,
+   "corte": false
+  },
+  {
+   "texto": "vendedora,",
+   "inicio": 16.48,
+   "fin": 17.11,
+   "corte": false
+  },
+  {
+   "texto": "Brownie",
+   "inicio": 17.11,
+   "fin": 17.63,
+   "corte": false
+  },
+  {
+   "texto": "Wise,",
+   "inicio": 17.63,
+   "fin": 18.23,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 18.23,
+   "fin": 18.72,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 18.72,
+   "fin": 19.06,
+   "corte": false
+  },
+  {
+   "texto": "idea:",
+   "inicio": 19.07,
+   "fin": 19.83,
+   "corte": false
+  },
+  {
+   "texto": "enseñarlos",
+   "inicio": 19.83,
+   "fin": 20.52,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.52,
+   "fin": 20.75,
+   "corte": false
+  },
+  {
+   "texto": "casas.",
+   "inicio": 20.75,
+   "fin": 21.16,
+   "corte": true
+  },
+  {
+   "texto": "Organizaba",
+   "inicio": 21.57,
+   "fin": 22.14,
+   "corte": false
+  },
+  {
+   "texto": "reuniones",
+   "inicio": 22.14,
+   "fin": 22.66,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 22.66,
+   "fin": 22.9,
+   "corte": false
+  },
+  {
+   "texto": "amigas",
+   "inicio": 22.9,
+   "fin": 23.28,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.28,
+   "fin": 23.42,
+   "corte": false
+  },
+  {
+   "texto": "vecinas,",
+   "inicio": 23.42,
+   "fin": 23.85,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.85,
+   "fin": 24.14,
+   "corte": false
+  },
+  {
+   "texto": "allí",
+   "inicio": 24.14,
+   "fin": 24.43,
+   "corte": false
+  },
+  {
+   "texto": "mostraba",
+   "inicio": 24.43,
+   "fin": 24.9,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.9,
+   "fin": 25.09,
+   "corte": false
+  },
+  {
+   "texto": "tapa.",
+   "inicio": 25.09,
+   "fin": 25.38,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 25.75,
+   "fin": 26.07,
+   "corte": false
+  },
+  {
+   "texto": "ventas",
+   "inicio": 26.07,
+   "fin": 26.58,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 26.59,
+   "fin": 26.84,
+   "corte": false
+  },
+  {
+   "texto": "dispararon.",
+   "inicio": 26.84,
+   "fin": 27.61,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 28.08,
+   "fin": 28.29,
+   "corte": false
+  },
+  {
+   "texto": "1951,",
+   "inicio": 28.29,
+   "fin": 28.93,
+   "corte": false
+  },
+  {
+   "texto": "Tupperware",
+   "inicio": 28.93,
+   "fin": 29.57,
+   "corte": false
+  },
+  {
+   "texto": "retiró",
+   "inicio": 29.57,
+   "fin": 30.16,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 30.16,
+   "fin": 30.42,
+   "corte": false
+  },
+  {
+   "texto": "productos",
+   "inicio": 30.42,
+   "fin": 31.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.01,
+   "fin": 31.22,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 31.22,
+   "fin": 31.48,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 31.48,
+   "fin": 31.96,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.96,
+   "fin": 32.12,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 32.12,
+   "fin": 32.33,
+   "corte": false
+  },
+  {
+   "texto": "centró",
+   "inicio": 32.34,
+   "fin": 32.76,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.76,
+   "fin": 32.97,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.97,
+   "fin": 33.24,
+   "corte": false
+  },
+  {
+   "texto": "reuniones.",
+   "inicio": 33.24,
+   "fin": 33.82,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 34.16,
+   "fin": 34.41,
+   "corte": false
+  },
+  {
+   "texto": "nacieron",
+   "inicio": 34.42,
+   "fin": 34.93,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 34.93,
+   "fin": 35.19,
+   "corte": false
+  },
+  {
+   "texto": "famosas",
+   "inicio": 35.19,
+   "fin": 35.65,
+   "corte": false
+  },
+  {
+   "texto": "fiestas",
+   "inicio": 35.65,
+   "fin": 36.11,
+   "corte": false
+  },
+  {
+   "texto": "Tupperware.",
+   "inicio": 36.11,
+   "fin": 36.73,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 37.21,
+   "fin": 37.44,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 37.44,
+   "fin": 37.68,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 37.68,
+   "fin": 37.97,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.97,
+   "fin": 38.16,
+   "corte": false
+  },
+  {
+   "texto": "venta",
+   "inicio": 38.16,
+   "fin": 38.49,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 38.49,
+   "fin": 38.73,
+   "corte": false
+  },
+  {
+   "texto": "internet",
+   "inicio": 38.73,
+   "fin": 39.21,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 39.21,
+   "fin": 39.4,
+   "corte": false
+  },
+  {
+   "texto": "quitó",
+   "inicio": 39.4,
+   "fin": 39.73,
+   "corte": false
+  },
+  {
+   "texto": "terreno,",
+   "inicio": 39.73,
+   "fin": 40.44,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 40.44,
+   "fin": 40.58,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.58,
+   "fin": 40.77,
+   "corte": false
+  },
+  {
+   "texto": "2024",
+   "inicio": 40.77,
+   "fin": 41.34,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 41.34,
+   "fin": 41.53,
+   "corte": false
+  },
+  {
+   "texto": "declaró",
+   "inicio": 41.54,
+   "fin": 41.96,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 41.96,
+   "fin": 42.15,
+   "corte": false
+  },
+  {
+   "texto": "quiebra.",
+   "inicio": 42.16,
+   "fin": 42.58,
+   "corte": true
+  },
+  {
+   "texto": "¿En",
+   "inicio": 43.12,
+   "fin": 43.29,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 43.29,
+   "fin": 43.46,
+   "corte": false
+  },
+  {
+   "texto": "casa",
+   "inicio": 43.46,
+   "fin": 43.72,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 43.72,
+   "fin": 43.93,
+   "corte": false
+  },
+  {
+   "texto": "algún",
+   "inicio": 43.93,
+   "fin": 44.23,
+   "corte": false
+  },
+  {
+   "texto": "táper?",
+   "inicio": 44.23,
+   "fin": 44.52,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Tupperware no se vendía en las tiendas, hasta que lo sacaron de ellas.",
+   "inicio": 0.0,
+   "fin": 4.1
+  },
+  {
+   "texto": "En 1946, Earl Tupper creó unos recipientes de plástico con una tapa hermética.",
+   "inicio": 4.61,
+   "fin": 10.42
+  },
+  {
+   "texto": "Pero en las tiendas nadie entendía cómo se cerraban.",
+   "inicio": 10.85,
+   "fin": 13.73
+  },
+  {
+   "texto": "Y se quedaban en las estanterías.",
+   "inicio": 14.03,
+   "fin": 15.71
+  },
+  {
+   "texto": "Una vendedora, Brownie Wise, tuvo otra idea: enseñarlos en casas.",
+   "inicio": 16.19,
+   "fin": 21.16
+  },
+  {
+   "texto": "Organizaba reuniones con amigas y vecinas, y allí mostraba la tapa.",
+   "inicio": 21.57,
+   "fin": 25.38
+  },
+  {
+   "texto": "Las ventas se dispararon.",
+   "inicio": 25.75,
+   "fin": 27.61
+  },
+  {
+   "texto": "En 1951, Tupperware retiró sus productos de las tiendas y se centró en las reuniones.",
+   "inicio": 28.08,
+   "fin": 33.82
+  },
+  {
+   "texto": "Así nacieron las famosas fiestas Tupperware.",
+   "inicio": 34.16,
+   "fin": 36.73
+  },
+  {
+   "texto": "Con los años, la venta por internet le quitó terreno, y en 2024 se declaró en quiebra.",
+   "inicio": 37.21,
+   "fin": 42.58
+  },
+  {
+   "texto": "¿En tu casa hay algún táper?",
+   "inicio": 43.12,
+   "fin": 44.52
+  }
+ ],
+ "duracion": 44.75,
+ "voz": "narraciones/tupperware.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Tupperware triunfó",
+    "FUERA de las tiendas"
+   ],
+   "resaltar": "FUERA",
+   "img": {
+    "src": "ia/fd/recipiente-tapa.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Earl Tupper,",
+   "valor": 1946,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "tapa hermética",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/recipiente-tapa.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nadie entendía",
+   "sub": "cómo se cerraba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/g-tienda-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Se quedaban",
+   "sub": "en las estanterías"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/a-familia-compras.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Brownie Wise:",
+   "sub": "enseñarlos en casas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/reunion-salon.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Reuniones",
+   "sub": "con vecinas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-flecha-verde.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las ventas",
+   "sub": "se disparan"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Fuera de las tiendas en",
+   "valor": 1951,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "solo reuniones",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/reunion-salon.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/reunion-salon.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las fiestas",
+   "sub": "Tupperware"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Se declara en quiebra en",
+   "valor": 2024,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/c-flecha-roja-cae.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tienes algún táper?"
+  }
+ ]
+}

@@ -1,0 +1,914 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "caja",
+   "inicio": 0.18,
+   "fin": 0.44,
+   "corte": false
+  },
+  {
+   "texto": "registradora",
+   "inicio": 0.45,
+   "fin": 1.07,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 1.07,
+   "fin": 1.24,
+   "corte": false
+  },
+  {
+   "texto": "inventó",
+   "inicio": 1.24,
+   "fin": 1.64,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 1.64,
+   "fin": 1.91,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 1.91,
+   "fin": 2.13,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 2.13,
+   "fin": 2.35,
+   "corte": false
+  },
+  {
+   "texto": "empleados",
+   "inicio": 2.35,
+   "fin": 2.84,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 2.84,
+   "fin": 3.02,
+   "corte": false
+  },
+  {
+   "texto": "robaran.",
+   "inicio": 3.02,
+   "fin": 3.42,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.75,
+   "fin": 3.99,
+   "corte": false
+  },
+  {
+   "texto": "1879,",
+   "inicio": 3.99,
+   "fin": 4.7,
+   "corte": false
+  },
+  {
+   "texto": "James",
+   "inicio": 4.71,
+   "fin": 5.12,
+   "corte": false
+  },
+  {
+   "texto": "Ritty",
+   "inicio": 5.12,
+   "fin": 5.54,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 5.54,
+   "fin": 5.96,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.96,
+   "fin": 6.19,
+   "corte": false
+  },
+  {
+   "texto": "bar",
+   "inicio": 6.2,
+   "fin": 6.49,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 6.49,
+   "fin": 6.73,
+   "corte": false
+  },
+  {
+   "texto": "Dayton,",
+   "inicio": 6.73,
+   "fin": 7.21,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.21,
+   "fin": 7.45,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 7.45,
+   "fin": 8.1,
+   "corte": false
+  },
+  {
+   "texto": "Unidos.",
+   "inicio": 8.1,
+   "fin": 8.58,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 8.79,
+   "fin": 8.92,
+   "corte": false
+  },
+  {
+   "texto": "sospechaba",
+   "inicio": 8.92,
+   "fin": 9.44,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 9.44,
+   "fin": 9.66,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 9.66,
+   "fin": 10.05,
+   "corte": false
+  },
+  {
+   "texto": "camareros",
+   "inicio": 10.05,
+   "fin": 10.53,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 10.53,
+   "fin": 10.71,
+   "corte": false
+  },
+  {
+   "texto": "quedaban",
+   "inicio": 10.71,
+   "fin": 11.14,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 11.14,
+   "fin": 11.36,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 11.36,
+   "fin": 11.66,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 11.66,
+   "fin": 11.88,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 11.88,
+   "fin": 12.23,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 12.59,
+   "fin": 12.76,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 12.76,
+   "fin": 12.92,
+   "corte": false
+  },
+  {
+   "texto": "viaje",
+   "inicio": 12.92,
+   "fin": 13.21,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 13.21,
+   "fin": 13.38,
+   "corte": false
+  },
+  {
+   "texto": "barco",
+   "inicio": 13.38,
+   "fin": 13.67,
+   "corte": false
+  },
+  {
+   "texto": "vio",
+   "inicio": 13.67,
+   "fin": 13.88,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.88,
+   "fin": 14.04,
+   "corte": false
+  },
+  {
+   "texto": "aparato",
+   "inicio": 14.05,
+   "fin": 14.42,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.42,
+   "fin": 14.63,
+   "corte": false
+  },
+  {
+   "texto": "contaba",
+   "inicio": 14.63,
+   "fin": 15.0,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 15.0,
+   "fin": 15.21,
+   "corte": false
+  },
+  {
+   "texto": "vueltas",
+   "inicio": 15.21,
+   "fin": 15.58,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.58,
+   "fin": 15.75,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.75,
+   "fin": 15.91,
+   "corte": false
+  },
+  {
+   "texto": "hélice.",
+   "inicio": 15.91,
+   "fin": 16.25,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 16.47,
+   "fin": 16.6,
+   "corte": false
+  },
+  {
+   "texto": "pensó",
+   "inicio": 16.6,
+   "fin": 16.91,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 16.91,
+   "fin": 17.08,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 17.08,
+   "fin": 17.35,
+   "corte": false
+  },
+  {
+   "texto": "parecido",
+   "inicio": 17.35,
+   "fin": 17.78,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 17.79,
+   "fin": 18.05,
+   "corte": false
+  },
+  {
+   "texto": "contar",
+   "inicio": 18.05,
+   "fin": 18.4,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 18.4,
+   "fin": 18.62,
+   "corte": false
+  },
+  {
+   "texto": "ventas.",
+   "inicio": 18.62,
+   "fin": 18.97,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 19.26,
+   "fin": 19.48,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 19.48,
+   "fin": 19.75,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 19.75,
+   "fin": 19.98,
+   "corte": false
+  },
+  {
+   "texto": "máquina",
+   "inicio": 19.98,
+   "fin": 20.38,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.39,
+   "fin": 20.61,
+   "corte": false
+  },
+  {
+   "texto": "mostraba",
+   "inicio": 20.61,
+   "fin": 21.06,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 21.06,
+   "fin": 21.52,
+   "corte": false
+  },
+  {
+   "texto": "importe",
+   "inicio": 21.52,
+   "fin": 21.93,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 21.93,
+   "fin": 22.06,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.06,
+   "fin": 22.24,
+   "corte": false
+  },
+  {
+   "texto": "vista",
+   "inicio": 22.25,
+   "fin": 22.56,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.56,
+   "fin": 22.74,
+   "corte": false
+  },
+  {
+   "texto": "todos.",
+   "inicio": 22.74,
+   "fin": 23.06,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 23.23,
+   "fin": 23.35,
+   "corte": false
+  },
+  {
+   "texto": "sonaba",
+   "inicio": 23.35,
+   "fin": 23.68,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 23.68,
+   "fin": 23.89,
+   "corte": false
+  },
+  {
+   "texto": "campanita",
+   "inicio": 23.89,
+   "fin": 24.34,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 24.34,
+   "fin": 24.74,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 24.75,
+   "fin": 24.95,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.95,
+   "fin": 25.16,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 25.16,
+   "fin": 25.32,
+   "corte": false
+  },
+  {
+   "texto": "abría.",
+   "inicio": 25.32,
+   "fin": 25.61,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 25.96,
+   "fin": 26.17,
+   "corte": false
+  },
+  {
+   "texto": "llamó",
+   "inicio": 26.17,
+   "fin": 26.55,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.55,
+   "fin": 26.91,
+   "corte": false
+  },
+  {
+   "texto": "cajera",
+   "inicio": 26.91,
+   "fin": 27.34,
+   "corte": false
+  },
+  {
+   "texto": "incorruptible.",
+   "inicio": 27.34,
+   "fin": 28.13,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 28.41,
+   "fin": 28.82,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 28.82,
+   "fin": 28.97,
+   "corte": false
+  },
+  {
+   "texto": "supo",
+   "inicio": 28.98,
+   "fin": 29.21,
+   "corte": false
+  },
+  {
+   "texto": "venderla,",
+   "inicio": 29.21,
+   "fin": 29.8,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.8,
+   "fin": 29.92,
+   "corte": false
+  },
+  {
+   "texto": "acabó",
+   "inicio": 29.92,
+   "fin": 30.2,
+   "corte": false
+  },
+  {
+   "texto": "traspasando",
+   "inicio": 30.2,
+   "fin": 30.71,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.71,
+   "fin": 30.87,
+   "corte": false
+  },
+  {
+   "texto": "negocio.",
+   "inicio": 30.87,
+   "fin": 31.22,
+   "corte": true
+  },
+  {
+   "texto": "John",
+   "inicio": 31.76,
+   "fin": 32.0,
+   "corte": false
+  },
+  {
+   "texto": "Patterson",
+   "inicio": 32.0,
+   "fin": 32.44,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 32.44,
+   "fin": 32.6,
+   "corte": false
+  },
+  {
+   "texto": "compró,",
+   "inicio": 32.6,
+   "fin": 33.11,
+   "corte": false
+  },
+  {
+   "texto": "fundó",
+   "inicio": 33.12,
+   "fin": 33.4,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.4,
+   "fin": 33.56,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 33.56,
+   "fin": 33.92,
+   "corte": false
+  },
+  {
+   "texto": "NCR",
+   "inicio": 33.92,
+   "fin": 34.12,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.12,
+   "fin": 34.24,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 34.24,
+   "fin": 34.4,
+   "corte": false
+  },
+  {
+   "texto": "llevó",
+   "inicio": 34.4,
+   "fin": 34.68,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 34.68,
+   "fin": 34.8,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 34.8,
+   "fin": 35.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.16,
+   "fin": 35.32,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 35.32,
+   "fin": 35.56,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.56,
+   "fin": 35.72,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 35.72,
+   "fin": 36.0,
+   "corte": true
+  },
+  {
+   "texto": "¿Todavía",
+   "inicio": 36.22,
+   "fin": 36.65,
+   "corte": false
+  },
+  {
+   "texto": "oyes",
+   "inicio": 36.65,
+   "fin": 37.46,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.46,
+   "fin": 37.65,
+   "corte": false
+  },
+  {
+   "texto": "campanita",
+   "inicio": 37.65,
+   "fin": 38.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.17,
+   "fin": 38.36,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 38.36,
+   "fin": 38.55,
+   "corte": false
+  },
+  {
+   "texto": "caja",
+   "inicio": 38.55,
+   "fin": 38.84,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 38.84,
+   "fin": 39.03,
+   "corte": false
+  },
+  {
+   "texto": "alguna",
+   "inicio": 39.03,
+   "fin": 39.41,
+   "corte": false
+  },
+  {
+   "texto": "tienda?",
+   "inicio": 39.41,
+   "fin": 39.97,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La caja registradora se inventó para que los empleados no robaran.",
+   "inicio": 0.0,
+   "fin": 3.42
+  },
+  {
+   "texto": "En 1879, James Ritty tenía un bar en Dayton, en Estados Unidos.",
+   "inicio": 3.75,
+   "fin": 8.58
+  },
+  {
+   "texto": "Y sospechaba que algunos camareros se quedaban con parte del dinero.",
+   "inicio": 8.79,
+   "fin": 12.23
+  },
+  {
+   "texto": "En un viaje en barco vio un aparato que contaba las vueltas de la hélice.",
+   "inicio": 12.59,
+   "fin": 16.25
+  },
+  {
+   "texto": "Y pensó en algo parecido para contar las ventas.",
+   "inicio": 16.47,
+   "fin": 18.97
+  },
+  {
+   "texto": "Así creó una máquina que mostraba cada importe a la vista de todos.",
+   "inicio": 19.26,
+   "fin": 23.06
+  },
+  {
+   "texto": "Y sonaba una campanita cada vez que se abría.",
+   "inicio": 23.23,
+   "fin": 25.61
+  },
+  {
+   "texto": "La llamó la cajera incorruptible.",
+   "inicio": 25.96,
+   "fin": 28.13
+  },
+  {
+   "texto": "Pero no supo venderla, y acabó traspasando el negocio.",
+   "inicio": 28.41,
+   "fin": 31.22
+  },
+  {
+   "texto": "John Patterson la compró, fundó la empresa NCR y la llevó a tiendas de todo el mundo.",
+   "inicio": 31.76,
+   "fin": 36.0
+  },
+  {
+   "texto": "¿Todavía oyes la campanita de la caja en alguna tienda?",
+   "inicio": 36.22,
+   "fin": 39.97
+  }
+ ],
+ "duracion": 39.97,
+ "voz": "narraciones/caja-registradora.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Inventada contra",
+    "los ROBOS"
+   ],
+   "resaltar": "ROBOS",
+   "img": {
+    "src": "ia/fd/caja-registradora-antigua.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Un bar en Dayton,",
+   "valor": 1879,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "James Ritty",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/bar-antiguo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/bar-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Camareros",
+   "sub": "que se quedaban dinero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/helice-barco.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un contador",
+   "sub": "de vueltas de hélice"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Y contar",
+   "sub": "las ventas?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/caja-registradora-antigua.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cada importe",
+   "sub": "a la vista"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/caja-registradora-antigua.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Y una",
+   "sub": "campanita"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/caja-registradora-antigua.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La cajera",
+   "sub": "incorruptible"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-empleados-cajas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No supo",
+   "sub": "venderla"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-inversores-mundo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Patterson y NCR",
+   "sub": "por todo el mundo"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Aún oyes la campanita?"
+  }
+ ]
+}

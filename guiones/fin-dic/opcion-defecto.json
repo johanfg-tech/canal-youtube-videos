@@ -1,0 +1,861 @@
+{
+ "palabras": [
+  {
+   "texto": "Lo",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.21,
+   "fin": 0.47,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 0.47,
+   "fin": 0.84,
+   "corte": false
+  },
+  {
+   "texto": "marcado",
+   "inicio": 0.84,
+   "fin": 1.31,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 1.31,
+   "fin": 1.57,
+   "corte": false
+  },
+  {
+   "texto": "defecto",
+   "inicio": 1.57,
+   "fin": 2.04,
+   "corte": false
+  },
+  {
+   "texto": "decide",
+   "inicio": 2.04,
+   "fin": 2.46,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 2.46,
+   "fin": 2.72,
+   "corte": false
+  },
+  {
+   "texto": "nosotros.",
+   "inicio": 2.72,
+   "fin": 3.24,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.65,
+   "fin": 3.83,
+   "corte": false
+  },
+  {
+   "texto": "Alemania,",
+   "inicio": 3.83,
+   "fin": 4.28,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 4.28,
+   "fin": 4.55,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 4.55,
+   "fin": 4.77,
+   "corte": false
+  },
+  {
+   "texto": "donante",
+   "inicio": 4.77,
+   "fin": 5.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.17,
+   "fin": 5.35,
+   "corte": false
+  },
+  {
+   "texto": "órganos",
+   "inicio": 5.35,
+   "fin": 5.75,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 5.76,
+   "fin": 6.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 6.13,
+   "fin": 6.35,
+   "corte": false
+  },
+  {
+   "texto": "apuntarse.",
+   "inicio": 6.35,
+   "fin": 6.84,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 7.25,
+   "fin": 7.41,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.41,
+   "fin": 7.62,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 7.62,
+   "fin": 7.82,
+   "corte": false
+  },
+  {
+   "texto": "estudio,",
+   "inicio": 7.83,
+   "fin": 8.29,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 8.29,
+   "fin": 8.6,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 8.6,
+   "fin": 8.81,
+   "corte": false
+  },
+  {
+   "texto": "hacía",
+   "inicio": 8.81,
+   "fin": 9.17,
+   "corte": false
+  },
+  {
+   "texto": "alrededor",
+   "inicio": 9.18,
+   "fin": 9.75,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 9.75,
+   "fin": 10.01,
+   "corte": false
+  },
+  {
+   "texto": "12",
+   "inicio": 10.01,
+   "fin": 10.52,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 10.53,
+   "fin": 10.63,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 11.1,
+   "fin": 11.27,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.27,
+   "fin": 11.43,
+   "corte": false
+  },
+  {
+   "texto": "vecina",
+   "inicio": 11.43,
+   "fin": 11.76,
+   "corte": false
+  },
+  {
+   "texto": "Austria,",
+   "inicio": 11.76,
+   "fin": 12.36,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 12.36,
+   "fin": 12.65,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 12.65,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "donantes",
+   "inicio": 12.86,
+   "fin": 13.26,
+   "corte": false
+  },
+  {
+   "texto": "salvo",
+   "inicio": 13.27,
+   "fin": 13.55,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 13.55,
+   "fin": 13.76,
+   "corte": false
+  },
+  {
+   "texto": "digan",
+   "inicio": 13.76,
+   "fin": 14.04,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.04,
+   "fin": 14.25,
+   "corte": false
+  },
+  {
+   "texto": "no.",
+   "inicio": 14.25,
+   "fin": 14.41,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 14.72,
+   "fin": 14.92,
+   "corte": false
+  },
+  {
+   "texto": "allí",
+   "inicio": 14.92,
+   "fin": 15.45,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.45,
+   "fin": 15.71,
+   "corte": false
+  },
+  {
+   "texto": "cifra",
+   "inicio": 15.72,
+   "fin": 16.18,
+   "corte": false
+  },
+  {
+   "texto": "rondaba",
+   "inicio": 16.19,
+   "fin": 16.79,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 16.79,
+   "fin": 17.06,
+   "corte": false
+  },
+  {
+   "texto": "99",
+   "inicio": 17.06,
+   "fin": 17.73,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 17.73,
+   "fin": 17.86,
+   "corte": true
+  },
+  {
+   "texto": "Dos",
+   "inicio": 18.21,
+   "fin": 18.48,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 18.48,
+   "fin": 18.91,
+   "corte": false
+  },
+  {
+   "texto": "parecidos,",
+   "inicio": 18.91,
+   "fin": 19.5,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 19.5,
+   "fin": 19.91,
+   "corte": false
+  },
+  {
+   "texto": "resultados",
+   "inicio": 19.91,
+   "fin": 20.55,
+   "corte": false
+  },
+  {
+   "texto": "opuestos.",
+   "inicio": 20.56,
+   "fin": 21.09,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 21.55,
+   "fin": 21.75,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 21.75,
+   "fin": 21.91,
+   "corte": false
+  },
+  {
+   "texto": "ahorro",
+   "inicio": 21.91,
+   "fin": 22.22,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 22.22,
+   "fin": 22.46,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.46,
+   "fin": 22.61,
+   "corte": false
+  },
+  {
+   "texto": "jubilación",
+   "inicio": 22.61,
+   "fin": 23.21,
+   "corte": false
+  },
+  {
+   "texto": "pasa",
+   "inicio": 23.21,
+   "fin": 23.45,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 23.45,
+   "fin": 23.6,
+   "corte": false
+  },
+  {
+   "texto": "mismo.",
+   "inicio": 23.6,
+   "fin": 23.88,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 24.21,
+   "fin": 24.58,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 24.58,
+   "fin": 24.82,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 24.82,
+   "fin": 25.24,
+   "corte": false
+  },
+  {
+   "texto": "apunta",
+   "inicio": 25.24,
+   "fin": 25.75,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 25.75,
+   "fin": 25.89,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 25.89,
+   "fin": 26.22,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.22,
+   "fin": 26.41,
+   "corte": false
+  },
+  {
+   "texto": "entrada,",
+   "inicio": 26.41,
+   "fin": 26.99,
+   "corte": false
+  },
+  {
+   "texto": "muchísima",
+   "inicio": 26.99,
+   "fin": 27.51,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 27.51,
+   "fin": 27.75,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 27.75,
+   "fin": 28.08,
+   "corte": false
+  },
+  {
+   "texto": "ahorra.",
+   "inicio": 28.08,
+   "fin": 28.46,
+   "corte": true
+  },
+  {
+   "texto": "Cambiar",
+   "inicio": 28.79,
+   "fin": 29.2,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.2,
+   "fin": 29.38,
+   "corte": false
+  },
+  {
+   "texto": "opción",
+   "inicio": 29.39,
+   "fin": 29.75,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 29.75,
+   "fin": 30.12,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 30.12,
+   "fin": 30.3,
+   "corte": false
+  },
+  {
+   "texto": "pequeño",
+   "inicio": 30.3,
+   "fin": 30.72,
+   "corte": false
+  },
+  {
+   "texto": "esfuerzo,",
+   "inicio": 30.72,
+   "fin": 31.52,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.52,
+   "fin": 31.66,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 31.66,
+   "fin": 31.93,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 31.93,
+   "fin": 32.25,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 32.25,
+   "fin": 32.44,
+   "corte": false
+  },
+  {
+   "texto": "hace.",
+   "inicio": 32.44,
+   "fin": 32.71,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 33.08,
+   "fin": 33.28,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 33.28,
+   "fin": 33.49,
+   "corte": false
+  },
+  {
+   "texto": "conviene",
+   "inicio": 33.49,
+   "fin": 33.89,
+   "corte": false
+  },
+  {
+   "texto": "revisar",
+   "inicio": 33.89,
+   "fin": 34.26,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 34.26,
+   "fin": 34.46,
+   "corte": false
+  },
+  {
+   "texto": "suscripciones",
+   "inicio": 34.46,
+   "fin": 35.07,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 35.07,
+   "fin": 35.19,
+   "corte": false
+  },
+  {
+   "texto": "opciones",
+   "inicio": 35.19,
+   "fin": 35.59,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.6,
+   "fin": 35.8,
+   "corte": false
+  },
+  {
+   "texto": "aceptaste",
+   "inicio": 35.8,
+   "fin": 36.38,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 36.38,
+   "fin": 36.58,
+   "corte": false
+  },
+  {
+   "texto": "mirar.",
+   "inicio": 36.58,
+   "fin": 36.86,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 37.34,
+   "fin": 37.55,
+   "corte": false
+  },
+  {
+   "texto": "opción",
+   "inicio": 37.55,
+   "fin": 37.9,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 37.9,
+   "fin": 38.11,
+   "corte": false
+  },
+  {
+   "texto": "defecto",
+   "inicio": 38.11,
+   "fin": 38.5,
+   "corte": false
+  },
+  {
+   "texto": "has",
+   "inicio": 38.5,
+   "fin": 38.71,
+   "corte": false
+  },
+  {
+   "texto": "aceptado",
+   "inicio": 38.71,
+   "fin": 39.27,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 39.27,
+   "fin": 39.48,
+   "corte": false
+  },
+  {
+   "texto": "darte",
+   "inicio": 39.48,
+   "fin": 39.78,
+   "corte": false
+  },
+  {
+   "texto": "cuenta?",
+   "inicio": 39.78,
+   "fin": 40.12,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Lo que viene marcado por defecto decide por nosotros.",
+   "inicio": 0.0,
+   "fin": 3.24
+  },
+  {
+   "texto": "En Alemania, para ser donante de órganos hay que apuntarse.",
+   "inicio": 3.65,
+   "fin": 6.84
+  },
+  {
+   "texto": "Y en un estudio, solo lo hacía alrededor del 12 %.",
+   "inicio": 7.25,
+   "fin": 10.63
+  },
+  {
+   "texto": "En la vecina Austria, todos son donantes salvo que digan que no.",
+   "inicio": 11.1,
+   "fin": 14.41
+  },
+  {
+   "texto": "Y allí la cifra rondaba el 99 %.",
+   "inicio": 14.72,
+   "fin": 17.86
+  },
+  {
+   "texto": "Dos países parecidos, con resultados opuestos.",
+   "inicio": 18.21,
+   "fin": 21.09
+  },
+  {
+   "texto": "Con el ahorro para la jubilación pasa lo mismo.",
+   "inicio": 21.55,
+   "fin": 23.88
+  },
+  {
+   "texto": "Cuando una empresa apunta a todos de entrada, muchísima más gente ahorra.",
+   "inicio": 24.21,
+   "fin": 28.46
+  },
+  {
+   "texto": "Cambiar la opción cuesta un pequeño esfuerzo, y casi nadie lo hace.",
+   "inicio": 28.79,
+   "fin": 32.71
+  },
+  {
+   "texto": "Por eso conviene revisar las suscripciones y opciones que aceptaste sin mirar.",
+   "inicio": 33.08,
+   "fin": 36.86
+  },
+  {
+   "texto": "¿Qué opción por defecto has aceptado sin darte cuenta?",
+   "inicio": 37.34,
+   "fin": 40.12
+  }
+ ],
+ "duracion": 40.36,
+ "voz": "narraciones/opcion-defecto.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Lo marcado",
+    "decide por TI"
+   ],
+   "resaltar": "TI",
+   "img": {
+    "src": "ia/fd/casilla-marcada.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/casilla-marcada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Alemania:",
+   "sub": "hay que apuntarse"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Donantes en Alemania",
+   "valor": 12,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "por ciento",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/corazon.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/casilla-marcada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Austria:",
+   "sub": "todos, salvo que digan no"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Donantes en Austria",
+   "valor": 99,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "por ciento",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/corazon.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "Países parecidos",
+   "a": {
+    "etiqueta": "Alemania",
+    "valor": "12 %",
+    "altura": 0.15,
+    "color": "#ff5d5d",
+    "img": "ia/fd/casilla-marcada.png"
+   },
+   "b": {
+    "etiqueta": "Austria",
+    "valor": "99 %",
+    "altura": 0.95,
+    "color": "#2ee59d",
+    "img": "ia/fd/casilla-marcada.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ahorro",
+   "sub": "para la jubilación"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Apuntados de entrada:",
+   "sub": "muchos más ahorran"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cambiar",
+   "sub": "cuesta un esfuerzo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Revisa",
+   "sub": "lo que aceptaste"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué aceptaste sin mirar?"
+  }
+ ]
+}

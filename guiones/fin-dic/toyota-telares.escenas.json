@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Toyota empezó",
+   "con TELARES"
+  ],
+  "resaltar": "TELARES",
+  "img": {
+   "src": "ia/fd/telar-madera.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/telar-madera.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sakichi Toyoda",
+  "sub": "máquinas para tejer"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Telar automático,",
+  "valor": 1924,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "se para si se rompe un hilo",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/telar-madera.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/k-obrera-cansada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un obrero",
+  "sub": "vigila muchas máquinas"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Vende la patente por",
+  "valor": 100000,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "libras",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/fajo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/k-estudiante-noche.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Kiichiro",
+  "sub": "estudia motores"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/coche-japones-1936.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Desmontaban coches",
+  "sub": "pieza a pieza"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Nace Toyota Motor en",
+  "valor": 1937,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "empresa aparte",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/coche-japones-1936.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-boton-rojo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Parar ante",
+  "sub": "un fallo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/k-coche-rapido.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Uno de los mayores",
+  "sub": "del mundo"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Lo sabías?"
+ }
+]

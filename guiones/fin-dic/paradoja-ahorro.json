@@ -1,0 +1,777 @@
+{
+ "palabras": [
+  {
+   "texto": "Si",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 0.2,
+   "fin": 0.54,
+   "corte": false
+  },
+  {
+   "texto": "ahorran",
+   "inicio": 0.54,
+   "fin": 0.97,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 0.97,
+   "fin": 1.12,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.12,
+   "fin": 1.31,
+   "corte": false
+  },
+  {
+   "texto": "vez,",
+   "inicio": 1.32,
+   "fin": 1.77,
+   "corte": false
+  },
+  {
+   "texto": "pueden",
+   "inicio": 1.77,
+   "fin": 2.16,
+   "corte": false
+  },
+  {
+   "texto": "acabar",
+   "inicio": 2.16,
+   "fin": 2.55,
+   "corte": false
+  },
+  {
+   "texto": "ahorrando",
+   "inicio": 2.55,
+   "fin": 3.08,
+   "corte": false
+  },
+  {
+   "texto": "menos.",
+   "inicio": 3.08,
+   "fin": 3.42,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 3.81,
+   "fin": 4.0,
+   "corte": false
+  },
+  {
+   "texto": "explicó",
+   "inicio": 4.0,
+   "fin": 4.42,
+   "corte": false
+  },
+  {
+   "texto": "John",
+   "inicio": 4.42,
+   "fin": 4.7,
+   "corte": false
+  },
+  {
+   "texto": "Maynard",
+   "inicio": 4.7,
+   "fin": 5.12,
+   "corte": false
+  },
+  {
+   "texto": "Keynes",
+   "inicio": 5.12,
+   "fin": 5.49,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.49,
+   "fin": 5.68,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 5.68,
+   "fin": 5.91,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 5.92,
+   "fin": 6.2,
+   "corte": false
+  },
+  {
+   "texto": "treinta.",
+   "inicio": 6.2,
+   "fin": 6.62,
+   "corte": true
+  },
+  {
+   "texto": "Ahorrar",
+   "inicio": 7.09,
+   "fin": 7.52,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 7.52,
+   "fin": 7.71,
+   "corte": false
+  },
+  {
+   "texto": "bueno",
+   "inicio": 7.71,
+   "fin": 8.04,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 8.04,
+   "fin": 8.33,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 8.33,
+   "fin": 8.56,
+   "corte": false
+  },
+  {
+   "texto": "familia.",
+   "inicio": 8.57,
+   "fin": 8.99,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 9.42,
+   "fin": 9.7,
+   "corte": false
+  },
+  {
+   "texto": "imagina",
+   "inicio": 9.7,
+   "fin": 10.12,
+   "corte": false
+  },
+  {
+   "texto": "que,",
+   "inicio": 10.12,
+   "fin": 10.36,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 10.36,
+   "fin": 10.55,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.55,
+   "fin": 10.78,
+   "corte": false
+  },
+  {
+   "texto": "crisis,",
+   "inicio": 10.78,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 11.16,
+   "fin": 11.7,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 11.7,
+   "fin": 11.89,
+   "corte": false
+  },
+  {
+   "texto": "mundo",
+   "inicio": 11.89,
+   "fin": 12.22,
+   "corte": false
+  },
+  {
+   "texto": "deja",
+   "inicio": 12.22,
+   "fin": 12.5,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.5,
+   "fin": 12.69,
+   "corte": false
+  },
+  {
+   "texto": "gastar",
+   "inicio": 12.69,
+   "fin": 13.07,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 13.07,
+   "fin": 13.21,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 13.21,
+   "fin": 13.4,
+   "corte": false
+  },
+  {
+   "texto": "vez.",
+   "inicio": 13.4,
+   "fin": 13.63,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 14.02,
+   "fin": 14.26,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 14.26,
+   "fin": 14.68,
+   "corte": false
+  },
+  {
+   "texto": "venden",
+   "inicio": 14.68,
+   "fin": 15.06,
+   "corte": false
+  },
+  {
+   "texto": "menos.",
+   "inicio": 15.06,
+   "fin": 15.38,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 15.67,
+   "fin": 15.93,
+   "corte": false
+  },
+  {
+   "texto": "empresas",
+   "inicio": 15.93,
+   "fin": 16.44,
+   "corte": false
+  },
+  {
+   "texto": "ganan",
+   "inicio": 16.44,
+   "fin": 16.8,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 16.8,
+   "fin": 17.16,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.16,
+   "fin": 17.31,
+   "corte": false
+  },
+  {
+   "texto": "despiden",
+   "inicio": 17.31,
+   "fin": 17.82,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.82,
+   "fin": 17.97,
+   "corte": false
+  },
+  {
+   "texto": "gente.",
+   "inicio": 17.98,
+   "fin": 18.33,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 18.71,
+   "fin": 18.84,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 18.84,
+   "fin": 19.07,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 19.07,
+   "fin": 19.39,
+   "corte": false
+  },
+  {
+   "texto": "sueldos,",
+   "inicio": 19.39,
+   "fin": 19.95,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.95,
+   "fin": 20.13,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 20.13,
+   "fin": 20.45,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 20.45,
+   "fin": 20.77,
+   "corte": false
+  },
+  {
+   "texto": "aún",
+   "inicio": 20.77,
+   "fin": 20.99,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 21.0,
+   "fin": 21.31,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 21.31,
+   "fin": 21.59,
+   "corte": false
+  },
+  {
+   "texto": "ahorrar.",
+   "inicio": 21.59,
+   "fin": 22.0,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 22.4,
+   "fin": 22.61,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 22.61,
+   "fin": 22.97,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.97,
+   "fin": 23.18,
+   "corte": false
+  },
+  {
+   "texto": "paradoja",
+   "inicio": 23.18,
+   "fin": 23.7,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 23.7,
+   "fin": 23.96,
+   "corte": false
+  },
+  {
+   "texto": "ahorro.",
+   "inicio": 23.96,
+   "fin": 24.38,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 24.78,
+   "fin": 24.99,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 25.0,
+   "fin": 25.21,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 25.21,
+   "fin": 25.39,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 25.39,
+   "fin": 25.61,
+   "corte": false
+  },
+  {
+   "texto": "crisis",
+   "inicio": 25.61,
+   "fin": 25.96,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 25.96,
+   "fin": 26.18,
+   "corte": false
+  },
+  {
+   "texto": "gobiernos",
+   "inicio": 26.18,
+   "fin": 26.66,
+   "corte": false
+  },
+  {
+   "texto": "intentan",
+   "inicio": 26.66,
+   "fin": 27.1,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.1,
+   "fin": 27.32,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 27.32,
+   "fin": 27.5,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 27.5,
+   "fin": 27.85,
+   "corte": false
+  },
+  {
+   "texto": "siga",
+   "inicio": 27.85,
+   "fin": 28.11,
+   "corte": false
+  },
+  {
+   "texto": "circulando.",
+   "inicio": 28.11,
+   "fin": 28.64,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 29.02,
+   "fin": 29.26,
+   "corte": false
+  },
+  {
+   "texto": "ti,",
+   "inicio": 29.26,
+   "fin": 29.42,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 29.42,
+   "fin": 29.96,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 29.96,
+   "fin": 30.12,
+   "corte": false
+  },
+  {
+   "texto": "colchón",
+   "inicio": 30.12,
+   "fin": 30.49,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.49,
+   "fin": 30.65,
+   "corte": false
+  },
+  {
+   "texto": "ahorro",
+   "inicio": 30.65,
+   "fin": 30.97,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 30.97,
+   "fin": 31.26,
+   "corte": false
+  },
+  {
+   "texto": "siendo",
+   "inicio": 31.26,
+   "fin": 31.58,
+   "corte": false
+  },
+  {
+   "texto": "buena",
+   "inicio": 31.58,
+   "fin": 31.86,
+   "corte": false
+  },
+  {
+   "texto": "idea.",
+   "inicio": 31.87,
+   "fin": 32.11,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 32.53,
+   "fin": 32.72,
+   "corte": false
+  },
+  {
+   "texto": "ahorras",
+   "inicio": 32.72,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 33.13,
+   "fin": 33.36,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 33.37,
+   "fin": 33.74,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 33.74,
+   "fin": 33.97,
+   "corte": false
+  },
+  {
+   "texto": "crisis?",
+   "inicio": 33.97,
+   "fin": 34.34,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Si todos ahorran a la vez, pueden acabar ahorrando menos.",
+   "inicio": 0.0,
+   "fin": 3.42
+  },
+  {
+   "texto": "Lo explicó John Maynard Keynes en los años treinta.",
+   "inicio": 3.81,
+   "fin": 6.62
+  },
+  {
+   "texto": "Ahorrar es bueno para una familia.",
+   "inicio": 7.09,
+   "fin": 8.99
+  },
+  {
+   "texto": "Pero imagina que, en una crisis, todo el mundo deja de gastar a la vez.",
+   "inicio": 9.42,
+   "fin": 13.63
+  },
+  {
+   "texto": "Las tiendas venden menos.",
+   "inicio": 14.02,
+   "fin": 15.38
+  },
+  {
+   "texto": "Las empresas ganan menos y despiden a gente.",
+   "inicio": 15.67,
+   "fin": 18.33
+  },
+  {
+   "texto": "Y con menos sueldos, la gente tiene aún menos para ahorrar.",
+   "inicio": 18.71,
+   "fin": 22.0
+  },
+  {
+   "texto": "Se llama la paradoja del ahorro.",
+   "inicio": 22.4,
+   "fin": 24.38
+  },
+  {
+   "texto": "Por eso en las crisis los gobiernos intentan que el dinero siga circulando.",
+   "inicio": 24.78,
+   "fin": 28.64
+  },
+  {
+   "texto": "Para ti, tener un colchón de ahorro sigue siendo buena idea.",
+   "inicio": 29.02,
+   "fin": 32.11
+  },
+  {
+   "texto": "¿Tú ahorras más cuando hay crisis?",
+   "inicio": 32.53,
+   "fin": 34.34
+  }
+ ],
+ "duracion": 34.51,
+ "voz": "narraciones/paradoja-ahorro.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Si todos ahorran,",
+    "ahorran MENOS"
+   ],
+   "resaltar": "MENOS",
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "John Maynard Keynes",
+   "sub": "años treinta"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ahorrar",
+   "sub": "es bueno para una familia"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-gente-calle.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En crisis",
+   "sub": "nadie gasta"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/g-tienda-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las tiendas",
+   "sub": "venden menos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-fila-empleo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las empresas",
+   "sub": "despiden"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Menos sueldos",
+   "sub": "menos ahorro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/a-flechas-circulo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La paradoja",
+   "sub": "del ahorro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-gobierno-gasta.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los gobiernos",
+   "sub": "mueven el dinero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Tu colchón",
+   "sub": "sigue siendo buena idea"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Ahorras más en crisis?"
+  }
+ ]
+}

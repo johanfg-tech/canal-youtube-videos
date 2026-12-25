@@ -1,0 +1,925 @@
+{
+ "palabras": [
+  {
+   "texto": "Barbie",
+   "inicio": 0.0,
+   "fin": 0.38,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 0.38,
+   "fin": 0.72,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 0.72,
+   "fin": 1.1,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 1.1,
+   "fin": 1.29,
+   "corte": false
+  },
+  {
+   "texto": "creadora",
+   "inicio": 1.3,
+   "fin": 1.77,
+   "corte": false
+  },
+  {
+   "texto": "vio",
+   "inicio": 1.77,
+   "fin": 2.01,
+   "corte": false
+  },
+  {
+   "texto": "jugar",
+   "inicio": 2.01,
+   "fin": 2.35,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 2.35,
+   "fin": 2.49,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 2.49,
+   "fin": 2.68,
+   "corte": false
+  },
+  {
+   "texto": "hija.",
+   "inicio": 2.69,
+   "fin": 2.97,
+   "corte": true
+  },
+  {
+   "texto": "Ruth",
+   "inicio": 3.31,
+   "fin": 3.6,
+   "corte": false
+  },
+  {
+   "texto": "Handler,",
+   "inicio": 3.6,
+   "fin": 4.04,
+   "corte": false
+  },
+  {
+   "texto": "cofundadora",
+   "inicio": 4.04,
+   "fin": 4.67,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.67,
+   "fin": 4.86,
+   "corte": false
+  },
+  {
+   "texto": "Mattel,",
+   "inicio": 4.86,
+   "fin": 5.25,
+   "corte": false
+  },
+  {
+   "texto": "vio",
+   "inicio": 5.25,
+   "fin": 5.49,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 5.49,
+   "fin": 5.64,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 5.64,
+   "fin": 5.83,
+   "corte": false
+  },
+  {
+   "texto": "hija",
+   "inicio": 5.83,
+   "fin": 6.12,
+   "corte": false
+  },
+  {
+   "texto": "Barbara",
+   "inicio": 6.13,
+   "fin": 6.56,
+   "corte": false
+  },
+  {
+   "texto": "jugar",
+   "inicio": 6.56,
+   "fin": 6.9,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 6.9,
+   "fin": 7.14,
+   "corte": false
+  },
+  {
+   "texto": "muñecas",
+   "inicio": 7.15,
+   "fin": 7.58,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.58,
+   "fin": 7.77,
+   "corte": false
+  },
+  {
+   "texto": "papel.",
+   "inicio": 7.78,
+   "fin": 8.11,
+   "corte": true
+  },
+  {
+   "texto": "Le",
+   "inicio": 8.4,
+   "fin": 8.59,
+   "corte": false
+  },
+  {
+   "texto": "daba",
+   "inicio": 8.59,
+   "fin": 8.88,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 8.88,
+   "fin": 9.02,
+   "corte": false
+  },
+  {
+   "texto": "esas",
+   "inicio": 9.02,
+   "fin": 9.31,
+   "corte": false
+  },
+  {
+   "texto": "muñecas",
+   "inicio": 9.31,
+   "fin": 9.74,
+   "corte": false
+  },
+  {
+   "texto": "papeles",
+   "inicio": 9.74,
+   "fin": 10.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.17,
+   "fin": 10.36,
+   "corte": false
+  },
+  {
+   "texto": "adulta:",
+   "inicio": 10.36,
+   "fin": 11.07,
+   "corte": false
+  },
+  {
+   "texto": "trabajos,",
+   "inicio": 11.07,
+   "fin": 11.54,
+   "corte": false
+  },
+  {
+   "texto": "ropa,",
+   "inicio": 11.54,
+   "fin": 11.83,
+   "corte": false
+  },
+  {
+   "texto": "planes.",
+   "inicio": 11.83,
+   "fin": 12.21,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 12.34,
+   "fin": 12.66,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 12.66,
+   "fin": 13.17,
+   "corte": false
+  },
+  {
+   "texto": "todas",
+   "inicio": 13.17,
+   "fin": 13.54,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 13.54,
+   "fin": 13.97,
+   "corte": false
+  },
+  {
+   "texto": "muñecas",
+   "inicio": 13.97,
+   "fin": 14.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.45,
+   "fin": 14.66,
+   "corte": false
+  },
+  {
+   "texto": "entonces",
+   "inicio": 14.66,
+   "fin": 15.18,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 15.19,
+   "fin": 15.5,
+   "corte": false
+  },
+  {
+   "texto": "bebés.",
+   "inicio": 15.5,
+   "fin": 15.87,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 16.15,
+   "fin": 16.29,
+   "corte": false
+  },
+  {
+   "texto": "Ruth",
+   "inicio": 16.3,
+   "fin": 16.58,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.58,
+   "fin": 16.78,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 16.78,
+   "fin": 16.97,
+   "corte": false
+  },
+  {
+   "texto": "ocurrió",
+   "inicio": 16.97,
+   "fin": 17.4,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 17.4,
+   "fin": 17.64,
+   "corte": false
+  },
+  {
+   "texto": "muñeca",
+   "inicio": 17.64,
+   "fin": 18.03,
+   "corte": false
+  },
+  {
+   "texto": "adulta.",
+   "inicio": 18.03,
+   "fin": 18.41,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 18.68,
+   "fin": 18.88,
+   "corte": false
+  },
+  {
+   "texto": "Mattel",
+   "inicio": 18.88,
+   "fin": 19.26,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 19.26,
+   "fin": 19.45,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.45,
+   "fin": 19.65,
+   "corte": false
+  },
+  {
+   "texto": "creían,",
+   "inicio": 19.65,
+   "fin": 20.03,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.03,
+   "fin": 20.17,
+   "corte": false
+  },
+  {
+   "texto": "pensaban",
+   "inicio": 20.18,
+   "fin": 20.66,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.66,
+   "fin": 20.9,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 20.9,
+   "fin": 21.09,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 21.09,
+   "fin": 21.28,
+   "corte": false
+  },
+  {
+   "texto": "vendería.",
+   "inicio": 21.28,
+   "fin": 21.76,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 22.13,
+   "fin": 22.33,
+   "corte": false
+  },
+  {
+   "texto": "1959",
+   "inicio": 22.33,
+   "fin": 22.91,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.91,
+   "fin": 23.1,
+   "corte": false
+  },
+  {
+   "texto": "presentaron",
+   "inicio": 23.1,
+   "fin": 23.74,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 23.74,
+   "fin": 23.93,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.93,
+   "fin": 24.12,
+   "corte": false
+  },
+  {
+   "texto": "feria",
+   "inicio": 24.12,
+   "fin": 24.46,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 24.46,
+   "fin": 24.71,
+   "corte": false
+  },
+  {
+   "texto": "juguete",
+   "inicio": 24.71,
+   "fin": 25.14,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.14,
+   "fin": 25.34,
+   "corte": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 25.34,
+   "fin": 25.68,
+   "corte": false
+  },
+  {
+   "texto": "York,",
+   "inicio": 25.68,
+   "fin": 25.97,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 25.97,
+   "fin": 26.21,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 26.21,
+   "fin": 26.54,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 26.54,
+   "fin": 26.93,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.93,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 27.13,
+   "fin": 27.32,
+   "corte": false
+  },
+  {
+   "texto": "hija:",
+   "inicio": 27.32,
+   "fin": 27.9,
+   "corte": false
+  },
+  {
+   "texto": "Barbie.",
+   "inicio": 27.9,
+   "fin": 28.29,
+   "corte": true
+  },
+  {
+   "texto": "Ese",
+   "inicio": 28.58,
+   "fin": 28.83,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 28.83,
+   "fin": 29.24,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 29.24,
+   "fin": 29.49,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.49,
+   "fin": 29.69,
+   "corte": false
+  },
+  {
+   "texto": "vendieron",
+   "inicio": 29.69,
+   "fin": 30.25,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 30.25,
+   "fin": 30.55,
+   "corte": false
+  },
+  {
+   "texto": "300.000.",
+   "inicio": 30.55,
+   "fin": 31.26,
+   "corte": true
+  },
+  {
+   "texto": "Más",
+   "inicio": 31.54,
+   "fin": 31.74,
+   "corte": false
+  },
+  {
+   "texto": "tarde",
+   "inicio": 31.74,
+   "fin": 32.02,
+   "corte": false
+  },
+  {
+   "texto": "llegó",
+   "inicio": 32.02,
+   "fin": 32.3,
+   "corte": false
+  },
+  {
+   "texto": "Ken,",
+   "inicio": 32.3,
+   "fin": 32.5,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 32.5,
+   "fin": 32.7,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 32.71,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 33.13,
+   "fin": 33.41,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 33.41,
+   "fin": 33.61,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 33.62,
+   "fin": 33.82,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 33.82,
+   "fin": 33.98,
+   "corte": false
+  },
+  {
+   "texto": "hijo,",
+   "inicio": 33.98,
+   "fin": 34.22,
+   "corte": false
+  },
+  {
+   "texto": "Kenneth.",
+   "inicio": 34.22,
+   "fin": 34.82,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 35.07,
+   "fin": 35.3,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 35.3,
+   "fin": 35.57,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.57,
+   "fin": 35.79,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 35.79,
+   "fin": 36.11,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 36.11,
+   "fin": 36.47,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 36.47,
+   "fin": 36.65,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 36.65,
+   "fin": 37.15,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 37.15,
+   "fin": 37.33,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 37.33,
+   "fin": 37.55,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.55,
+   "fin": 37.73,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 37.73,
+   "fin": 37.96,
+   "corte": false
+  },
+  {
+   "texto": "muñecas",
+   "inicio": 37.96,
+   "fin": 38.36,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 38.36,
+   "fin": 38.59,
+   "corte": false
+  },
+  {
+   "texto": "vendidas",
+   "inicio": 38.59,
+   "fin": 39.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.04,
+   "fin": 39.22,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 39.22,
+   "fin": 39.4,
+   "corte": false
+  },
+  {
+   "texto": "historia.",
+   "inicio": 39.4,
+   "fin": 39.85,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 40.08,
+   "fin": 40.4,
+   "corte": false
+  },
+  {
+   "texto": "tuviste",
+   "inicio": 40.4,
+   "fin": 40.76,
+   "corte": false
+  },
+  {
+   "texto": "alguna?",
+   "inicio": 40.77,
+   "fin": 41.25,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Barbie nació porque su creadora vio jugar a su hija.",
+   "inicio": 0.0,
+   "fin": 2.97
+  },
+  {
+   "texto": "Ruth Handler, cofundadora de Mattel, vio a su hija Barbara jugar con muñecas de papel.",
+   "inicio": 3.31,
+   "fin": 8.11
+  },
+  {
+   "texto": "Le daba a esas muñecas papeles de adulta: trabajos, ropa, planes.",
+   "inicio": 8.4,
+   "fin": 12.21
+  },
+  {
+   "texto": "Pero casi todas las muñecas de entonces eran bebés.",
+   "inicio": 12.34,
+   "fin": 15.87
+  },
+  {
+   "texto": "A Ruth se le ocurrió una muñeca adulta.",
+   "inicio": 16.15,
+   "fin": 18.41
+  },
+  {
+   "texto": "En Mattel no la creían, y pensaban que no se vendería.",
+   "inicio": 18.68,
+   "fin": 21.76
+  },
+  {
+   "texto": "En 1959 la presentaron en la feria del juguete de Nueva York, con el nombre de su hija: Barbie.",
+   "inicio": 22.13,
+   "fin": 28.29
+  },
+  {
+   "texto": "Ese primer año se vendieron unas 300.000.",
+   "inicio": 28.58,
+   "fin": 31.26
+  },
+  {
+   "texto": "Más tarde llegó Ken, que se llama así por su hijo, Kenneth.",
+   "inicio": 31.54,
+   "fin": 34.82
+  },
+  {
+   "texto": "Una idea que nadie quería se convirtió en una de las muñecas más vendidas de la historia.",
+   "inicio": 35.07,
+   "fin": 39.85
+  },
+  {
+   "texto": "¿Tú tuviste alguna?",
+   "inicio": 40.08,
+   "fin": 41.25
+  }
+ ],
+ "duracion": 41.25,
+ "voz": "narraciones/barbie-origen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Barbie nació",
+    "viendo a su HIJA"
+   ],
+   "resaltar": "HIJA",
+   "img": {
+    "src": "ia/fd/muneca-moda.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/muneca-papel.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ruth Handler",
+   "sub": "y su hija Barbara"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/muneca-papel.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Muñecas",
+   "sub": "con vida de adulta"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-nina-peluche.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Casi todas",
+   "sub": "eran bebés"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/muneca-moda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Idea:",
+   "sub": "una muñeca adulta"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«No",
+   "sub": "se venderá»"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Feria del juguete de Nueva York,",
+   "valor": 1959,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "nace Barbie",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/muneca-moda.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Vendidas el primer año",
+   "valor": 300000,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "unas",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/muneca-moda.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-familia-1900.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ken",
+   "sub": "por su hijo Kenneth"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "De idea rechazada",
+   "sub": "a éxito histórico"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tuviste alguna?"
+  }
+ ]
+}

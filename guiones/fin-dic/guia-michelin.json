@@ -1,0 +1,865 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "Guía",
+   "inicio": 0.19,
+   "fin": 0.48,
+   "corte": false
+  },
+  {
+   "texto": "Michelin",
+   "inicio": 0.48,
+   "fin": 0.97,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 0.97,
+   "fin": 1.16,
+   "corte": false
+  },
+  {
+   "texto": "crearon",
+   "inicio": 1.16,
+   "fin": 1.59,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 1.6,
+   "fin": 1.88,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 1.89,
+   "fin": 2.27,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 2.27,
+   "fin": 2.51,
+   "corte": false
+  },
+  {
+   "texto": "neumáticos.",
+   "inicio": 2.51,
+   "fin": 3.09,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.32,
+   "fin": 3.54,
+   "corte": false
+  },
+  {
+   "texto": "1900,",
+   "inicio": 3.55,
+   "fin": 4.21,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 4.21,
+   "fin": 4.43,
+   "corte": false
+  },
+  {
+   "texto": "Francia",
+   "inicio": 4.44,
+   "fin": 4.93,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 4.94,
+   "fin": 5.32,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 5.32,
+   "fin": 5.6,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 5.6,
+   "fin": 5.99,
+   "corte": false
+  },
+  {
+   "texto": "coches.",
+   "inicio": 5.99,
+   "fin": 6.44,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 6.87,
+   "fin": 7.11,
+   "corte": false
+  },
+  {
+   "texto": "hermanos",
+   "inicio": 7.11,
+   "fin": 7.6,
+   "corte": false
+  },
+  {
+   "texto": "André",
+   "inicio": 7.6,
+   "fin": 7.94,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 7.94,
+   "fin": 8.08,
+   "corte": false
+  },
+  {
+   "texto": "Édouard",
+   "inicio": 8.09,
+   "fin": 8.52,
+   "corte": false
+  },
+  {
+   "texto": "Michelin",
+   "inicio": 8.52,
+   "fin": 9.01,
+   "corte": false
+  },
+  {
+   "texto": "fabricaban",
+   "inicio": 9.01,
+   "fin": 9.6,
+   "corte": false
+  },
+  {
+   "texto": "neumáticos.",
+   "inicio": 9.6,
+   "fin": 10.18,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 10.47,
+   "fin": 10.62,
+   "corte": false
+  },
+  {
+   "texto": "pensaron:",
+   "inicio": 10.62,
+   "fin": 11.31,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 11.31,
+   "fin": 11.51,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.51,
+   "fin": 11.7,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 11.7,
+   "fin": 12.05,
+   "corte": false
+  },
+  {
+   "texto": "conduce",
+   "inicio": 12.05,
+   "fin": 12.49,
+   "corte": false
+  },
+  {
+   "texto": "más,",
+   "inicio": 12.49,
+   "fin": 12.9,
+   "corte": false
+  },
+  {
+   "texto": "gastará",
+   "inicio": 12.9,
+   "fin": 13.34,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 13.34,
+   "fin": 13.59,
+   "corte": false
+  },
+  {
+   "texto": "ruedas.",
+   "inicio": 13.59,
+   "fin": 13.98,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 14.2,
+   "fin": 14.47,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.47,
+   "fin": 14.74,
+   "corte": false
+  },
+  {
+   "texto": "regalaron",
+   "inicio": 14.74,
+   "fin": 15.33,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 15.33,
+   "fin": 15.6,
+   "corte": false
+  },
+  {
+   "texto": "guía",
+   "inicio": 15.6,
+   "fin": 15.93,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 15.93,
+   "fin": 16.2,
+   "corte": false
+  },
+  {
+   "texto": "mapas,",
+   "inicio": 16.2,
+   "fin": 16.58,
+   "corte": false
+  },
+  {
+   "texto": "talleres,",
+   "inicio": 16.58,
+   "fin": 17.12,
+   "corte": false
+  },
+  {
+   "texto": "hoteles",
+   "inicio": 17.12,
+   "fin": 17.61,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.61,
+   "fin": 17.77,
+   "corte": false
+  },
+  {
+   "texto": "restaurantes.",
+   "inicio": 17.77,
+   "fin": 18.53,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 18.81,
+   "fin": 18.97,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 18.98,
+   "fin": 19.31,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 19.31,
+   "fin": 19.52,
+   "corte": false
+  },
+  {
+   "texto": "André",
+   "inicio": 19.52,
+   "fin": 19.81,
+   "corte": false
+  },
+  {
+   "texto": "vio",
+   "inicio": 19.81,
+   "fin": 20.02,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.02,
+   "fin": 20.18,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 20.19,
+   "fin": 20.35,
+   "corte": false
+  },
+  {
+   "texto": "taller",
+   "inicio": 20.35,
+   "fin": 20.68,
+   "corte": false
+  },
+  {
+   "texto": "guías",
+   "inicio": 20.69,
+   "fin": 20.98,
+   "corte": false
+  },
+  {
+   "texto": "usadas",
+   "inicio": 20.98,
+   "fin": 21.31,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 21.31,
+   "fin": 21.56,
+   "corte": false
+  },
+  {
+   "texto": "calzar",
+   "inicio": 21.56,
+   "fin": 21.89,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 21.9,
+   "fin": 22.1,
+   "corte": false
+  },
+  {
+   "texto": "mesa.",
+   "inicio": 22.1,
+   "fin": 22.35,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 22.54,
+   "fin": 22.71,
+   "corte": false
+  },
+  {
+   "texto": "decidió",
+   "inicio": 22.71,
+   "fin": 23.21,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 23.21,
+   "fin": 23.49,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 23.49,
+   "fin": 23.71,
+   "corte": false
+  },
+  {
+   "texto": "gratis",
+   "inicio": 23.71,
+   "fin": 24.16,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 24.16,
+   "fin": 24.38,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 24.38,
+   "fin": 24.6,
+   "corte": false
+  },
+  {
+   "texto": "valoraba:",
+   "inicio": 24.6,
+   "fin": 25.4,
+   "corte": false
+  },
+  {
+   "texto": "desde",
+   "inicio": 25.4,
+   "fin": 25.79,
+   "corte": false
+  },
+  {
+   "texto": "1920,",
+   "inicio": 25.79,
+   "fin": 26.46,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.46,
+   "fin": 26.68,
+   "corte": false
+  },
+  {
+   "texto": "guía",
+   "inicio": 26.68,
+   "fin": 27.02,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 27.02,
+   "fin": 27.24,
+   "corte": false
+  },
+  {
+   "texto": "vendió.",
+   "inicio": 27.24,
+   "fin": 27.68,
+   "corte": true
+  },
+  {
+   "texto": "Luego",
+   "inicio": 28.0,
+   "fin": 28.31,
+   "corte": false
+  },
+  {
+   "texto": "llegaron",
+   "inicio": 28.31,
+   "fin": 28.74,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 28.74,
+   "fin": 28.96,
+   "corte": false
+  },
+  {
+   "texto": "famosas",
+   "inicio": 28.96,
+   "fin": 29.35,
+   "corte": false
+  },
+  {
+   "texto": "estrellas",
+   "inicio": 29.35,
+   "fin": 29.82,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 29.82,
+   "fin": 30.08,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 30.08,
+   "fin": 30.3,
+   "corte": false
+  },
+  {
+   "texto": "restaurantes.",
+   "inicio": 30.3,
+   "fin": 30.91,
+   "corte": true
+  },
+  {
+   "texto": "Cuanto",
+   "inicio": 31.26,
+   "fin": 31.62,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 31.63,
+   "fin": 31.85,
+   "corte": false
+  },
+  {
+   "texto": "lejos",
+   "inicio": 31.85,
+   "fin": 32.17,
+   "corte": false
+  },
+  {
+   "texto": "quisieras",
+   "inicio": 32.17,
+   "fin": 32.67,
+   "corte": false
+  },
+  {
+   "texto": "viajar",
+   "inicio": 32.67,
+   "fin": 33.04,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 33.04,
+   "fin": 33.31,
+   "corte": false
+  },
+  {
+   "texto": "comer,",
+   "inicio": 33.31,
+   "fin": 33.9,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 33.9,
+   "fin": 34.13,
+   "corte": false
+  },
+  {
+   "texto": "neumático",
+   "inicio": 34.13,
+   "fin": 34.63,
+   "corte": false
+  },
+  {
+   "texto": "gastabas.",
+   "inicio": 34.63,
+   "fin": 35.08,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 35.39,
+   "fin": 35.59,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 35.59,
+   "fin": 35.8,
+   "corte": false
+  },
+  {
+   "texto": "estrella",
+   "inicio": 35.8,
+   "fin": 36.21,
+   "corte": false
+  },
+  {
+   "texto": "Michelin",
+   "inicio": 36.21,
+   "fin": 36.61,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 36.62,
+   "fin": 36.9,
+   "corte": false
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 36.9,
+   "fin": 37.27,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 37.27,
+   "fin": 37.43,
+   "corte": false
+  },
+  {
+   "texto": "destino",
+   "inicio": 37.43,
+   "fin": 37.8,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.8,
+   "fin": 37.96,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 37.96,
+   "fin": 38.13,
+   "corte": false
+  },
+  {
+   "texto": "restaurante.",
+   "inicio": 38.13,
+   "fin": 38.66,
+   "corte": true
+  },
+  {
+   "texto": "¿Has",
+   "inicio": 38.96,
+   "fin": 39.16,
+   "corte": false
+  },
+  {
+   "texto": "comido",
+   "inicio": 39.16,
+   "fin": 39.47,
+   "corte": false
+  },
+  {
+   "texto": "alguna",
+   "inicio": 39.48,
+   "fin": 39.79,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 39.79,
+   "fin": 39.99,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 39.99,
+   "fin": 40.14,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 40.14,
+   "fin": 40.3,
+   "corte": false
+  },
+  {
+   "texto": "restaurante",
+   "inicio": 40.3,
+   "fin": 40.81,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 40.81,
+   "fin": 41.01,
+   "corte": false
+  },
+  {
+   "texto": "estrella?",
+   "inicio": 41.01,
+   "fin": 41.4,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La Guía Michelin la crearon para vender más neumáticos.",
+   "inicio": 0.0,
+   "fin": 3.09
+  },
+  {
+   "texto": "En 1900, en Francia había muy pocos coches.",
+   "inicio": 3.32,
+   "fin": 6.44
+  },
+  {
+   "texto": "Los hermanos André y Édouard Michelin fabricaban neumáticos.",
+   "inicio": 6.87,
+   "fin": 10.18
+  },
+  {
+   "texto": "Y pensaron: si la gente conduce más, gastará más ruedas.",
+   "inicio": 10.47,
+   "fin": 13.98
+  },
+  {
+   "texto": "Así que regalaron una guía con mapas, talleres, hoteles y restaurantes.",
+   "inicio": 14.2,
+   "fin": 18.53
+  },
+  {
+   "texto": "Se cuenta que André vio en un taller guías usadas para calzar una mesa.",
+   "inicio": 18.81,
+   "fin": 22.35
+  },
+  {
+   "texto": "Y decidió que lo gratis no se valoraba: desde 1920, la guía se vendió.",
+   "inicio": 22.54,
+   "fin": 27.68
+  },
+  {
+   "texto": "Luego llegaron las famosas estrellas para los restaurantes.",
+   "inicio": 28.0,
+   "fin": 30.91
+  },
+  {
+   "texto": "Cuanto más lejos quisieras viajar para comer, más neumático gastabas.",
+   "inicio": 31.26,
+   "fin": 35.08
+  },
+  {
+   "texto": "Hoy una estrella Michelin puede cambiar el destino de un restaurante.",
+   "inicio": 35.39,
+   "fin": 38.66
+  },
+  {
+   "texto": "¿Has comido alguna vez en un restaurante con estrella?",
+   "inicio": 38.96,
+   "fin": 41.4
+  }
+ ],
+ "duracion": 41.4,
+ "voz": "narraciones/guia-michelin.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Una guía",
+    "para vender RUEDAS"
+   ],
+   "resaltar": "RUEDAS",
+   "img": {
+    "src": "ia/fd/guia-roja.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Francia,",
+   "valor": 1900,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "muy pocos coches",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/coche-1900.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/neumatico-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los hermanos",
+   "sub": "Michelin"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/coche-1900.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Más viajes",
+   "sub": "más neumáticos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/guia-roja.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una guía",
+   "sub": "gratis"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/guia-roja.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Guías",
+   "sub": "calzando una mesa"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Empieza a venderse en",
+   "valor": 1920,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "lo gratis no se valora",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/guia-roja.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/cuenta-restaurante.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las estrellas",
+   "sub": "para restaurantes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/neumatico-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Viajar lejos",
+   "sub": "gasta ruedas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una estrella",
+   "sub": "cambia un restaurante"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Has comido en uno?"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Pagados",
+   "con SAL?"
+  ],
+  "resaltar": "SAL",
+  "img": {
+   "src": "ia/fd/soldado-romano.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/sal-mano.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Salario",
+  "sub": "viene de la sal"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/sal-mano.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La sal",
+  "sub": "conservaba la comida"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/soldado-romano.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Se dice que",
+  "sub": "les pagaban con sal"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sin pruebas",
+  "sub": "claras"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/moneda-romana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Probablemente",
+  "sub": "era dinero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/m-interrogacion.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Para comprar sal?",
+  "sub": "quizá"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/playa-sal.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Mucho comercio",
+  "sub": "y muchos impuestos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/caminante-sal.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Caminos",
+  "sub": "de la sal"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 9,
+  "titulo": "Veredicto",
+  "a": {
+   "etiqueta": "La palabra",
+   "valor": "cierto",
+   "altura": 0.8,
+   "color": "#2ee59d",
+   "img": "ia/fd/sal-mano.png"
+  },
+  "b": {
+   "etiqueta": "Pago en sal",
+   "valor": "mito",
+   "altura": 0.3,
+   "color": "#ff5d5d",
+   "img": "ia/fd/soldado-romano.png"
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tú lo creías?"
+ }
+]

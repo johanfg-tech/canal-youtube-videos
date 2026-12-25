@@ -1,0 +1,120 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Si todos ahorran,",
+   "ahorran MENOS"
+  ],
+  "resaltar": "MENOS",
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "John Maynard Keynes",
+  "sub": "años treinta"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ahorrar",
+  "sub": "es bueno para una familia"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-gente-calle.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En crisis",
+  "sub": "nadie gasta"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/g-tienda-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las tiendas",
+  "sub": "venden menos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-fila-empleo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las empresas",
+  "sub": "despiden"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Menos sueldos",
+  "sub": "menos ahorro"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/a-flechas-circulo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La paradoja",
+  "sub": "del ahorro"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-gobierno-gasta.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los gobiernos",
+  "sub": "mueven el dinero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Tu colchón",
+  "sub": "sigue siendo buena idea"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Ahorras más en crisis?"
+ }
+]

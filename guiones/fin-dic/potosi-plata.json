@@ -1,0 +1,938 @@
+{
+ "palabras": [
+  {
+   "texto": "Hubo",
+   "inicio": 0.0,
+   "fin": 0.3,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 0.3,
+   "fin": 0.54,
+   "corte": false
+  },
+  {
+   "texto": "montaña",
+   "inicio": 0.54,
+   "fin": 0.99,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.99,
+   "fin": 1.23,
+   "corte": false
+  },
+  {
+   "texto": "llenó",
+   "inicio": 1.24,
+   "fin": 1.58,
+   "corte": false
+  },
+  {
+   "texto": "Europa",
+   "inicio": 1.58,
+   "fin": 1.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.98,
+   "fin": 2.17,
+   "corte": false
+  },
+  {
+   "texto": "plata.",
+   "inicio": 2.17,
+   "fin": 2.52,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 2.8,
+   "fin": 3.01,
+   "corte": false
+  },
+  {
+   "texto": "1545,",
+   "inicio": 3.02,
+   "fin": 3.65,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 3.65,
+   "fin": 3.92,
+   "corte": false
+  },
+  {
+   "texto": "españoles",
+   "inicio": 3.92,
+   "fin": 4.5,
+   "corte": false
+  },
+  {
+   "texto": "encontraron",
+   "inicio": 4.5,
+   "fin": 5.19,
+   "corte": false
+  },
+  {
+   "texto": "plata",
+   "inicio": 5.19,
+   "fin": 5.56,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.56,
+   "fin": 5.77,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.77,
+   "fin": 5.98,
+   "corte": false
+  },
+  {
+   "texto": "Cerro",
+   "inicio": 5.98,
+   "fin": 6.35,
+   "corte": false
+  },
+  {
+   "texto": "Rico",
+   "inicio": 6.36,
+   "fin": 6.67,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.67,
+   "fin": 6.88,
+   "corte": false
+  },
+  {
+   "texto": "Potosí,",
+   "inicio": 6.89,
+   "fin": 7.31,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.31,
+   "fin": 7.52,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 7.52,
+   "fin": 7.96,
+   "corte": false
+  },
+  {
+   "texto": "actual",
+   "inicio": 7.96,
+   "fin": 8.38,
+   "corte": false
+  },
+  {
+   "texto": "Bolivia.",
+   "inicio": 8.38,
+   "fin": 8.86,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 9.11,
+   "fin": 9.34,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 9.34,
+   "fin": 9.58,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.58,
+   "fin": 9.76,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 9.76,
+   "fin": 10.0,
+   "corte": false
+  },
+  {
+   "texto": "yacimientos",
+   "inicio": 10.0,
+   "fin": 10.6,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 10.61,
+   "fin": 10.84,
+   "corte": false
+  },
+  {
+   "texto": "ricos",
+   "inicio": 10.84,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.17,
+   "fin": 11.35,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.35,
+   "fin": 11.54,
+   "corte": false
+  },
+  {
+   "texto": "historia.",
+   "inicio": 11.54,
+   "fin": 12.01,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 12.31,
+   "fin": 12.49,
+   "corte": false
+  },
+  {
+   "texto": "pocas",
+   "inicio": 12.49,
+   "fin": 12.8,
+   "corte": false
+  },
+  {
+   "texto": "décadas,",
+   "inicio": 12.8,
+   "fin": 13.2,
+   "corte": false
+  },
+  {
+   "texto": "Potosí",
+   "inicio": 13.2,
+   "fin": 13.69,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 13.69,
+   "fin": 13.87,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 13.87,
+   "fin": 14.36,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.36,
+   "fin": 14.54,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 14.54,
+   "fin": 14.76,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.77,
+   "fin": 14.94,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 14.94,
+   "fin": 15.17,
+   "corte": false
+  },
+  {
+   "texto": "ciudades",
+   "inicio": 15.17,
+   "fin": 15.61,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 15.61,
+   "fin": 15.84,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 15.84,
+   "fin": 16.24,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 16.24,
+   "fin": 16.46,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 16.46,
+   "fin": 16.77,
+   "corte": true
+  },
+  {
+   "texto": "De",
+   "inicio": 17.11,
+   "fin": 17.28,
+   "corte": false
+  },
+  {
+   "texto": "ahí",
+   "inicio": 17.28,
+   "fin": 17.5,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 17.5,
+   "fin": 17.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 17.8,
+   "fin": 17.98,
+   "corte": false
+  },
+  {
+   "texto": "expresión",
+   "inicio": 17.98,
+   "fin": 18.46,
+   "corte": false
+  },
+  {
+   "texto": "«vale",
+   "inicio": 18.46,
+   "fin": 18.72,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.72,
+   "fin": 18.89,
+   "corte": false
+  },
+  {
+   "texto": "Potosí»,",
+   "inicio": 18.89,
+   "fin": 19.24,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 19.24,
+   "fin": 19.63,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 19.63,
+   "fin": 19.94,
+   "corte": false
+  },
+  {
+   "texto": "aparece",
+   "inicio": 19.94,
+   "fin": 20.33,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.33,
+   "fin": 20.5,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.5,
+   "fin": 20.68,
+   "corte": false
+  },
+  {
+   "texto": "Quijote.",
+   "inicio": 20.68,
+   "fin": 21.41,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 21.53,
+   "fin": 21.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.8,
+   "fin": 21.97,
+   "corte": false
+  },
+  {
+   "texto": "riqueza",
+   "inicio": 21.97,
+   "fin": 22.36,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 22.36,
+   "fin": 22.62,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 22.63,
+   "fin": 22.8,
+   "corte": false
+  },
+  {
+   "texto": "coste",
+   "inicio": 22.8,
+   "fin": 23.1,
+   "corte": false
+  },
+  {
+   "texto": "terrible.",
+   "inicio": 23.11,
+   "fin": 23.54,
+   "corte": true
+  },
+  {
+   "texto": "Miles",
+   "inicio": 23.97,
+   "fin": 24.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.26,
+   "fin": 24.43,
+   "corte": false
+  },
+  {
+   "texto": "indígenas",
+   "inicio": 24.43,
+   "fin": 24.89,
+   "corte": false
+  },
+  {
+   "texto": "fueron",
+   "inicio": 24.89,
+   "fin": 25.22,
+   "corte": false
+  },
+  {
+   "texto": "obligados",
+   "inicio": 25.22,
+   "fin": 25.68,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 25.68,
+   "fin": 25.81,
+   "corte": false
+  },
+  {
+   "texto": "trabajar",
+   "inicio": 25.81,
+   "fin": 26.23,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 26.23,
+   "fin": 26.39,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 26.39,
+   "fin": 26.6,
+   "corte": false
+  },
+  {
+   "texto": "minas,",
+   "inicio": 26.6,
+   "fin": 27.19,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 27.19,
+   "fin": 27.32,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 27.32,
+   "fin": 27.65,
+   "corte": false
+  },
+  {
+   "texto": "murieron.",
+   "inicio": 27.66,
+   "fin": 28.07,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 28.45,
+   "fin": 28.64,
+   "corte": false
+  },
+  {
+   "texto": "plata",
+   "inicio": 28.64,
+   "fin": 28.96,
+   "corte": false
+  },
+  {
+   "texto": "cruzó",
+   "inicio": 28.96,
+   "fin": 29.28,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.28,
+   "fin": 29.46,
+   "corte": false
+  },
+  {
+   "texto": "océano",
+   "inicio": 29.46,
+   "fin": 29.82,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.82,
+   "fin": 29.96,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.96,
+   "fin": 30.14,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 30.14,
+   "fin": 30.65,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.65,
+   "fin": 30.83,
+   "corte": false
+  },
+  {
+   "texto": "monedas.",
+   "inicio": 30.83,
+   "fin": 31.42,
+   "corte": true
+  },
+  {
+   "texto": "Tanta",
+   "inicio": 31.62,
+   "fin": 31.95,
+   "corte": false
+  },
+  {
+   "texto": "plata",
+   "inicio": 31.95,
+   "fin": 32.28,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 32.29,
+   "fin": 32.57,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 32.57,
+   "fin": 32.81,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.81,
+   "fin": 33.0,
+   "corte": false
+  },
+  {
+   "texto": "Europa",
+   "inicio": 33.0,
+   "fin": 33.38,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.38,
+   "fin": 33.61,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 33.61,
+   "fin": 34.04,
+   "corte": false
+  },
+  {
+   "texto": "subieran",
+   "inicio": 34.04,
+   "fin": 34.51,
+   "corte": false
+  },
+  {
+   "texto": "durante",
+   "inicio": 34.51,
+   "fin": 34.94,
+   "corte": false
+  },
+  {
+   "texto": "décadas.",
+   "inicio": 34.94,
+   "fin": 35.37,
+   "corte": true
+  },
+  {
+   "texto": "Más",
+   "inicio": 35.8,
+   "fin": 36.06,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 36.06,
+   "fin": 36.48,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 36.48,
+   "fin": 36.69,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 36.69,
+   "fin": 37.16,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 37.16,
+   "fin": 37.73,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 37.74,
+   "fin": 38.0,
+   "corte": false
+  },
+  {
+   "texto": "riqueza:",
+   "inicio": 38.0,
+   "fin": 38.71,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 38.72,
+   "fin": 38.87,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 38.87,
+   "fin": 39.24,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 39.24,
+   "fin": 39.55,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 39.55,
+   "fin": 40.13,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 40.13,
+   "fin": 40.6,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 40.6,
+   "fin": 40.86,
+   "corte": false
+  },
+  {
+   "texto": "altos.",
+   "inicio": 40.86,
+   "fin": 41.22,
+   "corte": true
+  },
+  {
+   "texto": "¿Habías",
+   "inicio": 41.61,
+   "fin": 41.98,
+   "corte": false
+  },
+  {
+   "texto": "oído",
+   "inicio": 41.98,
+   "fin": 42.25,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 42.25,
+   "fin": 42.43,
+   "corte": false
+  },
+  {
+   "texto": "expresión",
+   "inicio": 42.43,
+   "fin": 42.93,
+   "corte": false
+  },
+  {
+   "texto": "«vale",
+   "inicio": 42.93,
+   "fin": 43.21,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 43.21,
+   "fin": 43.39,
+   "corte": false
+  },
+  {
+   "texto": "Potosí»?",
+   "inicio": 43.39,
+   "fin": 43.75,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Hubo una montaña que llenó Europa de plata.",
+   "inicio": 0.0,
+   "fin": 2.52
+  },
+  {
+   "texto": "En 1545, los españoles encontraron plata en el Cerro Rico de Potosí, en la actual Bolivia.",
+   "inicio": 2.8,
+   "fin": 8.86
+  },
+  {
+   "texto": "Era uno de los yacimientos más ricos de la historia.",
+   "inicio": 9.11,
+   "fin": 12.01
+  },
+  {
+   "texto": "En pocas décadas, Potosí se convirtió en una de las ciudades más grandes del mundo.",
+   "inicio": 12.31,
+   "fin": 16.77
+  },
+  {
+   "texto": "De ahí viene la expresión «vale un Potosí», que hasta aparece en el Quijote.",
+   "inicio": 17.11,
+   "fin": 21.41
+  },
+  {
+   "texto": "Pero la riqueza tuvo un coste terrible.",
+   "inicio": 21.53,
+   "fin": 23.54
+  },
+  {
+   "texto": "Miles de indígenas fueron obligados a trabajar en las minas, y muchos murieron.",
+   "inicio": 23.97,
+   "fin": 28.07
+  },
+  {
+   "texto": "La plata cruzó el océano y se convirtió en monedas.",
+   "inicio": 28.45,
+   "fin": 31.42
+  },
+  {
+   "texto": "Tanta plata hizo que en Europa los precios subieran durante décadas.",
+   "inicio": 31.62,
+   "fin": 35.37
+  },
+  {
+   "texto": "Más dinero no siempre significa más riqueza: a veces solo significa precios más altos.",
+   "inicio": 35.8,
+   "fin": 41.22
+  },
+  {
+   "texto": "¿Habías oído la expresión «vale un Potosí»?",
+   "inicio": 41.61,
+   "fin": 43.75
+  }
+ ],
+ "duracion": 43.89,
+ "voz": "narraciones/potosi-plata.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Una montaña",
+    "llena de PLATA"
+   ],
+   "resaltar": "PLATA",
+   "img": {
+    "src": "ia/fd/montana-roja.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Cerro Rico de Potosí,",
+   "valor": 1545,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "actual Bolivia",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/montana-roja.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/mina-plata.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "De los más ricos",
+   "sub": "de la historia"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/n-londres-1700.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una de las ciudades",
+   "sub": "más grandes del mundo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/real-ocho.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Vale",
+   "sub": "un Potosí»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/nube-rayo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un coste",
+   "sub": "terrible"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/mina-plata.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Trabajo forzado",
+   "sub": "muchas muertes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/n-galeon-espanol.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La plata",
+   "sub": "cruzó el océano"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-precios-suben.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En Europa",
+   "sub": "subieron los precios"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/real-ocho.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Más dinero",
+   "sub": "no es más riqueza"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Conocías la expresión?"
+  }
+ ]
+}

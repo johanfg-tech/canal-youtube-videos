@@ -1,0 +1,905 @@
+{
+ "palabras": [
+  {
+   "texto": "Un",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "rey",
+   "inicio": 0.21,
+   "fin": 0.47,
+   "corte": false
+  },
+  {
+   "texto": "inglés",
+   "inicio": 0.47,
+   "fin": 0.88,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 0.88,
+   "fin": 1.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.19,
+   "fin": 1.4,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 1.4,
+   "fin": 1.76,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 1.76,
+   "fin": 2.02,
+   "corte": false
+  },
+  {
+   "texto": "deudas",
+   "inicio": 2.02,
+   "fin": 2.43,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 2.43,
+   "fin": 2.58,
+   "corte": false
+  },
+  {
+   "texto": "hundió",
+   "inicio": 2.59,
+   "fin": 3.0,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 3.0,
+   "fin": 3.15,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 3.15,
+   "fin": 3.41,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 3.41,
+   "fin": 3.88,
+   "corte": false
+  },
+  {
+   "texto": "bancos.",
+   "inicio": 3.88,
+   "fin": 4.29,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 5.26,
+   "fin": 5.46,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.46,
+   "fin": 5.66,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 5.66,
+   "fin": 6.01,
+   "corte": false
+  },
+  {
+   "texto": "XIV,",
+   "inicio": 6.01,
+   "fin": 6.26,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 6.26,
+   "fin": 6.65,
+   "corte": false
+  },
+  {
+   "texto": "bancos",
+   "inicio": 6.65,
+   "fin": 7.05,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 7.05,
+   "fin": 7.3,
+   "corte": false
+  },
+  {
+   "texto": "poderosos",
+   "inicio": 7.3,
+   "fin": 7.85,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.85,
+   "fin": 8.05,
+   "corte": false
+  },
+  {
+   "texto": "Europa",
+   "inicio": 8.05,
+   "fin": 8.44,
+   "corte": false
+  },
+  {
+   "texto": "estaban",
+   "inicio": 8.45,
+   "fin": 8.89,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 8.9,
+   "fin": 9.09,
+   "corte": false
+  },
+  {
+   "texto": "Florencia.",
+   "inicio": 9.09,
+   "fin": 9.64,
+   "corte": true
+  },
+  {
+   "texto": "Dos",
+   "inicio": 10.13,
+   "fin": 10.36,
+   "corte": false
+  },
+  {
+   "texto": "familias",
+   "inicio": 10.37,
+   "fin": 10.83,
+   "corte": false
+  },
+  {
+   "texto": "destacaban:",
+   "inicio": 10.83,
+   "fin": 11.39,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 11.39,
+   "fin": 12.03,
+   "corte": false
+  },
+  {
+   "texto": "Bardi",
+   "inicio": 12.03,
+   "fin": 12.36,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 12.36,
+   "fin": 12.67,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 12.68,
+   "fin": 12.91,
+   "corte": false
+  },
+  {
+   "texto": "Peruzzi.",
+   "inicio": 12.91,
+   "fin": 13.33,
+   "corte": true
+  },
+  {
+   "texto": "Prestaron",
+   "inicio": 13.89,
+   "fin": 14.43,
+   "corte": false
+  },
+  {
+   "texto": "enormes",
+   "inicio": 14.43,
+   "fin": 14.87,
+   "corte": false
+  },
+  {
+   "texto": "sumas",
+   "inicio": 14.87,
+   "fin": 15.22,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 15.22,
+   "fin": 15.41,
+   "corte": false
+  },
+  {
+   "texto": "rey",
+   "inicio": 15.41,
+   "fin": 15.66,
+   "corte": false
+  },
+  {
+   "texto": "Eduardo",
+   "inicio": 15.66,
+   "fin": 16.1,
+   "corte": false
+  },
+  {
+   "texto": "III",
+   "inicio": 16.1,
+   "fin": 16.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.35,
+   "fin": 16.55,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra.",
+   "inicio": 16.55,
+   "fin": 17.14,
+   "corte": true
+  },
+  {
+   "texto": "Él",
+   "inicio": 17.58,
+   "fin": 17.77,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 17.77,
+   "fin": 18.0,
+   "corte": false
+  },
+  {
+   "texto": "usó",
+   "inicio": 18.0,
+   "fin": 18.23,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 18.23,
+   "fin": 18.51,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 18.51,
+   "fin": 18.84,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 18.84,
+   "fin": 19.02,
+   "corte": false
+  },
+  {
+   "texto": "guerra",
+   "inicio": 19.02,
+   "fin": 19.39,
+   "corte": false
+  },
+  {
+   "texto": "contra",
+   "inicio": 19.4,
+   "fin": 19.77,
+   "corte": false
+  },
+  {
+   "texto": "Francia,",
+   "inicio": 19.77,
+   "fin": 20.52,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.52,
+   "fin": 20.7,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.7,
+   "fin": 20.93,
+   "corte": false
+  },
+  {
+   "texto": "luego",
+   "inicio": 20.93,
+   "fin": 21.26,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 21.26,
+   "fin": 21.44,
+   "corte": false
+  },
+  {
+   "texto": "llamó",
+   "inicio": 21.45,
+   "fin": 21.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.77,
+   "fin": 21.96,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 21.96,
+   "fin": 22.19,
+   "corte": false
+  },
+  {
+   "texto": "Cien",
+   "inicio": 22.19,
+   "fin": 22.47,
+   "corte": false
+  },
+  {
+   "texto": "Años.",
+   "inicio": 22.47,
+   "fin": 22.74,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 23.18,
+   "fin": 23.32,
+   "corte": false
+  },
+  {
+   "texto": "cambio,",
+   "inicio": 23.32,
+   "fin": 23.7,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 23.7,
+   "fin": 23.94,
+   "corte": false
+  },
+  {
+   "texto": "banqueros",
+   "inicio": 23.94,
+   "fin": 24.46,
+   "corte": false
+  },
+  {
+   "texto": "recibían",
+   "inicio": 24.47,
+   "fin": 24.94,
+   "corte": false
+  },
+  {
+   "texto": "derechos",
+   "inicio": 24.94,
+   "fin": 25.42,
+   "corte": false
+  },
+  {
+   "texto": "sobre",
+   "inicio": 25.42,
+   "fin": 25.75,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 25.75,
+   "fin": 25.94,
+   "corte": false
+  },
+  {
+   "texto": "lana",
+   "inicio": 25.94,
+   "fin": 26.22,
+   "corte": false
+  },
+  {
+   "texto": "inglesa.",
+   "inicio": 26.23,
+   "fin": 26.65,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 27.17,
+   "fin": 27.46,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.46,
+   "fin": 27.65,
+   "corte": false
+  },
+  {
+   "texto": "guerra",
+   "inicio": 27.66,
+   "fin": 28.04,
+   "corte": false
+  },
+  {
+   "texto": "salió",
+   "inicio": 28.04,
+   "fin": 28.5,
+   "corte": false
+  },
+  {
+   "texto": "carísima,",
+   "inicio": 28.5,
+   "fin": 28.98,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 28.98,
+   "fin": 29.45,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.45,
+   "fin": 29.64,
+   "corte": false
+  },
+  {
+   "texto": "rey",
+   "inicio": 29.64,
+   "fin": 29.88,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 29.88,
+   "fin": 30.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.17,
+   "fin": 30.36,
+   "corte": false
+  },
+  {
+   "texto": "pagar.",
+   "inicio": 30.36,
+   "fin": 30.7,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 31.2,
+   "fin": 31.56,
+   "corte": false
+  },
+  {
+   "texto": "Peruzzi",
+   "inicio": 31.56,
+   "fin": 32.22,
+   "corte": false
+  },
+  {
+   "texto": "quebraron",
+   "inicio": 32.22,
+   "fin": 33.02,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.02,
+   "fin": 33.31,
+   "corte": false
+  },
+  {
+   "texto": "1343",
+   "inicio": 33.31,
+   "fin": 34.41,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.41,
+   "fin": 34.63,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 34.63,
+   "fin": 35.0,
+   "corte": false
+  },
+  {
+   "texto": "Bardi",
+   "inicio": 35.0,
+   "fin": 35.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 35.51,
+   "fin": 35.8,
+   "corte": false
+  },
+  {
+   "texto": "1346.",
+   "inicio": 35.8,
+   "fin": 36.67,
+   "corte": true
+  },
+  {
+   "texto": "Florencia",
+   "inicio": 37.11,
+   "fin": 37.65,
+   "corte": false
+  },
+  {
+   "texto": "vivió",
+   "inicio": 37.65,
+   "fin": 37.99,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 37.99,
+   "fin": 38.23,
+   "corte": false
+  },
+  {
+   "texto": "gran",
+   "inicio": 38.23,
+   "fin": 38.52,
+   "corte": false
+  },
+  {
+   "texto": "crisis",
+   "inicio": 38.53,
+   "fin": 38.91,
+   "corte": false
+  },
+  {
+   "texto": "financiera.",
+   "inicio": 38.91,
+   "fin": 39.5,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 40.02,
+   "fin": 40.23,
+   "corte": false
+  },
+  {
+   "texto": "lección",
+   "inicio": 40.23,
+   "fin": 40.69,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 40.69,
+   "fin": 41.05,
+   "corte": false
+  },
+  {
+   "texto": "vigente:",
+   "inicio": 41.05,
+   "fin": 41.95,
+   "corte": false
+  },
+  {
+   "texto": "prestar",
+   "inicio": 41.95,
+   "fin": 42.41,
+   "corte": false
+  },
+  {
+   "texto": "demasiado",
+   "inicio": 42.41,
+   "fin": 42.97,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 42.97,
+   "fin": 43.13,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 43.13,
+   "fin": 43.33,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 43.33,
+   "fin": 43.64,
+   "corte": false
+  },
+  {
+   "texto": "cliente",
+   "inicio": 43.64,
+   "fin": 44.1,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 44.1,
+   "fin": 44.31,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 44.31,
+   "fin": 44.56,
+   "corte": false
+  },
+  {
+   "texto": "peligroso.",
+   "inicio": 44.56,
+   "fin": 45.12,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 45.68,
+   "fin": 45.85,
+   "corte": false
+  },
+  {
+   "texto": "prestarías",
+   "inicio": 45.85,
+   "fin": 46.49,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 46.49,
+   "fin": 46.83,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 46.83,
+   "fin": 46.95,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 46.96,
+   "fin": 47.12,
+   "corte": false
+  },
+  {
+   "texto": "rey?",
+   "inicio": 47.13,
+   "fin": 47.34,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Un rey inglés dejó de pagar sus deudas y hundió a dos grandes bancos.",
+   "inicio": 0.0,
+   "fin": 4.29
+  },
+  {
+   "texto": "En el siglo XIV, los bancos más poderosos de Europa estaban en Florencia.",
+   "inicio": 5.26,
+   "fin": 9.64
+  },
+  {
+   "texto": "Dos familias destacaban: los Bardi y los Peruzzi.",
+   "inicio": 10.13,
+   "fin": 13.33
+  },
+  {
+   "texto": "Prestaron enormes sumas al rey Eduardo III de Inglaterra.",
+   "inicio": 13.89,
+   "fin": 17.14
+  },
+  {
+   "texto": "Él las usó para pagar su guerra contra Francia, la que luego se llamó de los Cien Años.",
+   "inicio": 17.58,
+   "fin": 22.74
+  },
+  {
+   "texto": "A cambio, los banqueros recibían derechos sobre la lana inglesa.",
+   "inicio": 23.18,
+   "fin": 26.65
+  },
+  {
+   "texto": "Pero la guerra salió carísima, y el rey dejó de pagar.",
+   "inicio": 27.17,
+   "fin": 30.7
+  },
+  {
+   "texto": "Los Peruzzi quebraron en 1343 y los Bardi en 1346.",
+   "inicio": 31.2,
+   "fin": 36.67
+  },
+  {
+   "texto": "Florencia vivió una gran crisis financiera.",
+   "inicio": 37.11,
+   "fin": 39.5
+  },
+  {
+   "texto": "La lección sigue vigente: prestar demasiado a un solo cliente es muy peligroso.",
+   "inicio": 40.02,
+   "fin": 45.12
+  },
+  {
+   "texto": "¿Tú prestarías dinero a un rey?",
+   "inicio": 45.68,
+   "fin": 47.34
+  }
+ ],
+ "duracion": 47.57,
+ "voz": "narraciones/bardi-peruzzi.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Un rey no pagó",
+    "y QUEBRARON"
+   ],
+   "resaltar": "QUEBRARON",
+   "img": {
+    "src": "ia/fd/banquero-florentino.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/banquero-florentino.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Siglo XIV:",
+   "sub": "banqueros de Florencia"
+  },
+  {
+   "tipo": "lista",
+   "frase": 2,
+   "titulo": "Dos familias",
+   "items": [
+    {
+     "texto": "Bardi",
+     "img": "ia/fd/banquero-florentino.png",
+     "en": 0.5
+    },
+    {
+     "texto": "Peruzzi",
+     "img": "ia/fd/banquero-florentino.png",
+     "en": 1.4
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/n-rey-deudas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Préstamos a",
+   "sub": "Eduardo III"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/n-cañones.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Para la guerra",
+   "sub": "contra Francia"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/saco-lana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "A cambio:",
+   "sub": "lana inglesa"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El rey",
+   "sub": "dejó de pagar"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 7,
+   "titulo": "Quiebras",
+   "a": {
+    "etiqueta": "Peruzzi",
+    "valor": "1343",
+    "altura": 0.5,
+    "color": "#ff5d5d",
+    "img": "ia/fd/banquero-florentino.png"
+   },
+   "b": {
+    "etiqueta": "Bardi",
+    "valor": "1346",
+    "altura": 0.5,
+    "color": "#ff5d5d",
+    "img": "ia/fd/banquero-florentino.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/n-banco-quiebra.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Florencia",
+   "sub": "en crisis"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/a-balanza-duda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nunca prestes todo",
+   "sub": "a un solo cliente"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Prestarías a un rey?"
+  }
+ ]
+}

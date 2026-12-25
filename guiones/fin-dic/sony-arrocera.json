@@ -1,0 +1,861 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 0.2,
+   "fin": 0.61,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 0.61,
+   "fin": 1.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.11,
+   "fin": 1.32,
+   "corte": false
+  },
+  {
+   "texto": "Sony",
+   "inicio": 1.32,
+   "fin": 1.62,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 1.62,
+   "fin": 1.87,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.87,
+   "fin": 2.07,
+   "corte": false
+  },
+  {
+   "texto": "fracaso:",
+   "inicio": 2.08,
+   "fin": 2.95,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 2.95,
+   "fin": 3.2,
+   "corte": false
+  },
+  {
+   "texto": "arrocera.",
+   "inicio": 3.2,
+   "fin": 3.71,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 4.24,
+   "fin": 4.5,
+   "corte": false
+  },
+  {
+   "texto": "1946,",
+   "inicio": 4.5,
+   "fin": 5.29,
+   "corte": false
+  },
+  {
+   "texto": "Japón",
+   "inicio": 5.29,
+   "fin": 5.75,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 5.76,
+   "fin": 6.4,
+   "corte": false
+  },
+  {
+   "texto": "destrozado",
+   "inicio": 6.4,
+   "fin": 7.19,
+   "corte": false
+  },
+  {
+   "texto": "tras",
+   "inicio": 7.19,
+   "fin": 7.59,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 7.59,
+   "fin": 7.85,
+   "corte": false
+  },
+  {
+   "texto": "guerra.",
+   "inicio": 7.85,
+   "fin": 8.38,
+   "corte": true
+  },
+  {
+   "texto": "Masaru",
+   "inicio": 8.73,
+   "fin": 9.14,
+   "corte": false
+  },
+  {
+   "texto": "Ibuka",
+   "inicio": 9.14,
+   "fin": 9.5,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 9.5,
+   "fin": 9.66,
+   "corte": false
+  },
+  {
+   "texto": "Akio",
+   "inicio": 9.66,
+   "fin": 9.97,
+   "corte": false
+  },
+  {
+   "texto": "Morita",
+   "inicio": 9.97,
+   "fin": 10.38,
+   "corte": false
+  },
+  {
+   "texto": "fundaron",
+   "inicio": 10.38,
+   "fin": 10.9,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.9,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "pequeña",
+   "inicio": 11.16,
+   "fin": 11.62,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 11.62,
+   "fin": 12.09,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 12.09,
+   "fin": 12.3,
+   "corte": false
+  },
+  {
+   "texto": "Tokio.",
+   "inicio": 12.3,
+   "fin": 12.66,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 13.04,
+   "fin": 13.25,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.25,
+   "fin": 13.42,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 13.42,
+   "fin": 13.63,
+   "corte": false
+  },
+  {
+   "texto": "primeras",
+   "inicio": 13.63,
+   "fin": 14.06,
+   "corte": false
+  },
+  {
+   "texto": "ideas",
+   "inicio": 14.06,
+   "fin": 14.35,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 14.35,
+   "fin": 14.57,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 14.57,
+   "fin": 14.78,
+   "corte": false
+  },
+  {
+   "texto": "olla",
+   "inicio": 14.78,
+   "fin": 15.03,
+   "corte": false
+  },
+  {
+   "texto": "eléctrica",
+   "inicio": 15.03,
+   "fin": 15.5,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 15.5,
+   "fin": 15.76,
+   "corte": false
+  },
+  {
+   "texto": "hacer",
+   "inicio": 15.76,
+   "fin": 16.05,
+   "corte": false
+  },
+  {
+   "texto": "arroz.",
+   "inicio": 16.05,
+   "fin": 16.35,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 16.66,
+   "fin": 16.87,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 16.87,
+   "fin": 17.08,
+   "corte": false
+  },
+  {
+   "texto": "caja",
+   "inicio": 17.08,
+   "fin": 17.34,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.34,
+   "fin": 17.51,
+   "corte": false
+  },
+  {
+   "texto": "madera",
+   "inicio": 17.51,
+   "fin": 17.84,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 17.85,
+   "fin": 18.06,
+   "corte": false
+  },
+  {
+   "texto": "placas",
+   "inicio": 18.06,
+   "fin": 18.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.4,
+   "fin": 18.56,
+   "corte": false
+  },
+  {
+   "texto": "metal",
+   "inicio": 18.56,
+   "fin": 18.86,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 18.86,
+   "fin": 19.03,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 19.03,
+   "fin": 19.2,
+   "corte": false
+  },
+  {
+   "texto": "fondo.",
+   "inicio": 19.2,
+   "fin": 19.49,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 19.82,
+   "fin": 20.12,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.12,
+   "fin": 20.32,
+   "corte": false
+  },
+  {
+   "texto": "arroz",
+   "inicio": 20.32,
+   "fin": 20.68,
+   "corte": false
+  },
+  {
+   "texto": "salía",
+   "inicio": 20.68,
+   "fin": 21.03,
+   "corte": false
+  },
+  {
+   "texto": "crudo",
+   "inicio": 21.04,
+   "fin": 21.39,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 21.39,
+   "fin": 21.54,
+   "corte": false
+  },
+  {
+   "texto": "pasado,",
+   "inicio": 21.54,
+   "fin": 21.95,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 21.95,
+   "fin": 22.31,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 22.31,
+   "fin": 22.51,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 22.51,
+   "fin": 22.76,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 23.14,
+   "fin": 23.34,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 23.34,
+   "fin": 23.53,
+   "corte": false
+  },
+  {
+   "texto": "vendió.",
+   "inicio": 23.53,
+   "fin": 23.93,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 24.32,
+   "fin": 24.52,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.52,
+   "fin": 24.77,
+   "corte": false
+  },
+  {
+   "texto": "sí",
+   "inicio": 24.77,
+   "fin": 24.96,
+   "corte": false
+  },
+  {
+   "texto": "funcionó",
+   "inicio": 24.96,
+   "fin": 25.46,
+   "corte": false
+  },
+  {
+   "texto": "fueron",
+   "inicio": 25.46,
+   "fin": 25.85,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 25.85,
+   "fin": 26.1,
+   "corte": false
+  },
+  {
+   "texto": "radios",
+   "inicio": 26.1,
+   "fin": 26.49,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 26.49,
+   "fin": 26.64,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 26.64,
+   "fin": 26.89,
+   "corte": false
+  },
+  {
+   "texto": "grabadoras.",
+   "inicio": 26.89,
+   "fin": 27.48,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 27.8,
+   "fin": 28.07,
+   "corte": false
+  },
+  {
+   "texto": "1955",
+   "inicio": 28.07,
+   "fin": 28.86,
+   "corte": false
+  },
+  {
+   "texto": "lanzaron",
+   "inicio": 28.86,
+   "fin": 29.52,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 29.52,
+   "fin": 29.85,
+   "corte": false
+  },
+  {
+   "texto": "radio",
+   "inicio": 29.85,
+   "fin": 30.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.31,
+   "fin": 30.57,
+   "corte": false
+  },
+  {
+   "texto": "transistores,",
+   "inicio": 30.57,
+   "fin": 31.75,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.75,
+   "fin": 31.95,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.95,
+   "fin": 32.22,
+   "corte": false
+  },
+  {
+   "texto": "1958",
+   "inicio": 32.22,
+   "fin": 33.01,
+   "corte": false
+  },
+  {
+   "texto": "adoptaron",
+   "inicio": 33.01,
+   "fin": 33.85,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.86,
+   "fin": 34.12,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 34.12,
+   "fin": 34.79,
+   "corte": false
+  },
+  {
+   "texto": "Sony.",
+   "inicio": 34.79,
+   "fin": 35.18,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 35.53,
+   "fin": 35.71,
+   "corte": false
+  },
+  {
+   "texto": "mal",
+   "inicio": 35.71,
+   "fin": 35.95,
+   "corte": false
+  },
+  {
+   "texto": "comienzo",
+   "inicio": 35.95,
+   "fin": 36.41,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 36.41,
+   "fin": 36.6,
+   "corte": false
+  },
+  {
+   "texto": "impidió",
+   "inicio": 36.6,
+   "fin": 37.02,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 37.02,
+   "fin": 37.25,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 37.25,
+   "fin": 37.44,
+   "corte": false
+  },
+  {
+   "texto": "convirtieran",
+   "inicio": 37.44,
+   "fin": 38.09,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 38.09,
+   "fin": 38.27,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 38.28,
+   "fin": 38.46,
+   "corte": false
+  },
+  {
+   "texto": "gigante.",
+   "inicio": 38.46,
+   "fin": 38.88,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 39.26,
+   "fin": 39.42,
+   "corte": false
+  },
+  {
+   "texto": "conoces",
+   "inicio": 39.42,
+   "fin": 39.79,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 39.79,
+   "fin": 40.04,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 40.04,
+   "fin": 40.41,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.41,
+   "fin": 40.62,
+   "corte": false
+  },
+  {
+   "texto": "empezara",
+   "inicio": 40.62,
+   "fin": 41.03,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 41.03,
+   "fin": 41.24,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 41.24,
+   "fin": 41.4,
+   "corte": false
+  },
+  {
+   "texto": "fracaso?",
+   "inicio": 41.41,
+   "fin": 41.78,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El primer producto de Sony fue un fracaso: una arrocera.",
+   "inicio": 0.0,
+   "fin": 3.71
+  },
+  {
+   "texto": "En 1946, Japón estaba destrozado tras la guerra.",
+   "inicio": 4.24,
+   "fin": 8.38
+  },
+  {
+   "texto": "Masaru Ibuka y Akio Morita fundaron una pequeña empresa en Tokio.",
+   "inicio": 8.73,
+   "fin": 12.66
+  },
+  {
+   "texto": "Una de sus primeras ideas fue una olla eléctrica para hacer arroz.",
+   "inicio": 13.04,
+   "fin": 16.35
+  },
+  {
+   "texto": "Era una caja de madera con placas de metal en el fondo.",
+   "inicio": 16.66,
+   "fin": 19.49
+  },
+  {
+   "texto": "Pero el arroz salía crudo o pasado, según el día.",
+   "inicio": 19.82,
+   "fin": 22.76
+  },
+  {
+   "texto": "No se vendió.",
+   "inicio": 23.14,
+   "fin": 23.93
+  },
+  {
+   "texto": "Lo que sí funcionó fueron las radios y las grabadoras.",
+   "inicio": 24.32,
+   "fin": 27.48
+  },
+  {
+   "texto": "En 1955 lanzaron una radio de transistores, y en 1958 adoptaron el nombre Sony.",
+   "inicio": 27.8,
+   "fin": 35.18
+  },
+  {
+   "texto": "Un mal comienzo no impidió que se convirtieran en un gigante.",
+   "inicio": 35.53,
+   "fin": 38.88
+  },
+  {
+   "texto": "¿Tú conoces otra empresa que empezara con un fracaso?",
+   "inicio": 39.26,
+   "fin": 41.78
+  }
+ ],
+ "duracion": 41.95,
+ "voz": "narraciones/sony-arrocera.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Sony empezó",
+    "con un FRACASO"
+   ],
+   "resaltar": "FRACASO",
+   "img": {
+    "src": "ia/fd/olla-arrocera-madera.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Japón tras la guerra,",
+   "valor": 1946,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "un país destrozado",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/k-ciudad-ruinas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/k-oficina-noche.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ibuka y Morita",
+   "sub": "una pequeña empresa"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/olla-arrocera-madera.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Idea:",
+   "sub": "una olla para arroz"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/olla-arrocera-madera.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Caja de madera",
+   "sub": "y placas de metal"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "El resultado",
+   "a": {
+    "etiqueta": "Un día",
+    "valor": "crudo",
+    "altura": 0.4,
+    "color": "#ff5d5d",
+    "img": "ia/fd/olla-arrocera-madera.png"
+   },
+   "b": {
+    "etiqueta": "Otro día",
+    "valor": "pasado",
+    "altura": 0.6,
+    "color": "#ff5d5d",
+    "img": "ia/fd/olla-arrocera-madera.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/g-tienda-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No se",
+   "sub": "vendió"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/radio-transistor.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Radios",
+   "sub": "y grabadoras"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Adoptan el nombre Sony en",
+   "valor": 1958,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "tras su radio de transistores",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/radio-transistor.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/g-escalador-cima.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un mal comienzo",
+   "sub": "no lo es todo"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Otra empresa que empezó mal?"
+  }
+ ]
+}

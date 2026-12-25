@@ -1,0 +1,830 @@
+{
+ "palabras": [
+  {
+   "texto": "Algo",
+   "inicio": 0.0,
+   "fin": 0.34,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 0.34,
+   "fin": 0.67,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 0.67,
+   "fin": 0.95,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 0.95,
+   "fin": 1.29,
+   "corte": false
+  },
+  {
+   "texto": "ti",
+   "inicio": 1.29,
+   "fin": 1.51,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 1.51,
+   "fin": 1.85,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 1.85,
+   "fin": 2.13,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 2.13,
+   "fin": 2.41,
+   "corte": false
+  },
+  {
+   "texto": "tuyo.",
+   "inicio": 2.41,
+   "fin": 2.75,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.33,
+   "fin": 3.55,
+   "corte": false
+  },
+  {
+   "texto": "1990,",
+   "inicio": 3.55,
+   "fin": 4.23,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 4.23,
+   "fin": 4.56,
+   "corte": false
+  },
+  {
+   "texto": "economistas",
+   "inicio": 4.57,
+   "fin": 5.44,
+   "corte": false
+  },
+  {
+   "texto": "hicieron",
+   "inicio": 5.44,
+   "fin": 6.01,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 6.01,
+   "fin": 6.23,
+   "corte": false
+  },
+  {
+   "texto": "experimento",
+   "inicio": 6.23,
+   "fin": 6.96,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 6.96,
+   "fin": 7.24,
+   "corte": false
+  },
+  {
+   "texto": "tazas.",
+   "inicio": 7.24,
+   "fin": 7.64,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 8.08,
+   "fin": 8.21,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 8.21,
+   "fin": 8.39,
+   "corte": false
+  },
+  {
+   "texto": "mitad",
+   "inicio": 8.39,
+   "fin": 8.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.71,
+   "fin": 8.88,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 8.89,
+   "fin": 9.11,
+   "corte": false
+  },
+  {
+   "texto": "estudiantes",
+   "inicio": 9.11,
+   "fin": 9.69,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 9.69,
+   "fin": 9.92,
+   "corte": false
+  },
+  {
+   "texto": "regalaron",
+   "inicio": 9.92,
+   "fin": 10.41,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.41,
+   "fin": 10.64,
+   "corte": false
+  },
+  {
+   "texto": "taza.",
+   "inicio": 10.64,
+   "fin": 10.91,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 11.36,
+   "fin": 11.5,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.5,
+   "fin": 11.68,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 11.68,
+   "fin": 11.96,
+   "corte": false
+  },
+  {
+   "texto": "mitad",
+   "inicio": 11.96,
+   "fin": 12.41,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 12.41,
+   "fin": 12.73,
+   "corte": false
+  },
+  {
+   "texto": "comprársela.",
+   "inicio": 12.73,
+   "fin": 13.33,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 13.77,
+   "fin": 13.99,
+   "corte": false
+  },
+  {
+   "texto": "dueños",
+   "inicio": 14.0,
+   "fin": 14.35,
+   "corte": false
+  },
+  {
+   "texto": "pedían",
+   "inicio": 14.35,
+   "fin": 14.71,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 14.71,
+   "fin": 14.98,
+   "corte": false
+  },
+  {
+   "texto": "7",
+   "inicio": 14.98,
+   "fin": 15.39,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 15.39,
+   "fin": 15.79,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 15.79,
+   "fin": 16.01,
+   "corte": false
+  },
+  {
+   "texto": "venderla.",
+   "inicio": 16.01,
+   "fin": 16.46,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 16.93,
+   "fin": 17.22,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 17.22,
+   "fin": 17.46,
+   "corte": false
+  },
+  {
+   "texto": "compradores",
+   "inicio": 17.46,
+   "fin": 18.08,
+   "corte": false
+  },
+  {
+   "texto": "ofrecían",
+   "inicio": 18.08,
+   "fin": 18.56,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 18.56,
+   "fin": 18.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.9,
+   "fin": 19.09,
+   "corte": false
+  },
+  {
+   "texto": "3.",
+   "inicio": 19.09,
+   "fin": 19.52,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 19.87,
+   "fin": 20.17,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.17,
+   "fin": 20.41,
+   "corte": false
+  },
+  {
+   "texto": "misma",
+   "inicio": 20.41,
+   "fin": 20.83,
+   "corte": false
+  },
+  {
+   "texto": "taza,",
+   "inicio": 20.83,
+   "fin": 21.19,
+   "corte": false
+  },
+  {
+   "texto": "recién",
+   "inicio": 21.19,
+   "fin": 21.84,
+   "corte": false
+  },
+  {
+   "texto": "recibida.",
+   "inicio": 21.84,
+   "fin": 22.44,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 22.87,
+   "fin": 23.08,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 23.09,
+   "fin": 23.46,
+   "corte": false
+  },
+  {
+   "texto": "efecto",
+   "inicio": 23.46,
+   "fin": 23.89,
+   "corte": false
+  },
+  {
+   "texto": "dotación,",
+   "inicio": 23.89,
+   "fin": 24.42,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 24.42,
+   "fin": 24.58,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 24.58,
+   "fin": 25.0,
+   "corte": false
+  },
+  {
+   "texto": "estudió",
+   "inicio": 25.01,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "Richard",
+   "inicio": 25.49,
+   "fin": 25.97,
+   "corte": false
+  },
+  {
+   "texto": "Thaler,",
+   "inicio": 25.97,
+   "fin": 26.39,
+   "corte": false
+  },
+  {
+   "texto": "Nobel",
+   "inicio": 26.39,
+   "fin": 26.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.99,
+   "fin": 27.2,
+   "corte": false
+  },
+  {
+   "texto": "Economía.",
+   "inicio": 27.2,
+   "fin": 27.73,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 28.21,
+   "fin": 28.43,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 28.43,
+   "fin": 28.65,
+   "corte": false
+  },
+  {
+   "texto": "nos",
+   "inicio": 28.65,
+   "fin": 28.87,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 28.87,
+   "fin": 29.23,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 29.23,
+   "fin": 29.58,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 29.58,
+   "fin": 29.76,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 29.76,
+   "fin": 29.98,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 29.98,
+   "fin": 30.16,
+   "corte": false
+  },
+  {
+   "texto": "tenemos,",
+   "inicio": 30.16,
+   "fin": 30.75,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 30.75,
+   "fin": 30.89,
+   "corte": false
+  },
+  {
+   "texto": "tirar",
+   "inicio": 30.89,
+   "fin": 31.2,
+   "corte": false
+  },
+  {
+   "texto": "cosas",
+   "inicio": 31.2,
+   "fin": 31.51,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 31.51,
+   "fin": 31.73,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 31.73,
+   "fin": 31.91,
+   "corte": false
+  },
+  {
+   "texto": "usamos.",
+   "inicio": 31.91,
+   "fin": 32.26,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 32.57,
+   "fin": 32.71,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 32.71,
+   "fin": 32.93,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 32.94,
+   "fin": 33.16,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 33.16,
+   "fin": 33.39,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 33.39,
+   "fin": 33.79,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 33.8,
+   "fin": 33.98,
+   "corte": false
+  },
+  {
+   "texto": "dejan",
+   "inicio": 33.98,
+   "fin": 34.29,
+   "corte": false
+  },
+  {
+   "texto": "probar",
+   "inicio": 34.29,
+   "fin": 34.66,
+   "corte": false
+  },
+  {
+   "texto": "gratis:",
+   "inicio": 34.66,
+   "fin": 35.36,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 35.36,
+   "fin": 35.72,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 35.72,
+   "fin": 35.9,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 35.9,
+   "fin": 36.08,
+   "corte": false
+  },
+  {
+   "texto": "tuyo,",
+   "inicio": 36.09,
+   "fin": 36.58,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 36.58,
+   "fin": 36.94,
+   "corte": false
+  },
+  {
+   "texto": "devolverlo.",
+   "inicio": 36.94,
+   "fin": 37.49,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 38.0,
+   "fin": 38.26,
+   "corte": false
+  },
+  {
+   "texto": "cosa",
+   "inicio": 38.26,
+   "fin": 38.57,
+   "corte": false
+  },
+  {
+   "texto": "guardas",
+   "inicio": 38.57,
+   "fin": 39.04,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 39.04,
+   "fin": 39.3,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 39.3,
+   "fin": 39.51,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 39.51,
+   "fin": 39.72,
+   "corte": false
+  },
+  {
+   "texto": "usas?",
+   "inicio": 39.72,
+   "fin": 40.2,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Algo vale más para ti solo por ser tuyo.",
+   "inicio": 0.0,
+   "fin": 2.75
+  },
+  {
+   "texto": "En 1990, unos economistas hicieron un experimento con tazas.",
+   "inicio": 3.33,
+   "fin": 7.64
+  },
+  {
+   "texto": "A la mitad de los estudiantes les regalaron una taza.",
+   "inicio": 8.08,
+   "fin": 10.91
+  },
+  {
+   "texto": "Y la otra mitad podía comprársela.",
+   "inicio": 11.36,
+   "fin": 13.33
+  },
+  {
+   "texto": "Los dueños pedían unos 7 dólares por venderla.",
+   "inicio": 13.77,
+   "fin": 16.46
+  },
+  {
+   "texto": "Pero los compradores ofrecían menos de 3.",
+   "inicio": 16.93,
+   "fin": 19.52
+  },
+  {
+   "texto": "Era la misma taza, recién recibida.",
+   "inicio": 19.87,
+   "fin": 22.44
+  },
+  {
+   "texto": "Se llama efecto dotación, y lo estudió Richard Thaler, Nobel de Economía.",
+   "inicio": 22.87,
+   "fin": 27.73
+  },
+  {
+   "texto": "Por eso nos cuesta vender lo que ya tenemos, o tirar cosas que no usamos.",
+   "inicio": 28.21,
+   "fin": 32.26
+  },
+  {
+   "texto": "Y por eso las tiendas te dejan probar gratis: cuando ya es tuyo, cuesta devolverlo.",
+   "inicio": 32.57,
+   "fin": 37.49
+  },
+  {
+   "texto": "¿Qué cosa guardas que ya no usas?",
+   "inicio": 38.0,
+   "fin": 40.2
+  }
+ ],
+ "duracion": 40.2,
+ "voz": "narraciones/efecto-dotacion.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Vale más",
+    "porque es TUYO"
+   ],
+   "resaltar": "TUYO",
+   "img": {
+    "src": "ia/fd/taza-blanca.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Experimento de las tazas,",
+   "valor": 1990,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/taza-blanca.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/estudiantes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "A la mitad",
+   "sub": "les regalan una taza"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/estudiantes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La otra mitad",
+   "sub": "puede comprarla"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Los dueños piden",
+   "valor": 7,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/taza-blanca.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Los compradores ofrecen",
+   "valor": 3,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares, menos de",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/taza-blanca.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 6,
+   "titulo": "La misma taza",
+   "a": {
+    "etiqueta": "Dueño",
+    "valor": "7 $",
+    "altura": 0.8,
+    "color": "#2ee59d",
+    "img": "ia/fd/taza-blanca.png"
+   },
+   "b": {
+    "etiqueta": "Comprador",
+    "valor": "3 $",
+    "altura": 0.35,
+    "color": "#ff5d5d",
+    "img": "ia/fd/taza-blanca.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Efecto dotación",
+   "sub": "Richard Thaler, Nobel"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/garaje-cajas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nos cuesta",
+   "sub": "vender o tirar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pruébalo gratis:",
+   "sub": "luego cuesta devolverlo"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué guardas sin usar?"
+  }
+ ]
+}

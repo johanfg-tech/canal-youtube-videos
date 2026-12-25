@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Sony empezó",
+   "con un FRACASO"
+  ],
+  "resaltar": "FRACASO",
+  "img": {
+   "src": "ia/fd/olla-arrocera-madera.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Japón tras la guerra,",
+  "valor": 1946,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "un país destrozado",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/k-ciudad-ruinas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/k-oficina-noche.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ibuka y Morita",
+  "sub": "una pequeña empresa"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/olla-arrocera-madera.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Idea:",
+  "sub": "una olla para arroz"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/olla-arrocera-madera.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Caja de madera",
+  "sub": "y placas de metal"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "El resultado",
+  "a": {
+   "etiqueta": "Un día",
+   "valor": "crudo",
+   "altura": 0.4,
+   "color": "#ff5d5d",
+   "img": "ia/fd/olla-arrocera-madera.png"
+  },
+  "b": {
+   "etiqueta": "Otro día",
+   "valor": "pasado",
+   "altura": 0.6,
+   "color": "#ff5d5d",
+   "img": "ia/fd/olla-arrocera-madera.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/g-tienda-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No se",
+  "sub": "vendió"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/radio-transistor.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Radios",
+  "sub": "y grabadoras"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Adoptan el nombre Sony en",
+  "valor": 1958,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "tras su radio de transistores",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/radio-transistor.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/g-escalador-cima.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un mal comienzo",
+  "sub": "no lo es todo"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Otra empresa que empezó mal?"
+ }
+]

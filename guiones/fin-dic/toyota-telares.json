@@ -1,0 +1,876 @@
+{
+ "palabras": [
+  {
+   "texto": "Toyota",
+   "inicio": 0.13,
+   "fin": 0.57,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 0.57,
+   "fin": 1.0,
+   "corte": false
+  },
+  {
+   "texto": "fabricando",
+   "inicio": 1.0,
+   "fin": 1.66,
+   "corte": false
+  },
+  {
+   "texto": "telares,",
+   "inicio": 1.66,
+   "fin": 2.4,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 2.4,
+   "fin": 2.61,
+   "corte": false
+  },
+  {
+   "texto": "coches.",
+   "inicio": 2.61,
+   "fin": 3.05,
+   "corte": true
+  },
+  {
+   "texto": "Sakichi",
+   "inicio": 3.47,
+   "fin": 3.97,
+   "corte": false
+  },
+  {
+   "texto": "Toyoda",
+   "inicio": 3.97,
+   "fin": 4.42,
+   "corte": false
+  },
+  {
+   "texto": "inventó",
+   "inicio": 4.42,
+   "fin": 4.93,
+   "corte": false
+  },
+  {
+   "texto": "máquinas",
+   "inicio": 4.93,
+   "fin": 5.49,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 5.49,
+   "fin": 5.83,
+   "corte": false
+  },
+  {
+   "texto": "tejer",
+   "inicio": 5.83,
+   "fin": 6.22,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 6.22,
+   "fin": 6.5,
+   "corte": false
+  },
+  {
+   "texto": "rápido.",
+   "inicio": 6.5,
+   "fin": 6.95,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 7.35,
+   "fin": 7.57,
+   "corte": false
+  },
+  {
+   "texto": "1924",
+   "inicio": 7.57,
+   "fin": 8.21,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 8.21,
+   "fin": 8.54,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.54,
+   "fin": 8.75,
+   "corte": false
+  },
+  {
+   "texto": "telar",
+   "inicio": 8.75,
+   "fin": 9.13,
+   "corte": false
+  },
+  {
+   "texto": "automático",
+   "inicio": 9.13,
+   "fin": 9.77,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 9.78,
+   "fin": 10.04,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 10.04,
+   "fin": 10.26,
+   "corte": false
+  },
+  {
+   "texto": "paraba",
+   "inicio": 10.26,
+   "fin": 10.69,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 10.69,
+   "fin": 11.01,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 11.01,
+   "fin": 11.23,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 11.23,
+   "fin": 11.44,
+   "corte": false
+  },
+  {
+   "texto": "rompía",
+   "inicio": 11.45,
+   "fin": 11.88,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 11.88,
+   "fin": 12.09,
+   "corte": false
+  },
+  {
+   "texto": "hilo.",
+   "inicio": 12.09,
+   "fin": 12.41,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 12.86,
+   "fin": 13.11,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.11,
+   "fin": 13.31,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 13.31,
+   "fin": 13.62,
+   "corte": false
+  },
+  {
+   "texto": "obrero",
+   "inicio": 13.62,
+   "fin": 14.02,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 14.02,
+   "fin": 14.38,
+   "corte": false
+  },
+  {
+   "texto": "vigilar",
+   "inicio": 14.38,
+   "fin": 14.83,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 14.84,
+   "fin": 15.24,
+   "corte": false
+  },
+  {
+   "texto": "máquinas",
+   "inicio": 15.24,
+   "fin": 15.75,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 15.75,
+   "fin": 15.9,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.9,
+   "fin": 16.1,
+   "corte": false
+  },
+  {
+   "texto": "vez.",
+   "inicio": 16.1,
+   "fin": 16.36,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 16.72,
+   "fin": 16.93,
+   "corte": false
+  },
+  {
+   "texto": "1929",
+   "inicio": 16.93,
+   "fin": 17.57,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 17.57,
+   "fin": 18.0,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 18.0,
+   "fin": 18.21,
+   "corte": false
+  },
+  {
+   "texto": "patente",
+   "inicio": 18.21,
+   "fin": 18.69,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 18.69,
+   "fin": 18.85,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 18.85,
+   "fin": 19.12,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 19.12,
+   "fin": 19.6,
+   "corte": false
+  },
+  {
+   "texto": "inglesa",
+   "inicio": 19.6,
+   "fin": 20.08,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 20.08,
+   "fin": 20.35,
+   "corte": false
+  },
+  {
+   "texto": "100.000",
+   "inicio": 20.35,
+   "fin": 21.09,
+   "corte": false
+  },
+  {
+   "texto": "libras.",
+   "inicio": 21.09,
+   "fin": 21.52,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 21.89,
+   "fin": 22.09,
+   "corte": false
+  },
+  {
+   "texto": "hijo",
+   "inicio": 22.09,
+   "fin": 22.38,
+   "corte": false
+  },
+  {
+   "texto": "Kiichiro",
+   "inicio": 22.38,
+   "fin": 22.88,
+   "corte": false
+  },
+  {
+   "texto": "usó",
+   "inicio": 22.88,
+   "fin": 23.12,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 23.12,
+   "fin": 23.37,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 23.37,
+   "fin": 23.76,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 23.76,
+   "fin": 24.06,
+   "corte": false
+  },
+  {
+   "texto": "estudiar",
+   "inicio": 24.06,
+   "fin": 24.55,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 24.55,
+   "fin": 24.79,
+   "corte": false
+  },
+  {
+   "texto": "motores.",
+   "inicio": 24.79,
+   "fin": 25.24,
+   "corte": true
+  },
+  {
+   "texto": "Desmontaban",
+   "inicio": 25.58,
+   "fin": 26.19,
+   "corte": false
+  },
+  {
+   "texto": "coches",
+   "inicio": 26.19,
+   "fin": 26.57,
+   "corte": false
+  },
+  {
+   "texto": "extranjeros",
+   "inicio": 26.57,
+   "fin": 27.18,
+   "corte": false
+  },
+  {
+   "texto": "pieza",
+   "inicio": 27.18,
+   "fin": 27.65,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 27.65,
+   "fin": 27.79,
+   "corte": false
+  },
+  {
+   "texto": "pieza",
+   "inicio": 27.79,
+   "fin": 28.12,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 28.12,
+   "fin": 28.4,
+   "corte": false
+  },
+  {
+   "texto": "aprender.",
+   "inicio": 28.4,
+   "fin": 28.88,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 29.35,
+   "fin": 29.61,
+   "corte": false
+  },
+  {
+   "texto": "1937",
+   "inicio": 29.61,
+   "fin": 30.41,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 30.41,
+   "fin": 30.87,
+   "corte": false
+  },
+  {
+   "texto": "Toyota",
+   "inicio": 30.87,
+   "fin": 31.4,
+   "corte": false
+  },
+  {
+   "texto": "Motor",
+   "inicio": 31.41,
+   "fin": 31.87,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 31.87,
+   "fin": 32.27,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 32.27,
+   "fin": 32.86,
+   "corte": false
+  },
+  {
+   "texto": "aparte.",
+   "inicio": 32.86,
+   "fin": 33.39,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 33.74,
+   "fin": 33.87,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.87,
+   "fin": 34.04,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 34.04,
+   "fin": 34.3,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.3,
+   "fin": 34.47,
+   "corte": false
+  },
+  {
+   "texto": "parar",
+   "inicio": 34.47,
+   "fin": 34.77,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 34.77,
+   "fin": 34.95,
+   "corte": false
+  },
+  {
+   "texto": "máquina",
+   "inicio": 34.95,
+   "fin": 35.33,
+   "corte": false
+  },
+  {
+   "texto": "ante",
+   "inicio": 35.34,
+   "fin": 35.59,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 35.59,
+   "fin": 35.77,
+   "corte": false
+  },
+  {
+   "texto": "fallo",
+   "inicio": 35.77,
+   "fin": 36.07,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 36.07,
+   "fin": 36.33,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 36.33,
+   "fin": 36.46,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 36.46,
+   "fin": 36.67,
+   "corte": false
+  },
+  {
+   "texto": "fábricas",
+   "inicio": 36.67,
+   "fin": 37.1,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.11,
+   "fin": 37.28,
+   "corte": false
+  },
+  {
+   "texto": "coches.",
+   "inicio": 37.28,
+   "fin": 37.62,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 37.98,
+   "fin": 38.2,
+   "corte": false
+  },
+  {
+   "texto": "Toyota",
+   "inicio": 38.2,
+   "fin": 38.72,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 38.72,
+   "fin": 38.9,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 38.9,
+   "fin": 39.13,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.13,
+   "fin": 39.31,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 39.31,
+   "fin": 39.54,
+   "corte": false
+  },
+  {
+   "texto": "mayores",
+   "inicio": 39.54,
+   "fin": 39.95,
+   "corte": false
+  },
+  {
+   "texto": "fabricantes",
+   "inicio": 39.95,
+   "fin": 40.54,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.54,
+   "fin": 40.72,
+   "corte": false
+  },
+  {
+   "texto": "coches",
+   "inicio": 40.72,
+   "fin": 41.08,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 41.09,
+   "fin": 41.31,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 41.31,
+   "fin": 41.63,
+   "corte": true
+  },
+  {
+   "texto": "¿Sabías",
+   "inicio": 42.08,
+   "fin": 42.46,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.46,
+   "fin": 42.69,
+   "corte": false
+  },
+  {
+   "texto": "Toyota",
+   "inicio": 42.69,
+   "fin": 43.07,
+   "corte": false
+  },
+  {
+   "texto": "venía",
+   "inicio": 43.07,
+   "fin": 43.4,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 43.4,
+   "fin": 43.58,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 43.59,
+   "fin": 43.82,
+   "corte": false
+  },
+  {
+   "texto": "telares?",
+   "inicio": 43.82,
+   "fin": 44.24,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Toyota empezó fabricando telares, no coches.",
+   "inicio": 0.13,
+   "fin": 3.05
+  },
+  {
+   "texto": "Sakichi Toyoda inventó máquinas para tejer más rápido.",
+   "inicio": 3.47,
+   "fin": 6.95
+  },
+  {
+   "texto": "En 1924 creó un telar automático que se paraba solo si se rompía un hilo.",
+   "inicio": 7.35,
+   "fin": 12.41
+  },
+  {
+   "texto": "Así un solo obrero podía vigilar muchas máquinas a la vez.",
+   "inicio": 12.86,
+   "fin": 16.36
+  },
+  {
+   "texto": "En 1929 vendió la patente a una empresa inglesa por 100.000 libras.",
+   "inicio": 16.72,
+   "fin": 21.52
+  },
+  {
+   "texto": "Su hijo Kiichiro usó ese dinero para estudiar los motores.",
+   "inicio": 21.89,
+   "fin": 25.24
+  },
+  {
+   "texto": "Desmontaban coches extranjeros pieza a pieza para aprender.",
+   "inicio": 25.58,
+   "fin": 28.88
+  },
+  {
+   "texto": "En 1937 nació Toyota Motor como empresa aparte.",
+   "inicio": 29.35,
+   "fin": 33.39
+  },
+  {
+   "texto": "Y la idea de parar la máquina ante un fallo pasó a sus fábricas de coches.",
+   "inicio": 33.74,
+   "fin": 37.62
+  },
+  {
+   "texto": "Hoy Toyota es uno de los mayores fabricantes de coches del mundo.",
+   "inicio": 37.98,
+   "fin": 41.63
+  },
+  {
+   "texto": "¿Sabías que Toyota venía de los telares?",
+   "inicio": 42.08,
+   "fin": 44.24
+  }
+ ],
+ "duracion": 44.43,
+ "voz": "narraciones/toyota-telares.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Toyota empezó",
+    "con TELARES"
+   ],
+   "resaltar": "TELARES",
+   "img": {
+    "src": "ia/fd/telar-madera.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/telar-madera.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sakichi Toyoda",
+   "sub": "máquinas para tejer"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Telar automático,",
+   "valor": 1924,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "se para si se rompe un hilo",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/telar-madera.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/k-obrera-cansada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un obrero",
+   "sub": "vigila muchas máquinas"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Vende la patente por",
+   "valor": 100000,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "libras",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/k-estudiante-noche.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Kiichiro",
+   "sub": "estudia motores"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/coche-japones-1936.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Desmontaban coches",
+   "sub": "pieza a pieza"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Nace Toyota Motor en",
+   "valor": 1937,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "empresa aparte",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/coche-japones-1936.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-boton-rojo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Parar ante",
+   "sub": "un fallo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/k-coche-rapido.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Uno de los mayores",
+   "sub": "del mundo"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Lo sabías?"
+  }
+ ]
+}

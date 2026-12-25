@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El libro de récords",
+   "nació de una DISCUSIÓN"
+  ],
+  "resaltar": "DISCUSIÓN",
+  "img": {
+   "src": "ia/fd/libro-records.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Irlanda,",
+  "valor": 1951,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Hugh Beaver, de la cervecera",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/jarra-cerveza.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/ave-rapida.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿El ave",
+  "sub": "más rápida?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/n-libros.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No estaba",
+  "sub": "en ningún libro"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/jarra-cerveza.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Discusiones",
+  "sub": "en todos los bares"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/gemelos-1950.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los gemelos",
+  "sub": "McWhirter"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Primera edición",
+  "valor": 1955,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/libro-records.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Antes de Navidad",
+  "sub": "el más vendido"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-megafono.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una idea",
+  "sub": "de marketing"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/libro-records.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Decenas",
+  "sub": "de idiomas"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué récord batirías?"
+ }
+]

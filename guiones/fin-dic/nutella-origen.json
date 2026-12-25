@@ -1,0 +1,793 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "Nutella",
+   "inicio": 0.2,
+   "fin": 0.66,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 0.66,
+   "fin": 1.01,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 1.01,
+   "fin": 1.41,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 1.41,
+   "fin": 1.61,
+   "corte": false
+  },
+  {
+   "texto": "chocolate",
+   "inicio": 1.62,
+   "fin": 2.17,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 2.17,
+   "fin": 2.42,
+   "corte": false
+  },
+  {
+   "texto": "demasiado",
+   "inicio": 2.42,
+   "fin": 2.98,
+   "corte": false
+  },
+  {
+   "texto": "caro.",
+   "inicio": 2.98,
+   "fin": 3.28,
+   "corte": true
+  },
+  {
+   "texto": "Tras",
+   "inicio": 3.75,
+   "fin": 4.02,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 4.02,
+   "fin": 4.2,
+   "corte": false
+  },
+  {
+   "texto": "Segunda",
+   "inicio": 4.2,
+   "fin": 4.6,
+   "corte": false
+  },
+  {
+   "texto": "Guerra",
+   "inicio": 4.6,
+   "fin": 4.96,
+   "corte": false
+  },
+  {
+   "texto": "Mundial,",
+   "inicio": 4.96,
+   "fin": 5.53,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.54,
+   "fin": 5.71,
+   "corte": false
+  },
+  {
+   "texto": "Italia",
+   "inicio": 5.71,
+   "fin": 6.07,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 6.07,
+   "fin": 6.25,
+   "corte": false
+  },
+  {
+   "texto": "cacao",
+   "inicio": 6.25,
+   "fin": 6.56,
+   "corte": false
+  },
+  {
+   "texto": "escaseaba.",
+   "inicio": 6.56,
+   "fin": 7.05,
+   "corte": true
+  },
+  {
+   "texto": "Pietro",
+   "inicio": 7.52,
+   "fin": 7.89,
+   "corte": false
+  },
+  {
+   "texto": "Ferrero",
+   "inicio": 7.89,
+   "fin": 8.31,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 8.31,
+   "fin": 8.54,
+   "corte": false
+  },
+  {
+   "texto": "pastelero",
+   "inicio": 8.54,
+   "fin": 9.05,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.05,
+   "fin": 9.24,
+   "corte": false
+  },
+  {
+   "texto": "Alba,",
+   "inicio": 9.24,
+   "fin": 9.52,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.52,
+   "fin": 9.84,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 9.84,
+   "fin": 10.02,
+   "corte": false
+  },
+  {
+   "texto": "Piamonte.",
+   "inicio": 10.03,
+   "fin": 10.49,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 10.86,
+   "fin": 11.01,
+   "corte": false
+  },
+  {
+   "texto": "allí",
+   "inicio": 11.01,
+   "fin": 11.32,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 11.32,
+   "fin": 11.68,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 11.68,
+   "fin": 11.99,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.99,
+   "fin": 12.25,
+   "corte": false
+  },
+  {
+   "texto": "sobraba:",
+   "inicio": 12.25,
+   "fin": 13.1,
+   "corte": false
+  },
+  {
+   "texto": "avellanas.",
+   "inicio": 13.1,
+   "fin": 13.67,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 14.16,
+   "fin": 14.43,
+   "corte": false
+  },
+  {
+   "texto": "1946",
+   "inicio": 14.43,
+   "fin": 15.23,
+   "corte": false
+  },
+  {
+   "texto": "mezcló",
+   "inicio": 15.24,
+   "fin": 15.77,
+   "corte": false
+  },
+  {
+   "texto": "avellanas,",
+   "inicio": 15.77,
+   "fin": 16.51,
+   "corte": false
+  },
+  {
+   "texto": "azúcar",
+   "inicio": 16.51,
+   "fin": 17.05,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.05,
+   "fin": 17.25,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 17.25,
+   "fin": 17.52,
+   "corte": false
+  },
+  {
+   "texto": "poco",
+   "inicio": 17.52,
+   "fin": 18.05,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.05,
+   "fin": 18.32,
+   "corte": false
+  },
+  {
+   "texto": "cacao.",
+   "inicio": 18.32,
+   "fin": 18.79,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 19.22,
+   "fin": 19.39,
+   "corte": false
+  },
+  {
+   "texto": "principio",
+   "inicio": 19.39,
+   "fin": 19.86,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 19.86,
+   "fin": 20.07,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 20.08,
+   "fin": 20.24,
+   "corte": false
+  },
+  {
+   "texto": "bloque",
+   "inicio": 20.25,
+   "fin": 20.59,
+   "corte": false
+  },
+  {
+   "texto": "sólido",
+   "inicio": 20.59,
+   "fin": 20.93,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.93,
+   "fin": 21.14,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 21.14,
+   "fin": 21.31,
+   "corte": false
+  },
+  {
+   "texto": "cortaba",
+   "inicio": 21.31,
+   "fin": 21.69,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 21.69,
+   "fin": 21.86,
+   "corte": false
+  },
+  {
+   "texto": "rebanadas.",
+   "inicio": 21.86,
+   "fin": 22.33,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 22.65,
+   "fin": 22.91,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 22.91,
+   "fin": 23.11,
+   "corte": false
+  },
+  {
+   "texto": "chocolate",
+   "inicio": 23.11,
+   "fin": 23.67,
+   "corte": false
+  },
+  {
+   "texto": "rendía",
+   "inicio": 23.68,
+   "fin": 24.09,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 24.09,
+   "fin": 24.44,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 24.45,
+   "fin": 24.7,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 24.7,
+   "fin": 24.85,
+   "corte": false
+  },
+  {
+   "texto": "costaba",
+   "inicio": 24.86,
+   "fin": 25.32,
+   "corte": false
+  },
+  {
+   "texto": "menos.",
+   "inicio": 25.32,
+   "fin": 25.67,
+   "corte": true
+  },
+  {
+   "texto": "Después",
+   "inicio": 26.06,
+   "fin": 26.49,
+   "corte": false
+  },
+  {
+   "texto": "crearon",
+   "inicio": 26.49,
+   "fin": 26.92,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 26.92,
+   "fin": 27.15,
+   "corte": false
+  },
+  {
+   "texto": "versión",
+   "inicio": 27.16,
+   "fin": 27.58,
+   "corte": false
+  },
+  {
+   "texto": "cremosa",
+   "inicio": 27.59,
+   "fin": 28.01,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 28.01,
+   "fin": 28.3,
+   "corte": false
+  },
+  {
+   "texto": "untar.",
+   "inicio": 28.3,
+   "fin": 28.63,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 29.07,
+   "fin": 29.36,
+   "corte": false
+  },
+  {
+   "texto": "1964",
+   "inicio": 29.36,
+   "fin": 30.25,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 30.25,
+   "fin": 30.54,
+   "corte": false
+  },
+  {
+   "texto": "rebautizaron",
+   "inicio": 30.54,
+   "fin": 31.58,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 31.58,
+   "fin": 32.02,
+   "corte": false
+  },
+  {
+   "texto": "Nutella.",
+   "inicio": 32.02,
+   "fin": 32.68,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 33.1,
+   "fin": 33.34,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 33.34,
+   "fin": 33.63,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 33.63,
+   "fin": 33.92,
+   "corte": false
+  },
+  {
+   "texto": "ahorrar",
+   "inicio": 33.92,
+   "fin": 34.35,
+   "corte": false
+  },
+  {
+   "texto": "acabó",
+   "inicio": 34.35,
+   "fin": 34.69,
+   "corte": false
+  },
+  {
+   "texto": "siendo",
+   "inicio": 34.69,
+   "fin": 35.07,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 35.07,
+   "fin": 35.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.31,
+   "fin": 35.51,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 35.51,
+   "fin": 35.75,
+   "corte": false
+  },
+  {
+   "texto": "cremas",
+   "inicio": 35.75,
+   "fin": 36.13,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 36.13,
+   "fin": 36.37,
+   "corte": false
+  },
+  {
+   "texto": "vendidas",
+   "inicio": 36.37,
+   "fin": 36.85,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 36.85,
+   "fin": 37.09,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 37.09,
+   "fin": 37.43,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 37.87,
+   "fin": 38.06,
+   "corte": false
+  },
+  {
+   "texto": "eres",
+   "inicio": 38.06,
+   "fin": 38.33,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.33,
+   "fin": 38.52,
+   "corte": false
+  },
+  {
+   "texto": "Nutella",
+   "inicio": 38.52,
+   "fin": 38.94,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 38.94,
+   "fin": 39.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.08,
+   "fin": 39.26,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 39.26,
+   "fin": 39.54,
+   "corte": false
+  },
+  {
+   "texto": "crema?",
+   "inicio": 39.54,
+   "fin": 39.87,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La Nutella nació porque el chocolate era demasiado caro.",
+   "inicio": 0.0,
+   "fin": 3.28
+  },
+  {
+   "texto": "Tras la Segunda Guerra Mundial, en Italia el cacao escaseaba.",
+   "inicio": 3.75,
+   "fin": 7.05
+  },
+  {
+   "texto": "Pietro Ferrero era pastelero en Alba, en el Piamonte.",
+   "inicio": 7.52,
+   "fin": 10.49
+  },
+  {
+   "texto": "Y allí había algo que sobraba: avellanas.",
+   "inicio": 10.86,
+   "fin": 13.67
+  },
+  {
+   "texto": "En 1946 mezcló avellanas, azúcar y un poco de cacao.",
+   "inicio": 14.16,
+   "fin": 18.79
+  },
+  {
+   "texto": "Al principio era un bloque sólido que se cortaba en rebanadas.",
+   "inicio": 19.22,
+   "fin": 22.33
+  },
+  {
+   "texto": "Así el chocolate rendía mucho más y costaba menos.",
+   "inicio": 22.65,
+   "fin": 25.67
+  },
+  {
+   "texto": "Después crearon una versión cremosa para untar.",
+   "inicio": 26.06,
+   "fin": 28.63
+  },
+  {
+   "texto": "En 1964 la rebautizaron como Nutella.",
+   "inicio": 29.07,
+   "fin": 32.68
+  },
+  {
+   "texto": "Una idea para ahorrar acabó siendo una de las cremas más vendidas del mundo.",
+   "inicio": 33.1,
+   "fin": 37.43
+  },
+  {
+   "texto": "¿Tú eres de Nutella o de otra crema?",
+   "inicio": 37.87,
+   "fin": 39.87
+  }
+ ],
+ "duracion": 40.12,
+ "voz": "narraciones/nutella-origen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La Nutella nació",
+    "por AHORRAR"
+   ],
+   "resaltar": "AHORRAR",
+   "img": {
+    "src": "ia/fd/tarro-crema.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/granos-cacao.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Tras la guerra",
+   "sub": "el cacao escaseaba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/artesano-joven.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pietro Ferrero",
+   "sub": "pastelero en Alba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/avellanas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo que sobraba:",
+   "sub": "avellanas"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Primera mezcla en",
+   "valor": 1946,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "avellanas, azúcar y cacao",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/avellanas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/chocolate.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un bloque",
+   "sub": "que se cortaba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Rendía más",
+   "sub": "y costaba menos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/tarro-crema.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Después:",
+   "sub": "versión para untar"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Se llama Nutella desde",
+   "valor": 1964,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/tarro-crema.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "De ahorro",
+   "sub": "a éxito mundial"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Nutella u otra crema?"
+  }
+ ]
+}

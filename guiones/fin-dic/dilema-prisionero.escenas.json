@@ -1,0 +1,133 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Por qué todos",
+   "PIERDEN?"
+  ],
+  "resaltar": "PIERDEN",
+  "img": {
+   "src": "ia/fd/dos-detenidos.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/dos-detenidos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El dilema",
+  "sub": "del prisionero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/dos-detenidos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Separados",
+  "sub": "sin hablar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-pueblo-feliz.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nadie confiesa:",
+  "sub": "poca pena"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-un-preso.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Uno delata:",
+  "sub": "él libre, el otro todo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/m-celda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ambos delatan:",
+  "sub": "bastante pena"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Conviene",
+  "sub": "delatar"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 7,
+  "titulo": "Resultado",
+  "a": {
+   "etiqueta": "Cooperar",
+   "valor": "mejor",
+   "altura": 0.8,
+   "color": "#2ee59d",
+   "img": "ia/fd/dos-detenidos.png"
+  },
+  "b": {
+   "etiqueta": "Delatar",
+   "valor": "peor",
+   "altura": 0.35,
+   "color": "#ff5d5d",
+   "img": "ia/fd/dos-detenidos.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/tiendas-rebajas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Guerra de precios:",
+  "sub": "pierden las dos"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "Se planteó en",
+  "valor": 1950,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "economía, política, negocios",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cooperarías o delatarías?"
+ }
+]

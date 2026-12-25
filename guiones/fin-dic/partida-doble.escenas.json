@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "La contabilidad",
+   "de un amigo de LEONARDO"
+  ],
+  "resaltar": "LEONARDO",
+  "img": {
+   "src": "ia/fd/libro-contable.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/fraile-matematico.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Luca Pacioli",
+  "sub": "fraile y matemático"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Publica en Venecia en",
+  "valor": 1494,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "un libro de matemáticas",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/fraile-matematico.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/barco-holandes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El método",
+  "sub": "de los mercaderes"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 4,
+  "titulo": "Cada operación, dos veces",
+  "a": {
+   "etiqueta": "Debe",
+   "valor": "entra",
+   "altura": 0.6,
+   "color": "#2ee59d",
+   "img": "ia/fd/libro-contable.png"
+  },
+  "b": {
+   "etiqueta": "Haber",
+   "valor": "sale",
+   "altura": 0.6,
+   "color": "#ff5d5d",
+   "img": "ia/fd/libro-contable.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/sacos-especias.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sale dinero",
+  "sub": "entra mercancía"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/balanza.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las columnas",
+  "sub": "deben cuadrar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si no cuadra:",
+  "sub": "error o trampa"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/libro-contable.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Su libro",
+  "sub": "lo difundió"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "Años usando el mismo sistema",
+  "valor": 500,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": "",
+  "etiqueta": "más de",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/libro-contable.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Apuntas tus gastos?"
+ }
+]

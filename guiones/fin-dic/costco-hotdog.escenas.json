@@ -1,0 +1,128 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El perrito",
+   "que NUNCA sube"
+  ],
+  "resaltar": "NUNCA",
+  "img": {
+   "src": "ia/fd/perrito-caliente.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/a-precios-suben.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Décadas",
+  "sub": "de inflación"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un directivo",
+  "sub": "quiso subirlo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-mazo-juez.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El cofundador:",
+  "sub": "«ni se te ocurra»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/m-interrogacion.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Por",
+  "sub": "qué?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/perrito-caliente.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No está ahí",
+  "sub": "para ganar dinero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/perrito-caliente.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Es",
+  "sub": "un gancho"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/carrito.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Llenas",
+  "sub": "el carrito"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Producto",
+  "sub": "gancho"
+ },
+ {
+  "tipo": "lista",
+  "frase": 9,
+  "titulo": "Otros ganchos",
+  "items": [
+   {
+    "texto": "Leche al fondo",
+    "img": "ia/fd/leche.png",
+    "enFrase": 9,
+    "mas": 0.4
+   },
+   {
+    "texto": "Impresora barata",
+    "img": "ia/fd/impresora.png",
+    "enFrase": 9,
+    "mas": 1.6
+   }
+  ]
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Has caído en alguno?"
+ }
+]

@@ -1,0 +1,904 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.13,
+   "fin": 0.35,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.35,
+   "fin": 0.56,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 0.56,
+   "fin": 0.78,
+   "corte": false
+  },
+  {
+   "texto": "empresas",
+   "inicio": 0.78,
+   "fin": 1.21,
+   "corte": false
+  },
+  {
+   "texto": "acaban",
+   "inicio": 1.22,
+   "fin": 1.56,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.56,
+   "fin": 1.73,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 1.74,
+   "fin": 1.95,
+   "corte": false
+  },
+  {
+   "texto": "guerra",
+   "inicio": 1.95,
+   "fin": 2.3,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.3,
+   "fin": 2.47,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 2.47,
+   "fin": 2.86,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.86,
+   "fin": 3.08,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 3.08,
+   "fin": 3.3,
+   "corte": false
+  },
+  {
+   "texto": "perjudica",
+   "inicio": 3.3,
+   "fin": 3.77,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 3.77,
+   "fin": 3.9,
+   "corte": false
+  },
+  {
+   "texto": "ambas?",
+   "inicio": 3.9,
+   "fin": 4.21,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 4.67,
+   "fin": 4.87,
+   "corte": false
+  },
+  {
+   "texto": "explica",
+   "inicio": 4.88,
+   "fin": 5.33,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.33,
+   "fin": 5.53,
+   "corte": false
+  },
+  {
+   "texto": "dilema",
+   "inicio": 5.53,
+   "fin": 5.93,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 5.93,
+   "fin": 6.19,
+   "corte": false
+  },
+  {
+   "texto": "prisionero.",
+   "inicio": 6.19,
+   "fin": 6.79,
+   "corte": true
+  },
+  {
+   "texto": "Imagina",
+   "inicio": 7.39,
+   "fin": 7.81,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 7.81,
+   "fin": 7.95,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 7.95,
+   "fin": 8.18,
+   "corte": false
+  },
+  {
+   "texto": "detenidos",
+   "inicio": 8.18,
+   "fin": 8.69,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 8.69,
+   "fin": 8.88,
+   "corte": false
+  },
+  {
+   "texto": "salas",
+   "inicio": 8.88,
+   "fin": 9.2,
+   "corte": false
+  },
+  {
+   "texto": "separadas,",
+   "inicio": 9.2,
+   "fin": 9.71,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 9.71,
+   "fin": 10.12,
+   "corte": false
+  },
+  {
+   "texto": "poder",
+   "inicio": 10.12,
+   "fin": 10.44,
+   "corte": false
+  },
+  {
+   "texto": "hablar.",
+   "inicio": 10.44,
+   "fin": 10.81,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 11.28,
+   "fin": 11.47,
+   "corte": false
+  },
+  {
+   "texto": "ninguno",
+   "inicio": 11.47,
+   "fin": 11.89,
+   "corte": false
+  },
+  {
+   "texto": "confiesa,",
+   "inicio": 11.89,
+   "fin": 12.37,
+   "corte": false
+  },
+  {
+   "texto": "salen",
+   "inicio": 12.37,
+   "fin": 12.84,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 12.85,
+   "fin": 13.08,
+   "corte": false
+  },
+  {
+   "texto": "poca",
+   "inicio": 13.08,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "pena.",
+   "inicio": 13.37,
+   "fin": 13.65,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 14.13,
+   "fin": 14.33,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 14.33,
+   "fin": 14.58,
+   "corte": false
+  },
+  {
+   "texto": "delata",
+   "inicio": 14.58,
+   "fin": 14.98,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 14.98,
+   "fin": 15.18,
+   "corte": false
+  },
+  {
+   "texto": "otro,",
+   "inicio": 15.18,
+   "fin": 15.47,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 15.47,
+   "fin": 15.91,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.91,
+   "fin": 16.16,
+   "corte": false
+  },
+  {
+   "texto": "delata",
+   "inicio": 16.16,
+   "fin": 16.55,
+   "corte": false
+  },
+  {
+   "texto": "sale",
+   "inicio": 16.55,
+   "fin": 16.85,
+   "corte": false
+  },
+  {
+   "texto": "libre",
+   "inicio": 16.85,
+   "fin": 17.2,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.2,
+   "fin": 17.35,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.35,
+   "fin": 17.55,
+   "corte": false
+  },
+  {
+   "texto": "otro",
+   "inicio": 17.55,
+   "fin": 17.84,
+   "corte": false
+  },
+  {
+   "texto": "carga",
+   "inicio": 17.84,
+   "fin": 18.35,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 18.35,
+   "fin": 18.6,
+   "corte": false
+  },
+  {
+   "texto": "todo.",
+   "inicio": 18.6,
+   "fin": 18.9,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 19.38,
+   "fin": 19.53,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 19.53,
+   "fin": 19.74,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 19.74,
+   "fin": 19.99,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 19.99,
+   "fin": 20.24,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 20.24,
+   "fin": 20.44,
+   "corte": false
+  },
+  {
+   "texto": "delatan,",
+   "inicio": 20.45,
+   "fin": 21.1,
+   "corte": false
+  },
+  {
+   "texto": "ambos",
+   "inicio": 21.1,
+   "fin": 21.45,
+   "corte": false
+  },
+  {
+   "texto": "reciben",
+   "inicio": 21.45,
+   "fin": 21.91,
+   "corte": false
+  },
+  {
+   "texto": "bastante",
+   "inicio": 21.91,
+   "fin": 22.41,
+   "corte": false
+  },
+  {
+   "texto": "pena.",
+   "inicio": 22.42,
+   "fin": 22.72,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 23.25,
+   "fin": 23.38,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 23.38,
+   "fin": 23.63,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 23.63,
+   "fin": 23.84,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 23.84,
+   "fin": 24.01,
+   "corte": false
+  },
+  {
+   "texto": "conviene",
+   "inicio": 24.01,
+   "fin": 24.43,
+   "corte": false
+  },
+  {
+   "texto": "delatar,",
+   "inicio": 24.43,
+   "fin": 24.8,
+   "corte": false
+  },
+  {
+   "texto": "pase",
+   "inicio": 24.81,
+   "fin": 25.25,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 25.25,
+   "fin": 25.42,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 25.42,
+   "fin": 25.63,
+   "corte": false
+  },
+  {
+   "texto": "pase.",
+   "inicio": 25.63,
+   "fin": 25.88,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 26.3,
+   "fin": 26.58,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 26.58,
+   "fin": 26.82,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 26.82,
+   "fin": 27.06,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 27.06,
+   "fin": 27.3,
+   "corte": false
+  },
+  {
+   "texto": "acaban",
+   "inicio": 27.3,
+   "fin": 27.69,
+   "corte": false
+  },
+  {
+   "texto": "peor",
+   "inicio": 27.69,
+   "fin": 27.97,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.98,
+   "fin": 28.21,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 28.22,
+   "fin": 28.41,
+   "corte": false
+  },
+  {
+   "texto": "hubieran",
+   "inicio": 28.41,
+   "fin": 28.89,
+   "corte": false
+  },
+  {
+   "texto": "cooperado.",
+   "inicio": 28.89,
+   "fin": 29.42,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 29.97,
+   "fin": 30.16,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 30.16,
+   "fin": 30.49,
+   "corte": false
+  },
+  {
+   "texto": "pasa",
+   "inicio": 30.49,
+   "fin": 30.78,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 30.78,
+   "fin": 31.16,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 31.17,
+   "fin": 31.4,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 31.41,
+   "fin": 31.84,
+   "corte": false
+  },
+  {
+   "texto": "bajan",
+   "inicio": 31.84,
+   "fin": 32.17,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 32.17,
+   "fin": 32.6,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 32.6,
+   "fin": 32.89,
+   "corte": false
+  },
+  {
+   "texto": "quitarse",
+   "inicio": 32.89,
+   "fin": 33.37,
+   "corte": false
+  },
+  {
+   "texto": "clientes:",
+   "inicio": 33.37,
+   "fin": 34.19,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 34.19,
+   "fin": 34.38,
+   "corte": false
+  },
+  {
+   "texto": "final",
+   "inicio": 34.38,
+   "fin": 34.71,
+   "corte": false
+  },
+  {
+   "texto": "ganan",
+   "inicio": 34.72,
+   "fin": 35.05,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 35.05,
+   "fin": 35.39,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 35.39,
+   "fin": 35.62,
+   "corte": false
+  },
+  {
+   "texto": "dos.",
+   "inicio": 35.63,
+   "fin": 35.86,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 36.34,
+   "fin": 36.57,
+   "corte": false
+  },
+  {
+   "texto": "planteó",
+   "inicio": 36.57,
+   "fin": 37.09,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 37.09,
+   "fin": 37.32,
+   "corte": false
+  },
+  {
+   "texto": "1950,",
+   "inicio": 37.32,
+   "fin": 38.01,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 38.01,
+   "fin": 38.18,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 38.18,
+   "fin": 38.75,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 38.75,
+   "fin": 38.98,
+   "corte": false
+  },
+  {
+   "texto": "estudia",
+   "inicio": 38.98,
+   "fin": 39.5,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 39.5,
+   "fin": 39.73,
+   "corte": false
+  },
+  {
+   "texto": "economía,",
+   "inicio": 39.73,
+   "fin": 40.31,
+   "corte": false
+  },
+  {
+   "texto": "política",
+   "inicio": 40.31,
+   "fin": 40.88,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 40.89,
+   "fin": 41.06,
+   "corte": false
+  },
+  {
+   "texto": "negocios.",
+   "inicio": 41.06,
+   "fin": 41.63,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 42.05,
+   "fin": 42.34,
+   "corte": false
+  },
+  {
+   "texto": "cooperarías",
+   "inicio": 42.34,
+   "fin": 43.25,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 43.25,
+   "fin": 43.6,
+   "corte": false
+  },
+  {
+   "texto": "delatarías?",
+   "inicio": 43.6,
+   "fin": 44.45,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué dos empresas acaban en una guerra de precios que las perjudica a ambas?",
+   "inicio": 0.13,
+   "fin": 4.21
+  },
+  {
+   "texto": "Lo explica el dilema del prisionero.",
+   "inicio": 4.67,
+   "fin": 6.79
+  },
+  {
+   "texto": "Imagina a dos detenidos en salas separadas, sin poder hablar.",
+   "inicio": 7.39,
+   "fin": 10.81
+  },
+  {
+   "texto": "Si ninguno confiesa, salen con poca pena.",
+   "inicio": 11.28,
+   "fin": 13.65
+  },
+  {
+   "texto": "Si uno delata al otro, el que delata sale libre y el otro carga con todo.",
+   "inicio": 14.13,
+   "fin": 18.9
+  },
+  {
+   "texto": "Y si los dos se delatan, ambos reciben bastante pena.",
+   "inicio": 19.38,
+   "fin": 22.72
+  },
+  {
+   "texto": "A cada uno le conviene delatar, pase lo que pase.",
+   "inicio": 23.25,
+   "fin": 25.88
+  },
+  {
+   "texto": "Pero así los dos acaban peor que si hubieran cooperado.",
+   "inicio": 26.3,
+   "fin": 29.42
+  },
+  {
+   "texto": "Lo mismo pasa cuando dos tiendas bajan precios para quitarse clientes: al final ganan menos las dos.",
+   "inicio": 29.97,
+   "fin": 35.86
+  },
+  {
+   "texto": "Se planteó en 1950, y hoy se estudia en economía, política y negocios.",
+   "inicio": 36.34,
+   "fin": 41.63
+  },
+  {
+   "texto": "¿Tú cooperarías o delatarías?",
+   "inicio": 42.05,
+   "fin": 44.45
+  }
+ ],
+ "duracion": 44.59,
+ "voz": "narraciones/dilema-prisionero.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Por qué todos",
+    "PIERDEN?"
+   ],
+   "resaltar": "PIERDEN",
+   "img": {
+    "src": "ia/fd/dos-detenidos.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/dos-detenidos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El dilema",
+   "sub": "del prisionero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/dos-detenidos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Separados",
+   "sub": "sin hablar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-pueblo-feliz.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nadie confiesa:",
+   "sub": "poca pena"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-un-preso.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Uno delata:",
+   "sub": "él libre, el otro todo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/m-celda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ambos delatan:",
+   "sub": "bastante pena"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Conviene",
+   "sub": "delatar"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 7,
+   "titulo": "Resultado",
+   "a": {
+    "etiqueta": "Cooperar",
+    "valor": "mejor",
+    "altura": 0.8,
+    "color": "#2ee59d",
+    "img": "ia/fd/dos-detenidos.png"
+   },
+   "b": {
+    "etiqueta": "Delatar",
+    "valor": "peor",
+    "altura": 0.35,
+    "color": "#ff5d5d",
+    "img": "ia/fd/dos-detenidos.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/tiendas-rebajas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Guerra de precios:",
+   "sub": "pierden las dos"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Se planteó en",
+   "valor": 1950,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "economía, política, negocios",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cooperarías o delatarías?"
+  }
+ ]
+}

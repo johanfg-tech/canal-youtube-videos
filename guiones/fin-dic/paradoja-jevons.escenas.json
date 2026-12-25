@@ -1,0 +1,125 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Gastar menos",
+   "hace usar MÁS"
+  ],
+  "resaltar": "MÁS",
+  "img": {
+   "src": "ia/fd/montana-carbon.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "William Jevons,",
+  "valor": 1865,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "estudia el carbón",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/montana-carbon.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/maquina-vapor.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Máquinas",
+  "sub": "más eficientes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lógico:",
+  "sub": "menos carbón"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-persona-alarmada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pasó",
+  "sub": "lo contrario"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/maquina-vapor.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más barato",
+  "sub": "más usos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/montana-carbon.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El consumo",
+  "sub": "se disparó"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Paradoja",
+  "sub": "de Jevons"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/bombilla-navidad.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Bombilla que gasta menos",
+  "sub": "más luces encendidas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ahorrar por unidad",
+  "sub": "no es ahorrar en total"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Te ha pasado?"
+ }
+]

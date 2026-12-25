@@ -1,0 +1,156 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Más opciones,",
+   "MENOS compras"
+  ],
+  "resaltar": "MENOS",
+  "img": {
+   "src": "ia/fd/tarros-mermelada.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/tarros-mermelada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Iyengar y Lepper",
+  "sub": "un puesto de mermeladas"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 2,
+  "titulo": "Dos puestos",
+  "a": {
+   "etiqueta": "Grande",
+   "valor": "24 sabores",
+   "altura": 0.85,
+   "color": "#ff5d5d",
+   "img": "ia/fd/tarros-mermelada.png"
+  },
+  "b": {
+   "etiqueta": "Pequeño",
+   "valor": "6 sabores",
+   "altura": 0.3,
+   "color": "#2ee59d",
+   "img": "ia/fd/tarros-mermelada.png"
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 3,
+  "titulo": "Se paraban a probar",
+  "a": {
+   "etiqueta": "24 sabores",
+   "valor": "60 %",
+   "altura": 0.6,
+   "color": "#ff5d5d",
+   "img": "ia/fd/tarros-mermelada.png"
+  },
+  "b": {
+   "etiqueta": "6 sabores",
+   "valor": "40 %",
+   "altura": 0.4,
+   "color": "#2ee59d",
+   "img": "ia/fd/tarros-mermelada.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-flechas-opuestas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pero al comprar…"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "Compraron",
+  "a": {
+   "etiqueta": "6 sabores",
+   "valor": "30 %",
+   "altura": 0.9,
+   "color": "#2ee59d",
+   "img": "ia/fd/tarros-mermelada.png"
+  },
+  "b": {
+   "etiqueta": "24 sabores",
+   "valor": "…",
+   "altura": 0.05,
+   "color": "#ff5d5d",
+   "img": "ia/fd/tarros-mermelada.png"
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 6,
+  "titulo": "Compraron",
+  "a": {
+   "etiqueta": "6 sabores",
+   "valor": "30 %",
+   "altura": 0.9,
+   "color": "#2ee59d",
+   "img": "ia/fd/tarros-mermelada.png"
+  },
+  "b": {
+   "etiqueta": "24 sabores",
+   "valor": "3 %",
+   "altura": 0.09,
+   "color": "#ff5d5d",
+   "img": "ia/fd/tarros-mermelada.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nos agobiamos",
+  "sub": "y no elegimos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-balanza-duda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Paradoja",
+  "sub": "de la elección"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "Truco: limita tus opciones a",
+  "valor": 3,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "antes de mirar",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Te cuesta decidir?"
+ }
+]

@@ -1,0 +1,1001 @@
+{
+ "palabras": [
+  {
+   "texto": "Instagram",
+   "inicio": 0.0,
+   "fin": 0.48,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 0.48,
+   "fin": 0.78,
+   "corte": false
+  },
+  {
+   "texto": "13",
+   "inicio": 0.78,
+   "fin": 1.34,
+   "corte": false
+  },
+  {
+   "texto": "empleados",
+   "inicio": 1.34,
+   "fin": 1.81,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 1.81,
+   "fin": 2.16,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 2.16,
+   "fin": 2.33,
+   "corte": false
+  },
+  {
+   "texto": "vendieron",
+   "inicio": 2.33,
+   "fin": 2.81,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 2.81,
+   "fin": 3.02,
+   "corte": false
+  },
+  {
+   "texto": "1.000",
+   "inicio": 3.02,
+   "fin": 3.54,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 3.54,
+   "fin": 3.97,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.97,
+   "fin": 4.15,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 4.15,
+   "fin": 4.54,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 4.88,
+   "fin": 5.08,
+   "corte": false
+  },
+  {
+   "texto": "app",
+   "inicio": 5.08,
+   "fin": 5.33,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 5.33,
+   "fin": 5.68,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.68,
+   "fin": 5.87,
+   "corte": false
+  },
+  {
+   "texto": "2010,",
+   "inicio": 5.87,
+   "fin": 6.7,
+   "corte": false
+  },
+  {
+   "texto": "creada",
+   "inicio": 6.7,
+   "fin": 7.09,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 7.09,
+   "fin": 7.34,
+   "corte": false
+  },
+  {
+   "texto": "Kevin",
+   "inicio": 7.34,
+   "fin": 7.69,
+   "corte": false
+  },
+  {
+   "texto": "Systrom",
+   "inicio": 7.69,
+   "fin": 8.13,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.13,
+   "fin": 8.28,
+   "corte": false
+  },
+  {
+   "texto": "Mike",
+   "inicio": 8.28,
+   "fin": 8.58,
+   "corte": false
+  },
+  {
+   "texto": "Krieger.",
+   "inicio": 8.58,
+   "fin": 9.02,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 9.39,
+   "fin": 9.6,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 9.6,
+   "fin": 9.8,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 9.8,
+   "fin": 10.22,
+   "corte": false
+  },
+  {
+   "texto": "día,",
+   "inicio": 10.22,
+   "fin": 10.47,
+   "corte": false
+  },
+  {
+   "texto": "25.000",
+   "inicio": 10.48,
+   "fin": 11.15,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 11.15,
+   "fin": 11.66,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 11.66,
+   "fin": 11.87,
+   "corte": false
+  },
+  {
+   "texto": "descargaron",
+   "inicio": 11.87,
+   "fin": 12.54,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.54,
+   "fin": 12.75,
+   "corte": false
+  },
+  {
+   "texto": "aplicación.",
+   "inicio": 12.75,
+   "fin": 13.37,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 13.81,
+   "fin": 14.0,
+   "corte": false
+  },
+  {
+   "texto": "abril",
+   "inicio": 14.0,
+   "fin": 14.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.32,
+   "fin": 14.5,
+   "corte": false
+  },
+  {
+   "texto": "2012,",
+   "inicio": 14.5,
+   "fin": 15.05,
+   "corte": false
+  },
+  {
+   "texto": "Facebook",
+   "inicio": 15.05,
+   "fin": 15.65,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.66,
+   "fin": 15.84,
+   "corte": false
+  },
+  {
+   "texto": "compró",
+   "inicio": 15.84,
+   "fin": 16.21,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 16.21,
+   "fin": 16.44,
+   "corte": false
+  },
+  {
+   "texto": "1.000",
+   "inicio": 16.44,
+   "fin": 16.99,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 16.99,
+   "fin": 17.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.45,
+   "fin": 17.63,
+   "corte": false
+  },
+  {
+   "texto": "dólares,",
+   "inicio": 17.63,
+   "fin": 18.19,
+   "corte": false
+  },
+  {
+   "texto": "entre",
+   "inicio": 18.19,
+   "fin": 18.51,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 18.51,
+   "fin": 18.88,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 18.88,
+   "fin": 19.02,
+   "corte": false
+  },
+  {
+   "texto": "acciones.",
+   "inicio": 19.02,
+   "fin": 19.47,
+   "corte": true
+  },
+  {
+   "texto": "Mucha",
+   "inicio": 19.82,
+   "fin": 20.13,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 20.13,
+   "fin": 20.44,
+   "corte": false
+  },
+  {
+   "texto": "pensó",
+   "inicio": 20.44,
+   "fin": 20.75,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.75,
+   "fin": 20.97,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 20.97,
+   "fin": 21.19,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 21.19,
+   "fin": 21.41,
+   "corte": false
+  },
+  {
+   "texto": "locura",
+   "inicio": 21.41,
+   "fin": 21.76,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 21.76,
+   "fin": 22.06,
+   "corte": false
+  },
+  {
+   "texto": "tanto",
+   "inicio": 22.07,
+   "fin": 22.51,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 22.51,
+   "fin": 22.73,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 22.73,
+   "fin": 22.95,
+   "corte": false
+  },
+  {
+   "texto": "app",
+   "inicio": 22.95,
+   "fin": 23.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.17,
+   "fin": 23.35,
+   "corte": false
+  },
+  {
+   "texto": "fotos",
+   "inicio": 23.35,
+   "fin": 23.66,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 23.66,
+   "fin": 23.88,
+   "corte": false
+  },
+  {
+   "texto": "filtros.",
+   "inicio": 23.88,
+   "fin": 24.27,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 24.61,
+   "fin": 24.9,
+   "corte": false
+  },
+  {
+   "texto": "Mark",
+   "inicio": 24.9,
+   "fin": 25.19,
+   "corte": false
+  },
+  {
+   "texto": "Zuckerberg",
+   "inicio": 25.19,
+   "fin": 25.78,
+   "corte": false
+  },
+  {
+   "texto": "veía",
+   "inicio": 25.78,
+   "fin": 26.07,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 26.07,
+   "fin": 26.36,
+   "corte": false
+  },
+  {
+   "texto": "cosa:",
+   "inicio": 26.36,
+   "fin": 26.66,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 26.66,
+   "fin": 26.85,
+   "corte": false
+  },
+  {
+   "texto": "rival",
+   "inicio": 26.85,
+   "fin": 27.56,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.56,
+   "fin": 27.8,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 27.8,
+   "fin": 28.14,
+   "corte": false
+  },
+  {
+   "texto": "quitarle",
+   "inicio": 28.15,
+   "fin": 28.63,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 28.63,
+   "fin": 28.78,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 28.78,
+   "fin": 29.02,
+   "corte": false
+  },
+  {
+   "texto": "usuarios",
+   "inicio": 29.02,
+   "fin": 29.51,
+   "corte": false
+  },
+  {
+   "texto": "jóvenes.",
+   "inicio": 29.51,
+   "fin": 29.95,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 30.35,
+   "fin": 30.59,
+   "corte": false
+  },
+  {
+   "texto": "Instagram",
+   "inicio": 30.59,
+   "fin": 31.12,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 31.12,
+   "fin": 31.45,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 31.45,
+   "fin": 31.69,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.69,
+   "fin": 31.89,
+   "corte": false
+  },
+  {
+   "texto": "2.000",
+   "inicio": 31.89,
+   "fin": 32.46,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 32.46,
+   "fin": 32.94,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.94,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "usuarios.",
+   "inicio": 33.14,
+   "fin": 33.62,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 33.9,
+   "fin": 34.05,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 34.05,
+   "fin": 34.5,
+   "corte": false
+  },
+  {
+   "texto": "analistas",
+   "inicio": 34.5,
+   "fin": 35.04,
+   "corte": false
+  },
+  {
+   "texto": "calculan",
+   "inicio": 35.05,
+   "fin": 35.54,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.54,
+   "fin": 35.79,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 35.79,
+   "fin": 36.04,
+   "corte": false
+  },
+  {
+   "texto": "sí",
+   "inicio": 36.04,
+   "fin": 36.24,
+   "corte": false
+  },
+  {
+   "texto": "sola",
+   "inicio": 36.24,
+   "fin": 36.54,
+   "corte": false
+  },
+  {
+   "texto": "valdría",
+   "inicio": 36.54,
+   "fin": 36.98,
+   "corte": false
+  },
+  {
+   "texto": "cientos",
+   "inicio": 36.98,
+   "fin": 37.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.43,
+   "fin": 37.63,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 37.63,
+   "fin": 37.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.98,
+   "fin": 38.18,
+   "corte": false
+  },
+  {
+   "texto": "millones.",
+   "inicio": 38.18,
+   "fin": 38.67,
+   "corte": true
+  },
+  {
+   "texto": "Esa",
+   "inicio": 39.0,
+   "fin": 39.21,
+   "corte": false
+  },
+  {
+   "texto": "compra",
+   "inicio": 39.21,
+   "fin": 39.55,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 39.55,
+   "fin": 39.72,
+   "corte": false
+  },
+  {
+   "texto": "considera",
+   "inicio": 39.72,
+   "fin": 40.2,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 40.2,
+   "fin": 40.41,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.41,
+   "fin": 40.58,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 40.58,
+   "fin": 40.8,
+   "corte": false
+  },
+  {
+   "texto": "mejores",
+   "inicio": 40.8,
+   "fin": 41.18,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.18,
+   "fin": 41.35,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 41.35,
+   "fin": 41.53,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 41.53,
+   "fin": 41.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.95,
+   "fin": 42.13,
+   "corte": false
+  },
+  {
+   "texto": "internet.",
+   "inicio": 42.13,
+   "fin": 42.55,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 42.93,
+   "fin": 43.08,
+   "corte": false
+  },
+  {
+   "texto": "veces,",
+   "inicio": 43.08,
+   "fin": 43.44,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.44,
+   "fin": 43.77,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 43.77,
+   "fin": 44.13,
+   "corte": false
+  },
+  {
+   "texto": "defensa",
+   "inicio": 44.13,
+   "fin": 44.59,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 44.59,
+   "fin": 44.8,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 44.8,
+   "fin": 45.26,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 45.26,
+   "fin": 45.41,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 45.41,
+   "fin": 45.62,
+   "corte": false
+  },
+  {
+   "texto": "competidor.",
+   "inicio": 45.62,
+   "fin": 46.23,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuántas",
+   "inicio": 46.81,
+   "fin": 47.19,
+   "corte": false
+  },
+  {
+   "texto": "horas",
+   "inicio": 47.19,
+   "fin": 47.49,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 47.49,
+   "fin": 47.66,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 47.66,
+   "fin": 47.87,
+   "corte": false
+  },
+  {
+   "texto": "usas",
+   "inicio": 47.87,
+   "fin": 48.12,
+   "corte": false
+  },
+  {
+   "texto": "Instagram?",
+   "inicio": 48.12,
+   "fin": 48.93,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Instagram tenía 13 empleados cuando lo vendieron por 1.000 millones de dólares.",
+   "inicio": 0.0,
+   "fin": 4.54
+  },
+  {
+   "texto": "La app nació en 2010, creada por Kevin Systrom y Mike Krieger.",
+   "inicio": 4.88,
+   "fin": 9.02
+  },
+  {
+   "texto": "En su primer día, 25.000 personas se descargaron la aplicación.",
+   "inicio": 9.39,
+   "fin": 13.37
+  },
+  {
+   "texto": "En abril de 2012, Facebook la compró por 1.000 millones de dólares, entre dinero y acciones.",
+   "inicio": 13.81,
+   "fin": 19.47
+  },
+  {
+   "texto": "Mucha gente pensó que era una locura pagar tanto por una app de fotos con filtros.",
+   "inicio": 19.82,
+   "fin": 24.27
+  },
+  {
+   "texto": "Pero Mark Zuckerberg veía otra cosa: un rival que podía quitarle a los usuarios jóvenes.",
+   "inicio": 24.61,
+   "fin": 29.95
+  },
+  {
+   "texto": "Hoy Instagram tiene más de 2.000 millones de usuarios.",
+   "inicio": 30.35,
+   "fin": 33.62
+  },
+  {
+   "texto": "Y algunos analistas calculan que por sí sola valdría cientos de miles de millones.",
+   "inicio": 33.9,
+   "fin": 38.67
+  },
+  {
+   "texto": "Esa compra se considera una de las mejores de la historia de internet.",
+   "inicio": 39.0,
+   "fin": 42.55
+  },
+  {
+   "texto": "A veces, la mejor defensa es comprar a tu competidor.",
+   "inicio": 42.93,
+   "fin": 46.23
+  },
+  {
+   "texto": "¿Cuántas horas al día usas Instagram?",
+   "inicio": 46.81,
+   "fin": 48.93
+  }
+ ],
+ "duracion": 48.93,
+ "voz": "narraciones/instagram.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "13 empleados",
+    "y MIL millones"
+   ],
+   "resaltar": "MIL",
+   "img": {
+    "src": "ia/fd/camara-app.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Nace Instagram en",
+   "valor": 2010,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Systrom y Krieger",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/camara-app.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Descargas el primer día",
+   "valor": 25000,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "personas",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/movil-filtros.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Facebook la compra en",
+   "valor": 2012,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "por 1.000 millones de dólares",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/a-cheque-gigante.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/movil-filtros.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«¿Tanto por",
+   "sub": "fotos con filtros?»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/g-david-goliat.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Comprar al rival",
+   "sub": "antes de que crezca"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Usuarios hoy",
+   "valor": 2000,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " M",
+   "etiqueta": "millones",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/g-multitud-moviles.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/m-montana-billetes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cientos de miles",
+   "sub": "de millones"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una de las mejores",
+   "sub": "compras de internet"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/g-david-goliat.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Compra a tu",
+   "sub": "competidor"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuántas horas usas Instagram?"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Alaska por",
+   "5 CENTAVOS"
+  ],
+  "resaltar": "CENTAVOS",
+  "img": {
+   "src": "ia/fd/nevera-hielo.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Rusia vende Alaska en",
+  "valor": 1867,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "lejana y difícil de defender",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/a-mapa-antiguo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Precio total",
+  "valor": 7.2,
+  "decimales": 1,
+  "prefijo": "",
+  "sufijo": " M$",
+  "etiqueta": "millones de dólares",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/a-saco-dinero.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/nevera-hielo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«La nevera de Seward»",
+  "sub": "se burlaban"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-hielo-billetes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Una fortuna",
+  "sub": "por hielo»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/batea-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¡Oro en el Klondike!",
+  "sub": "miles de buscadores"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/torre-petroleo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Y luego…",
+  "sub": "petróleo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/torre-petroleo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Uno de los mayores",
+  "sub": "yacimientos de EE. UU."
+ },
+ {
+  "tipo": "comparar",
+  "frase": 8,
+  "titulo": "Precio de Alaska",
+  "a": {
+   "etiqueta": "En 1867",
+   "valor": "7,2 M$",
+   "altura": 0.25,
+   "color": "#4da3ff",
+   "img": "ia/s16/a-saco-dinero.png"
+  },
+  "b": {
+   "etiqueta": "Hoy",
+   "valor": "~150 M$",
+   "altura": 0.75,
+   "color": "#2ee59d",
+   "img": "ia/s16/m-montana-billetes.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Mala compra…",
+  "sub": "mejor inversión"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué compra salió genial?"
+ }
+]

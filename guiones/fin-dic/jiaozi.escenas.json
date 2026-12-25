@@ -1,0 +1,129 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El 1.er billete:",
+   "CHINA"
+  ],
+  "resaltar": "CHINA",
+  "img": {
+   "src": "ia/fd/jiaozi.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/monedas-hierro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sichuan, hace 1.000 años",
+  "sub": "monedas de hierro"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/comerciante-chino.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Kilos y kilos",
+  "sub": "de metal"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/jiaozi.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un papel",
+  "sub": "que demostraba tus monedas"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Billetes oficiales en",
+  "valor": 1024,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "dinastía Song: los jiaozi",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/jiaozi.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/imprenta-china.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Y descubrieron",
+  "sub": "que podían imprimir más"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/a-billete-encoge.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Perdieron valor"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/marco-polo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Marco Polo",
+  "sub": "asombrado"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Europa tardó más de",
+  "valor": 600,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "años en copiarlo",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/a-mapa-antiguo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/m-apreton-confianza.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un billete vale",
+  "sub": "la confianza en él"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Todavía pagas con billetes?"
+ }
+]

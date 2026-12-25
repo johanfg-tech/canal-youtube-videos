@@ -1,0 +1,1065 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Te",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "comerías",
+   "inicio": 0.19,
+   "fin": 0.65,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.65,
+   "fin": 0.84,
+   "corte": false
+  },
+  {
+   "texto": "dulce",
+   "inicio": 0.84,
+   "fin": 1.16,
+   "corte": false
+  },
+  {
+   "texto": "ahora,",
+   "inicio": 1.16,
+   "fin": 1.68,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 1.68,
+   "fin": 1.82,
+   "corte": false
+  },
+  {
+   "texto": "esperarías",
+   "inicio": 1.82,
+   "fin": 2.38,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 2.38,
+   "fin": 2.66,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 2.66,
+   "fin": 2.99,
+   "corte": false
+  },
+  {
+   "texto": "dos?",
+   "inicio": 2.99,
+   "fin": 3.22,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.73,
+   "fin": 3.9,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 3.9,
+   "fin": 4.12,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 4.12,
+   "fin": 4.38,
+   "corte": false
+  },
+  {
+   "texto": "sesenta",
+   "inicio": 4.38,
+   "fin": 4.77,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 4.77,
+   "fin": 4.9,
+   "corte": false
+  },
+  {
+   "texto": "setenta,",
+   "inicio": 4.9,
+   "fin": 5.3,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.3,
+   "fin": 5.47,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 5.47,
+   "fin": 5.64,
+   "corte": false
+  },
+  {
+   "texto": "Universidad",
+   "inicio": 5.65,
+   "fin": 6.21,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.21,
+   "fin": 6.39,
+   "corte": false
+  },
+  {
+   "texto": "Stanford,",
+   "inicio": 6.39,
+   "fin": 6.99,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 6.99,
+   "fin": 7.17,
+   "corte": false
+  },
+  {
+   "texto": "psicólogo",
+   "inicio": 7.17,
+   "fin": 7.65,
+   "corte": false
+  },
+  {
+   "texto": "Walter",
+   "inicio": 7.65,
+   "fin": 8.0,
+   "corte": false
+  },
+  {
+   "texto": "Mischel",
+   "inicio": 8.0,
+   "fin": 8.39,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 8.39,
+   "fin": 8.79,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.79,
+   "fin": 8.96,
+   "corte": false
+  },
+  {
+   "texto": "experimento",
+   "inicio": 8.96,
+   "fin": 9.53,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 9.53,
+   "fin": 9.75,
+   "corte": false
+  },
+  {
+   "texto": "niños.",
+   "inicio": 9.75,
+   "fin": 10.05,
+   "corte": true
+  },
+  {
+   "texto": "Les",
+   "inicio": 10.28,
+   "fin": 10.5,
+   "corte": false
+  },
+  {
+   "texto": "dejaba",
+   "inicio": 10.5,
+   "fin": 10.86,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 10.86,
+   "fin": 11.03,
+   "corte": false
+  },
+  {
+   "texto": "malvavisco",
+   "inicio": 11.03,
+   "fin": 11.56,
+   "corte": false
+  },
+  {
+   "texto": "delante",
+   "inicio": 11.56,
+   "fin": 11.96,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.96,
+   "fin": 12.09,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 12.09,
+   "fin": 12.31,
+   "corte": false
+  },
+  {
+   "texto": "decía:",
+   "inicio": 12.31,
+   "fin": 12.62,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 12.62,
+   "fin": 13.02,
+   "corte": false
+  },
+  {
+   "texto": "esperas",
+   "inicio": 13.02,
+   "fin": 13.41,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 13.41,
+   "fin": 13.68,
+   "corte": false
+  },
+  {
+   "texto": "15",
+   "inicio": 13.68,
+   "fin": 14.12,
+   "corte": false
+  },
+  {
+   "texto": "minutos",
+   "inicio": 14.12,
+   "fin": 14.52,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 14.52,
+   "fin": 14.74,
+   "corte": false
+  },
+  {
+   "texto": "comértelo,",
+   "inicio": 14.74,
+   "fin": 15.41,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 15.41,
+   "fin": 15.58,
+   "corte": false
+  },
+  {
+   "texto": "doy",
+   "inicio": 15.58,
+   "fin": 15.8,
+   "corte": false
+  },
+  {
+   "texto": "dos.",
+   "inicio": 15.8,
+   "fin": 16.02,
+   "corte": true
+  },
+  {
+   "texto": "Algunos",
+   "inicio": 16.37,
+   "fin": 16.75,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.76,
+   "fin": 16.92,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 16.93,
+   "fin": 17.09,
+   "corte": false
+  },
+  {
+   "texto": "comían",
+   "inicio": 17.1,
+   "fin": 17.43,
+   "corte": false
+  },
+  {
+   "texto": "enseguida.",
+   "inicio": 17.43,
+   "fin": 18.04,
+   "corte": true
+  },
+  {
+   "texto": "Otros",
+   "inicio": 18.27,
+   "fin": 18.59,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 18.59,
+   "fin": 18.78,
+   "corte": false
+  },
+  {
+   "texto": "tapaban",
+   "inicio": 18.78,
+   "fin": 19.19,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 19.19,
+   "fin": 19.42,
+   "corte": false
+  },
+  {
+   "texto": "ojos,",
+   "inicio": 19.42,
+   "fin": 19.69,
+   "corte": false
+  },
+  {
+   "texto": "cantaban",
+   "inicio": 19.69,
+   "fin": 20.15,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 20.15,
+   "fin": 20.28,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 20.29,
+   "fin": 20.47,
+   "corte": false
+  },
+  {
+   "texto": "sentaban",
+   "inicio": 20.47,
+   "fin": 20.92,
+   "corte": false
+  },
+  {
+   "texto": "encima",
+   "inicio": 20.93,
+   "fin": 21.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.29,
+   "fin": 21.47,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 21.47,
+   "fin": 21.7,
+   "corte": false
+  },
+  {
+   "texto": "manos",
+   "inicio": 21.7,
+   "fin": 22.02,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 22.02,
+   "fin": 22.3,
+   "corte": false
+  },
+  {
+   "texto": "aguantar.",
+   "inicio": 22.3,
+   "fin": 22.75,
+   "corte": true
+  },
+  {
+   "texto": "Años",
+   "inicio": 23.31,
+   "fin": 23.6,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 23.6,
+   "fin": 24.03,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 24.03,
+   "fin": 24.42,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.42,
+   "fin": 24.66,
+   "corte": false
+  },
+  {
+   "texto": "esperaron",
+   "inicio": 24.66,
+   "fin": 25.18,
+   "corte": false
+  },
+  {
+   "texto": "parecían",
+   "inicio": 25.19,
+   "fin": 25.66,
+   "corte": false
+  },
+  {
+   "texto": "tener,",
+   "inicio": 25.67,
+   "fin": 26.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.0,
+   "fin": 26.19,
+   "corte": false
+  },
+  {
+   "texto": "media,",
+   "inicio": 26.19,
+   "fin": 26.53,
+   "corte": false
+  },
+  {
+   "texto": "mejores",
+   "inicio": 26.53,
+   "fin": 26.96,
+   "corte": false
+  },
+  {
+   "texto": "resultados.",
+   "inicio": 26.96,
+   "fin": 27.54,
+   "corte": true
+  },
+  {
+   "texto": "Estudios",
+   "inicio": 27.76,
+   "fin": 28.19,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 28.19,
+   "fin": 28.41,
+   "corte": false
+  },
+  {
+   "texto": "recientes",
+   "inicio": 28.41,
+   "fin": 28.88,
+   "corte": false
+  },
+  {
+   "texto": "dicen",
+   "inicio": 28.88,
+   "fin": 29.18,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 29.19,
+   "fin": 29.4,
+   "corte": false
+  },
+  {
+   "texto": "influye",
+   "inicio": 29.4,
+   "fin": 29.79,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 29.79,
+   "fin": 30.09,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.09,
+   "fin": 30.26,
+   "corte": false
+  },
+  {
+   "texto": "entorno",
+   "inicio": 30.26,
+   "fin": 30.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.65,
+   "fin": 30.82,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 30.82,
+   "fin": 31.08,
+   "corte": false
+  },
+  {
+   "texto": "niño.",
+   "inicio": 31.08,
+   "fin": 31.34,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 31.51,
+   "fin": 31.79,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.8,
+   "fin": 31.98,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 31.98,
+   "fin": 32.26,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 32.26,
+   "fin": 32.59,
+   "corte": false
+  },
+  {
+   "texto": "siendo",
+   "inicio": 32.59,
+   "fin": 32.96,
+   "corte": false
+  },
+  {
+   "texto": "útil",
+   "inicio": 32.96,
+   "fin": 33.24,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 33.25,
+   "fin": 33.53,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.53,
+   "fin": 33.71,
+   "corte": false
+  },
+  {
+   "texto": "dinero:",
+   "inicio": 34.14,
+   "fin": 34.52,
+   "corte": false
+  },
+  {
+   "texto": "esperar",
+   "inicio": 34.52,
+   "fin": 34.94,
+   "corte": false
+  },
+  {
+   "texto": "suele",
+   "inicio": 34.94,
+   "fin": 35.27,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 35.27,
+   "fin": 35.59,
+   "corte": false
+  },
+  {
+   "texto": "premio.",
+   "inicio": 35.59,
+   "fin": 35.97,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 36.24,
+   "fin": 36.42,
+   "corte": false
+  },
+  {
+   "texto": "ahorro",
+   "inicio": 36.42,
+   "fin": 36.78,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 36.78,
+   "fin": 36.92,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 36.92,
+   "fin": 37.1,
+   "corte": false
+  },
+  {
+   "texto": "interés",
+   "inicio": 37.1,
+   "fin": 37.5,
+   "corte": false
+  },
+  {
+   "texto": "compuesto",
+   "inicio": 37.5,
+   "fin": 38.0,
+   "corte": false
+  },
+  {
+   "texto": "funcionan",
+   "inicio": 38.0,
+   "fin": 38.49,
+   "corte": false
+  },
+  {
+   "texto": "igual:",
+   "inicio": 38.49,
+   "fin": 39.14,
+   "corte": false
+  },
+  {
+   "texto": "renuncias",
+   "inicio": 39.15,
+   "fin": 39.64,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 39.64,
+   "fin": 39.77,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 39.77,
+   "fin": 40.04,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 40.04,
+   "fin": 40.41,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 40.41,
+   "fin": 40.68,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 40.68,
+   "fin": 40.99,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 40.99,
+   "fin": 41.22,
+   "corte": false
+  },
+  {
+   "texto": "mañana.",
+   "inicio": 41.22,
+   "fin": 41.58,
+   "corte": true
+  },
+  {
+   "texto": "Truco:",
+   "inicio": 42.09,
+   "fin": 42.38,
+   "corte": false
+  },
+  {
+   "texto": "igual",
+   "inicio": 42.39,
+   "fin": 42.9,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.9,
+   "fin": 43.11,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 43.11,
+   "fin": 43.32,
+   "corte": false
+  },
+  {
+   "texto": "niños",
+   "inicio": 43.32,
+   "fin": 43.61,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.61,
+   "fin": 43.81,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 43.81,
+   "fin": 43.98,
+   "corte": false
+  },
+  {
+   "texto": "tapaban",
+   "inicio": 43.98,
+   "fin": 44.35,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 44.35,
+   "fin": 44.56,
+   "corte": false
+  },
+  {
+   "texto": "ojos,",
+   "inicio": 44.56,
+   "fin": 45.12,
+   "corte": false
+  },
+  {
+   "texto": "pon",
+   "inicio": 45.12,
+   "fin": 45.32,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 45.33,
+   "fin": 45.49,
+   "corte": false
+  },
+  {
+   "texto": "ahorro",
+   "inicio": 45.49,
+   "fin": 45.82,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 45.82,
+   "fin": 46.11,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 46.11,
+   "fin": 46.28,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 46.28,
+   "fin": 46.44,
+   "corte": false
+  },
+  {
+   "texto": "veas.",
+   "inicio": 46.44,
+   "fin": 46.69,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 47.12,
+   "fin": 47.25,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 47.25,
+   "fin": 47.39,
+   "corte": false
+  },
+  {
+   "texto": "habrías",
+   "inicio": 47.39,
+   "fin": 47.69,
+   "corte": false
+  },
+  {
+   "texto": "comido",
+   "inicio": 47.69,
+   "fin": 47.97,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 47.97,
+   "fin": 48.1,
+   "corte": false
+  },
+  {
+   "texto": "malvavisco?",
+   "inicio": 48.1,
+   "fin": 48.51,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Te comerías un dulce ahora, o esperarías para tener dos?",
+   "inicio": 0.0,
+   "fin": 3.22
+  },
+  {
+   "texto": "En los años sesenta y setenta, en la Universidad de Stanford, el psicólogo Walter Mischel hizo un experimento con niños.",
+   "inicio": 3.73,
+   "fin": 10.05
+  },
+  {
+   "texto": "Les dejaba un malvavisco delante y les decía: si esperas unos 15 minutos sin comértelo, te doy dos.",
+   "inicio": 10.28,
+   "fin": 16.02
+  },
+  {
+   "texto": "Algunos se lo comían enseguida.",
+   "inicio": 16.37,
+   "fin": 18.04
+  },
+  {
+   "texto": "Otros se tapaban los ojos, cantaban o se sentaban encima de las manos para aguantar.",
+   "inicio": 18.27,
+   "fin": 22.75
+  },
+  {
+   "texto": "Años después, los que esperaron parecían tener, de media, mejores resultados.",
+   "inicio": 23.31,
+   "fin": 27.54
+  },
+  {
+   "texto": "Estudios más recientes dicen que influye mucho el entorno de cada niño.",
+   "inicio": 27.76,
+   "fin": 31.34
+  },
+  {
+   "texto": "Pero la idea sigue siendo útil para el dinero: esperar suele tener premio.",
+   "inicio": 31.51,
+   "fin": 35.97
+  },
+  {
+   "texto": "El ahorro y el interés compuesto funcionan igual: renuncias a algo hoy para tener más mañana.",
+   "inicio": 36.24,
+   "fin": 41.58
+  },
+  {
+   "texto": "Truco: igual que los niños que se tapaban los ojos, pon tu ahorro donde no lo veas.",
+   "inicio": 42.09,
+   "fin": 46.69
+  },
+  {
+   "texto": "¿Tú te habrías comido el malvavisco?",
+   "inicio": 47.12,
+   "fin": 48.51
+  }
+ ],
+ "duracion": 48.51,
+ "voz": "narraciones/malvavisco.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Uno AHORA",
+    "o dos después?"
+   ],
+   "resaltar": "AHORA",
+   "img": {
+    "src": "ia/fd/malvavisco-plato.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Stanford, años",
+   "valor": 1960,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Walter Mischel",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/m-universidad.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 2,
+   "titulo": "La oferta",
+   "a": {
+    "etiqueta": "Ahora",
+    "valor": "1",
+    "altura": 0.35,
+    "color": "#ff5d5d",
+    "img": "ia/fd/malvavisco-plato.png"
+   },
+   "b": {
+    "etiqueta": "En 15 min",
+    "valor": "2",
+    "altura": 0.7,
+    "color": "#2ee59d",
+    "img": "ia/fd/dos-malvaviscos.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/malvavisco-plato.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Algunos",
+   "sub": "se lo comían ya"
+  },
+  {
+   "tipo": "lista",
+   "frase": 4,
+   "titulo": "Trucos para aguantar",
+   "items": [
+    {
+     "texto": "Taparse los ojos",
+     "img": "ia/s16/k-cortina-oscura.png",
+     "en": 0.2
+    },
+    {
+     "texto": "Cantar",
+     "img": "ia/s24/notas-musicales.png",
+     "en": 1.6
+    },
+    {
+     "texto": "Sentarse en las manos",
+     "img": "ia/s16/c-hombre-alivio.png",
+     "en": 2.6
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los que esperaron",
+   "sub": "mejores resultados"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/a-familia-apretada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El entorno",
+   "sub": "también influye"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/dos-malvaviscos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Esperar",
+   "sub": "suele tener premio"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ahorro e interés",
+   "sub": "algo hoy, más mañana"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/caja-fuerte.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Truco:",
+   "sub": "ahorro donde no lo veas"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Te lo habrías comido?"
+  }
+ ]
+}

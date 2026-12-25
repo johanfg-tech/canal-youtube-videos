@@ -1,0 +1,908 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.22,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.23,
+   "fin": 0.45,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 0.45,
+   "fin": 0.85,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.86,
+   "fin": 1.03,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 1.04,
+   "fin": 1.44,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 1.44,
+   "fin": 1.71,
+   "corte": false
+  },
+  {
+   "texto": "nuevo",
+   "inicio": 1.71,
+   "fin": 2.02,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 2.02,
+   "fin": 2.2,
+   "corte": false
+  },
+  {
+   "texto": "dan",
+   "inicio": 2.2,
+   "fin": 2.43,
+   "corte": false
+  },
+  {
+   "texto": "ganas",
+   "inicio": 2.43,
+   "fin": 2.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.74,
+   "fin": 2.92,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 2.92,
+   "fin": 3.33,
+   "corte": false
+  },
+  {
+   "texto": "más?",
+   "inicio": 3.33,
+   "fin": 3.55,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 3.98,
+   "fin": 4.23,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 4.23,
+   "fin": 4.67,
+   "corte": false
+  },
+  {
+   "texto": "efecto",
+   "inicio": 4.67,
+   "fin": 5.17,
+   "corte": false
+  },
+  {
+   "texto": "Diderot.",
+   "inicio": 5.17,
+   "fin": 5.73,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 6.14,
+   "fin": 6.4,
+   "corte": false
+  },
+  {
+   "texto": "1769,",
+   "inicio": 6.4,
+   "fin": 7.15,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 7.15,
+   "fin": 7.41,
+   "corte": false
+  },
+  {
+   "texto": "filósofo",
+   "inicio": 7.41,
+   "fin": 8.04,
+   "corte": false
+  },
+  {
+   "texto": "francés",
+   "inicio": 8.04,
+   "fin": 8.61,
+   "corte": false
+  },
+  {
+   "texto": "Denis",
+   "inicio": 8.61,
+   "fin": 9.05,
+   "corte": false
+  },
+  {
+   "texto": "Diderot",
+   "inicio": 9.05,
+   "fin": 9.62,
+   "corte": false
+  },
+  {
+   "texto": "recibió",
+   "inicio": 9.62,
+   "fin": 10.18,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.19,
+   "fin": 10.44,
+   "corte": false
+  },
+  {
+   "texto": "regalo",
+   "inicio": 10.44,
+   "fin": 10.94,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.94,
+   "fin": 11.26,
+   "corte": false
+  },
+  {
+   "texto": "elegante",
+   "inicio": 11.26,
+   "fin": 11.89,
+   "corte": false
+  },
+  {
+   "texto": "bata",
+   "inicio": 11.89,
+   "fin": 12.27,
+   "corte": false
+  },
+  {
+   "texto": "roja.",
+   "inicio": 12.27,
+   "fin": 12.65,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 13.1,
+   "fin": 13.31,
+   "corte": false
+  },
+  {
+   "texto": "ponérsela,",
+   "inicio": 13.31,
+   "fin": 13.88,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 13.88,
+   "fin": 14.19,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 14.19,
+   "fin": 14.39,
+   "corte": false
+  },
+  {
+   "texto": "demás",
+   "inicio": 14.39,
+   "fin": 14.76,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.76,
+   "fin": 14.96,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 14.96,
+   "fin": 15.17,
+   "corte": false
+  },
+  {
+   "texto": "estudio",
+   "inicio": 15.17,
+   "fin": 15.64,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 15.64,
+   "fin": 15.84,
+   "corte": false
+  },
+  {
+   "texto": "pareció",
+   "inicio": 15.84,
+   "fin": 16.31,
+   "corte": false
+  },
+  {
+   "texto": "viejo",
+   "inicio": 16.31,
+   "fin": 16.67,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 16.67,
+   "fin": 16.82,
+   "corte": false
+  },
+  {
+   "texto": "feo.",
+   "inicio": 16.83,
+   "fin": 17.08,
+   "corte": true
+  },
+  {
+   "texto": "Cambió",
+   "inicio": 17.49,
+   "fin": 17.78,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 17.79,
+   "fin": 17.93,
+   "corte": false
+  },
+  {
+   "texto": "silla",
+   "inicio": 17.93,
+   "fin": 18.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.19,
+   "fin": 18.34,
+   "corte": false
+  },
+  {
+   "texto": "paja",
+   "inicio": 18.34,
+   "fin": 18.56,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 18.56,
+   "fin": 18.74,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.74,
+   "fin": 18.89,
+   "corte": false
+  },
+  {
+   "texto": "sillón",
+   "inicio": 18.89,
+   "fin": 19.18,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.19,
+   "fin": 19.33,
+   "corte": false
+  },
+  {
+   "texto": "cuero.",
+   "inicio": 19.33,
+   "fin": 19.59,
+   "corte": true
+  },
+  {
+   "texto": "Cambió",
+   "inicio": 19.97,
+   "fin": 20.31,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 20.31,
+   "fin": 20.48,
+   "corte": false
+  },
+  {
+   "texto": "escritorio",
+   "inicio": 20.48,
+   "fin": 20.99,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 20.99,
+   "fin": 21.21,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 21.21,
+   "fin": 21.42,
+   "corte": false
+  },
+  {
+   "texto": "mesa",
+   "inicio": 21.42,
+   "fin": 21.68,
+   "corte": false
+  },
+  {
+   "texto": "cara.",
+   "inicio": 21.68,
+   "fin": 21.93,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 22.3,
+   "fin": 22.48,
+   "corte": false
+  },
+  {
+   "texto": "así,",
+   "inicio": 22.48,
+   "fin": 22.77,
+   "corte": false
+  },
+  {
+   "texto": "cosa",
+   "inicio": 22.77,
+   "fin": 23.13,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 23.13,
+   "fin": 23.43,
+   "corte": false
+  },
+  {
+   "texto": "cosa,",
+   "inicio": 23.43,
+   "fin": 23.79,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 23.79,
+   "fin": 24.2,
+   "corte": false
+  },
+  {
+   "texto": "acabar",
+   "inicio": 24.2,
+   "fin": 24.68,
+   "corte": false
+  },
+  {
+   "texto": "endeudado.",
+   "inicio": 24.68,
+   "fin": 25.33,
+   "corte": true
+  },
+  {
+   "texto": "Él",
+   "inicio": 25.71,
+   "fin": 25.92,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 25.92,
+   "fin": 26.28,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 26.28,
+   "fin": 26.49,
+   "corte": false
+  },
+  {
+   "texto": "escribió:",
+   "inicio": 26.49,
+   "fin": 27.43,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 27.43,
+   "fin": 27.69,
+   "corte": false
+  },
+  {
+   "texto": "dueño",
+   "inicio": 27.69,
+   "fin": 28.05,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.05,
+   "fin": 28.26,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 28.26,
+   "fin": 28.47,
+   "corte": false
+  },
+  {
+   "texto": "vieja",
+   "inicio": 28.47,
+   "fin": 29.16,
+   "corte": false
+  },
+  {
+   "texto": "bata,",
+   "inicio": 29.16,
+   "fin": 29.47,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.47,
+   "fin": 29.62,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.62,
+   "fin": 29.83,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 29.83,
+   "fin": 30.4,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.4,
+   "fin": 30.61,
+   "corte": false
+  },
+  {
+   "texto": "esclavo",
+   "inicio": 30.61,
+   "fin": 31.07,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.07,
+   "fin": 31.84,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.84,
+   "fin": 32.05,
+   "corte": false
+  },
+  {
+   "texto": "nueva.",
+   "inicio": 32.05,
+   "fin": 32.41,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 32.8,
+   "fin": 33.02,
+   "corte": false
+  },
+  {
+   "texto": "pasa",
+   "inicio": 33.02,
+   "fin": 33.29,
+   "corte": false
+  },
+  {
+   "texto": "igual:",
+   "inicio": 33.3,
+   "fin": 33.61,
+   "corte": false
+  },
+  {
+   "texto": "compras",
+   "inicio": 33.61,
+   "fin": 34.02,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 34.02,
+   "fin": 34.2,
+   "corte": false
+  },
+  {
+   "texto": "móvil",
+   "inicio": 34.2,
+   "fin": 34.52,
+   "corte": false
+  },
+  {
+   "texto": "nuevo",
+   "inicio": 34.52,
+   "fin": 34.84,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.84,
+   "fin": 34.97,
+   "corte": false
+  },
+  {
+   "texto": "luego",
+   "inicio": 34.97,
+   "fin": 35.29,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 35.29,
+   "fin": 35.47,
+   "corte": false
+  },
+  {
+   "texto": "funda,",
+   "inicio": 35.47,
+   "fin": 35.79,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 35.79,
+   "fin": 36.02,
+   "corte": false
+  },
+  {
+   "texto": "audífonos,",
+   "inicio": 36.02,
+   "fin": 36.51,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 36.51,
+   "fin": 36.7,
+   "corte": false
+  },
+  {
+   "texto": "reloj…",
+   "inicio": 36.7,
+   "fin": 37.42,
+   "corte": false
+  },
+  {
+   "texto": "El",
+   "inicio": 37.42,
+   "fin": 37.6,
+   "corte": false
+  },
+  {
+   "texto": "truco:",
+   "inicio": 37.61,
+   "fin": 38.28,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 38.28,
+   "fin": 38.6,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.6,
+   "fin": 38.78,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 38.78,
+   "fin": 39.18,
+   "corte": false
+  },
+  {
+   "texto": "algo,",
+   "inicio": 39.19,
+   "fin": 39.46,
+   "corte": false
+  },
+  {
+   "texto": "pregúntate",
+   "inicio": 39.46,
+   "fin": 40.0,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 40.0,
+   "fin": 40.23,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 40.23,
+   "fin": 40.54,
+   "corte": false
+  },
+  {
+   "texto": "compras",
+   "inicio": 40.55,
+   "fin": 40.95,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 40.95,
+   "fin": 41.13,
+   "corte": false
+  },
+  {
+   "texto": "va",
+   "inicio": 41.14,
+   "fin": 41.32,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 41.32,
+   "fin": 41.45,
+   "corte": false
+  },
+  {
+   "texto": "pedir.",
+   "inicio": 41.45,
+   "fin": 41.77,
+   "corte": true
+  },
+  {
+   "texto": "¿Te",
+   "inicio": 42.25,
+   "fin": 42.41,
+   "corte": false
+  },
+  {
+   "texto": "ha",
+   "inicio": 42.41,
+   "fin": 42.58,
+   "corte": false
+  },
+  {
+   "texto": "pasado",
+   "inicio": 42.58,
+   "fin": 42.92,
+   "corte": false
+  },
+  {
+   "texto": "alguna",
+   "inicio": 42.92,
+   "fin": 43.26,
+   "corte": false
+  },
+  {
+   "texto": "vez?",
+   "inicio": 43.26,
+   "fin": 43.47,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué después de comprar algo nuevo te dan ganas de comprar más?",
+   "inicio": 0.0,
+   "fin": 3.55
+  },
+  {
+   "texto": "Se llama efecto Diderot.",
+   "inicio": 3.98,
+   "fin": 5.73
+  },
+  {
+   "texto": "En 1769, el filósofo francés Denis Diderot recibió de regalo una elegante bata roja.",
+   "inicio": 6.14,
+   "fin": 12.65
+  },
+  {
+   "texto": "Al ponérsela, todo lo demás en su estudio le pareció viejo y feo.",
+   "inicio": 13.1,
+   "fin": 17.08
+  },
+  {
+   "texto": "Cambió la silla de paja por un sillón de cuero.",
+   "inicio": 17.49,
+   "fin": 19.59
+  },
+  {
+   "texto": "Cambió su escritorio por una mesa cara.",
+   "inicio": 19.97,
+   "fin": 21.93
+  },
+  {
+   "texto": "Y así, cosa por cosa, hasta acabar endeudado.",
+   "inicio": 22.3,
+   "fin": 25.33
+  },
+  {
+   "texto": "Él mismo lo escribió: era dueño de su vieja bata, y se convirtió en esclavo de la nueva.",
+   "inicio": 25.71,
+   "fin": 32.41
+  },
+  {
+   "texto": "Hoy pasa igual: compras un móvil nuevo y luego la funda, los audífonos, el reloj… El truco: antes de comprar algo, pregúntate qué otras compras te va a pedir.",
+   "inicio": 32.8,
+   "fin": 41.77
+  },
+  {
+   "texto": "¿Te ha pasado alguna vez?",
+   "inicio": 42.25,
+   "fin": 43.47
+  }
+ ],
+ "duracion": 43.47,
+ "voz": "narraciones/diderot.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Compras algo…",
+    "y quieres MÁS"
+   ],
+   "resaltar": "MÁS",
+   "img": {
+    "src": "ia/fd/movil-accesorios.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/filosofo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Efecto Diderot"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Francia, año",
+   "valor": 1769,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "una bata roja de regalo",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/bata-roja.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/bata-roja.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Todo lo demás",
+   "sub": "le pareció viejo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/sillon-cuero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Silla de paja",
+   "sub": "→ sillón de cuero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/escritorio-lujo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Escritorio",
+   "sub": "→ mesa cara"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/g-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cosa por cosa…",
+   "sub": "hasta endeudarse"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/filosofo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Esclavo de la nueva»",
+   "sub": "Diderot, 1769"
+  },
+  {
+   "tipo": "lista",
+   "frase": 8,
+   "titulo": "Hoy pasa igual",
+   "items": [
+    {
+     "texto": "Móvil nuevo",
+     "img": "ia/fd/movil-camara.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Funda, audífonos, reloj…",
+     "img": "ia/fd/movil-accesorios.png",
+     "en": 2.2
+    },
+    {
+     "texto": "Pregúntate qué más te pedirá",
+     "img": "ia/s16/a-hombre-pensando.png",
+     "en": 5.5
+    }
+   ]
+  },
+  {
+   "tipo": "remate",
+   "frase": 9,
+   "pregunta": "¿Te ha pasado?"
+  }
+ ]
+}

@@ -1,0 +1,924 @@
+{
+ "palabras": [
+  {
+   "texto": "Con",
+   "inicio": 0.0,
+   "fin": 0.22,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta",
+   "inicio": 0.22,
+   "fin": 0.61,
+   "corte": false
+  },
+  {
+   "texto": "gastas",
+   "inicio": 0.61,
+   "fin": 0.96,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 0.96,
+   "fin": 1.17,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 1.18,
+   "fin": 1.39,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 1.39,
+   "fin": 1.61,
+   "corte": false
+  },
+  {
+   "texto": "efectivo,",
+   "inicio": 1.61,
+   "fin": 2.04,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 2.05,
+   "fin": 2.17,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 2.18,
+   "fin": 2.68,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 2.68,
+   "fin": 2.85,
+   "corte": false
+  },
+  {
+   "texto": "experimento",
+   "inicio": 2.85,
+   "fin": 3.41,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 3.42,
+   "fin": 3.63,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 3.63,
+   "fin": 3.81,
+   "corte": false
+  },
+  {
+   "texto": "demuestra.",
+   "inicio": 3.81,
+   "fin": 4.28,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 4.78,
+   "fin": 4.97,
+   "corte": false
+  },
+  {
+   "texto": "2001,",
+   "inicio": 4.97,
+   "fin": 5.57,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 5.57,
+   "fin": 5.82,
+   "corte": false
+  },
+  {
+   "texto": "profesores",
+   "inicio": 5.82,
+   "fin": 6.42,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 6.42,
+   "fin": 6.67,
+   "corte": false
+  },
+  {
+   "texto": "MIT,",
+   "inicio": 6.67,
+   "fin": 6.91,
+   "corte": false
+  },
+  {
+   "texto": "Prelec",
+   "inicio": 6.92,
+   "fin": 7.52,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 7.52,
+   "fin": 7.67,
+   "corte": false
+  },
+  {
+   "texto": "Simester,",
+   "inicio": 7.67,
+   "fin": 8.17,
+   "corte": false
+  },
+  {
+   "texto": "subastaron",
+   "inicio": 8.17,
+   "fin": 8.98,
+   "corte": false
+  },
+  {
+   "texto": "entradas",
+   "inicio": 8.98,
+   "fin": 9.48,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 9.48,
+   "fin": 9.78,
+   "corte": false
+  },
+  {
+   "texto": "ver",
+   "inicio": 9.78,
+   "fin": 10.03,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 10.03,
+   "fin": 10.18,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 10.18,
+   "fin": 10.43,
+   "corte": false
+  },
+  {
+   "texto": "Celtics",
+   "inicio": 10.43,
+   "fin": 10.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.88,
+   "fin": 11.07,
+   "corte": false
+  },
+  {
+   "texto": "Boston.",
+   "inicio": 11.07,
+   "fin": 11.47,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 11.89,
+   "fin": 12.01,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.02,
+   "fin": 12.18,
+   "corte": false
+  },
+  {
+   "texto": "mitad",
+   "inicio": 12.18,
+   "fin": 12.48,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 12.48,
+   "fin": 12.69,
+   "corte": false
+  },
+  {
+   "texto": "dijeron",
+   "inicio": 12.69,
+   "fin": 13.07,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 13.07,
+   "fin": 13.28,
+   "corte": false
+  },
+  {
+   "texto": "pagarían",
+   "inicio": 13.28,
+   "fin": 13.7,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 13.7,
+   "fin": 13.87,
+   "corte": false
+  },
+  {
+   "texto": "efectivo.",
+   "inicio": 13.87,
+   "fin": 14.29,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 14.65,
+   "fin": 14.78,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 14.78,
+   "fin": 14.95,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 14.95,
+   "fin": 15.2,
+   "corte": false
+  },
+  {
+   "texto": "mitad,",
+   "inicio": 15.2,
+   "fin": 15.5,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 15.5,
+   "fin": 15.9,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta.",
+   "inicio": 15.9,
+   "fin": 16.28,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 16.73,
+   "fin": 16.96,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.96,
+   "fin": 17.19,
+   "corte": false
+  },
+  {
+   "texto": "iban",
+   "inicio": 17.19,
+   "fin": 17.47,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.47,
+   "fin": 17.6,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 17.61,
+   "fin": 17.93,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 17.93,
+   "fin": 18.16,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta",
+   "inicio": 18.16,
+   "fin": 18.58,
+   "corte": false
+  },
+  {
+   "texto": "ofrecieron",
+   "inicio": 18.58,
+   "fin": 19.13,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 19.13,
+   "fin": 19.41,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 19.41,
+   "fin": 19.59,
+   "corte": false
+  },
+  {
+   "texto": "doble.",
+   "inicio": 19.59,
+   "fin": 19.92,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 20.38,
+   "fin": 20.57,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 20.57,
+   "fin": 20.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.82,
+   "fin": 21.01,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 21.02,
+   "fin": 21.26,
+   "corte": false
+  },
+  {
+   "texto": "pruebas,",
+   "inicio": 21.26,
+   "fin": 21.7,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.71,
+   "fin": 21.9,
+   "corte": false
+  },
+  {
+   "texto": "oferta",
+   "inicio": 21.9,
+   "fin": 22.3,
+   "corte": false
+  },
+  {
+   "texto": "media",
+   "inicio": 22.3,
+   "fin": 22.64,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 22.64,
+   "fin": 22.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.89,
+   "fin": 23.08,
+   "corte": false
+  },
+  {
+   "texto": "29",
+   "inicio": 23.08,
+   "fin": 23.58,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 23.58,
+   "fin": 24.02,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.02,
+   "fin": 24.22,
+   "corte": false
+  },
+  {
+   "texto": "efectivo…",
+   "inicio": 24.22,
+   "fin": 25.08,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.08,
+   "fin": 25.23,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.23,
+   "fin": 25.43,
+   "corte": false
+  },
+  {
+   "texto": "61",
+   "inicio": 25.43,
+   "fin": 25.92,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 25.92,
+   "fin": 26.17,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta.",
+   "inicio": 26.17,
+   "fin": 26.61,
+   "corte": true
+  },
+  {
+   "texto": "Pasa",
+   "inicio": 27.1,
+   "fin": 27.38,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 27.39,
+   "fin": 27.76,
+   "corte": false
+  },
+  {
+   "texto": "soltar",
+   "inicio": 27.77,
+   "fin": 28.14,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 28.14,
+   "fin": 28.62,
+   "corte": false
+  },
+  {
+   "texto": "duele,",
+   "inicio": 28.62,
+   "fin": 28.95,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 28.95,
+   "fin": 29.42,
+   "corte": false
+  },
+  {
+   "texto": "pasar",
+   "inicio": 29.43,
+   "fin": 29.76,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 29.76,
+   "fin": 29.99,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta",
+   "inicio": 30.0,
+   "fin": 30.42,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 30.42,
+   "fin": 30.85,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 30.85,
+   "fin": 31.04,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 31.04,
+   "fin": 31.23,
+   "corte": false
+  },
+  {
+   "texto": "siente.",
+   "inicio": 31.23,
+   "fin": 31.61,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 31.98,
+   "fin": 32.21,
+   "corte": false
+  },
+  {
+   "texto": "economistas",
+   "inicio": 32.21,
+   "fin": 32.81,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 32.81,
+   "fin": 32.99,
+   "corte": false
+  },
+  {
+   "texto": "llaman",
+   "inicio": 32.99,
+   "fin": 33.49,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.49,
+   "fin": 33.68,
+   "corte": false
+  },
+  {
+   "texto": "dolor",
+   "inicio": 33.68,
+   "fin": 34.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.0,
+   "fin": 34.18,
+   "corte": false
+  },
+  {
+   "texto": "pagar.",
+   "inicio": 34.18,
+   "fin": 34.51,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 35.02,
+   "fin": 35.18,
+   "corte": false
+  },
+  {
+   "texto": "truco:",
+   "inicio": 35.19,
+   "fin": 35.47,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 35.47,
+   "fin": 36.1,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 36.1,
+   "fin": 36.26,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 36.26,
+   "fin": 36.46,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 36.46,
+   "fin": 36.58,
+   "corte": false
+  },
+  {
+   "texto": "día,",
+   "inicio": 36.58,
+   "fin": 36.95,
+   "corte": false
+  },
+  {
+   "texto": "ponte",
+   "inicio": 36.95,
+   "fin": 37.23,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 37.23,
+   "fin": 37.39,
+   "corte": false
+  },
+  {
+   "texto": "presupuesto",
+   "inicio": 37.39,
+   "fin": 37.92,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 37.92,
+   "fin": 38.08,
+   "corte": false
+  },
+  {
+   "texto": "efectivo,",
+   "inicio": 38.08,
+   "fin": 38.72,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 38.72,
+   "fin": 38.84,
+   "corte": false
+  },
+  {
+   "texto": "revisa",
+   "inicio": 38.84,
+   "fin": 39.16,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 39.17,
+   "fin": 39.33,
+   "corte": false
+  },
+  {
+   "texto": "app",
+   "inicio": 39.33,
+   "fin": 39.53,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 39.53,
+   "fin": 39.73,
+   "corte": false
+  },
+  {
+   "texto": "banco",
+   "inicio": 39.73,
+   "fin": 40.01,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 40.01,
+   "fin": 40.25,
+   "corte": false
+  },
+  {
+   "texto": "noche.",
+   "inicio": 40.26,
+   "fin": 40.54,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 41.03,
+   "fin": 41.22,
+   "corte": false
+  },
+  {
+   "texto": "notas",
+   "inicio": 41.22,
+   "fin": 41.54,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 41.54,
+   "fin": 41.78,
+   "corte": false
+  },
+  {
+   "texto": "gastas",
+   "inicio": 41.78,
+   "fin": 42.15,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 42.15,
+   "fin": 42.38,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 42.38,
+   "fin": 42.62,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta?",
+   "inicio": 42.62,
+   "fin": 43.04,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Con tarjeta gastas más que con efectivo, y hay un experimento que lo demuestra.",
+   "inicio": 0.0,
+   "fin": 4.28
+  },
+  {
+   "texto": "En 2001, dos profesores del MIT, Prelec y Simester, subastaron entradas para ver a los Celtics de Boston.",
+   "inicio": 4.78,
+   "fin": 11.47
+  },
+  {
+   "texto": "A la mitad les dijeron que pagarían en efectivo.",
+   "inicio": 11.89,
+   "fin": 14.29
+  },
+  {
+   "texto": "A la otra mitad, con tarjeta.",
+   "inicio": 14.65,
+   "fin": 16.28
+  },
+  {
+   "texto": "Los que iban a pagar con tarjeta ofrecieron casi el doble.",
+   "inicio": 16.73,
+   "fin": 19.92
+  },
+  {
+   "texto": "En una de las pruebas, la oferta media fue de 29 dólares en efectivo… y de 61 con tarjeta.",
+   "inicio": 20.38,
+   "fin": 26.61
+  },
+  {
+   "texto": "Pasa porque soltar billetes duele, y pasar una tarjeta casi no se siente.",
+   "inicio": 27.1,
+   "fin": 31.61
+  },
+  {
+   "texto": "Los economistas lo llaman el dolor de pagar.",
+   "inicio": 31.98,
+   "fin": 34.51
+  },
+  {
+   "texto": "El truco: para el día a día, ponte un presupuesto en efectivo, o revisa la app del banco cada noche.",
+   "inicio": 35.02,
+   "fin": 40.54
+  },
+  {
+   "texto": "¿Tú notas que gastas más con tarjeta?",
+   "inicio": 41.03,
+   "fin": 43.04
+  }
+ ],
+ "duracion": 43.23,
+ "voz": "narraciones/tarjeta-efectivo.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Con tarjeta",
+    "gastas MÁS"
+   ],
+   "resaltar": "MÁS",
+   "img": {
+    "src": "ia/fd/pago-tarjeta.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/entradas-baloncesto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Subasta del MIT",
+   "sub": "Prelec y Simester, 2001"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Mitad: efectivo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/pago-tarjeta.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Mitad: tarjeta"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/pago-tarjeta.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Con tarjeta",
+   "sub": "ofrecieron casi el doble"
+  },
+  {
+   "tipo": "barras",
+   "frase": 5,
+   "titulo": "Oferta media",
+   "items": [
+    {
+     "etiqueta": "Efectivo",
+     "valor": 29,
+     "texto": "$29",
+     "color": "#4da3ff",
+     "img": "ia/s16/fajo.png"
+    },
+    {
+     "etiqueta": "Tarjeta",
+     "valor": 61,
+     "texto": "$61",
+     "color": "#ff5d5d",
+     "img": "ia/fd/pago-tarjeta.png"
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Soltar billetes duele",
+   "sub": "pasar la tarjeta, no"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/g-hombre-aterrado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El dolor de pagar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Presupuesto en efectivo",
+   "sub": "o revisa la app cada noche"
+  },
+  {
+   "tipo": "remate",
+   "frase": 9,
+   "pregunta": "¿Gastas más con tarjeta?"
+  }
+ ]
+}

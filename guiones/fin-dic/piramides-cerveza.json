@@ -1,0 +1,992 @@
+{
+ "palabras": [
+  {
+   "texto": "A",
+   "inicio": 0.0,
+   "fin": 0.14,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 0.14,
+   "fin": 0.37,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.37,
+   "fin": 0.6,
+   "corte": false
+  },
+  {
+   "texto": "construyeron",
+   "inicio": 0.6,
+   "fin": 1.24,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 1.24,
+   "fin": 1.47,
+   "corte": false
+  },
+  {
+   "texto": "pirámides",
+   "inicio": 1.47,
+   "fin": 1.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.98,
+   "fin": 2.16,
+   "corte": false
+  },
+  {
+   "texto": "Egipto",
+   "inicio": 2.16,
+   "fin": 2.53,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 2.53,
+   "fin": 2.76,
+   "corte": false
+  },
+  {
+   "texto": "pagaban,",
+   "inicio": 2.76,
+   "fin": 3.17,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.17,
+   "fin": 3.36,
+   "corte": false
+  },
+  {
+   "texto": "parte,",
+   "inicio": 3.36,
+   "fin": 3.81,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 3.81,
+   "fin": 4.04,
+   "corte": false
+  },
+  {
+   "texto": "cerveza.",
+   "inicio": 4.04,
+   "fin": 4.45,
+   "corte": true
+  },
+  {
+   "texto": "Durante",
+   "inicio": 4.76,
+   "fin": 5.16,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 5.16,
+   "fin": 5.46,
+   "corte": false
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 5.47,
+   "fin": 5.82,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 5.82,
+   "fin": 5.99,
+   "corte": false
+  },
+  {
+   "texto": "creyó",
+   "inicio": 5.99,
+   "fin": 6.3,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 6.3,
+   "fin": 6.52,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 6.52,
+   "fin": 6.74,
+   "corte": false
+  },
+  {
+   "texto": "pirámides",
+   "inicio": 6.74,
+   "fin": 7.22,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 7.22,
+   "fin": 7.44,
+   "corte": false
+  },
+  {
+   "texto": "construyeron",
+   "inicio": 7.44,
+   "fin": 8.05,
+   "corte": false
+  },
+  {
+   "texto": "esclavos.",
+   "inicio": 8.05,
+   "fin": 8.49,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 8.67,
+   "fin": 8.95,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 8.96,
+   "fin": 9.19,
+   "corte": false
+  },
+  {
+   "texto": "arqueólogos",
+   "inicio": 9.19,
+   "fin": 9.81,
+   "corte": false
+  },
+  {
+   "texto": "encontraron",
+   "inicio": 9.82,
+   "fin": 10.44,
+   "corte": false
+  },
+  {
+   "texto": "cerca",
+   "inicio": 10.44,
+   "fin": 10.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.77,
+   "fin": 10.96,
+   "corte": false
+  },
+  {
+   "texto": "Guiza",
+   "inicio": 10.96,
+   "fin": 11.29,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 11.3,
+   "fin": 11.49,
+   "corte": false
+  },
+  {
+   "texto": "poblado",
+   "inicio": 11.49,
+   "fin": 11.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.92,
+   "fin": 12.11,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 12.11,
+   "fin": 12.35,
+   "corte": false
+  },
+  {
+   "texto": "trabajadores,",
+   "inicio": 12.35,
+   "fin": 13.01,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 13.02,
+   "fin": 13.25,
+   "corte": false
+  },
+  {
+   "texto": "panaderías",
+   "inicio": 13.25,
+   "fin": 13.83,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.83,
+   "fin": 13.97,
+   "corte": false
+  },
+  {
+   "texto": "cervecerías.",
+   "inicio": 13.97,
+   "fin": 14.59,
+   "corte": true
+  },
+  {
+   "texto": "Muchos",
+   "inicio": 14.85,
+   "fin": 15.21,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 15.21,
+   "fin": 15.47,
+   "corte": false
+  },
+  {
+   "texto": "trabajadores",
+   "inicio": 15.47,
+   "fin": 16.1,
+   "corte": false
+  },
+  {
+   "texto": "pagados,",
+   "inicio": 16.1,
+   "fin": 16.5,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.5,
+   "fin": 16.72,
+   "corte": false
+  },
+  {
+   "texto": "vivían",
+   "inicio": 16.72,
+   "fin": 17.08,
+   "corte": false
+  },
+  {
+   "texto": "allí",
+   "inicio": 17.08,
+   "fin": 17.35,
+   "corte": false
+  },
+  {
+   "texto": "durante",
+   "inicio": 17.35,
+   "fin": 17.75,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 17.75,
+   "fin": 17.97,
+   "corte": false
+  },
+  {
+   "texto": "obras.",
+   "inicio": 17.98,
+   "fin": 18.29,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 18.61,
+   "fin": 18.79,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.79,
+   "fin": 18.97,
+   "corte": false
+  },
+  {
+   "texto": "antiguo",
+   "inicio": 18.97,
+   "fin": 19.38,
+   "corte": false
+  },
+  {
+   "texto": "Egipto",
+   "inicio": 19.38,
+   "fin": 19.75,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 19.75,
+   "fin": 19.93,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 19.93,
+   "fin": 20.25,
+   "corte": false
+  },
+  {
+   "texto": "monedas:",
+   "inicio": 20.25,
+   "fin": 20.66,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 20.66,
+   "fin": 21.11,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 21.11,
+   "fin": 21.47,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 21.47,
+   "fin": 21.7,
+   "corte": false
+  },
+  {
+   "texto": "comida.",
+   "inicio": 21.7,
+   "fin": 22.07,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 22.32,
+   "fin": 22.55,
+   "corte": false
+  },
+  {
+   "texto": "básico",
+   "inicio": 22.55,
+   "fin": 23.0,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 23.0,
+   "fin": 23.28,
+   "corte": false
+  },
+  {
+   "texto": "pan",
+   "inicio": 23.29,
+   "fin": 23.71,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.71,
+   "fin": 23.88,
+   "corte": false
+  },
+  {
+   "texto": "cerveza.",
+   "inicio": 23.88,
+   "fin": 24.39,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 24.7,
+   "fin": 24.87,
+   "corte": false
+  },
+  {
+   "texto": "calcula",
+   "inicio": 24.87,
+   "fin": 25.26,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 25.26,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 25.48,
+   "fin": 25.74,
+   "corte": false
+  },
+  {
+   "texto": "trabajador",
+   "inicio": 25.74,
+   "fin": 26.27,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 26.27,
+   "fin": 26.57,
+   "corte": false
+  },
+  {
+   "texto": "recibir",
+   "inicio": 26.57,
+   "fin": 26.96,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 26.96,
+   "fin": 27.23,
+   "corte": false
+  },
+  {
+   "texto": "4",
+   "inicio": 27.23,
+   "fin": 27.62,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 27.62,
+   "fin": 27.75,
+   "corte": false
+  },
+  {
+   "texto": "5",
+   "inicio": 27.75,
+   "fin": 28.14,
+   "corte": false
+  },
+  {
+   "texto": "litros",
+   "inicio": 28.14,
+   "fin": 28.49,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.49,
+   "fin": 28.67,
+   "corte": false
+  },
+  {
+   "texto": "cerveza",
+   "inicio": 28.67,
+   "fin": 29.06,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 29.06,
+   "fin": 29.23,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 29.23,
+   "fin": 29.45,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 29.72,
+   "fin": 29.93,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 29.93,
+   "fin": 30.14,
+   "corte": false
+  },
+  {
+   "texto": "cerveza",
+   "inicio": 30.14,
+   "fin": 30.53,
+   "corte": false
+  },
+  {
+   "texto": "espesa",
+   "inicio": 30.53,
+   "fin": 31.0,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.0,
+   "fin": 31.13,
+   "corte": false
+  },
+  {
+   "texto": "poco",
+   "inicio": 31.13,
+   "fin": 31.52,
+   "corte": false
+  },
+  {
+   "texto": "alcohólica,",
+   "inicio": 31.52,
+   "fin": 32.04,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 32.04,
+   "fin": 32.58,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 32.58,
+   "fin": 32.75,
+   "corte": false
+  },
+  {
+   "texto": "alimento,",
+   "inicio": 32.75,
+   "fin": 33.42,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 33.42,
+   "fin": 33.55,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 33.55,
+   "fin": 33.76,
+   "corte": false
+  },
+  {
+   "texto": "segura",
+   "inicio": 33.76,
+   "fin": 34.11,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.11,
+   "fin": 34.32,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.32,
+   "fin": 34.49,
+   "corte": false
+  },
+  {
+   "texto": "agua.",
+   "inicio": 34.49,
+   "fin": 34.75,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 35.07,
+   "fin": 35.3,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.3,
+   "fin": 35.54,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.54,
+   "fin": 35.73,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 35.73,
+   "fin": 36.1,
+   "corte": false
+  },
+  {
+   "texto": "sueldo",
+   "inicio": 36.11,
+   "fin": 36.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.48,
+   "fin": 36.67,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.67,
+   "fin": 36.86,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 36.86,
+   "fin": 37.33,
+   "corte": false
+  },
+  {
+   "texto": "fue,",
+   "inicio": 37.33,
+   "fin": 37.57,
+   "corte": false
+  },
+  {
+   "texto": "literalmente,",
+   "inicio": 37.57,
+   "fin": 38.23,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 38.23,
+   "fin": 38.66,
+   "corte": false
+  },
+  {
+   "texto": "comer",
+   "inicio": 38.66,
+   "fin": 38.99,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 39.0,
+   "fin": 39.14,
+   "corte": false
+  },
+  {
+   "texto": "beber.",
+   "inicio": 39.14,
+   "fin": 39.47,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 39.82,
+   "fin": 40.01,
+   "corte": false
+  },
+  {
+   "texto": "palabra",
+   "inicio": 40.01,
+   "fin": 40.42,
+   "corte": false
+  },
+  {
+   "texto": "salario",
+   "inicio": 40.42,
+   "fin": 40.83,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 40.83,
+   "fin": 41.24,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 41.25,
+   "fin": 41.57,
+   "corte": false
+  },
+  {
+   "texto": "historia:",
+   "inicio": 41.57,
+   "fin": 42.02,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 42.03,
+   "fin": 42.21,
+   "corte": false
+  },
+  {
+   "texto": "cree",
+   "inicio": 42.21,
+   "fin": 42.71,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.72,
+   "fin": 42.94,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 42.95,
+   "fin": 43.27,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 43.27,
+   "fin": 43.45,
+   "corte": false
+  },
+  {
+   "texto": "sal.",
+   "inicio": 43.45,
+   "fin": 43.68,
+   "corte": true
+  },
+  {
+   "texto": "¿Te",
+   "inicio": 44.04,
+   "fin": 44.19,
+   "corte": false
+  },
+  {
+   "texto": "gustaría",
+   "inicio": 44.19,
+   "fin": 44.56,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 44.56,
+   "fin": 44.74,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 44.74,
+   "fin": 44.89,
+   "corte": false
+  },
+  {
+   "texto": "pagaran",
+   "inicio": 44.89,
+   "fin": 45.22,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 45.22,
+   "fin": 45.36,
+   "corte": false
+  },
+  {
+   "texto": "comida?",
+   "inicio": 45.37,
+   "fin": 45.66,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "A los que construyeron las pirámides de Egipto les pagaban, en parte, con cerveza.",
+   "inicio": 0.0,
+   "fin": 4.45
+  },
+  {
+   "texto": "Durante mucho tiempo se creyó que las pirámides las construyeron esclavos.",
+   "inicio": 4.76,
+   "fin": 8.49
+  },
+  {
+   "texto": "Pero los arqueólogos encontraron cerca de Guiza el poblado de los trabajadores, con panaderías y cervecerías.",
+   "inicio": 8.67,
+   "fin": 14.59
+  },
+  {
+   "texto": "Muchos eran trabajadores pagados, que vivían allí durante las obras.",
+   "inicio": 14.85,
+   "fin": 18.29
+  },
+  {
+   "texto": "En el antiguo Egipto no había monedas: se pagaba con comida.",
+   "inicio": 18.61,
+   "fin": 22.07
+  },
+  {
+   "texto": "Lo básico era pan y cerveza.",
+   "inicio": 22.32,
+   "fin": 24.39
+  },
+  {
+   "texto": "Se calcula que cada trabajador podía recibir unos 4 o 5 litros de cerveza al día.",
+   "inicio": 24.7,
+   "fin": 29.45
+  },
+  {
+   "texto": "Era una cerveza espesa y poco alcohólica, casi un alimento, y más segura que el agua.",
+   "inicio": 29.72,
+   "fin": 34.75
+  },
+  {
+   "texto": "Así que el primer sueldo de la historia fue, literalmente, para comer y beber.",
+   "inicio": 35.07,
+   "fin": 39.47
+  },
+  {
+   "texto": "La palabra salario también tiene historia: se cree que viene de sal.",
+   "inicio": 39.82,
+   "fin": 43.68
+  },
+  {
+   "texto": "¿Te gustaría que te pagaran en comida?",
+   "inicio": 44.04,
+   "fin": 45.66
+  }
+ ],
+ "duracion": 45.79,
+ "voz": "narraciones/piramides-cerveza.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Les pagaban",
+    "con CERVEZA"
+   ],
+   "resaltar": "CERVEZA",
+   "img": {
+    "src": "ia/fd/piramides.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/piramides.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Esclavos?",
+   "sub": "eso se creía"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-familia-1900.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El poblado",
+   "sub": "de los trabajadores"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/piramides.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Trabajadores",
+   "sub": "pagados"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/trueque.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sin monedas",
+   "sub": "se pagaba con comida"
+  },
+  {
+   "tipo": "lista",
+   "frase": 5,
+   "titulo": "El sueldo básico",
+   "items": [
+    {
+     "texto": "Pan",
+     "img": "ia/fd/pan.png",
+     "en": 0.2
+    },
+    {
+     "texto": "Cerveza",
+     "img": "ia/fd/jarra-cerveza.png",
+     "en": 0.9
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Cerveza por trabajador",
+   "valor": 5,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " L",
+   "etiqueta": "litros al día (4 o 5)",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/jarra-cerveza.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/jarra-cerveza.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Espesa y suave",
+   "sub": "casi un alimento"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/jarra-cerveza.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El primer sueldo:",
+   "sub": "comer y beber"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/sarten.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Salario",
+   "sub": "¿viene de sal?"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Te pagarían en comida?"
+  }
+ ]
+}

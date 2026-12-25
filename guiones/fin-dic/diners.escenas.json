@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Nació por olvidar",
+   "la CARTERA"
+  ],
+  "resaltar": "CARTERA",
+  "img": {
+   "src": "ia/fd/cartera-olvidada.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/a-cafe-elegante.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nueva York, 1949",
+  "sub": "Frank McNamara"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/cuenta-restaurante.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Llegó la cuenta…",
+  "sub": "y no tenía cómo pagar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/tarjeta-carton.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Come ahora",
+  "sub": "paga después"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Nace Diners Club en",
+  "valor": 1950,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "el club de los comensales",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/tarjeta-carton.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "Al empezar",
+  "a": {
+   "etiqueta": "Socios",
+   "valor": "~200",
+   "altura": 0.9,
+   "color": "#4da3ff"
+  },
+  "b": {
+   "etiqueta": "Restaurantes",
+   "valor": "27",
+   "altura": 0.35,
+   "color": "#2ee59d"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/tarjeta-carton.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "De cartón",
+  "sub": "el restaurante pagaba comisión"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/pago-tarjeta.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Luego llegaron",
+  "sub": "Amex, Visa, Mastercard"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Leyenda?",
+  "sub": "dicen algunos historiadores"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/pago-tarjeta.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cambió cómo pagamos"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Lo sabías?"
+ }
+]

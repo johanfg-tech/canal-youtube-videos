@@ -1,0 +1,128 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El índice de",
+   "los CALZONCILLOS"
+  ],
+  "resaltar": "CALZONCILLOS",
+  "img": {
+   "src": "ia/fd/calzoncillos-tendedero.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/k-hombre-pensativo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una idea",
+  "sub": "sencilla"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/calzoncillos-tendedero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Algo que",
+  "sub": "casi nadie ve"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/calzoncillos-viejos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sin dinero:",
+  "sub": "se aguantan los viejos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/m-linea-sube.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ventas",
+  "sub": "muy estables"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-flecha-roja-cae.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si caen…",
+  "sub": "familias apretadas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-flecha-verde.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si suben…",
+  "sub": "recuperación"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 7,
+  "titulo": "Ventas en EE. UU.",
+  "a": {
+   "etiqueta": "Crisis 2008",
+   "valor": "caen",
+   "altura": 0.3,
+   "color": "#ff5d5d",
+   "img": "ia/fd/calzoncillos-viejos.png"
+  },
+  "b": {
+   "etiqueta": "2010",
+   "valor": "se recuperan",
+   "altura": 0.7,
+   "color": "#2ee59d",
+   "img": "ia/fd/calzoncillos-tendedero.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No es oficial…",
+  "sub": "pero muestra algo real"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/pintalabios.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Otro índice:",
+  "sub": "el pintalabios"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué dejas de comprar primero?"
+ }
+]

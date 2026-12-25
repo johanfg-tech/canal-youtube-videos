@@ -1,0 +1,146 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El dólar viene",
+   "de un VALLE checo"
+  ],
+  "resaltar": "VALLE",
+  "img": {
+   "src": "ia/fd/moneda-thaler.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/mina-plata.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Joachimsthal",
+  "sub": "minas de plata, siglo XVI"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/moneda-thaler.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Thaler»",
+  "sub": "por el valle"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-mapa-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un nombre",
+  "sub": "que viajó por Europa"
+ },
+ {
+  "tipo": "lista",
+  "frase": 4,
+  "titulo": "Así cambió",
+  "items": [
+   {
+    "texto": "Thaler",
+    "img": "ia/fd/moneda-thaler.png",
+    "enFrase": 4,
+    "mas": 0
+   },
+   {
+    "texto": "Daalder",
+    "img": "ia/fd/moneda-thaler.png",
+    "enFrase": 4,
+    "mas": 1.0
+   },
+   {
+    "texto": "Dollar",
+    "img": "ia/s16/billete-1.png",
+    "enFrase": 4,
+    "mas": 2.2
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/real-ocho.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El real de a ocho",
+  "sub": "el peso español"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/real-ocho.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Dólar español»"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Nace el dólar de EE. UU. en",
+  "valor": 1792,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "basado en el peso español",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/real-ocho.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/billete-1.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿De «pesos»",
+  "sub": "al símbolo $?"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 9,
+  "titulo": "El dólar",
+  "a": {
+   "etiqueta": "Nombre",
+   "valor": "checo",
+   "altura": 0.6,
+   "color": "#4da3ff",
+   "img": "ia/fd/moneda-thaler.png"
+  },
+  "b": {
+   "etiqueta": "Corazón",
+   "valor": "español",
+   "altura": 0.6,
+   "color": "#ffd23f",
+   "img": "ia/fd/real-ocho.png"
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Sabías sus raíces hispanas?"
+ }
+]

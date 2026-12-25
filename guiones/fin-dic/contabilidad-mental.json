@@ -1,0 +1,1048 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.13,
+   "fin": 0.33,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.33,
+   "fin": 0.54,
+   "corte": false
+  },
+  {
+   "texto": "gastas",
+   "inicio": 0.54,
+   "fin": 0.86,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 0.86,
+   "fin": 1.07,
+   "corte": false
+  },
+  {
+   "texto": "pensar",
+   "inicio": 1.07,
+   "fin": 1.39,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 1.39,
+   "fin": 1.56,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 1.56,
+   "fin": 1.88,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 1.88,
+   "fin": 2.09,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 2.09,
+   "fin": 2.25,
+   "corte": false
+  },
+  {
+   "texto": "encuentras,",
+   "inicio": 2.25,
+   "fin": 2.95,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 2.95,
+   "fin": 3.19,
+   "corte": false
+  },
+  {
+   "texto": "cuidas",
+   "inicio": 3.19,
+   "fin": 3.52,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 3.52,
+   "fin": 3.68,
+   "corte": false
+  },
+  {
+   "texto": "sueldo?",
+   "inicio": 3.68,
+   "fin": 4.01,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 4.54,
+   "fin": 4.75,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 4.75,
+   "fin": 5.36,
+   "corte": false
+  },
+  {
+   "texto": "Richard",
+   "inicio": 5.36,
+   "fin": 5.82,
+   "corte": false
+  },
+  {
+   "texto": "Thaler,",
+   "inicio": 5.82,
+   "fin": 6.4,
+   "corte": false
+  },
+  {
+   "texto": "premio",
+   "inicio": 6.4,
+   "fin": 6.81,
+   "corte": false
+  },
+  {
+   "texto": "Nobel",
+   "inicio": 6.81,
+   "fin": 7.17,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.17,
+   "fin": 7.37,
+   "corte": false
+  },
+  {
+   "texto": "2017,",
+   "inicio": 7.37,
+   "fin": 8.13,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 8.13,
+   "fin": 8.34,
+   "corte": false
+  },
+  {
+   "texto": "llamó",
+   "inicio": 8.34,
+   "fin": 8.84,
+   "corte": false
+  },
+  {
+   "texto": "contabilidad",
+   "inicio": 8.84,
+   "fin": 9.56,
+   "corte": false
+  },
+  {
+   "texto": "mental.",
+   "inicio": 9.56,
+   "fin": 9.96,
+   "corte": true
+  },
+  {
+   "texto": "Tratamos",
+   "inicio": 10.54,
+   "fin": 10.99,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 10.99,
+   "fin": 11.17,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 11.17,
+   "fin": 11.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.53,
+   "fin": 11.71,
+   "corte": false
+  },
+  {
+   "texto": "forma",
+   "inicio": 11.71,
+   "fin": 12.02,
+   "corte": false
+  },
+  {
+   "texto": "distinta",
+   "inicio": 12.02,
+   "fin": 12.47,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 12.47,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.78,
+   "fin": 12.96,
+   "corte": false
+  },
+  {
+   "texto": "dónde",
+   "inicio": 12.96,
+   "fin": 13.28,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 13.28,
+   "fin": 13.72,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 13.72,
+   "fin": 13.85,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 13.85,
+   "fin": 14.12,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 14.12,
+   "fin": 14.35,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 14.35,
+   "fin": 14.53,
+   "corte": false
+  },
+  {
+   "texto": "guardamos.",
+   "inicio": 14.53,
+   "fin": 15.02,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 15.38,
+   "fin": 15.54,
+   "corte": false
+  },
+  {
+   "texto": "ejemplo:",
+   "inicio": 15.54,
+   "fin": 16.39,
+   "corte": false
+  },
+  {
+   "texto": "imagina",
+   "inicio": 16.39,
+   "fin": 16.75,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.75,
+   "fin": 16.94,
+   "corte": false
+  },
+  {
+   "texto": "pierdes",
+   "inicio": 16.95,
+   "fin": 17.3,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 17.3,
+   "fin": 17.5,
+   "corte": false
+  },
+  {
+   "texto": "entrada",
+   "inicio": 17.5,
+   "fin": 17.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.86,
+   "fin": 18.02,
+   "corte": false
+  },
+  {
+   "texto": "cine",
+   "inicio": 18.02,
+   "fin": 18.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.26,
+   "fin": 18.42,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 18.42,
+   "fin": 18.81,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 18.82,
+   "fin": 19.17,
+   "corte": true
+  },
+  {
+   "texto": "Mucha",
+   "inicio": 19.56,
+   "fin": 19.86,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 19.86,
+   "fin": 20.16,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 20.16,
+   "fin": 20.33,
+   "corte": false
+  },
+  {
+   "texto": "compraría",
+   "inicio": 20.33,
+   "fin": 20.81,
+   "corte": false
+  },
+  {
+   "texto": "otra:",
+   "inicio": 20.81,
+   "fin": 21.07,
+   "corte": false
+  },
+  {
+   "texto": "siente",
+   "inicio": 21.07,
+   "fin": 21.76,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.76,
+   "fin": 21.97,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.97,
+   "fin": 22.15,
+   "corte": false
+  },
+  {
+   "texto": "película",
+   "inicio": 22.15,
+   "fin": 22.58,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 22.58,
+   "fin": 22.75,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 22.75,
+   "fin": 22.92,
+   "corte": false
+  },
+  {
+   "texto": "costaría",
+   "inicio": 22.92,
+   "fin": 23.35,
+   "corte": false
+  },
+  {
+   "texto": "20.",
+   "inicio": 23.35,
+   "fin": 23.78,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 24.22,
+   "fin": 24.46,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 24.46,
+   "fin": 24.62,
+   "corte": false
+  },
+  {
+   "texto": "pierdes",
+   "inicio": 24.63,
+   "fin": 24.99,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 24.99,
+   "fin": 25.15,
+   "corte": false
+  },
+  {
+   "texto": "billete",
+   "inicio": 25.16,
+   "fin": 25.52,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.52,
+   "fin": 25.68,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 25.69,
+   "fin": 26.09,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 26.09,
+   "fin": 26.46,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 26.46,
+   "fin": 26.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.75,
+   "fin": 26.91,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 26.91,
+   "fin": 27.27,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.28,
+   "fin": 27.44,
+   "corte": false
+  },
+  {
+   "texto": "entrada,",
+   "inicio": 27.44,
+   "fin": 28.03,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.03,
+   "fin": 28.2,
+   "corte": false
+  },
+  {
+   "texto": "mayoría",
+   "inicio": 28.2,
+   "fin": 28.56,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.56,
+   "fin": 28.73,
+   "corte": false
+  },
+  {
+   "texto": "compraría",
+   "inicio": 28.73,
+   "fin": 29.17,
+   "corte": false
+  },
+  {
+   "texto": "igual.",
+   "inicio": 29.17,
+   "fin": 29.46,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 29.91,
+   "fin": 30.07,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 30.07,
+   "fin": 30.26,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 30.27,
+   "fin": 30.46,
+   "corte": false
+  },
+  {
+   "texto": "casos",
+   "inicio": 30.46,
+   "fin": 30.74,
+   "corte": false
+  },
+  {
+   "texto": "pierdes",
+   "inicio": 30.74,
+   "fin": 31.23,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 31.23,
+   "fin": 31.39,
+   "corte": false
+  },
+  {
+   "texto": "mismo.",
+   "inicio": 31.39,
+   "fin": 31.67,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 32.14,
+   "fin": 32.35,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 32.36,
+   "fin": 32.57,
+   "corte": false
+  },
+  {
+   "texto": "gastamos",
+   "inicio": 32.57,
+   "fin": 33.01,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 33.01,
+   "fin": 33.18,
+   "corte": false
+  },
+  {
+   "texto": "reembolso",
+   "inicio": 33.18,
+   "fin": 33.66,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.66,
+   "fin": 33.83,
+   "corte": false
+  },
+  {
+   "texto": "impuestos",
+   "inicio": 33.84,
+   "fin": 34.31,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 34.31,
+   "fin": 34.44,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.44,
+   "fin": 34.62,
+   "corte": false
+  },
+  {
+   "texto": "aguinaldo",
+   "inicio": 34.62,
+   "fin": 35.1,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 35.1,
+   "fin": 35.36,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 35.36,
+   "fin": 35.53,
+   "corte": false
+  },
+  {
+   "texto": "fuera",
+   "inicio": 35.53,
+   "fin": 35.84,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 35.84,
+   "fin": 36.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.19,
+   "fin": 36.36,
+   "corte": false
+  },
+  {
+   "texto": "regalo.",
+   "inicio": 36.36,
+   "fin": 36.71,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 37.1,
+   "fin": 37.36,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 37.36,
+   "fin": 37.53,
+   "corte": false
+  },
+  {
+   "texto": "dólar",
+   "inicio": 37.53,
+   "fin": 37.95,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 37.95,
+   "fin": 38.12,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 38.13,
+   "fin": 38.3,
+   "corte": false
+  },
+  {
+   "texto": "dólar,",
+   "inicio": 38.3,
+   "fin": 38.8,
+   "corte": false
+  },
+  {
+   "texto": "venga",
+   "inicio": 38.81,
+   "fin": 39.1,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.11,
+   "fin": 39.28,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 39.28,
+   "fin": 39.57,
+   "corte": false
+  },
+  {
+   "texto": "venga.",
+   "inicio": 39.58,
+   "fin": 39.87,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 40.38,
+   "fin": 40.56,
+   "corte": false
+  },
+  {
+   "texto": "truco:",
+   "inicio": 40.56,
+   "fin": 40.87,
+   "corte": false
+  },
+  {
+   "texto": "decide",
+   "inicio": 40.87,
+   "fin": 41.64,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 41.65,
+   "fin": 41.87,
+   "corte": false
+  },
+  {
+   "texto": "harás",
+   "inicio": 41.87,
+   "fin": 42.18,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 42.18,
+   "fin": 42.4,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 42.4,
+   "fin": 42.58,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 42.58,
+   "fin": 42.93,
+   "corte": false
+  },
+  {
+   "texto": "extra",
+   "inicio": 42.93,
+   "fin": 43.24,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 43.24,
+   "fin": 43.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 43.71,
+   "fin": 43.88,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.88,
+   "fin": 44.1,
+   "corte": false
+  },
+  {
+   "texto": "llegue.",
+   "inicio": 44.1,
+   "fin": 44.46,
+   "corte": true
+  },
+  {
+   "texto": "¿En",
+   "inicio": 44.93,
+   "fin": 45.09,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 45.09,
+   "fin": 45.3,
+   "corte": false
+  },
+  {
+   "texto": "gastas",
+   "inicio": 45.3,
+   "fin": 45.62,
+   "corte": false
+  },
+  {
+   "texto": "tú",
+   "inicio": 45.62,
+   "fin": 45.79,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 45.79,
+   "fin": 45.95,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 45.95,
+   "fin": 46.28,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 46.28,
+   "fin": 46.48,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 46.48,
+   "fin": 46.64,
+   "corte": false
+  },
+  {
+   "texto": "cae",
+   "inicio": 46.65,
+   "fin": 46.85,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 46.85,
+   "fin": 47.01,
+   "corte": false
+  },
+  {
+   "texto": "sorpresa?",
+   "inicio": 47.01,
+   "fin": 47.65,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué gastas sin pensar el dinero que te encuentras, pero cuidas tu sueldo?",
+   "inicio": 0.13,
+   "fin": 4.01
+  },
+  {
+   "texto": "El economista Richard Thaler, premio Nobel en 2017, lo llamó contabilidad mental.",
+   "inicio": 4.54,
+   "fin": 9.96
+  },
+  {
+   "texto": "Tratamos el dinero de forma distinta según de dónde viene o para qué lo guardamos.",
+   "inicio": 10.54,
+   "fin": 15.02
+  },
+  {
+   "texto": "Un ejemplo: imagina que pierdes una entrada de cine de 10 dólares.",
+   "inicio": 15.38,
+   "fin": 19.17
+  },
+  {
+   "texto": "Mucha gente no compraría otra: siente que la película ya le costaría 20.",
+   "inicio": 19.56,
+   "fin": 23.78
+  },
+  {
+   "texto": "Pero si pierdes un billete de 10 dólares antes de comprar la entrada, la mayoría la compraría igual.",
+   "inicio": 24.22,
+   "fin": 29.46
+  },
+  {
+   "texto": "En los dos casos pierdes lo mismo.",
+   "inicio": 29.91,
+   "fin": 31.67
+  },
+  {
+   "texto": "Por eso gastamos el reembolso de impuestos o el aguinaldo como si fuera dinero de regalo.",
+   "inicio": 32.14,
+   "fin": 36.71
+  },
+  {
+   "texto": "Pero un dólar es un dólar, venga de donde venga.",
+   "inicio": 37.1,
+   "fin": 39.87
+  },
+  {
+   "texto": "El truco: decide qué harás con el dinero extra antes de que llegue.",
+   "inicio": 40.38,
+   "fin": 44.46
+  },
+  {
+   "texto": "¿En qué gastas tú el dinero que te cae de sorpresa?",
+   "inicio": 44.93,
+   "fin": 47.65
+  }
+ ],
+ "duracion": 47.65,
+ "voz": "narraciones/contabilidad-mental.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Dinero hallado",
+    "se GASTA rápido"
+   ],
+   "resaltar": "GASTA",
+   "img": {
+    "src": "ia/fd/billete-hallado.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Richard Thaler, Nobel",
+   "valor": 2017,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "contabilidad mental",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/m-universidad.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/sobres-colores.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cada dinero",
+   "sub": "en su «sobre»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/entrada-cine.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pierdes la entrada",
+   "sub": "de 10 dólares"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/entrada-cine.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Ahora me costaría",
+   "sub": "20 dólares»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/billete-hallado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pierdes 10 dólares…",
+   "sub": "y compras igual"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 6,
+   "titulo": "Pierdes lo mismo",
+   "a": {
+    "etiqueta": "Entrada",
+    "valor": "10 $",
+    "altura": 0.5,
+    "color": "#ff5d5d",
+    "img": "ia/fd/entrada-cine.png"
+   },
+   "b": {
+    "etiqueta": "Billete",
+    "valor": "10 $",
+    "altura": 0.5,
+    "color": "#ff5d5d",
+    "img": "ia/fd/billete-hallado.png"
+   }
+  },
+  {
+   "tipo": "lista",
+   "frase": 7,
+   "titulo": "«Dinero de regalo»",
+   "items": [
+    {
+     "texto": "Reembolso de impuestos",
+     "img": "ia/s16/sobre-dinero.png",
+     "en": 0.4
+    },
+    {
+     "texto": "Aguinaldo",
+     "img": "ia/fd/sobre-rojo.png",
+     "en": 2.2
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/billete-1.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un dólar",
+   "sub": "es un dólar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/sobres-colores.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Truco:",
+   "sub": "decide antes de que llegue"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿En qué gastas el dinero sorpresa?"
+  }
+ ]
+}

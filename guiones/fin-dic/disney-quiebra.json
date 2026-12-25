@@ -1,0 +1,907 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "primera",
+   "inicio": 0.19,
+   "fin": 0.63,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 0.63,
+   "fin": 1.07,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.07,
+   "fin": 1.26,
+   "corte": false
+  },
+  {
+   "texto": "Walt",
+   "inicio": 1.26,
+   "fin": 1.55,
+   "corte": false
+  },
+  {
+   "texto": "Disney",
+   "inicio": 1.55,
+   "fin": 2.08,
+   "corte": false
+  },
+  {
+   "texto": "quebró.",
+   "inicio": 2.09,
+   "fin": 2.47,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 2.87,
+   "fin": 3.08,
+   "corte": false
+  },
+  {
+   "texto": "1921,",
+   "inicio": 3.08,
+   "fin": 3.7,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 3.7,
+   "fin": 3.96,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 3.96,
+   "fin": 4.27,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 4.27,
+   "fin": 4.79,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 4.79,
+   "fin": 5.1,
+   "corte": false
+  },
+  {
+   "texto": "Walt",
+   "inicio": 5.1,
+   "fin": 5.41,
+   "corte": false
+  },
+  {
+   "texto": "Disney",
+   "inicio": 5.41,
+   "fin": 5.98,
+   "corte": false
+  },
+  {
+   "texto": "fundó",
+   "inicio": 5.98,
+   "fin": 6.34,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 6.35,
+   "fin": 6.55,
+   "corte": false
+  },
+  {
+   "texto": "Kansas",
+   "inicio": 6.55,
+   "fin": 6.97,
+   "corte": false
+  },
+  {
+   "texto": "City",
+   "inicio": 6.97,
+   "fin": 7.28,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 7.28,
+   "fin": 7.48,
+   "corte": false
+  },
+  {
+   "texto": "estudio",
+   "inicio": 7.49,
+   "fin": 7.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.95,
+   "fin": 8.16,
+   "corte": false
+  },
+  {
+   "texto": "dibujos",
+   "inicio": 8.16,
+   "fin": 8.62,
+   "corte": false
+  },
+  {
+   "texto": "animados",
+   "inicio": 8.63,
+   "fin": 9.14,
+   "corte": false
+  },
+  {
+   "texto": "llamado",
+   "inicio": 9.14,
+   "fin": 9.61,
+   "corte": false
+  },
+  {
+   "texto": "Laugh-O-Gram.",
+   "inicio": 9.61,
+   "fin": 10.23,
+   "corte": true
+  },
+  {
+   "texto": "Firmó",
+   "inicio": 10.35,
+   "fin": 10.69,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 10.69,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "contrato",
+   "inicio": 11.16,
+   "fin": 11.63,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 11.64,
+   "fin": 11.92,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 11.92,
+   "fin": 12.3,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 12.3,
+   "fin": 12.54,
+   "corte": false
+  },
+  {
+   "texto": "cortos",
+   "inicio": 12.54,
+   "fin": 12.91,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 12.92,
+   "fin": 13.06,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 13.06,
+   "fin": 13.29,
+   "corte": false
+  },
+  {
+   "texto": "distribuidora.",
+   "inicio": 13.29,
+   "fin": 14.0,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 14.18,
+   "fin": 14.57,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 14.57,
+   "fin": 14.75,
+   "corte": false
+  },
+  {
+   "texto": "distribuidora",
+   "inicio": 14.75,
+   "fin": 15.42,
+   "corte": false
+  },
+  {
+   "texto": "quebró",
+   "inicio": 15.42,
+   "fin": 15.78,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 15.78,
+   "fin": 16.09,
+   "corte": false
+  },
+  {
+   "texto": "nunca",
+   "inicio": 16.09,
+   "fin": 16.4,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 16.41,
+   "fin": 16.58,
+   "corte": false
+  },
+  {
+   "texto": "pagó",
+   "inicio": 16.58,
+   "fin": 16.85,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 16.85,
+   "fin": 17.03,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 17.03,
+   "fin": 17.25,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 17.25,
+   "fin": 17.43,
+   "corte": false
+  },
+  {
+   "texto": "debía.",
+   "inicio": 17.43,
+   "fin": 17.74,
+   "corte": true
+  },
+  {
+   "texto": "Sin",
+   "inicio": 18.2,
+   "fin": 18.44,
+   "corte": false
+  },
+  {
+   "texto": "dinero,",
+   "inicio": 18.44,
+   "fin": 18.95,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.95,
+   "fin": 19.15,
+   "corte": false
+  },
+  {
+   "texto": "estudio",
+   "inicio": 19.15,
+   "fin": 19.58,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 19.58,
+   "fin": 19.78,
+   "corte": false
+  },
+  {
+   "texto": "pudo",
+   "inicio": 19.78,
+   "fin": 20.07,
+   "corte": false
+  },
+  {
+   "texto": "seguir.",
+   "inicio": 20.07,
+   "fin": 20.46,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 20.76,
+   "fin": 21.02,
+   "corte": false
+  },
+  {
+   "texto": "1923,",
+   "inicio": 21.02,
+   "fin": 21.81,
+   "corte": false
+  },
+  {
+   "texto": "Laugh-O-Gram",
+   "inicio": 21.81,
+   "fin": 22.73,
+   "corte": false
+  },
+  {
+   "texto": "entró",
+   "inicio": 22.73,
+   "fin": 23.18,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 23.19,
+   "fin": 23.45,
+   "corte": false
+  },
+  {
+   "texto": "bancarrota.",
+   "inicio": 23.45,
+   "fin": 24.23,
+   "corte": true
+  },
+  {
+   "texto": "Walt",
+   "inicio": 24.53,
+   "fin": 24.81,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 24.82,
+   "fin": 25.19,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 25.19,
+   "fin": 25.38,
+   "corte": false
+  },
+  {
+   "texto": "cámara",
+   "inicio": 25.38,
+   "fin": 25.75,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.76,
+   "fin": 25.9,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 25.9,
+   "fin": 26.08,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 26.08,
+   "fin": 26.32,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 26.32,
+   "fin": 26.46,
+   "corte": false
+  },
+  {
+   "texto": "Hollywood",
+   "inicio": 26.46,
+   "fin": 26.98,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 26.98,
+   "fin": 27.21,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 27.21,
+   "fin": 27.45,
+   "corte": false
+  },
+  {
+   "texto": "poco",
+   "inicio": 27.45,
+   "fin": 27.73,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 27.73,
+   "fin": 28.1,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 28.11,
+   "fin": 28.25,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 28.25,
+   "fin": 28.48,
+   "corte": false
+  },
+  {
+   "texto": "película",
+   "inicio": 28.48,
+   "fin": 28.95,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 28.95,
+   "fin": 29.19,
+   "corte": false
+  },
+  {
+   "texto": "terminar.",
+   "inicio": 29.19,
+   "fin": 29.66,
+   "corte": true
+  },
+  {
+   "texto": "Allí",
+   "inicio": 29.94,
+   "fin": 30.22,
+   "corte": false
+  },
+  {
+   "texto": "fundó",
+   "inicio": 30.22,
+   "fin": 30.55,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 30.55,
+   "fin": 30.79,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 30.79,
+   "fin": 30.98,
+   "corte": false
+  },
+  {
+   "texto": "hermano",
+   "inicio": 30.98,
+   "fin": 31.4,
+   "corte": false
+  },
+  {
+   "texto": "Roy",
+   "inicio": 31.4,
+   "fin": 31.63,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 31.63,
+   "fin": 31.82,
+   "corte": false
+  },
+  {
+   "texto": "nuevo",
+   "inicio": 31.82,
+   "fin": 32.15,
+   "corte": false
+  },
+  {
+   "texto": "estudio.",
+   "inicio": 32.15,
+   "fin": 32.57,
+   "corte": true
+  },
+  {
+   "texto": "Ese",
+   "inicio": 32.83,
+   "fin": 33.06,
+   "corte": false
+  },
+  {
+   "texto": "estudio",
+   "inicio": 33.06,
+   "fin": 33.47,
+   "corte": false
+  },
+  {
+   "texto": "acabaría",
+   "inicio": 33.47,
+   "fin": 33.92,
+   "corte": false
+  },
+  {
+   "texto": "convirtiéndose",
+   "inicio": 33.92,
+   "fin": 34.65,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 34.65,
+   "fin": 34.83,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 34.83,
+   "fin": 35.06,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.06,
+   "fin": 35.24,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 35.24,
+   "fin": 35.47,
+   "corte": false
+  },
+  {
+   "texto": "empresas",
+   "inicio": 35.47,
+   "fin": 35.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.93,
+   "fin": 36.11,
+   "corte": false
+  },
+  {
+   "texto": "entretenimiento",
+   "inicio": 36.11,
+   "fin": 36.88,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 36.88,
+   "fin": 37.11,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 37.11,
+   "fin": 37.52,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 37.52,
+   "fin": 37.75,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 37.75,
+   "fin": 38.06,
+   "corte": true
+  },
+  {
+   "texto": "Fracasar",
+   "inicio": 38.31,
+   "fin": 38.86,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 38.86,
+   "fin": 39.13,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 39.13,
+   "fin": 39.4,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 39.4,
+   "fin": 39.62,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 39.62,
+   "fin": 40.21,
+   "corte": false
+  },
+  {
+   "texto": "fracasar",
+   "inicio": 40.21,
+   "fin": 40.76,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 40.76,
+   "fin": 41.08,
+   "corte": false
+  },
+  {
+   "texto": "siempre.",
+   "inicio": 41.08,
+   "fin": 41.57,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 41.83,
+   "fin": 42.03,
+   "corte": false
+  },
+  {
+   "texto": "harías",
+   "inicio": 42.03,
+   "fin": 42.35,
+   "corte": false
+  },
+  {
+   "texto": "tú",
+   "inicio": 42.35,
+   "fin": 42.5,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 42.51,
+   "fin": 42.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.86,
+   "fin": 43.02,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 43.02,
+   "fin": 43.18,
+   "corte": false
+  },
+  {
+   "texto": "fracaso",
+   "inicio": 43.18,
+   "fin": 43.54,
+   "corte": false
+  },
+  {
+   "texto": "así?",
+   "inicio": 43.54,
+   "fin": 43.73,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La primera empresa de Walt Disney quebró.",
+   "inicio": 0.0,
+   "fin": 2.47
+  },
+  {
+   "texto": "En 1921, con solo 20 años, Walt Disney fundó en Kansas City un estudio de dibujos animados llamado Laugh-O-Gram.",
+   "inicio": 2.87,
+   "fin": 10.23
+  },
+  {
+   "texto": "Firmó un contrato para vender sus cortos a una distribuidora.",
+   "inicio": 10.35,
+   "fin": 14.0
+  },
+  {
+   "texto": "Pero la distribuidora quebró y nunca le pagó lo que le debía.",
+   "inicio": 14.18,
+   "fin": 17.74
+  },
+  {
+   "texto": "Sin dinero, el estudio no pudo seguir.",
+   "inicio": 18.2,
+   "fin": 20.46
+  },
+  {
+   "texto": "En 1923, Laugh-O-Gram entró en bancarrota.",
+   "inicio": 20.76,
+   "fin": 24.23
+  },
+  {
+   "texto": "Walt vendió su cámara y se fue a Hollywood con muy poco dinero y una película sin terminar.",
+   "inicio": 24.53,
+   "fin": 29.66
+  },
+  {
+   "texto": "Allí fundó con su hermano Roy un nuevo estudio.",
+   "inicio": 29.94,
+   "fin": 32.57
+  },
+  {
+   "texto": "Ese estudio acabaría convirtiéndose en una de las empresas de entretenimiento más grandes del mundo.",
+   "inicio": 32.83,
+   "fin": 38.06
+  },
+  {
+   "texto": "Fracasar una vez no significa fracasar para siempre.",
+   "inicio": 38.31,
+   "fin": 41.57
+  },
+  {
+   "texto": "¿Qué harías tú después de un fracaso así?",
+   "inicio": 41.83,
+   "fin": 43.73
+  }
+ ],
+ "duracion": 43.89,
+ "voz": "narraciones/disney-quiebra.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La primera empresa",
+    "de Disney QUEBRÓ"
+   ],
+   "resaltar": "QUEBRÓ",
+   "img": {
+    "src": "ia/fd/mesa-animacion.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Kansas City,",
+   "valor": 1921,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Laugh-O-Gram, con 20 años",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/mesa-animacion.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/contrato.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Contrato",
+   "sub": "con una distribuidora"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/m-sombrero-vacio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Quebró",
+   "sub": "y no le pagó"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sin dinero",
+   "sub": "sin estudio"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Bancarrota en",
+   "valor": 1923,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Laugh-O-Gram",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/banco-roto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/maleta-vieja.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Vende su cámara",
+   "sub": "rumbo a Hollywood"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/camara-cine-antigua.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nuevo estudio",
+   "sub": "con su hermano Roy"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-cohete-sube.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un gigante",
+   "sub": "del entretenimiento"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-planta-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un fracaso",
+   "sub": "no es para siempre"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué harías tras un fracaso?"
+  }
+ ]
+}

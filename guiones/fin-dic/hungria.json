@@ -1,0 +1,931 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "peor",
+   "inicio": 0.19,
+   "fin": 0.47,
+   "corte": false
+  },
+  {
+   "texto": "inflación",
+   "inicio": 0.47,
+   "fin": 0.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.99,
+   "fin": 1.17,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.17,
+   "fin": 1.36,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 1.36,
+   "fin": 1.83,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 1.83,
+   "fin": 2.02,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 2.02,
+   "fin": 2.25,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 2.25,
+   "fin": 2.44,
+   "corte": false
+  },
+  {
+   "texto": "Venezuela",
+   "inicio": 2.44,
+   "fin": 2.95,
+   "corte": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 2.95,
+   "fin": 3.14,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.14,
+   "fin": 3.33,
+   "corte": false
+  },
+  {
+   "texto": "Zimbabue.",
+   "inicio": 3.33,
+   "fin": 3.8,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 4.21,
+   "fin": 4.65,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 4.65,
+   "fin": 5.0,
+   "corte": false
+  },
+  {
+   "texto": "Hungría,",
+   "inicio": 5.01,
+   "fin": 6.06,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 6.06,
+   "fin": 6.41,
+   "corte": false
+  },
+  {
+   "texto": "1946.",
+   "inicio": 6.41,
+   "fin": 7.48,
+   "corte": true
+  },
+  {
+   "texto": "Tras",
+   "inicio": 7.99,
+   "fin": 8.27,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 8.27,
+   "fin": 8.46,
+   "corte": false
+  },
+  {
+   "texto": "Segunda",
+   "inicio": 8.46,
+   "fin": 8.88,
+   "corte": false
+  },
+  {
+   "texto": "Guerra",
+   "inicio": 8.88,
+   "fin": 9.26,
+   "corte": false
+  },
+  {
+   "texto": "Mundial,",
+   "inicio": 9.26,
+   "fin": 9.8,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 9.8,
+   "fin": 9.99,
+   "corte": false
+  },
+  {
+   "texto": "país",
+   "inicio": 9.99,
+   "fin": 10.27,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 10.27,
+   "fin": 10.65,
+   "corte": false
+  },
+  {
+   "texto": "destruido",
+   "inicio": 10.65,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.16,
+   "fin": 11.53,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 11.53,
+   "fin": 11.72,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 11.72,
+   "fin": 12.19,
+   "corte": false
+  },
+  {
+   "texto": "imprimía",
+   "inicio": 12.19,
+   "fin": 12.66,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 12.66,
+   "fin": 13.03,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 13.03,
+   "fin": 13.27,
+   "corte": false
+  },
+  {
+   "texto": "parar.",
+   "inicio": 13.27,
+   "fin": 13.59,
+   "corte": true
+  },
+  {
+   "texto": "Hubo",
+   "inicio": 14.15,
+   "fin": 14.4,
+   "corte": false
+  },
+  {
+   "texto": "momentos",
+   "inicio": 14.4,
+   "fin": 14.83,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.83,
+   "fin": 15.0,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.01,
+   "fin": 15.22,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 15.22,
+   "fin": 15.43,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 15.43,
+   "fin": 15.82,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 15.82,
+   "fin": 15.99,
+   "corte": false
+  },
+  {
+   "texto": "duplicaban",
+   "inicio": 15.99,
+   "fin": 16.5,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 16.51,
+   "fin": 16.9,
+   "corte": false
+  },
+  {
+   "texto": "15",
+   "inicio": 16.9,
+   "fin": 17.33,
+   "corte": false
+  },
+  {
+   "texto": "horas.",
+   "inicio": 17.33,
+   "fin": 17.63,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 18.07,
+   "fin": 18.26,
+   "corte": false
+  },
+  {
+   "texto": "pan",
+   "inicio": 18.26,
+   "fin": 18.51,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 18.51,
+   "fin": 18.75,
+   "corte": false
+  },
+  {
+   "texto": "costaba",
+   "inicio": 18.75,
+   "fin": 19.19,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 19.19,
+   "fin": 19.43,
+   "corte": false
+  },
+  {
+   "texto": "cantidad",
+   "inicio": 19.43,
+   "fin": 19.91,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 19.92,
+   "fin": 20.16,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.16,
+   "fin": 20.35,
+   "corte": false
+  },
+  {
+   "texto": "mañana",
+   "inicio": 20.35,
+   "fin": 20.9,
+   "corte": false
+  },
+  {
+   "texto": "costaba",
+   "inicio": 20.9,
+   "fin": 21.34,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 21.34,
+   "fin": 21.53,
+   "corte": false
+  },
+  {
+   "texto": "doble",
+   "inicio": 21.53,
+   "fin": 21.87,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 21.87,
+   "fin": 22.11,
+   "corte": false
+  },
+  {
+   "texto": "misma",
+   "inicio": 22.11,
+   "fin": 22.45,
+   "corte": false
+  },
+  {
+   "texto": "noche.",
+   "inicio": 22.45,
+   "fin": 22.79,
+   "corte": true
+  },
+  {
+   "texto": "Llegaron",
+   "inicio": 23.27,
+   "fin": 23.75,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 23.75,
+   "fin": 23.89,
+   "corte": false
+  },
+  {
+   "texto": "imprimir",
+   "inicio": 23.89,
+   "fin": 24.37,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 24.37,
+   "fin": 24.56,
+   "corte": false
+  },
+  {
+   "texto": "billete",
+   "inicio": 24.56,
+   "fin": 24.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.99,
+   "fin": 25.18,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 25.19,
+   "fin": 25.71,
+   "corte": false
+  },
+  {
+   "texto": "trillones",
+   "inicio": 25.71,
+   "fin": 26.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.24,
+   "fin": 26.43,
+   "corte": false
+  },
+  {
+   "texto": "pengős:",
+   "inicio": 26.43,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 27.13,
+   "fin": 27.32,
+   "corte": false
+  },
+  {
+   "texto": "1",
+   "inicio": 27.32,
+   "fin": 27.75,
+   "corte": false
+  },
+  {
+   "texto": "seguido",
+   "inicio": 27.75,
+   "fin": 28.18,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.18,
+   "fin": 28.37,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 28.37,
+   "fin": 28.85,
+   "corte": false
+  },
+  {
+   "texto": "ceros.",
+   "inicio": 28.85,
+   "fin": 29.18,
+   "corte": true
+  },
+  {
+   "texto": "Ni",
+   "inicio": 29.56,
+   "fin": 29.72,
+   "corte": false
+  },
+  {
+   "texto": "siquiera",
+   "inicio": 29.72,
+   "fin": 30.14,
+   "corte": false
+  },
+  {
+   "texto": "llegó",
+   "inicio": 30.14,
+   "fin": 30.44,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 30.44,
+   "fin": 30.56,
+   "corte": false
+  },
+  {
+   "texto": "circular.",
+   "inicio": 30.56,
+   "fin": 30.98,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 31.5,
+   "fin": 31.75,
+   "corte": false
+  },
+  {
+   "texto": "agosto",
+   "inicio": 31.75,
+   "fin": 32.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.24,
+   "fin": 32.49,
+   "corte": false
+  },
+  {
+   "texto": "1946",
+   "inicio": 32.49,
+   "fin": 33.23,
+   "corte": false
+  },
+  {
+   "texto": "crearon",
+   "inicio": 33.23,
+   "fin": 33.9,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 33.9,
+   "fin": 34.21,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 34.21,
+   "fin": 34.7,
+   "corte": false
+  },
+  {
+   "texto": "nueva,",
+   "inicio": 34.7,
+   "fin": 35.13,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.13,
+   "fin": 35.69,
+   "corte": false
+  },
+  {
+   "texto": "forinto.",
+   "inicio": 35.7,
+   "fin": 36.25,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 36.71,
+   "fin": 36.98,
+   "corte": false
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 36.99,
+   "fin": 37.4,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.4,
+   "fin": 37.59,
+   "corte": false
+  },
+  {
+   "texto": "moneda,",
+   "inicio": 37.59,
+   "fin": 38.1,
+   "corte": false
+  },
+  {
+   "texto": "tuvieron",
+   "inicio": 38.1,
+   "fin": 38.56,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 38.56,
+   "fin": 38.79,
+   "corte": false
+  },
+  {
+   "texto": "quitarle",
+   "inicio": 38.79,
+   "fin": 39.26,
+   "corte": false
+  },
+  {
+   "texto": "29",
+   "inicio": 39.26,
+   "fin": 39.72,
+   "corte": false
+  },
+  {
+   "texto": "ceros",
+   "inicio": 39.72,
+   "fin": 40.05,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 40.05,
+   "fin": 40.23,
+   "corte": false
+  },
+  {
+   "texto": "pengő.",
+   "inicio": 40.23,
+   "fin": 40.56,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 40.96,
+   "fin": 41.17,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 41.18,
+   "fin": 41.39,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 41.39,
+   "fin": 41.61,
+   "corte": false
+  },
+  {
+   "texto": "bancos",
+   "inicio": 41.61,
+   "fin": 41.96,
+   "corte": false
+  },
+  {
+   "texto": "centrales",
+   "inicio": 41.96,
+   "fin": 42.43,
+   "corte": false
+  },
+  {
+   "texto": "vigilan",
+   "inicio": 42.43,
+   "fin": 42.82,
+   "corte": false
+  },
+  {
+   "texto": "tanto",
+   "inicio": 42.82,
+   "fin": 43.13,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.13,
+   "fin": 43.3,
+   "corte": false
+  },
+  {
+   "texto": "inflación.",
+   "inicio": 43.3,
+   "fin": 43.78,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuál",
+   "inicio": 44.39,
+   "fin": 44.64,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 44.64,
+   "fin": 44.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 44.8,
+   "fin": 44.96,
+   "corte": false
+  },
+  {
+   "texto": "inflación",
+   "inicio": 44.97,
+   "fin": 45.42,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 45.42,
+   "fin": 45.62,
+   "corte": false
+  },
+  {
+   "texto": "alta",
+   "inicio": 45.62,
+   "fin": 45.87,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 45.87,
+   "fin": 46.08,
+   "corte": false
+  },
+  {
+   "texto": "has",
+   "inicio": 46.08,
+   "fin": 46.28,
+   "corte": false
+  },
+  {
+   "texto": "vivido",
+   "inicio": 46.28,
+   "fin": 46.61,
+   "corte": false
+  },
+  {
+   "texto": "tú?",
+   "inicio": 46.61,
+   "fin": 46.78,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La peor inflación de la historia no fue en Venezuela ni en Zimbabue.",
+   "inicio": 0.0,
+   "fin": 3.8
+  },
+  {
+   "texto": "Fue en Hungría, en 1946.",
+   "inicio": 4.21,
+   "fin": 7.48
+  },
+  {
+   "texto": "Tras la Segunda Guerra Mundial, el país estaba destruido y el gobierno imprimía dinero sin parar.",
+   "inicio": 7.99,
+   "fin": 13.59
+  },
+  {
+   "texto": "Hubo momentos en que los precios se duplicaban cada 15 horas.",
+   "inicio": 14.15,
+   "fin": 17.63
+  },
+  {
+   "texto": "Un pan que costaba una cantidad por la mañana costaba el doble esa misma noche.",
+   "inicio": 18.07,
+   "fin": 22.79
+  },
+  {
+   "texto": "Llegaron a imprimir un billete de 100 trillones de pengős: un 1 seguido de 20 ceros.",
+   "inicio": 23.27,
+   "fin": 29.18
+  },
+  {
+   "texto": "Ni siquiera llegó a circular.",
+   "inicio": 29.56,
+   "fin": 30.98
+  },
+  {
+   "texto": "En agosto de 1946 crearon una moneda nueva, el forinto.",
+   "inicio": 31.5,
+   "fin": 36.25
+  },
+  {
+   "texto": "Para cambiar de moneda, tuvieron que quitarle 29 ceros al pengő.",
+   "inicio": 36.71,
+   "fin": 40.56
+  },
+  {
+   "texto": "Por eso los bancos centrales vigilan tanto la inflación.",
+   "inicio": 40.96,
+   "fin": 43.78
+  },
+  {
+   "texto": "¿Cuál es la inflación más alta que has vivido tú?",
+   "inicio": 44.39,
+   "fin": 46.78
+  }
+ ],
+ "duracion": 46.99,
+ "voz": "narraciones/hungria.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La PEOR inflación",
+    "de la historia"
+   ],
+   "resaltar": "PEOR",
+   "img": {
+    "src": "ia/fd/carretilla-billetes.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Hungría,",
+   "valor": 1946,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "tras la guerra",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/billete-enorme.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/k-ciudad-ruinas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "País destruido",
+   "sub": "e imprenta sin parar"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Los precios se duplicaban cada",
+   "valor": 15,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "horas",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/k-reloj-rapido.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 4,
+   "titulo": "El precio del pan",
+   "a": {
+    "etiqueta": "Mañana",
+    "valor": "x1",
+    "altura": 0.45,
+    "color": "#4da3ff",
+    "img": "ia/fd/pan.png"
+   },
+   "b": {
+    "etiqueta": "Noche",
+    "valor": "x2",
+    "altura": 0.9,
+    "color": "#ff5d5d",
+    "img": "ia/fd/pan.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/billete-enorme.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "100 trillones",
+   "sub": "un 1 y 20 ceros"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/a-ceros-volando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nunca circuló"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/a-billete-nuevo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nueva moneda: el forinto",
+   "sub": "agosto de 1946"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Le quitaron",
+   "valor": 29,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "ceros al pengő",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/a-ceros-volando.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-banco-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Por eso vigilan",
+   "sub": "la inflación"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿La inflación más alta que viviste?"
+  }
+ ]
+}

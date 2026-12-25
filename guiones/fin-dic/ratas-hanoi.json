@@ -1,0 +1,955 @@
+{
+ "palabras": [
+  {
+   "texto": "Pagar",
+   "inicio": 0.0,
+   "fin": 0.38,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 0.38,
+   "fin": 0.77,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 0.77,
+   "fin": 1.1,
+   "corte": false
+  },
+  {
+   "texto": "rata",
+   "inicio": 1.1,
+   "fin": 1.42,
+   "corte": false
+  },
+  {
+   "texto": "muerta",
+   "inicio": 1.42,
+   "fin": 1.85,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 1.85,
+   "fin": 2.33,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.33,
+   "fin": 2.6,
+   "corte": false
+  },
+  {
+   "texto": "hubiera",
+   "inicio": 2.6,
+   "fin": 3.09,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 3.09,
+   "fin": 3.36,
+   "corte": false
+  },
+  {
+   "texto": "ratas.",
+   "inicio": 3.36,
+   "fin": 3.73,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 4.3,
+   "fin": 4.53,
+   "corte": false
+  },
+  {
+   "texto": "1902,",
+   "inicio": 4.53,
+   "fin": 5.23,
+   "corte": false
+  },
+  {
+   "texto": "Hanói,",
+   "inicio": 5.24,
+   "fin": 5.87,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.87,
+   "fin": 6.11,
+   "corte": false
+  },
+  {
+   "texto": "Vietnam,",
+   "inicio": 6.11,
+   "fin": 6.63,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 6.63,
+   "fin": 6.92,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 6.92,
+   "fin": 7.51,
+   "corte": false
+  },
+  {
+   "texto": "colonia",
+   "inicio": 7.51,
+   "fin": 8.03,
+   "corte": false
+  },
+  {
+   "texto": "francesa.",
+   "inicio": 8.04,
+   "fin": 8.62,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 9.02,
+   "fin": 9.27,
+   "corte": false
+  },
+  {
+   "texto": "franceses",
+   "inicio": 9.27,
+   "fin": 9.81,
+   "corte": false
+  },
+  {
+   "texto": "construyeron",
+   "inicio": 9.81,
+   "fin": 10.49,
+   "corte": false
+  },
+  {
+   "texto": "alcantarillas",
+   "inicio": 10.49,
+   "fin": 11.23,
+   "corte": false
+  },
+  {
+   "texto": "modernas,",
+   "inicio": 11.23,
+   "fin": 11.72,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.72,
+   "fin": 12.05,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 12.05,
+   "fin": 12.3,
+   "corte": false
+  },
+  {
+   "texto": "ratas",
+   "inicio": 12.3,
+   "fin": 12.64,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 12.64,
+   "fin": 12.83,
+   "corte": false
+  },
+  {
+   "texto": "multiplicaron",
+   "inicio": 12.84,
+   "fin": 13.57,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 13.57,
+   "fin": 13.77,
+   "corte": false
+  },
+  {
+   "texto": "ellas.",
+   "inicio": 13.77,
+   "fin": 14.11,
+   "corte": true
+  },
+  {
+   "texto": "Temían",
+   "inicio": 14.53,
+   "fin": 14.9,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 14.9,
+   "fin": 15.09,
+   "corte": false
+  },
+  {
+   "texto": "peste,",
+   "inicio": 15.09,
+   "fin": 15.66,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 15.66,
+   "fin": 15.89,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.9,
+   "fin": 16.13,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 16.13,
+   "fin": 16.32,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 16.32,
+   "fin": 16.78,
+   "corte": false
+  },
+  {
+   "texto": "ofreció",
+   "inicio": 16.78,
+   "fin": 17.21,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 17.21,
+   "fin": 17.44,
+   "corte": false
+  },
+  {
+   "texto": "recompensa",
+   "inicio": 17.44,
+   "fin": 18.0,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 18.0,
+   "fin": 18.41,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 18.41,
+   "fin": 18.69,
+   "corte": false
+  },
+  {
+   "texto": "rata",
+   "inicio": 18.69,
+   "fin": 18.97,
+   "corte": false
+  },
+  {
+   "texto": "cazada.",
+   "inicio": 18.97,
+   "fin": 19.34,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 19.73,
+   "fin": 20.0,
+   "corte": false
+  },
+  {
+   "texto": "cobrarla,",
+   "inicio": 20.0,
+   "fin": 20.62,
+   "corte": false
+  },
+  {
+   "texto": "bastaba",
+   "inicio": 20.63,
+   "fin": 21.04,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 21.04,
+   "fin": 21.26,
+   "corte": false
+  },
+  {
+   "texto": "entregar",
+   "inicio": 21.27,
+   "fin": 21.72,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.72,
+   "fin": 21.9,
+   "corte": false
+  },
+  {
+   "texto": "cola.",
+   "inicio": 21.91,
+   "fin": 22.18,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 22.72,
+   "fin": 22.91,
+   "corte": false
+  },
+  {
+   "texto": "principio",
+   "inicio": 22.91,
+   "fin": 23.43,
+   "corte": false
+  },
+  {
+   "texto": "funcionó:",
+   "inicio": 23.43,
+   "fin": 24.24,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.24,
+   "fin": 24.43,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 24.43,
+   "fin": 24.62,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 24.62,
+   "fin": 24.9,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 24.9,
+   "fin": 25.14,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.14,
+   "fin": 25.33,
+   "corte": false
+  },
+  {
+   "texto": "junio",
+   "inicio": 25.33,
+   "fin": 25.66,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 25.66,
+   "fin": 25.85,
+   "corte": false
+  },
+  {
+   "texto": "entregaron",
+   "inicio": 25.85,
+   "fin": 26.42,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 26.42,
+   "fin": 26.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.66,
+   "fin": 26.84,
+   "corte": false
+  },
+  {
+   "texto": "20.000",
+   "inicio": 26.84,
+   "fin": 27.46,
+   "corte": false
+  },
+  {
+   "texto": "colas.",
+   "inicio": 27.46,
+   "fin": 27.79,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 28.14,
+   "fin": 28.4,
+   "corte": false
+  },
+  {
+   "texto": "pronto",
+   "inicio": 28.4,
+   "fin": 28.76,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 28.76,
+   "fin": 28.94,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 28.94,
+   "fin": 29.42,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 29.43,
+   "fin": 29.56,
+   "corte": false
+  },
+  {
+   "texto": "ver",
+   "inicio": 29.56,
+   "fin": 29.78,
+   "corte": false
+  },
+  {
+   "texto": "ratas",
+   "inicio": 29.78,
+   "fin": 30.09,
+   "corte": false
+  },
+  {
+   "texto": "vivas",
+   "inicio": 30.09,
+   "fin": 30.4,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 30.4,
+   "fin": 30.62,
+   "corte": false
+  },
+  {
+   "texto": "cola",
+   "inicio": 30.62,
+   "fin": 30.89,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 30.89,
+   "fin": 31.11,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.11,
+   "fin": 31.29,
+   "corte": false
+  },
+  {
+   "texto": "ciudad.",
+   "inicio": 31.29,
+   "fin": 31.64,
+   "corte": true
+  },
+  {
+   "texto": "Muchos",
+   "inicio": 32.05,
+   "fin": 32.41,
+   "corte": false
+  },
+  {
+   "texto": "cazadores",
+   "inicio": 32.41,
+   "fin": 32.92,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 32.92,
+   "fin": 33.14,
+   "corte": false
+  },
+  {
+   "texto": "cortaban",
+   "inicio": 33.15,
+   "fin": 33.6,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.6,
+   "fin": 33.79,
+   "corte": false
+  },
+  {
+   "texto": "cola",
+   "inicio": 33.79,
+   "fin": 34.06,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.06,
+   "fin": 34.2,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 34.2,
+   "fin": 34.43,
+   "corte": false
+  },
+  {
+   "texto": "soltaban",
+   "inicio": 34.43,
+   "fin": 34.89,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 34.89,
+   "fin": 35.16,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.16,
+   "fin": 35.39,
+   "corte": false
+  },
+  {
+   "texto": "siguieran",
+   "inicio": 35.39,
+   "fin": 35.89,
+   "corte": false
+  },
+  {
+   "texto": "teniendo",
+   "inicio": 35.89,
+   "fin": 36.35,
+   "corte": false
+  },
+  {
+   "texto": "crías.",
+   "inicio": 36.35,
+   "fin": 36.67,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 36.98,
+   "fin": 37.11,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 37.12,
+   "fin": 37.43,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 37.43,
+   "fin": 37.65,
+   "corte": false
+  },
+  {
+   "texto": "historiadores,",
+   "inicio": 37.65,
+   "fin": 38.58,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 38.58,
+   "fin": 38.89,
+   "corte": false
+  },
+  {
+   "texto": "hubo",
+   "inicio": 38.9,
+   "fin": 39.16,
+   "corte": false
+  },
+  {
+   "texto": "quien",
+   "inicio": 39.16,
+   "fin": 39.48,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 39.48,
+   "fin": 39.83,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 39.83,
+   "fin": 39.97,
+   "corte": false
+  },
+  {
+   "texto": "criarlas",
+   "inicio": 39.97,
+   "fin": 40.41,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 40.41,
+   "fin": 40.68,
+   "corte": false
+  },
+  {
+   "texto": "cobrar.",
+   "inicio": 40.68,
+   "fin": 41.04,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 41.57,
+   "fin": 41.82,
+   "corte": false
+  },
+  {
+   "texto": "economistas",
+   "inicio": 41.82,
+   "fin": 42.47,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 42.47,
+   "fin": 42.66,
+   "corte": false
+  },
+  {
+   "texto": "llaman",
+   "inicio": 42.67,
+   "fin": 43.06,
+   "corte": false
+  },
+  {
+   "texto": "incentivo",
+   "inicio": 43.06,
+   "fin": 43.61,
+   "corte": false
+  },
+  {
+   "texto": "perverso:",
+   "inicio": 43.61,
+   "fin": 44.1,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 44.1,
+   "fin": 44.3,
+   "corte": false
+  },
+  {
+   "texto": "premio",
+   "inicio": 44.3,
+   "fin": 45.08,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 45.08,
+   "fin": 45.33,
+   "corte": false
+  },
+  {
+   "texto": "provoca",
+   "inicio": 45.33,
+   "fin": 45.78,
+   "corte": false
+  },
+  {
+   "texto": "justo",
+   "inicio": 45.78,
+   "fin": 46.12,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 46.13,
+   "fin": 46.32,
+   "corte": false
+  },
+  {
+   "texto": "contrario",
+   "inicio": 46.32,
+   "fin": 46.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 46.87,
+   "fin": 47.07,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 47.07,
+   "fin": 47.27,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 47.27,
+   "fin": 47.51,
+   "corte": false
+  },
+  {
+   "texto": "buscas.",
+   "inicio": 47.52,
+   "fin": 47.91,
+   "corte": true
+  },
+  {
+   "texto": "¿Conoces",
+   "inicio": 48.32,
+   "fin": 48.72,
+   "corte": false
+  },
+  {
+   "texto": "algún",
+   "inicio": 48.72,
+   "fin": 49.03,
+   "corte": false
+  },
+  {
+   "texto": "caso",
+   "inicio": 49.03,
+   "fin": 49.3,
+   "corte": false
+  },
+  {
+   "texto": "parecido?",
+   "inicio": 49.3,
+   "fin": 49.75,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Pagar por cada rata muerta hizo que hubiera más ratas.",
+   "inicio": 0.0,
+   "fin": 3.73
+  },
+  {
+   "texto": "En 1902, Hanói, en Vietnam, era una colonia francesa.",
+   "inicio": 4.3,
+   "fin": 8.62
+  },
+  {
+   "texto": "Los franceses construyeron alcantarillas modernas, y las ratas se multiplicaron en ellas.",
+   "inicio": 9.02,
+   "fin": 14.11
+  },
+  {
+   "texto": "Temían la peste, así que el gobierno ofreció una recompensa por cada rata cazada.",
+   "inicio": 14.53,
+   "fin": 19.34
+  },
+  {
+   "texto": "Para cobrarla, bastaba con entregar la cola.",
+   "inicio": 19.73,
+   "fin": 22.18
+  },
+  {
+   "texto": "Al principio funcionó: en un solo día de junio se entregaron más de 20.000 colas.",
+   "inicio": 22.72,
+   "fin": 27.79
+  },
+  {
+   "texto": "Pero pronto se empezaron a ver ratas vivas sin cola por la ciudad.",
+   "inicio": 28.14,
+   "fin": 31.64
+  },
+  {
+   "texto": "Muchos cazadores les cortaban la cola y las soltaban para que siguieran teniendo crías.",
+   "inicio": 32.05,
+   "fin": 36.67
+  },
+  {
+   "texto": "Y según los historiadores, hasta hubo quien empezó a criarlas para cobrar.",
+   "inicio": 36.98,
+   "fin": 41.04
+  },
+  {
+   "texto": "Los economistas lo llaman incentivo perverso: un premio que provoca justo lo contrario de lo que buscas.",
+   "inicio": 41.57,
+   "fin": 47.91
+  },
+  {
+   "texto": "¿Conoces algún caso parecido?",
+   "inicio": 48.32,
+   "fin": 49.75
+  }
+ ],
+ "duracion": 49.95,
+ "voz": "narraciones/ratas-hanoi.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Pagar por ratas",
+    "trajo MÁS ratas"
+   ],
+   "resaltar": "MÁS",
+   "img": {
+    "src": "ia/fd/rata-sin-cola.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Hanói, colonia francesa,",
+   "valor": 1902,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/a-mapa-antiguo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/rata-sin-cola.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Alcantarillas nuevas",
+   "sub": "y ratas por todas partes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/sobre-dinero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Miedo a la peste:",
+   "sub": "recompensa por rata"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/rata-sin-cola.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Para cobrar:",
+   "sub": "entregar la cola"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Colas en un solo día",
+   "valor": 20000,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": "",
+   "etiqueta": "en junio",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/rata-sin-cola.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/rata-sin-cola.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ratas vivas",
+   "sub": "sin cola"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/rata-sin-cola.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cortaban la cola",
+   "sub": "y las soltaban"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/n-dinero-multiplica.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Hasta las criaban",
+   "sub": "para cobrar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/g-boomerang.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Incentivo perverso",
+   "sub": "el premio da lo contrario"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Conoces un caso así?"
+  }
+ ]
+}

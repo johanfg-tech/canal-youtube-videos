@@ -1,0 +1,919 @@
+{
+ "palabras": [
+  {
+   "texto": "Amazon",
+   "inicio": 0.0,
+   "fin": 0.4,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 0.4,
+   "fin": 0.81,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 0.81,
+   "fin": 1.01,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.01,
+   "fin": 1.21,
+   "corte": false
+  },
+  {
+   "texto": "garaje,",
+   "inicio": 1.21,
+   "fin": 1.8,
+   "corte": false
+  },
+  {
+   "texto": "vendiendo",
+   "inicio": 1.8,
+   "fin": 2.36,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 2.36,
+   "fin": 2.66,
+   "corte": false
+  },
+  {
+   "texto": "libros.",
+   "inicio": 2.66,
+   "fin": 3.06,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.31,
+   "fin": 3.54,
+   "corte": false
+  },
+  {
+   "texto": "1994,",
+   "inicio": 3.54,
+   "fin": 4.23,
+   "corte": false
+  },
+  {
+   "texto": "Jeff",
+   "inicio": 4.23,
+   "fin": 4.57,
+   "corte": false
+  },
+  {
+   "texto": "Bezos",
+   "inicio": 4.57,
+   "fin": 4.97,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 4.97,
+   "fin": 5.37,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.37,
+   "fin": 5.6,
+   "corte": false
+  },
+  {
+   "texto": "buen",
+   "inicio": 5.6,
+   "fin": 5.94,
+   "corte": false
+  },
+  {
+   "texto": "trabajo",
+   "inicio": 5.94,
+   "fin": 6.46,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 6.46,
+   "fin": 6.69,
+   "corte": false
+  },
+  {
+   "texto": "Wall",
+   "inicio": 6.69,
+   "fin": 7.03,
+   "corte": false
+  },
+  {
+   "texto": "Street.",
+   "inicio": 7.03,
+   "fin": 7.49,
+   "corte": true
+  },
+  {
+   "texto": "Leyó",
+   "inicio": 7.73,
+   "fin": 8.01,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 8.01,
+   "fin": 8.24,
+   "corte": false
+  },
+  {
+   "texto": "internet",
+   "inicio": 8.24,
+   "fin": 8.7,
+   "corte": false
+  },
+  {
+   "texto": "crecía",
+   "inicio": 8.7,
+   "fin": 9.07,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 9.07,
+   "fin": 9.21,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 9.21,
+   "fin": 9.4,
+   "corte": false
+  },
+  {
+   "texto": "ritmo",
+   "inicio": 9.4,
+   "fin": 9.72,
+   "corte": false
+  },
+  {
+   "texto": "enorme,",
+   "inicio": 9.72,
+   "fin": 10.09,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.09,
+   "fin": 10.23,
+   "corte": false
+  },
+  {
+   "texto": "decidió",
+   "inicio": 10.23,
+   "fin": 10.64,
+   "corte": false
+  },
+  {
+   "texto": "dejarlo",
+   "inicio": 10.65,
+   "fin": 11.06,
+   "corte": false
+  },
+  {
+   "texto": "todo.",
+   "inicio": 11.06,
+   "fin": 11.34,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 11.49,
+   "fin": 11.66,
+   "corte": false
+  },
+  {
+   "texto": "mudó",
+   "inicio": 11.66,
+   "fin": 12.34,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 12.34,
+   "fin": 12.47,
+   "corte": false
+  },
+  {
+   "texto": "Seattle",
+   "inicio": 12.47,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 12.85,
+   "fin": 12.98,
+   "corte": false
+  },
+  {
+   "texto": "montó",
+   "inicio": 12.98,
+   "fin": 13.28,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 13.28,
+   "fin": 13.45,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 13.45,
+   "fin": 13.83,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 13.83,
+   "fin": 14.0,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 14.0,
+   "fin": 14.17,
+   "corte": false
+  },
+  {
+   "texto": "garaje",
+   "inicio": 14.17,
+   "fin": 14.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.51,
+   "fin": 14.68,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 14.68,
+   "fin": 14.85,
+   "corte": false
+  },
+  {
+   "texto": "casa.",
+   "inicio": 14.85,
+   "fin": 15.1,
+   "corte": true
+  },
+  {
+   "texto": "Eligió",
+   "inicio": 15.49,
+   "fin": 15.86,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 15.86,
+   "fin": 16.1,
+   "corte": false
+  },
+  {
+   "texto": "libros",
+   "inicio": 16.1,
+   "fin": 16.47,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 16.47,
+   "fin": 16.84,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 16.84,
+   "fin": 17.17,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 17.17,
+   "fin": 17.63,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.63,
+   "fin": 17.82,
+   "corte": false
+  },
+  {
+   "texto": "títulos",
+   "inicio": 17.82,
+   "fin": 18.24,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 18.24,
+   "fin": 18.38,
+   "corte": false
+  },
+  {
+   "texto": "ninguna",
+   "inicio": 18.38,
+   "fin": 18.79,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 18.79,
+   "fin": 19.17,
+   "corte": false
+  },
+  {
+   "texto": "física",
+   "inicio": 19.17,
+   "fin": 19.54,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 19.54,
+   "fin": 19.86,
+   "corte": false
+  },
+  {
+   "texto": "tenerlos",
+   "inicio": 19.86,
+   "fin": 20.33,
+   "corte": false
+  },
+  {
+   "texto": "todos.",
+   "inicio": 20.33,
+   "fin": 20.65,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 20.95,
+   "fin": 21.2,
+   "corte": false
+  },
+  {
+   "texto": "1995",
+   "inicio": 21.2,
+   "fin": 21.93,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 21.94,
+   "fin": 22.43,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 22.43,
+   "fin": 22.67,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 22.67,
+   "fin": 23.17,
+   "corte": false
+  },
+  {
+   "texto": "libro",
+   "inicio": 23.17,
+   "fin": 23.6,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 23.6,
+   "fin": 23.9,
+   "corte": false
+  },
+  {
+   "texto": "internet.",
+   "inicio": 23.91,
+   "fin": 24.52,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 24.81,
+   "fin": 25.04,
+   "corte": false
+  },
+  {
+   "texto": "primeros",
+   "inicio": 25.04,
+   "fin": 25.49,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 25.49,
+   "fin": 25.76,
+   "corte": false
+  },
+  {
+   "texto": "perdía",
+   "inicio": 25.76,
+   "fin": 26.12,
+   "corte": false
+  },
+  {
+   "texto": "dinero,",
+   "inicio": 26.12,
+   "fin": 26.7,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 26.71,
+   "fin": 26.84,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 26.84,
+   "fin": 27.2,
+   "corte": false
+  },
+  {
+   "texto": "pensaban",
+   "inicio": 27.2,
+   "fin": 27.65,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.65,
+   "fin": 27.88,
+   "corte": false
+  },
+  {
+   "texto": "nunca",
+   "inicio": 27.88,
+   "fin": 28.19,
+   "corte": false
+  },
+  {
+   "texto": "sería",
+   "inicio": 28.19,
+   "fin": 28.51,
+   "corte": false
+  },
+  {
+   "texto": "rentable.",
+   "inicio": 28.51,
+   "fin": 28.96,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 29.16,
+   "fin": 29.45,
+   "corte": false
+  },
+  {
+   "texto": "Bezos",
+   "inicio": 29.45,
+   "fin": 29.79,
+   "corte": false
+  },
+  {
+   "texto": "reinvertía",
+   "inicio": 29.79,
+   "fin": 30.37,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 30.37,
+   "fin": 30.66,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 30.66,
+   "fin": 31.13,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.13,
+   "fin": 31.33,
+   "corte": false
+  },
+  {
+   "texto": "crecer.",
+   "inicio": 31.33,
+   "fin": 31.71,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 32.21,
+   "fin": 32.43,
+   "corte": false
+  },
+  {
+   "texto": "Amazon",
+   "inicio": 32.43,
+   "fin": 32.78,
+   "corte": false
+  },
+  {
+   "texto": "vende",
+   "inicio": 32.78,
+   "fin": 33.09,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 33.09,
+   "fin": 33.49,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.49,
+   "fin": 33.66,
+   "corte": false
+  },
+  {
+   "texto": "todo,",
+   "inicio": 33.66,
+   "fin": 33.92,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 33.93,
+   "fin": 34.21,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 34.21,
+   "fin": 34.38,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 34.38,
+   "fin": 34.78,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.78,
+   "fin": 34.95,
+   "corte": false
+  },
+  {
+   "texto": "servicios",
+   "inicio": 34.95,
+   "fin": 35.43,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 35.43,
+   "fin": 35.61,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 35.61,
+   "fin": 35.78,
+   "corte": false
+  },
+  {
+   "texto": "nube",
+   "inicio": 35.78,
+   "fin": 36.04,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 36.04,
+   "fin": 36.22,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 36.22,
+   "fin": 36.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.44,
+   "fin": 36.61,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 36.61,
+   "fin": 36.83,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 36.83,
+   "fin": 37.05,
+   "corte": false
+  },
+  {
+   "texto": "rentables.",
+   "inicio": 37.05,
+   "fin": 37.77,
+   "corte": true
+  },
+  {
+   "texto": "Todo",
+   "inicio": 37.94,
+   "fin": 38.22,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 38.23,
+   "fin": 38.61,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 38.61,
+   "fin": 38.84,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 38.84,
+   "fin": 39.08,
+   "corte": false
+  },
+  {
+   "texto": "sola",
+   "inicio": 39.08,
+   "fin": 39.37,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 39.37,
+   "fin": 39.84,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 39.84,
+   "fin": 39.98,
+   "corte": false
+  },
+  {
+   "texto": "mucha",
+   "inicio": 39.98,
+   "fin": 40.31,
+   "corte": false
+  },
+  {
+   "texto": "paciencia.",
+   "inicio": 40.32,
+   "fin": 40.84,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 41.34,
+   "fin": 41.47,
+   "corte": false
+  },
+  {
+   "texto": "compras",
+   "inicio": 41.47,
+   "fin": 41.79,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 41.79,
+   "fin": 41.96,
+   "corte": false
+  },
+  {
+   "texto": "Amazon?",
+   "inicio": 41.96,
+   "fin": 42.24,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Amazon empezó en un garaje, vendiendo solo libros.",
+   "inicio": 0.0,
+   "fin": 3.06
+  },
+  {
+   "texto": "En 1994, Jeff Bezos tenía un buen trabajo en Wall Street.",
+   "inicio": 3.31,
+   "fin": 7.49
+  },
+  {
+   "texto": "Leyó que internet crecía a un ritmo enorme, y decidió dejarlo todo.",
+   "inicio": 7.73,
+   "fin": 11.34
+  },
+  {
+   "texto": "Se mudó a Seattle y montó la empresa en el garaje de su casa.",
+   "inicio": 11.49,
+   "fin": 15.1
+  },
+  {
+   "texto": "Eligió los libros porque había millones de títulos y ninguna tienda física podía tenerlos todos.",
+   "inicio": 15.49,
+   "fin": 20.65
+  },
+  {
+   "texto": "En 1995 vendió su primer libro por internet.",
+   "inicio": 20.95,
+   "fin": 24.52
+  },
+  {
+   "texto": "Los primeros años perdía dinero, y muchos pensaban que nunca sería rentable.",
+   "inicio": 24.81,
+   "fin": 28.96
+  },
+  {
+   "texto": "Pero Bezos reinvertía casi todo en crecer.",
+   "inicio": 29.16,
+   "fin": 31.71
+  },
+  {
+   "texto": "Hoy Amazon vende casi de todo, y su negocio de servicios en la nube es uno de los más rentables.",
+   "inicio": 32.21,
+   "fin": 37.77
+  },
+  {
+   "texto": "Todo empezó con una sola idea y mucha paciencia.",
+   "inicio": 37.94,
+   "fin": 40.84
+  },
+  {
+   "texto": "¿Tú compras por Amazon?",
+   "inicio": 41.34,
+   "fin": 42.24
+  }
+ ],
+ "duracion": 42.37,
+ "voz": "narraciones/amazon-garaje.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Empezó en",
+    "un GARAJE"
+   ],
+   "resaltar": "GARAJE",
+   "img": {
+    "src": "ia/fd/garaje-cajas.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Bezos en Wall Street,",
+   "valor": 1994,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "un buen trabajo",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/g-wall-street.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/g-grafico-vertical.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Internet crecía",
+   "sub": "a toda velocidad"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/garaje-cajas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Seattle",
+   "sub": "un garaje"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/n-libros.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Libros:",
+   "sub": "millones de títulos"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Primer libro vendido en",
+   "valor": 1995,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "por internet",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/n-libros.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-flecha-roja-cae.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Años",
+   "sub": "perdiendo dinero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo reinvertía",
+   "sub": "casi todo"
+  },
+  {
+   "tipo": "lista",
+   "frase": 8,
+   "titulo": "Hoy",
+   "items": [
+    {
+     "texto": "Vende casi de todo",
+     "img": "ia/fd/carrito-lleno.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Servicios en la nube",
+     "img": "ia/s16/g-nube-descarga.png",
+     "en": 2.6
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-planta-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una idea",
+   "sub": "y paciencia"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tú compras por internet?"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Dinero hallado",
+   "se GASTA rápido"
+  ],
+  "resaltar": "GASTA",
+  "img": {
+   "src": "ia/fd/billete-hallado.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Richard Thaler, Nobel",
+  "valor": 2017,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "contabilidad mental",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/m-universidad.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/sobres-colores.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cada dinero",
+  "sub": "en su «sobre»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/entrada-cine.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pierdes la entrada",
+  "sub": "de 10 dólares"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/entrada-cine.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Ahora me costaría",
+  "sub": "20 dólares»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/billete-hallado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pierdes 10 dólares…",
+  "sub": "y compras igual"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 6,
+  "titulo": "Pierdes lo mismo",
+  "a": {
+   "etiqueta": "Entrada",
+   "valor": "10 $",
+   "altura": 0.5,
+   "color": "#ff5d5d",
+   "img": "ia/fd/entrada-cine.png"
+  },
+  "b": {
+   "etiqueta": "Billete",
+   "valor": "10 $",
+   "altura": 0.5,
+   "color": "#ff5d5d",
+   "img": "ia/fd/billete-hallado.png"
+  }
+ },
+ {
+  "tipo": "lista",
+  "frase": 7,
+  "titulo": "«Dinero de regalo»",
+  "items": [
+   {
+    "texto": "Reembolso de impuestos",
+    "img": "ia/s16/sobre-dinero.png",
+    "enFrase": 7,
+    "mas": 0.4
+   },
+   {
+    "texto": "Aguinaldo",
+    "img": "ia/fd/sobre-rojo.png",
+    "enFrase": 7,
+    "mas": 2.2
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/billete-1.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un dólar",
+  "sub": "es un dólar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/sobres-colores.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Truco:",
+  "sub": "decide antes de que llegue"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿En qué gastas el dinero sorpresa?"
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Compras algo…",
+   "y quieres MÁS"
+  ],
+  "resaltar": "MÁS",
+  "img": {
+   "src": "ia/fd/movil-accesorios.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/filosofo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Efecto Diderot"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Francia, año",
+  "valor": 1769,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "una bata roja de regalo",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/bata-roja.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/bata-roja.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todo lo demás",
+  "sub": "le pareció viejo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/sillon-cuero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Silla de paja",
+  "sub": "→ sillón de cuero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/escritorio-lujo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Escritorio",
+  "sub": "→ mesa cara"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/g-cartera-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cosa por cosa…",
+  "sub": "hasta endeudarse"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/filosofo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Esclavo de la nueva»",
+  "sub": "Diderot, 1769"
+ },
+ {
+  "tipo": "lista",
+  "frase": 8,
+  "titulo": "Hoy pasa igual",
+  "items": [
+   {
+    "texto": "Móvil nuevo",
+    "img": "ia/fd/movil-camara.png",
+    "enFrase": 8,
+    "mas": 0.3
+   },
+   {
+    "texto": "Funda, audífonos, reloj…",
+    "img": "ia/fd/movil-accesorios.png",
+    "enFrase": 8,
+    "mas": 2.2
+   },
+   {
+    "texto": "Pregúntate qué más te pedirá",
+    "img": "ia/s16/a-hombre-pensando.png",
+    "enFrase": 8,
+    "mas": 5.5
+   }
+  ]
+ },
+ {
+  "tipo": "remate",
+  "frase": 9,
+  "pregunta": "¿Te ha pasado?"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Un billete de",
+   "100 MILLONES"
+  ],
+  "resaltar": "100 MILLONES",
+  "img": {
+   "src": "ia/fd/billete-enorme.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/billete-enorme.png",
+   "size": 760,
+   "y": 820
+  },
+  "texto": "Titán",
+  "sub": "Banco de Inglaterra"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "También el Gigante:",
+  "valor": 1,
+  "decimales": 0,
+  "prefijo": "£",
+  "sufijo": "",
+  "etiqueta": "millón de libras",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/billete-enorme.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No circulan",
+  "sub": "no sirven en tiendas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/boveda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Guardados en",
+  "sub": "la cámara acorazada"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/billetes-montana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Escocia e Irlanda del Norte",
+  "sub": "bancos que imprimen billetes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/boveda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Tienen que estar",
+  "sub": "respaldados"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-salvavidas-banco.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si un banco quiebra",
+  "sub": "tu dinero sigue valiendo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/billetes-montana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "1 billete",
+  "sub": "respalda millones"
+ },
+ {
+  "tipo": "remate",
+  "frase": 9,
+  "pregunta": "¿Qué harías con 100 millones?"
+ }
+]

@@ -1,0 +1,1013 @@
+{
+ "palabras": [
+  {
+   "texto": "Google",
+   "inicio": 0.0,
+   "fin": 0.41,
+   "corte": false
+  },
+  {
+   "texto": "pudo",
+   "inicio": 0.41,
+   "fin": 0.72,
+   "corte": false
+  },
+  {
+   "texto": "venderse",
+   "inicio": 0.72,
+   "fin": 1.23,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 1.23,
+   "fin": 1.48,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 1.48,
+   "fin": 1.84,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.84,
+   "fin": 2.19,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 2.19,
+   "fin": 2.4,
+   "corte": false
+  },
+  {
+   "texto": "millón",
+   "inicio": 2.4,
+   "fin": 2.81,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.81,
+   "fin": 3.01,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 3.01,
+   "fin": 3.47,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 4.06,
+   "fin": 4.29,
+   "corte": false
+  },
+  {
+   "texto": "1999,",
+   "inicio": 4.29,
+   "fin": 4.95,
+   "corte": false
+  },
+  {
+   "texto": "Google",
+   "inicio": 4.95,
+   "fin": 5.4,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 5.4,
+   "fin": 5.68,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.68,
+   "fin": 6.09,
+   "corte": false
+  },
+  {
+   "texto": "buscador",
+   "inicio": 6.09,
+   "fin": 6.65,
+   "corte": false
+  },
+  {
+   "texto": "pequeño",
+   "inicio": 6.65,
+   "fin": 7.15,
+   "corte": false
+  },
+  {
+   "texto": "creado",
+   "inicio": 7.15,
+   "fin": 7.59,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 7.59,
+   "fin": 7.87,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 7.87,
+   "fin": 8.15,
+   "corte": false
+  },
+  {
+   "texto": "estudiantes",
+   "inicio": 8.15,
+   "fin": 8.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.87,
+   "fin": 9.09,
+   "corte": false
+  },
+  {
+   "texto": "Stanford,",
+   "inicio": 9.09,
+   "fin": 9.65,
+   "corte": false
+  },
+  {
+   "texto": "Larry",
+   "inicio": 9.65,
+   "fin": 10.34,
+   "corte": false
+  },
+  {
+   "texto": "Page",
+   "inicio": 10.34,
+   "fin": 10.67,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.67,
+   "fin": 10.84,
+   "corte": false
+  },
+  {
+   "texto": "Sergey",
+   "inicio": 10.84,
+   "fin": 11.28,
+   "corte": false
+  },
+  {
+   "texto": "Brin.",
+   "inicio": 11.28,
+   "fin": 11.62,
+   "corte": true
+  },
+  {
+   "texto": "Querían",
+   "inicio": 12.15,
+   "fin": 12.52,
+   "corte": false
+  },
+  {
+   "texto": "seguir",
+   "inicio": 12.52,
+   "fin": 12.84,
+   "corte": false
+  },
+  {
+   "texto": "estudiando,",
+   "inicio": 12.84,
+   "fin": 13.57,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 13.57,
+   "fin": 13.77,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 13.77,
+   "fin": 13.97,
+   "corte": false
+  },
+  {
+   "texto": "intentaron",
+   "inicio": 13.98,
+   "fin": 14.46,
+   "corte": false
+  },
+  {
+   "texto": "venderlo.",
+   "inicio": 14.46,
+   "fin": 14.87,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 15.33,
+   "fin": 15.5,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 15.5,
+   "fin": 15.67,
+   "corte": false
+  },
+  {
+   "texto": "ofrecieron",
+   "inicio": 15.67,
+   "fin": 16.19,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 16.19,
+   "fin": 16.32,
+   "corte": false
+  },
+  {
+   "texto": "Excite,",
+   "inicio": 16.32,
+   "fin": 16.67,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 16.67,
+   "fin": 17.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.11,
+   "fin": 17.28,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 17.29,
+   "fin": 17.5,
+   "corte": false
+  },
+  {
+   "texto": "buscadores",
+   "inicio": 17.5,
+   "fin": 18.02,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 18.02,
+   "fin": 18.24,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 18.24,
+   "fin": 18.62,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.62,
+   "fin": 18.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 18.8,
+   "fin": 18.97,
+   "corte": false
+  },
+  {
+   "texto": "época,",
+   "inicio": 18.97,
+   "fin": 19.27,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 19.27,
+   "fin": 19.65,
+   "corte": false
+  },
+  {
+   "texto": "1",
+   "inicio": 19.65,
+   "fin": 20.19,
+   "corte": false
+  },
+  {
+   "texto": "millón",
+   "inicio": 20.19,
+   "fin": 20.54,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.54,
+   "fin": 20.71,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 20.71,
+   "fin": 21.1,
+   "corte": true
+  },
+  {
+   "texto": "Excite",
+   "inicio": 21.51,
+   "fin": 21.97,
+   "corte": false
+  },
+  {
+   "texto": "dijo",
+   "inicio": 21.97,
+   "fin": 22.31,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 22.31,
+   "fin": 22.59,
+   "corte": false
+  },
+  {
+   "texto": "no.",
+   "inicio": 22.59,
+   "fin": 22.82,
+   "corte": true
+  },
+  {
+   "texto": "Según",
+   "inicio": 23.3,
+   "fin": 23.67,
+   "corte": false
+  },
+  {
+   "texto": "contó",
+   "inicio": 23.67,
+   "fin": 24.04,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 24.05,
+   "fin": 24.52,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 24.52,
+   "fin": 24.74,
+   "corte": false
+  },
+  {
+   "texto": "inversor",
+   "inicio": 24.74,
+   "fin": 25.27,
+   "corte": false
+  },
+  {
+   "texto": "Vinod",
+   "inicio": 25.27,
+   "fin": 25.64,
+   "corte": false
+  },
+  {
+   "texto": "Khosla,",
+   "inicio": 25.64,
+   "fin": 26.36,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 26.36,
+   "fin": 26.62,
+   "corte": false
+  },
+  {
+   "texto": "fundadores",
+   "inicio": 26.62,
+   "fin": 27.26,
+   "corte": false
+  },
+  {
+   "texto": "bajaron",
+   "inicio": 27.26,
+   "fin": 27.74,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 27.74,
+   "fin": 27.95,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 27.95,
+   "fin": 28.38,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 28.38,
+   "fin": 28.53,
+   "corte": false
+  },
+  {
+   "texto": "750.000",
+   "inicio": 28.54,
+   "fin": 29.28,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 29.28,
+   "fin": 29.76,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 30.14,
+   "fin": 30.29,
+   "corte": false
+  },
+  {
+   "texto": "Excite",
+   "inicio": 30.29,
+   "fin": 30.68,
+   "corte": false
+  },
+  {
+   "texto": "volvió",
+   "inicio": 30.68,
+   "fin": 31.07,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 31.07,
+   "fin": 31.21,
+   "corte": false
+  },
+  {
+   "texto": "decir",
+   "inicio": 31.21,
+   "fin": 31.55,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 31.56,
+   "fin": 31.8,
+   "corte": false
+  },
+  {
+   "texto": "no.",
+   "inicio": 31.8,
+   "fin": 31.99,
+   "corte": true
+  },
+  {
+   "texto": "Pocos",
+   "inicio": 32.53,
+   "fin": 32.85,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 32.86,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 33.13,
+   "fin": 33.54,
+   "corte": false
+  },
+  {
+   "texto": "Excite",
+   "inicio": 33.54,
+   "fin": 34.09,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 34.09,
+   "fin": 34.27,
+   "corte": false
+  },
+  {
+   "texto": "hundió",
+   "inicio": 34.27,
+   "fin": 34.64,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 34.64,
+   "fin": 34.87,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 34.87,
+   "fin": 35.05,
+   "corte": false
+  },
+  {
+   "texto": "burbuja",
+   "inicio": 35.05,
+   "fin": 35.46,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.47,
+   "fin": 35.65,
+   "corte": false
+  },
+  {
+   "texto": "internet.",
+   "inicio": 35.65,
+   "fin": 36.11,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 36.46,
+   "fin": 36.59,
+   "corte": false
+  },
+  {
+   "texto": "Google",
+   "inicio": 36.6,
+   "fin": 36.97,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 36.97,
+   "fin": 37.16,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 37.16,
+   "fin": 37.67,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 37.67,
+   "fin": 37.86,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 37.86,
+   "fin": 38.09,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.09,
+   "fin": 38.28,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 38.28,
+   "fin": 38.51,
+   "corte": false
+  },
+  {
+   "texto": "empresas",
+   "inicio": 38.51,
+   "fin": 38.98,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 38.98,
+   "fin": 39.21,
+   "corte": false
+  },
+  {
+   "texto": "valiosas",
+   "inicio": 39.21,
+   "fin": 39.68,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 39.68,
+   "fin": 39.92,
+   "corte": false
+  },
+  {
+   "texto": "planeta,",
+   "inicio": 39.92,
+   "fin": 40.58,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 40.59,
+   "fin": 40.82,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 40.82,
+   "fin": 41.01,
+   "corte": false
+  },
+  {
+   "texto": "valor",
+   "inicio": 41.01,
+   "fin": 41.33,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.33,
+   "fin": 41.52,
+   "corte": false
+  },
+  {
+   "texto": "billones",
+   "inicio": 41.52,
+   "fin": 41.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.99,
+   "fin": 42.17,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 42.18,
+   "fin": 42.6,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 43.04,
+   "fin": 43.25,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.25,
+   "fin": 43.52,
+   "corte": false
+  },
+  {
+   "texto": "dijo",
+   "inicio": 43.53,
+   "fin": 43.85,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 43.85,
+   "fin": 44.07,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 44.07,
+   "fin": 44.23,
+   "corte": false
+  },
+  {
+   "texto": "750.000",
+   "inicio": 44.23,
+   "fin": 44.99,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 44.99,
+   "fin": 45.48,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 45.48,
+   "fin": 45.96,
+   "corte": false
+  },
+  {
+   "texto": "pasar",
+   "inicio": 45.96,
+   "fin": 46.34,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 46.34,
+   "fin": 46.56,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 46.56,
+   "fin": 46.94,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 46.94,
+   "fin": 47.42,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 47.43,
+   "fin": 47.64,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 47.64,
+   "fin": 47.86,
+   "corte": false
+  },
+  {
+   "texto": "vida.",
+   "inicio": 47.86,
+   "fin": 48.18,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 48.71,
+   "fin": 48.92,
+   "corte": false
+  },
+  {
+   "texto": "crees",
+   "inicio": 48.92,
+   "fin": 49.21,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 49.21,
+   "fin": 49.42,
+   "corte": false
+  },
+  {
+   "texto": "pasaría",
+   "inicio": 49.42,
+   "fin": 49.79,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 49.79,
+   "fin": 49.95,
+   "corte": false
+  },
+  {
+   "texto": "Excite",
+   "inicio": 49.95,
+   "fin": 50.28,
+   "corte": false
+  },
+  {
+   "texto": "hubiera",
+   "inicio": 50.28,
+   "fin": 50.65,
+   "corte": false
+  },
+  {
+   "texto": "dicho",
+   "inicio": 50.65,
+   "fin": 50.94,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 50.94,
+   "fin": 51.15,
+   "corte": false
+  },
+  {
+   "texto": "sí?",
+   "inicio": 51.15,
+   "fin": 51.49,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Google pudo venderse por menos de un millón de dólares.",
+   "inicio": 0.0,
+   "fin": 3.47
+  },
+  {
+   "texto": "En 1999, Google era un buscador pequeño creado por dos estudiantes de Stanford, Larry Page y Sergey Brin.",
+   "inicio": 4.06,
+   "fin": 11.62
+  },
+  {
+   "texto": "Querían seguir estudiando, así que intentaron venderlo.",
+   "inicio": 12.15,
+   "fin": 14.87
+  },
+  {
+   "texto": "Se lo ofrecieron a Excite, uno de los buscadores más grandes de la época, por 1 millón de dólares.",
+   "inicio": 15.33,
+   "fin": 21.1
+  },
+  {
+   "texto": "Excite dijo que no.",
+   "inicio": 21.51,
+   "fin": 22.82
+  },
+  {
+   "texto": "Según contó después el inversor Vinod Khosla, los fundadores bajaron el precio a 750.000 dólares.",
+   "inicio": 23.3,
+   "fin": 29.76
+  },
+  {
+   "texto": "Y Excite volvió a decir que no.",
+   "inicio": 30.14,
+   "fin": 31.99
+  },
+  {
+   "texto": "Pocos años después, Excite se hundió con la burbuja de internet.",
+   "inicio": 32.53,
+   "fin": 36.11
+  },
+  {
+   "texto": "Y Google se convirtió en una de las empresas más valiosas del planeta, con un valor de billones de dólares.",
+   "inicio": 36.46,
+   "fin": 42.6
+  },
+  {
+   "texto": "El que dijo no a 750.000 dólares dejó pasar el mejor negocio de su vida.",
+   "inicio": 43.04,
+   "fin": 48.18
+  },
+  {
+   "texto": "¿Qué crees que pasaría si Excite hubiera dicho que sí?",
+   "inicio": 48.71,
+   "fin": 51.49
+  }
+ ],
+ "duracion": 51.49,
+ "voz": "narraciones/google-excite.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Google por",
+    "MENOS de 1 millón"
+   ],
+   "resaltar": "MENOS",
+   "img": {
+    "src": "ia/fd/ordenador-1999.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Google en",
+   "valor": 1999,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "un buscador pequeño de Stanford",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/ordenador-1999.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/k-estudiante-noche.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Querían seguir",
+   "sub": "estudiando"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Se lo ofrecen a Excite por",
+   "valor": 1,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " M$",
+   "etiqueta": "millón de dólares",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/a-cheque-gigante.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/cheque-rechazado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Excite: «No»"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Rebaja del precio",
+   "valor": 750000,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "según Vinod Khosla",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/a-cheque-gigante.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/cheque-rechazado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Otra vez",
+   "sub": "«No»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/n-burbuja-explota.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Excite se hunde",
+   "sub": "burbuja de internet"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-cohete-sube.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Google",
+   "sub": "billones de dólares"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/cheque-rechazado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El peor «no»",
+   "sub": "de la historia"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Y si Excite dice que sí?"
+  }
+ ]
+}

@@ -130,11 +130,14 @@ const SubTexto: React.FC<{ top: number; texto_: string; desde?: number; color?: 
   );
 };
 
-const Cifra: React.FC<Extract<EscenaDatos, { tipo: "cifra" }>> = ({ antes, valor, desdeValor = 0, decimales = 0, prefijo = "", sufijo = "", etiqueta, color = AMARILLO, img, dur = 1.6 }) => {
+const Cifra: React.FC<Extract<EscenaDatos, { tipo: "cifra" }>> = ({ antes, valor, desdeValor: desde, decimales = 0, prefijo = "", sufijo = "", etiqueta, color = AMARILLO, img, dur = 1.6 }) => {
   const frame = useCurrentFrame();
+  // Un año (1000-2199 sin prefijo ni sufijo) se escribe sin punto de miles y cuenta solo las últimas décadas.
+  const esAnio = Number.isInteger(valor) && valor >= 1000 && valor <= 2199 && decimales === 0 && !prefijo && !sufijo;
+  const desdeValor = desde ?? (esAnio ? valor - 40 : 0);
   const p = interpolate(frame, [f(0.25), f(0.25 + dur)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
   const v = desdeValor + (valor - desdeValor) * p;
-  const s = `${prefijo}${formato(v, decimales)}${sufijo}`;
+  const s = esAnio ? String(Math.round(v)) : `${prefijo}${formato(v, decimales)}${sufijo}`;
   const size = s.length > 11 ? 120 : s.length > 8 ? 150 : 190;
   const a = useEntrada(0.05);
   const fin = useEntrada(0.25 + dur, 8);

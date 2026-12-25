@@ -1,0 +1,1058 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "palabra",
+   "inicio": 0.18,
+   "fin": 0.59,
+   "corte": false
+  },
+  {
+   "texto": "dólar",
+   "inicio": 0.59,
+   "fin": 0.9,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 0.91,
+   "fin": 1.22,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.22,
+   "fin": 1.4,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.4,
+   "fin": 1.58,
+   "corte": false
+  },
+  {
+   "texto": "valle",
+   "inicio": 1.58,
+   "fin": 1.9,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.9,
+   "fin": 2.08,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 2.08,
+   "fin": 2.26,
+   "corte": false
+  },
+  {
+   "texto": "actual",
+   "inicio": 2.26,
+   "fin": 2.62,
+   "corte": false
+  },
+  {
+   "texto": "República",
+   "inicio": 2.63,
+   "fin": 3.12,
+   "corte": false
+  },
+  {
+   "texto": "Checa.",
+   "inicio": 3.12,
+   "fin": 3.44,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.7,
+   "fin": 3.89,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 3.89,
+   "fin": 4.09,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 4.09,
+   "fin": 4.44,
+   "corte": false
+  },
+  {
+   "texto": "dieciséis,",
+   "inicio": 4.44,
+   "fin": 4.99,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 4.99,
+   "fin": 5.4,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.4,
+   "fin": 5.6,
+   "corte": false
+  },
+  {
+   "texto": "valle",
+   "inicio": 5.6,
+   "fin": 5.95,
+   "corte": false
+  },
+  {
+   "texto": "llamado",
+   "inicio": 5.95,
+   "fin": 6.4,
+   "corte": false
+  },
+  {
+   "texto": "Joachimsthal,",
+   "inicio": 6.4,
+   "fin": 7.22,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 7.22,
+   "fin": 7.42,
+   "corte": false
+  },
+  {
+   "texto": "encontraron",
+   "inicio": 7.42,
+   "fin": 8.07,
+   "corte": false
+  },
+  {
+   "texto": "enormes",
+   "inicio": 8.07,
+   "fin": 8.52,
+   "corte": false
+  },
+  {
+   "texto": "minas",
+   "inicio": 8.52,
+   "fin": 8.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.87,
+   "fin": 9.06,
+   "corte": false
+  },
+  {
+   "texto": "plata.",
+   "inicio": 9.07,
+   "fin": 9.41,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 9.75,
+   "fin": 10.12,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 10.12,
+   "fin": 10.35,
+   "corte": false
+  },
+  {
+   "texto": "plata",
+   "inicio": 10.36,
+   "fin": 10.69,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 10.69,
+   "fin": 10.88,
+   "corte": false
+  },
+  {
+   "texto": "acuñaron",
+   "inicio": 10.88,
+   "fin": 11.36,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 11.36,
+   "fin": 11.79,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.79,
+   "fin": 12.03,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.03,
+   "fin": 12.22,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 12.22,
+   "fin": 12.72,
+   "corte": false
+  },
+  {
+   "texto": "llamó",
+   "inicio": 12.72,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "thaler,",
+   "inicio": 13.37,
+   "fin": 13.75,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 13.75,
+   "fin": 13.99,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.99,
+   "fin": 14.49,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 14.49,
+   "fin": 14.87,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 14.87,
+   "fin": 15.11,
+   "corte": false
+  },
+  {
+   "texto": "valle.",
+   "inicio": 15.11,
+   "fin": 15.44,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 15.64,
+   "fin": 15.79,
+   "corte": false
+  },
+  {
+   "texto": "thaler",
+   "inicio": 15.79,
+   "fin": 16.07,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.07,
+   "fin": 16.21,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 16.22,
+   "fin": 16.43,
+   "corte": false
+  },
+  {
+   "texto": "tan",
+   "inicio": 16.43,
+   "fin": 16.61,
+   "corte": false
+  },
+  {
+   "texto": "famoso",
+   "inicio": 16.61,
+   "fin": 16.89,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.89,
+   "fin": 17.07,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 17.07,
+   "fin": 17.21,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 17.22,
+   "fin": 17.5,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 17.5,
+   "fin": 17.71,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.72,
+   "fin": 17.82,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 17.82,
+   "fin": 18.07,
+   "corte": false
+  },
+  {
+   "texto": "idiomas.",
+   "inicio": 18.07,
+   "fin": 18.39,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 18.79,
+   "fin": 19.0,
+   "corte": false
+  },
+  {
+   "texto": "neerlandés",
+   "inicio": 19.0,
+   "fin": 19.62,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 19.62,
+   "fin": 19.83,
+   "corte": false
+  },
+  {
+   "texto": "dijo",
+   "inicio": 19.83,
+   "fin": 20.14,
+   "corte": false
+  },
+  {
+   "texto": "daalder,",
+   "inicio": 20.14,
+   "fin": 20.83,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.84,
+   "fin": 20.99,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.99,
+   "fin": 21.2,
+   "corte": false
+  },
+  {
+   "texto": "inglés",
+   "inicio": 21.2,
+   "fin": 21.61,
+   "corte": false
+  },
+  {
+   "texto": "acabó",
+   "inicio": 21.61,
+   "fin": 21.98,
+   "corte": false
+  },
+  {
+   "texto": "siendo",
+   "inicio": 21.98,
+   "fin": 22.39,
+   "corte": false
+  },
+  {
+   "texto": "dollar.",
+   "inicio": 22.39,
+   "fin": 22.81,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 23.08,
+   "fin": 23.51,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.51,
+   "fin": 23.7,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 23.7,
+   "fin": 24.08,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 24.08,
+   "fin": 24.32,
+   "corte": false
+  },
+  {
+   "texto": "usada",
+   "inicio": 24.32,
+   "fin": 24.65,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.66,
+   "fin": 24.85,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 24.85,
+   "fin": 25.09,
+   "corte": false
+  },
+  {
+   "texto": "colonias",
+   "inicio": 25.09,
+   "fin": 25.56,
+   "corte": false
+  },
+  {
+   "texto": "americanas",
+   "inicio": 25.57,
+   "fin": 26.14,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 26.14,
+   "fin": 26.38,
+   "corte": false
+  },
+  {
+   "texto": "otra:",
+   "inicio": 26.38,
+   "fin": 26.9,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 26.9,
+   "fin": 27.09,
+   "corte": false
+  },
+  {
+   "texto": "real",
+   "inicio": 27.09,
+   "fin": 27.38,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.38,
+   "fin": 27.57,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 27.57,
+   "fin": 27.71,
+   "corte": false
+  },
+  {
+   "texto": "ocho",
+   "inicio": 27.71,
+   "fin": 28.0,
+   "corte": false
+  },
+  {
+   "texto": "español,",
+   "inicio": 28.0,
+   "fin": 28.82,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 28.82,
+   "fin": 29.14,
+   "corte": false
+  },
+  {
+   "texto": "peso.",
+   "inicio": 29.15,
+   "fin": 29.43,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 29.78,
+   "fin": 30.01,
+   "corte": false
+  },
+  {
+   "texto": "colonos",
+   "inicio": 30.01,
+   "fin": 30.42,
+   "corte": false
+  },
+  {
+   "texto": "ingleses",
+   "inicio": 30.42,
+   "fin": 30.89,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 30.89,
+   "fin": 31.3,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 31.3,
+   "fin": 31.49,
+   "corte": false
+  },
+  {
+   "texto": "llamaban",
+   "inicio": 31.49,
+   "fin": 31.95,
+   "corte": false
+  },
+  {
+   "texto": "dólar",
+   "inicio": 31.95,
+   "fin": 32.28,
+   "corte": false
+  },
+  {
+   "texto": "español.",
+   "inicio": 32.28,
+   "fin": 32.69,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 33.24,
+   "fin": 33.66,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 33.66,
+   "fin": 34.12,
+   "corte": false
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 34.12,
+   "fin": 34.54,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 34.54,
+   "fin": 34.85,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 34.85,
+   "fin": 35.06,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 35.06,
+   "fin": 35.47,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 35.47,
+   "fin": 35.68,
+   "corte": false
+  },
+  {
+   "texto": "1792,",
+   "inicio": 35.68,
+   "fin": 36.3,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.31,
+   "fin": 36.51,
+   "corte": false
+  },
+  {
+   "texto": "basó",
+   "inicio": 36.51,
+   "fin": 36.82,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 36.82,
+   "fin": 37.03,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 37.03,
+   "fin": 37.24,
+   "corte": false
+  },
+  {
+   "texto": "peso",
+   "inicio": 37.24,
+   "fin": 37.68,
+   "corte": false
+  },
+  {
+   "texto": "español.",
+   "inicio": 37.68,
+   "fin": 38.14,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 38.4,
+   "fin": 38.54,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 38.54,
+   "fin": 38.77,
+   "corte": false
+  },
+  {
+   "texto": "teoría",
+   "inicio": 38.77,
+   "fin": 39.14,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 39.14,
+   "fin": 39.37,
+   "corte": false
+  },
+  {
+   "texto": "extendida",
+   "inicio": 39.37,
+   "fin": 39.88,
+   "corte": false
+  },
+  {
+   "texto": "dice",
+   "inicio": 39.88,
+   "fin": 40.16,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.16,
+   "fin": 40.53,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 40.53,
+   "fin": 40.72,
+   "corte": false
+  },
+  {
+   "texto": "símbolo",
+   "inicio": 40.72,
+   "fin": 41.13,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 41.14,
+   "fin": 41.37,
+   "corte": false
+  },
+  {
+   "texto": "dólar",
+   "inicio": 41.37,
+   "fin": 41.69,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 41.69,
+   "fin": 42.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.01,
+   "fin": 42.2,
+   "corte": false
+  },
+  {
+   "texto": "abreviar",
+   "inicio": 42.2,
+   "fin": 42.66,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 42.66,
+   "fin": 42.84,
+   "corte": false
+  },
+  {
+   "texto": "palabra",
+   "inicio": 42.84,
+   "fin": 43.47,
+   "corte": false
+  },
+  {
+   "texto": "pesos.",
+   "inicio": 43.47,
+   "fin": 43.79,
+   "corte": true
+  },
+  {
+   "texto": "O",
+   "inicio": 44.2,
+   "fin": 44.36,
+   "corte": false
+  },
+  {
+   "texto": "sea,",
+   "inicio": 44.36,
+   "fin": 44.8,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 44.8,
+   "fin": 45.0,
+   "corte": false
+  },
+  {
+   "texto": "dólar",
+   "inicio": 45.0,
+   "fin": 45.37,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 45.37,
+   "fin": 45.73,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 45.73,
+   "fin": 46.15,
+   "corte": false
+  },
+  {
+   "texto": "checo",
+   "inicio": 46.15,
+   "fin": 46.68,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 46.68,
+   "fin": 46.83,
+   "corte": false
+  },
+  {
+   "texto": "corazón",
+   "inicio": 46.83,
+   "fin": 47.3,
+   "corte": false
+  },
+  {
+   "texto": "español.",
+   "inicio": 47.3,
+   "fin": 47.77,
+   "corte": true
+  },
+  {
+   "texto": "¿Sabías",
+   "inicio": 48.08,
+   "fin": 48.47,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 48.47,
+   "fin": 48.71,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 48.71,
+   "fin": 48.9,
+   "corte": false
+  },
+  {
+   "texto": "dólar",
+   "inicio": 48.9,
+   "fin": 49.23,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 49.23,
+   "fin": 49.57,
+   "corte": false
+  },
+  {
+   "texto": "raíces",
+   "inicio": 49.57,
+   "fin": 49.95,
+   "corte": false
+  },
+  {
+   "texto": "hispanas?",
+   "inicio": 49.95,
+   "fin": 50.43,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La palabra dólar viene de un valle de la actual República Checa.",
+   "inicio": 0.0,
+   "fin": 3.44
+  },
+  {
+   "texto": "En el siglo dieciséis, en un valle llamado Joachimsthal, se encontraron enormes minas de plata.",
+   "inicio": 3.7,
+   "fin": 9.41
+  },
+  {
+   "texto": "Con esa plata se acuñaron monedas que la gente llamó thaler, por el nombre del valle.",
+   "inicio": 9.75,
+   "fin": 15.44
+  },
+  {
+   "texto": "El thaler se hizo tan famoso que su nombre pasó a otros idiomas.",
+   "inicio": 15.64,
+   "fin": 18.39
+  },
+  {
+   "texto": "En neerlandés se dijo daalder, y en inglés acabó siendo dollar.",
+   "inicio": 18.79,
+   "fin": 22.81
+  },
+  {
+   "texto": "Pero la moneda más usada en las colonias americanas era otra: el real de a ocho español, el peso.",
+   "inicio": 23.08,
+   "fin": 29.43
+  },
+  {
+   "texto": "Los colonos ingleses también lo llamaban dólar español.",
+   "inicio": 29.78,
+   "fin": 32.69
+  },
+  {
+   "texto": "Cuando Estados Unidos creó su moneda en 1792, la basó en el peso español.",
+   "inicio": 33.24,
+   "fin": 38.14
+  },
+  {
+   "texto": "Y una teoría muy extendida dice que el símbolo del dólar viene de abreviar la palabra pesos.",
+   "inicio": 38.4,
+   "fin": 43.79
+  },
+  {
+   "texto": "O sea, el dólar tiene nombre checo y corazón español.",
+   "inicio": 44.2,
+   "fin": 47.77
+  },
+  {
+   "texto": "¿Sabías que el dólar tenía raíces hispanas?",
+   "inicio": 48.08,
+   "fin": 50.43
+  }
+ ],
+ "duracion": 50.6,
+ "voz": "narraciones/dolar-origen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El dólar viene",
+    "de un VALLE checo"
+   ],
+   "resaltar": "VALLE",
+   "img": {
+    "src": "ia/fd/moneda-thaler.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/mina-plata.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Joachimsthal",
+   "sub": "minas de plata, siglo XVI"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/moneda-thaler.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Thaler»",
+   "sub": "por el valle"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/a-mapa-antiguo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un nombre",
+   "sub": "que viajó por Europa"
+  },
+  {
+   "tipo": "lista",
+   "frase": 4,
+   "titulo": "Así cambió",
+   "items": [
+    {
+     "texto": "Thaler",
+     "img": "ia/fd/moneda-thaler.png",
+     "en": 0.0
+    },
+    {
+     "texto": "Daalder",
+     "img": "ia/fd/moneda-thaler.png",
+     "en": 1.0
+    },
+    {
+     "texto": "Dollar",
+     "img": "ia/s16/billete-1.png",
+     "en": 2.2
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/real-ocho.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El real de a ocho",
+   "sub": "el peso español"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/real-ocho.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Dólar español»"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Nace el dólar de EE. UU. en",
+   "valor": 1792,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "basado en el peso español",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/real-ocho.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/billete-1.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿De «pesos»",
+   "sub": "al símbolo $?"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 9,
+   "titulo": "El dólar",
+   "a": {
+    "etiqueta": "Nombre",
+    "valor": "checo",
+    "altura": 0.6,
+    "color": "#4da3ff",
+    "img": "ia/fd/moneda-thaler.png"
+   },
+   "b": {
+    "etiqueta": "Corazón",
+    "valor": "español",
+    "altura": 0.6,
+    "color": "#ffd23f",
+    "img": "ia/fd/real-ocho.png"
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Sabías sus raíces hispanas?"
+  }
+ ]
+}

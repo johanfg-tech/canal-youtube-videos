@@ -1,0 +1,938 @@
+{
+ "palabras": [
+  {
+   "texto": "Yahoo",
+   "inicio": 0.0,
+   "fin": 0.53,
+   "corte": false
+  },
+  {
+   "texto": "rechazó",
+   "inicio": 0.53,
+   "fin": 1.22,
+   "corte": false
+  },
+  {
+   "texto": "44.600",
+   "inicio": 1.22,
+   "fin": 2.21,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 2.21,
+   "fin": 2.97,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.97,
+   "fin": 3.28,
+   "corte": false
+  },
+  {
+   "texto": "dólares…",
+   "inicio": 3.28,
+   "fin": 3.96,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 3.96,
+   "fin": 4.59,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 4.59,
+   "fin": 5.04,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 5.04,
+   "fin": 5.73,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 5.73,
+   "fin": 6.03,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 6.03,
+   "fin": 6.64,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 6.64,
+   "fin": 7.02,
+   "corte": false
+  },
+  {
+   "texto": "4.480",
+   "inicio": 7.02,
+   "fin": 7.94,
+   "corte": false
+  },
+  {
+   "texto": "millones.",
+   "inicio": 7.94,
+   "fin": 8.7,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 9.16,
+   "fin": 9.35,
+   "corte": false
+  },
+  {
+   "texto": "2008,",
+   "inicio": 9.35,
+   "fin": 9.9,
+   "corte": false
+  },
+  {
+   "texto": "Microsoft",
+   "inicio": 9.9,
+   "fin": 10.56,
+   "corte": false
+  },
+  {
+   "texto": "quiso",
+   "inicio": 10.56,
+   "fin": 10.89,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 10.89,
+   "fin": 11.3,
+   "corte": false
+  },
+  {
+   "texto": "Yahoo,",
+   "inicio": 11.3,
+   "fin": 11.63,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.63,
+   "fin": 12.11,
+   "corte": false
+  },
+  {
+   "texto": "todavía",
+   "inicio": 12.11,
+   "fin": 12.52,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 12.52,
+   "fin": 12.75,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 12.76,
+   "fin": 12.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.99,
+   "fin": 13.17,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 13.17,
+   "fin": 13.4,
+   "corte": false
+  },
+  {
+   "texto": "gigantes",
+   "inicio": 13.4,
+   "fin": 13.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.86,
+   "fin": 14.05,
+   "corte": false
+  },
+  {
+   "texto": "internet.",
+   "inicio": 14.05,
+   "fin": 14.51,
+   "corte": true
+  },
+  {
+   "texto": "Ofreció",
+   "inicio": 14.98,
+   "fin": 15.68,
+   "corte": false
+  },
+  {
+   "texto": "44.600",
+   "inicio": 15.68,
+   "fin": 16.68,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 16.68,
+   "fin": 17.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.45,
+   "fin": 17.75,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 17.76,
+   "fin": 18.45,
+   "corte": true
+  },
+  {
+   "texto": "Yahoo",
+   "inicio": 18.86,
+   "fin": 19.16,
+   "corte": false
+  },
+  {
+   "texto": "dijo",
+   "inicio": 19.17,
+   "fin": 19.43,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 19.43,
+   "fin": 19.65,
+   "corte": false
+  },
+  {
+   "texto": "no:",
+   "inicio": 19.65,
+   "fin": 20.17,
+   "corte": false
+  },
+  {
+   "texto": "creía",
+   "inicio": 20.17,
+   "fin": 20.48,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.48,
+   "fin": 20.7,
+   "corte": false
+  },
+  {
+   "texto": "valía",
+   "inicio": 20.7,
+   "fin": 21.01,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 21.01,
+   "fin": 21.23,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 21.81,
+   "fin": 22.1,
+   "corte": false
+  },
+  {
+   "texto": "Google",
+   "inicio": 22.1,
+   "fin": 22.48,
+   "corte": false
+  },
+  {
+   "texto": "seguía",
+   "inicio": 22.48,
+   "fin": 22.87,
+   "corte": false
+  },
+  {
+   "texto": "creciendo",
+   "inicio": 22.87,
+   "fin": 23.55,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.55,
+   "fin": 23.69,
+   "corte": false
+  },
+  {
+   "texto": "Yahoo",
+   "inicio": 23.7,
+   "fin": 24.03,
+   "corte": false
+  },
+  {
+   "texto": "perdía",
+   "inicio": 24.04,
+   "fin": 24.42,
+   "corte": false
+  },
+  {
+   "texto": "usuarios",
+   "inicio": 24.42,
+   "fin": 25.05,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 25.05,
+   "fin": 25.29,
+   "corte": false
+  },
+  {
+   "texto": "tras",
+   "inicio": 25.29,
+   "fin": 25.58,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 25.59,
+   "fin": 25.83,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 26.31,
+   "fin": 26.55,
+   "corte": false
+  },
+  {
+   "texto": "2016,",
+   "inicio": 26.55,
+   "fin": 27.27,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.27,
+   "fin": 27.51,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 27.51,
+   "fin": 28.05,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.05,
+   "fin": 28.29,
+   "corte": false
+  },
+  {
+   "texto": "telecomunicaciones",
+   "inicio": 28.29,
+   "fin": 29.5,
+   "corte": false
+  },
+  {
+   "texto": "Verizon",
+   "inicio": 29.5,
+   "fin": 30.04,
+   "corte": false
+  },
+  {
+   "texto": "compró",
+   "inicio": 30.04,
+   "fin": 30.52,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 30.52,
+   "fin": 30.76,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 30.76,
+   "fin": 31.3,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.3,
+   "fin": 31.54,
+   "corte": false
+  },
+  {
+   "texto": "internet",
+   "inicio": 31.55,
+   "fin": 32.15,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 32.15,
+   "fin": 32.45,
+   "corte": false
+  },
+  {
+   "texto": "4.480",
+   "inicio": 32.45,
+   "fin": 33.17,
+   "corte": false
+  },
+  {
+   "texto": "millones.",
+   "inicio": 33.17,
+   "fin": 33.77,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 34.17,
+   "fin": 34.33,
+   "corte": false
+  },
+  {
+   "texto": "decir,",
+   "inicio": 34.34,
+   "fin": 34.95,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 34.96,
+   "fin": 35.2,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 35.2,
+   "fin": 35.62,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 35.62,
+   "fin": 35.9,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 35.91,
+   "fin": 36.19,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.19,
+   "fin": 36.36,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 36.36,
+   "fin": 36.52,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 36.52,
+   "fin": 36.73,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 36.73,
+   "fin": 36.9,
+   "corte": false
+  },
+  {
+   "texto": "habían",
+   "inicio": 36.9,
+   "fin": 37.23,
+   "corte": false
+  },
+  {
+   "texto": "ofrecido.",
+   "inicio": 37.23,
+   "fin": 37.64,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 38.15,
+   "fin": 38.29,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 38.29,
+   "fin": 38.47,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 38.47,
+   "fin": 38.69,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 38.69,
+   "fin": 38.87,
+   "corte": false
+  },
+  {
+   "texto": "único",
+   "inicio": 38.87,
+   "fin": 39.18,
+   "corte": false
+  },
+  {
+   "texto": "error:",
+   "inicio": 39.19,
+   "fin": 39.93,
+   "corte": false
+  },
+  {
+   "texto": "Yahoo",
+   "inicio": 39.94,
+   "fin": 40.25,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 40.25,
+   "fin": 40.65,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 40.65,
+   "fin": 40.92,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 40.92,
+   "fin": 41.1,
+   "corte": false
+  },
+  {
+   "texto": "oportunidad",
+   "inicio": 41.1,
+   "fin": 41.68,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.69,
+   "fin": 41.86,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 41.86,
+   "fin": 42.27,
+   "corte": false
+  },
+  {
+   "texto": "Google",
+   "inicio": 42.27,
+   "fin": 42.63,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 42.63,
+   "fin": 42.76,
+   "corte": false
+  },
+  {
+   "texto": "Facebook",
+   "inicio": 42.76,
+   "fin": 43.21,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 43.21,
+   "fin": 43.57,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 43.57,
+   "fin": 43.84,
+   "corte": false
+  },
+  {
+   "texto": "pequeñas.",
+   "inicio": 43.84,
+   "fin": 44.29,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 44.74,
+   "fin": 44.94,
+   "corte": false
+  },
+  {
+   "texto": "lección:",
+   "inicio": 44.94,
+   "fin": 45.75,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 45.76,
+   "fin": 46.0,
+   "corte": false
+  },
+  {
+   "texto": "oferta",
+   "inicio": 46.01,
+   "fin": 46.4,
+   "corte": false
+  },
+  {
+   "texto": "buena",
+   "inicio": 46.4,
+   "fin": 46.75,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 46.75,
+   "fin": 47.16,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 47.17,
+   "fin": 47.51,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 47.52,
+   "fin": 47.71,
+   "corte": false
+  },
+  {
+   "texto": "repetirse",
+   "inicio": 47.72,
+   "fin": 48.26,
+   "corte": false
+  },
+  {
+   "texto": "nunca.",
+   "inicio": 48.26,
+   "fin": 48.61,
+   "corte": true
+  },
+  {
+   "texto": "Esperar",
+   "inicio": 49.02,
+   "fin": 49.47,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 49.47,
+   "fin": 49.93,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 49.93,
+   "fin": 50.28,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 50.28,
+   "fin": 50.48,
+   "corte": false
+  },
+  {
+   "texto": "precio.",
+   "inicio": 50.49,
+   "fin": 50.89,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 51.44,
+   "fin": 51.61,
+   "corte": false
+  },
+  {
+   "texto": "habrías",
+   "inicio": 51.61,
+   "fin": 51.99,
+   "corte": false
+  },
+  {
+   "texto": "aceptado",
+   "inicio": 51.99,
+   "fin": 52.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 52.41,
+   "fin": 52.58,
+   "corte": false
+  },
+  {
+   "texto": "oferta",
+   "inicio": 52.58,
+   "fin": 52.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 52.92,
+   "fin": 53.09,
+   "corte": false
+  },
+  {
+   "texto": "Microsoft?",
+   "inicio": 53.09,
+   "fin": 53.55,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Yahoo rechazó 44.600 millones de dólares… y años después se vendió por 4.480 millones.",
+   "inicio": 0.0,
+   "fin": 8.7
+  },
+  {
+   "texto": "En 2008, Microsoft quiso comprar Yahoo, que todavía era uno de los gigantes de internet.",
+   "inicio": 9.16,
+   "fin": 14.51
+  },
+  {
+   "texto": "Ofreció 44.600 millones de dólares.",
+   "inicio": 14.98,
+   "fin": 18.45
+  },
+  {
+   "texto": "Yahoo dijo que no: creía que valía más.",
+   "inicio": 18.86,
+   "fin": 21.23
+  },
+  {
+   "texto": "Pero Google seguía creciendo y Yahoo perdía usuarios año tras año.",
+   "inicio": 21.81,
+   "fin": 25.83
+  },
+  {
+   "texto": "En 2016, la empresa de telecomunicaciones Verizon compró su negocio de internet por 4.480 millones.",
+   "inicio": 26.31,
+   "fin": 33.77
+  },
+  {
+   "texto": "Es decir, casi 10 veces menos de lo que le habían ofrecido.",
+   "inicio": 34.17,
+   "fin": 37.64
+  },
+  {
+   "texto": "Y no fue su único error: Yahoo también tuvo la oportunidad de comprar Google y Facebook cuando eran pequeñas.",
+   "inicio": 38.15,
+   "fin": 44.29
+  },
+  {
+   "texto": "La lección: una oferta buena hoy puede no repetirse nunca.",
+   "inicio": 44.74,
+   "fin": 48.61
+  },
+  {
+   "texto": "Esperar siempre tiene un precio.",
+   "inicio": 49.02,
+   "fin": 50.89
+  },
+  {
+   "texto": "¿Tú habrías aceptado la oferta de Microsoft?",
+   "inicio": 51.44,
+   "fin": 53.55
+  }
+ ],
+ "duracion": 53.71,
+ "voz": "narraciones/yahoo.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Rechazó 44.600",
+    "y vendió por 4.480"
+   ],
+   "resaltar": "4.480",
+   "img": {
+    "src": "ia/fd/cheque-rechazado.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Microsoft quiere Yahoo en",
+   "valor": 2008,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "uno de los gigantes de internet",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/g-wall-street.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Oferta de Microsoft",
+   "valor": 44600,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " M$",
+   "etiqueta": "millones de dólares",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/a-cheque-gigante.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/cheque-rechazado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Yahoo: «No»",
+   "sub": "valemos más"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-flecha-roja-cae.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Yahoo pierde",
+   "sub": "usuarios cada año"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Verizon compra en",
+   "valor": 2016,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "por 4.480 millones",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/a-billete-encoge.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 6,
+   "titulo": "Casi 10 veces menos",
+   "a": {
+    "etiqueta": "Oferta 2008",
+    "valor": "44.600 M$",
+    "altura": 0.9,
+    "color": "#2ee59d",
+    "img": "ia/s16/m-montana-billetes.png"
+   },
+   "b": {
+    "etiqueta": "Venta 2016",
+    "valor": "4.480 M$",
+    "altura": 0.12,
+    "color": "#ff5d5d",
+    "img": "ia/s16/c-cartera-vacia.png"
+   }
+  },
+  {
+   "tipo": "lista",
+   "frase": 7,
+   "titulo": "Otras ocasiones perdidas",
+   "items": [
+    {
+     "texto": "Comprar Google",
+     "img": "ia/fd/ordenador-1999.png",
+     "en": 0.8
+    },
+    {
+     "texto": "Comprar Facebook",
+     "img": "ia/fd/movil-filtros.png",
+     "en": 2.6
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-tren-se-va.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una buena oferta",
+   "sub": "puede no volver"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/reloj-arena.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Esperar",
+   "sub": "tiene un precio"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tú habrías aceptado?"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Lo montaste tú…",
+   "y VALE más"
+  ],
+  "resaltar": "VALE",
+  "img": {
+   "src": "ia/fd/mueble-montado.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/caja-plana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Efecto IKEA"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-economistas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Norton, Mochon y Ariely",
+  "sub": "2012"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 3,
+  "titulo": "El experimento",
+  "a": {
+   "etiqueta": "Ya montada",
+   "valor": "Grupo 1",
+   "altura": 0.5,
+   "color": "#4da3ff",
+   "img": "ia/fd/mueble-montado.png"
+  },
+  "b": {
+   "etiqueta": "La montan ellos",
+   "valor": "Grupo 2",
+   "altura": 0.5,
+   "color": "#ffd23f",
+   "img": "ia/fd/caja-plana.png"
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Pagaban hasta",
+  "valor": 63,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "más por la que montaron",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/mueble-montado.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/grulla-origami.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Origami feo",
+  "sub": "valorado casi como de experto"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/caja-plana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si no lo terminaban",
+  "sub": "el efecto desaparecía"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/mueble-montado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Personalizar, elegir, montar",
+  "sub": "te encariñas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nos cuesta vender",
+  "sub": "lo que hicimos"
+ },
+ {
+  "tipo": "remate",
+  "frase": 9,
+  "pregunta": "¿Algo que montaste tú?"
+ }
+]

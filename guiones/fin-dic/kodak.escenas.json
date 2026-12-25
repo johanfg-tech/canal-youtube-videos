@@ -1,0 +1,143 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "La inventó…",
+   "y lo HUNDIÓ"
+  ],
+  "resaltar": "HUNDIÓ",
+  "img": {
+   "src": "ia/fd/camara-tostadora.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "La primera cámara digital",
+  "valor": 1975,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Steve Sasson, ingeniero de Kodak",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/camara-tostadora.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "lista",
+  "frase": 2,
+  "titulo": "El prototipo",
+  "items": [
+   {
+    "texto": "Casi 4 kilos",
+    "img": "ia/fd/camara-tostadora.png",
+    "enFrase": 2,
+    "mas": 0.2
+   },
+   {
+    "texto": "Tamaño de una tostadora",
+    "img": "ia/fd/camara-tostadora.png",
+    "enFrase": 2,
+    "mas": 1.6
+   },
+   {
+    "texto": "23 segundos por foto",
+    "img": "ia/s16/k-reloj-rapido.png",
+    "enFrase": 2,
+    "mas": 3.6
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/g-noticias-tv.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«¿Fotos en un televisor?»",
+  "sub": "pensaron los jefes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/carrete.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El negocio",
+  "sub": "eran los carretes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-caja-misterio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Al cajón"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/movil-camara.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Otras marcas",
+  "sub": "no esperaron"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/movil-camara.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cámaras digitales",
+  "sub": "y luego móviles"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Bancarrota en",
+  "valor": 2012,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "enero",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/c-fabrica-cerrada.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Reinvéntate",
+  "sub": "o lo hará otro"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Quién será la próxima Kodak?"
+ }
+]

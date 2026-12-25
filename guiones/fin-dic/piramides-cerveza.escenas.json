@@ -1,0 +1,133 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Les pagaban",
+   "con CERVEZA"
+  ],
+  "resaltar": "CERVEZA",
+  "img": {
+   "src": "ia/fd/piramides.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/piramides.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Esclavos?",
+  "sub": "eso se creía"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-familia-1900.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El poblado",
+  "sub": "de los trabajadores"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/piramides.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Trabajadores",
+  "sub": "pagados"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/trueque.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sin monedas",
+  "sub": "se pagaba con comida"
+ },
+ {
+  "tipo": "lista",
+  "frase": 5,
+  "titulo": "El sueldo básico",
+  "items": [
+   {
+    "texto": "Pan",
+    "img": "ia/fd/pan.png",
+    "enFrase": 5,
+    "mas": 0.2
+   },
+   {
+    "texto": "Cerveza",
+    "img": "ia/fd/jarra-cerveza.png",
+    "enFrase": 5,
+    "mas": 0.9
+   }
+  ]
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Cerveza por trabajador",
+  "valor": 5,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " L",
+  "etiqueta": "litros al día (4 o 5)",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/jarra-cerveza.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/jarra-cerveza.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Espesa y suave",
+  "sub": "casi un alimento"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/jarra-cerveza.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El primer sueldo:",
+  "sub": "comer y beber"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/sarten.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Salario",
+  "sub": "¿viene de sal?"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Te pagarían en comida?"
+ }
+]

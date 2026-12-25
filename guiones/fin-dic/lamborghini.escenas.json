@@ -1,0 +1,133 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Por culpa",
+   "de un INSULTO"
+  ],
+  "resaltar": "INSULTO",
+  "img": {
+   "src": "ia/fd/deportivo-amarillo.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/tractor-rojo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ferruccio Lamborghini",
+  "sub": "rico con tractores"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/deportivo-amarillo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Le encantaban",
+  "sub": "los deportivos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/embrague.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El embrague",
+  "sub": "se rompía una y otra vez"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 4,
+  "titulo": "Casi la misma pieza",
+  "a": {
+   "etiqueta": "Su deportivo",
+   "valor": "embrague",
+   "altura": 0.6,
+   "color": "#ff5d5d",
+   "img": "ia/fd/deportivo-amarillo.png"
+  },
+  "b": {
+   "etiqueta": "Sus tractores",
+   "valor": "embrague",
+   "altura": 0.6,
+   "color": "#ffd23f",
+   "img": "ia/fd/tractor-rojo.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/tractor-rojo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Tú ocúpate",
+  "sub": "de tus tractores»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/g-puno-alto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Se lo iba",
+  "sub": "a demostrar"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Funda su marca en",
+  "valor": 1963,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "cerca de la fábrica rival",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/deportivo-amarillo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/k-boxeador.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Rivales",
+  "sub": "hasta hoy"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/g-hombre-enfadado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un cliente enfadado",
+  "sub": "tu próximo rival"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Ferrari o Lamborghini?"
+ }
+]

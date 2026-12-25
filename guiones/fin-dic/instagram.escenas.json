@@ -1,0 +1,140 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "13 empleados",
+   "y MIL millones"
+  ],
+  "resaltar": "MIL",
+  "img": {
+   "src": "ia/fd/camara-app.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Nace Instagram en",
+  "valor": 2010,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Systrom y Krieger",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/camara-app.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Descargas el primer día",
+  "valor": 25000,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "personas",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/movil-filtros.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Facebook la compra en",
+  "valor": 2012,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "por 1.000 millones de dólares",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/a-cheque-gigante.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/movil-filtros.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«¿Tanto por",
+  "sub": "fotos con filtros?»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/g-david-goliat.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Comprar al rival",
+  "sub": "antes de que crezca"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Usuarios hoy",
+  "valor": 2000,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " M",
+  "etiqueta": "millones",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/g-multitud-moviles.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/m-montana-billetes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cientos de miles",
+  "sub": "de millones"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una de las mejores",
+  "sub": "compras de internet"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/g-david-goliat.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Compra a tu",
+  "sub": "competidor"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuántas horas usas Instagram?"
+ }
+]

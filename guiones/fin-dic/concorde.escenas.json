@@ -1,0 +1,155 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Seguiste solo",
+   "por lo GASTADO?"
+  ],
+  "resaltar": "GASTADO",
+  "img": {
+   "src": "ia/fd/avion-supersonico.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/avion-supersonico.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Falacia",
+  "sub": "del Concorde"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/avion-supersonico.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Supersónico",
+  "sub": "Francia y Reino Unido"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Londres - Nueva York",
+  "valor": 3.5,
+  "decimales": 1,
+  "prefijo": "",
+  "sufijo": " h",
+  "etiqueta": "horas",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/avion-supersonico.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/a-cohete-precios.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los costes",
+  "sub": "se dispararon"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-flecha-roja-cae.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nunca sería",
+  "sub": "rentable"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/a-dinero-agujero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Siguieron gastando",
+  "sub": "«ya invertimos mucho»"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Dejó de volar en",
+  "valor": 2003,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "solo 20 aviones",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/avion-supersonico.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/piedra-hundida.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Coste hundido",
+  "sub": "ese dinero no vuelve"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-dos-caminos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Vale la pena",
+  "sub": "lo que falta?"
+ },
+ {
+  "tipo": "lista",
+  "frase": 10,
+  "titulo": "Pasa con…",
+  "items": [
+   {
+    "texto": "Una película aburrida",
+    "img": "ia/fd/palomitas.png",
+    "enFrase": 10,
+    "mas": 0.2
+   },
+   {
+    "texto": "Una carrera que odias",
+    "img": "ia/s16/birrete.png",
+    "enFrase": 10,
+    "mas": 1.4
+   },
+   {
+    "texto": "Una mala inversión",
+    "img": "ia/s16/c-flecha-roja-cae.png",
+    "enFrase": 10,
+    "mas": 2.7
+   }
+  ]
+ },
+ {
+  "tipo": "remate",
+  "frase": 11,
+  "pregunta": "¿En qué te pasó?"
+ }
+]

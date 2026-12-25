@@ -1,0 +1,1074 @@
+{
+ "palabras": [
+  {
+   "texto": "Los",
+   "inicio": 0.0,
+   "fin": 0.23,
+   "corte": false
+  },
+  {
+   "texto": "primeros",
+   "inicio": 0.23,
+   "fin": 0.69,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 0.69,
+   "fin": 1.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.15,
+   "fin": 1.34,
+   "corte": false
+  },
+  {
+   "texto": "papel",
+   "inicio": 1.34,
+   "fin": 1.66,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 1.66,
+   "fin": 1.85,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 1.85,
+   "fin": 2.03,
+   "corte": false
+  },
+  {
+   "texto": "inventaron",
+   "inicio": 2.03,
+   "fin": 2.58,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 2.59,
+   "fin": 2.77,
+   "corte": false
+  },
+  {
+   "texto": "Europa,",
+   "inicio": 2.77,
+   "fin": 3.33,
+   "corte": false
+  },
+  {
+   "texto": "sino",
+   "inicio": 3.33,
+   "fin": 3.6,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.61,
+   "fin": 3.79,
+   "corte": false
+  },
+  {
+   "texto": "China.",
+   "inicio": 3.79,
+   "fin": 4.11,
+   "corte": true
+  },
+  {
+   "texto": "Hace",
+   "inicio": 4.39,
+   "fin": 4.68,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 4.68,
+   "fin": 4.97,
+   "corte": false
+  },
+  {
+   "texto": "mil",
+   "inicio": 4.97,
+   "fin": 5.21,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 5.21,
+   "fin": 5.5,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.5,
+   "fin": 5.69,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 5.69,
+   "fin": 5.88,
+   "corte": false
+  },
+  {
+   "texto": "región",
+   "inicio": 5.88,
+   "fin": 6.27,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.27,
+   "fin": 6.46,
+   "corte": false
+  },
+  {
+   "texto": "Sichuan,",
+   "inicio": 6.46,
+   "fin": 6.89,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 6.89,
+   "fin": 7.08,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 7.08,
+   "fin": 7.47,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 7.47,
+   "fin": 7.71,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 7.71,
+   "fin": 8.14,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.14,
+   "fin": 8.33,
+   "corte": false
+  },
+  {
+   "texto": "hierro.",
+   "inicio": 8.33,
+   "fin": 8.72,
+   "corte": true
+  },
+  {
+   "texto": "Eran",
+   "inicio": 9.05,
+   "fin": 9.34,
+   "corte": false
+  },
+  {
+   "texto": "tan",
+   "inicio": 9.34,
+   "fin": 9.71,
+   "corte": false
+  },
+  {
+   "texto": "pesadas",
+   "inicio": 9.71,
+   "fin": 10.15,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 10.15,
+   "fin": 10.39,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 10.4,
+   "fin": 10.83,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 10.83,
+   "fin": 11.12,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 11.13,
+   "fin": 11.42,
+   "corte": false
+  },
+  {
+   "texto": "obligaba",
+   "inicio": 11.42,
+   "fin": 11.9,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 11.9,
+   "fin": 12.05,
+   "corte": false
+  },
+  {
+   "texto": "cargar",
+   "inicio": 12.05,
+   "fin": 12.61,
+   "corte": false
+  },
+  {
+   "texto": "kilos",
+   "inicio": 12.61,
+   "fin": 12.95,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 12.95,
+   "fin": 13.09,
+   "corte": false
+  },
+  {
+   "texto": "kilos",
+   "inicio": 13.1,
+   "fin": 13.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.44,
+   "fin": 13.63,
+   "corte": false
+  },
+  {
+   "texto": "metal.",
+   "inicio": 13.63,
+   "fin": 13.97,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 14.37,
+   "fin": 14.58,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.58,
+   "fin": 14.78,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 14.78,
+   "fin": 15.03,
+   "corte": false
+  },
+  {
+   "texto": "comerciantes",
+   "inicio": 15.03,
+   "fin": 15.61,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 15.61,
+   "fin": 16.07,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 16.07,
+   "fin": 16.2,
+   "corte": false
+  },
+  {
+   "texto": "dejar",
+   "inicio": 16.2,
+   "fin": 16.49,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 16.49,
+   "fin": 16.69,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 16.69,
+   "fin": 17.07,
+   "corte": false
+  },
+  {
+   "texto": "guardadas",
+   "inicio": 17.07,
+   "fin": 17.52,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.53,
+   "fin": 17.65,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.65,
+   "fin": 17.77,
+   "corte": false
+  },
+  {
+   "texto": "llevar",
+   "inicio": 17.77,
+   "fin": 18.11,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.11,
+   "fin": 18.27,
+   "corte": false
+  },
+  {
+   "texto": "papel",
+   "inicio": 18.27,
+   "fin": 18.56,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 18.56,
+   "fin": 18.77,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 18.77,
+   "fin": 18.94,
+   "corte": false
+  },
+  {
+   "texto": "demostraba.",
+   "inicio": 18.94,
+   "fin": 19.44,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 19.84,
+   "fin": 20.03,
+   "corte": false
+  },
+  {
+   "texto": "1024,",
+   "inicio": 20.03,
+   "fin": 20.58,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.58,
+   "fin": 20.77,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 20.77,
+   "fin": 21.23,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.23,
+   "fin": 21.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.41,
+   "fin": 21.6,
+   "corte": false
+  },
+  {
+   "texto": "dinastía",
+   "inicio": 21.6,
+   "fin": 22.06,
+   "corte": false
+  },
+  {
+   "texto": "Song",
+   "inicio": 22.06,
+   "fin": 22.33,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 22.33,
+   "fin": 22.52,
+   "corte": false
+  },
+  {
+   "texto": "quedó",
+   "inicio": 22.52,
+   "fin": 22.84,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 22.84,
+   "fin": 23.07,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.07,
+   "fin": 23.26,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 23.26,
+   "fin": 23.67,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.67,
+   "fin": 23.81,
+   "corte": false
+  },
+  {
+   "texto": "emitió",
+   "inicio": 23.81,
+   "fin": 24.18,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 24.18,
+   "fin": 24.41,
+   "corte": false
+  },
+  {
+   "texto": "primeros",
+   "inicio": 24.41,
+   "fin": 24.87,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 24.87,
+   "fin": 25.33,
+   "corte": false
+  },
+  {
+   "texto": "oficiales:",
+   "inicio": 25.33,
+   "fin": 25.84,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 25.84,
+   "fin": 26.07,
+   "corte": false
+  },
+  {
+   "texto": "jiaozi.",
+   "inicio": 26.07,
+   "fin": 26.44,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 26.76,
+   "fin": 27.02,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 27.02,
+   "fin": 27.22,
+   "corte": false
+  },
+  {
+   "texto": "invento",
+   "inicio": 27.22,
+   "fin": 27.96,
+   "corte": false
+  },
+  {
+   "texto": "genial…",
+   "inicio": 27.96,
+   "fin": 28.37,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 28.38,
+   "fin": 28.74,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 28.74,
+   "fin": 28.99,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.0,
+   "fin": 29.2,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 29.2,
+   "fin": 30.09,
+   "corte": false
+  },
+  {
+   "texto": "descubrió",
+   "inicio": 30.09,
+   "fin": 30.66,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 30.66,
+   "fin": 30.92,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 30.92,
+   "fin": 31.28,
+   "corte": false
+  },
+  {
+   "texto": "imprimir",
+   "inicio": 31.28,
+   "fin": 31.79,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 31.8,
+   "fin": 32.05,
+   "corte": true
+  },
+  {
+   "texto": "Imprimió",
+   "inicio": 32.29,
+   "fin": 32.78,
+   "corte": false
+  },
+  {
+   "texto": "tantos",
+   "inicio": 32.78,
+   "fin": 33.39,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 33.4,
+   "fin": 33.64,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.64,
+   "fin": 33.89,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 33.89,
+   "fin": 34.38,
+   "corte": false
+  },
+  {
+   "texto": "perdieron",
+   "inicio": 34.38,
+   "fin": 34.92,
+   "corte": false
+  },
+  {
+   "texto": "valor.",
+   "inicio": 34.92,
+   "fin": 35.26,
+   "corte": true
+  },
+  {
+   "texto": "Siglos",
+   "inicio": 35.77,
+   "fin": 36.15,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 36.15,
+   "fin": 36.58,
+   "corte": false
+  },
+  {
+   "texto": "Marco",
+   "inicio": 36.58,
+   "fin": 36.92,
+   "corte": false
+  },
+  {
+   "texto": "Polo",
+   "inicio": 36.92,
+   "fin": 37.21,
+   "corte": false
+  },
+  {
+   "texto": "contó",
+   "inicio": 37.21,
+   "fin": 37.55,
+   "corte": false
+  },
+  {
+   "texto": "asombrado",
+   "inicio": 37.55,
+   "fin": 38.07,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 38.08,
+   "fin": 38.31,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 38.32,
+   "fin": 38.51,
+   "corte": false
+  },
+  {
+   "texto": "China",
+   "inicio": 38.51,
+   "fin": 38.84,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 38.84,
+   "fin": 39.04,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 39.04,
+   "fin": 39.42,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 39.42,
+   "fin": 39.66,
+   "corte": false
+  },
+  {
+   "texto": "papel.",
+   "inicio": 39.66,
+   "fin": 40.0,
+   "corte": true
+  },
+  {
+   "texto": "Europa",
+   "inicio": 40.41,
+   "fin": 40.8,
+   "corte": false
+  },
+  {
+   "texto": "tardó",
+   "inicio": 40.8,
+   "fin": 41.15,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 41.15,
+   "fin": 41.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.39,
+   "fin": 41.59,
+   "corte": false
+  },
+  {
+   "texto": "600",
+   "inicio": 41.59,
+   "fin": 42.12,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 42.13,
+   "fin": 42.42,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 42.42,
+   "fin": 42.61,
+   "corte": false
+  },
+  {
+   "texto": "copiar",
+   "inicio": 42.62,
+   "fin": 43.01,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.01,
+   "fin": 43.2,
+   "corte": false
+  },
+  {
+   "texto": "idea.",
+   "inicio": 43.2,
+   "fin": 43.5,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 43.75,
+   "fin": 43.88,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.88,
+   "fin": 44.05,
+   "corte": false
+  },
+  {
+   "texto": "regla",
+   "inicio": 44.05,
+   "fin": 44.36,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 44.36,
+   "fin": 44.66,
+   "corte": false
+  },
+  {
+   "texto": "siendo",
+   "inicio": 44.66,
+   "fin": 45.01,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 45.01,
+   "fin": 45.19,
+   "corte": false
+  },
+  {
+   "texto": "misma:",
+   "inicio": 45.19,
+   "fin": 45.49,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 45.49,
+   "fin": 46.08,
+   "corte": false
+  },
+  {
+   "texto": "billete",
+   "inicio": 46.08,
+   "fin": 46.47,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 46.47,
+   "fin": 46.73,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 46.73,
+   "fin": 46.9,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 46.91,
+   "fin": 47.12,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 47.12,
+   "fin": 47.3,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 47.3,
+   "fin": 47.6,
+   "corte": false
+  },
+  {
+   "texto": "confía",
+   "inicio": 47.6,
+   "fin": 47.95,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 47.95,
+   "fin": 48.13,
+   "corte": false
+  },
+  {
+   "texto": "él.",
+   "inicio": 48.13,
+   "fin": 48.3,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 48.82,
+   "fin": 48.98,
+   "corte": false
+  },
+  {
+   "texto": "todavía",
+   "inicio": 48.98,
+   "fin": 49.33,
+   "corte": false
+  },
+  {
+   "texto": "pagas",
+   "inicio": 49.33,
+   "fin": 49.6,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 49.6,
+   "fin": 49.8,
+   "corte": false
+  },
+  {
+   "texto": "billetes?",
+   "inicio": 49.8,
+   "fin": 50.18,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Los primeros billetes de papel no se inventaron en Europa, sino en China.",
+   "inicio": 0.0,
+   "fin": 4.11
+  },
+  {
+   "texto": "Hace unos mil años, en la región de Sichuan, se pagaba con monedas de hierro.",
+   "inicio": 4.39,
+   "fin": 8.72
+  },
+  {
+   "texto": "Eran tan pesadas que comprar algo caro obligaba a cargar kilos y kilos de metal.",
+   "inicio": 9.05,
+   "fin": 13.97
+  },
+  {
+   "texto": "Así que unos comerciantes empezaron a dejar sus monedas guardadas y a llevar un papel que lo demostraba.",
+   "inicio": 14.37,
+   "fin": 19.44
+  },
+  {
+   "texto": "En 1024, el gobierno de la dinastía Song se quedó con el negocio y emitió los primeros billetes oficiales: los jiaozi.",
+   "inicio": 19.84,
+   "fin": 26.44
+  },
+  {
+   "texto": "Fue un invento genial… hasta que el gobierno descubrió que podía imprimir más.",
+   "inicio": 26.76,
+   "fin": 32.05
+  },
+  {
+   "texto": "Imprimió tantos que los billetes perdieron valor.",
+   "inicio": 32.29,
+   "fin": 35.26
+  },
+  {
+   "texto": "Siglos después, Marco Polo contó asombrado que en China se pagaba con papel.",
+   "inicio": 35.77,
+   "fin": 40.0
+  },
+  {
+   "texto": "Europa tardó más de 600 años en copiar la idea.",
+   "inicio": 40.41,
+   "fin": 43.5
+  },
+  {
+   "texto": "Y la regla sigue siendo la misma: un billete vale lo que la gente confía en él.",
+   "inicio": 43.75,
+   "fin": 48.3
+  },
+  {
+   "texto": "¿Tú todavía pagas con billetes?",
+   "inicio": 48.82,
+   "fin": 50.18
+  }
+ ],
+ "duracion": 50.36,
+ "voz": "narraciones/jiaozi.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El 1.er billete:",
+    "CHINA"
+   ],
+   "resaltar": "CHINA",
+   "img": {
+    "src": "ia/fd/jiaozi.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/monedas-hierro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sichuan, hace 1.000 años",
+   "sub": "monedas de hierro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/comerciante-chino.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Kilos y kilos",
+   "sub": "de metal"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/jiaozi.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un papel",
+   "sub": "que demostraba tus monedas"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Billetes oficiales en",
+   "valor": 1024,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "dinastía Song: los jiaozi",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/jiaozi.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/imprenta-china.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Y descubrieron",
+   "sub": "que podían imprimir más"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/a-billete-encoge.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Perdieron valor"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/marco-polo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Marco Polo",
+   "sub": "asombrado"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Europa tardó más de",
+   "valor": 600,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "años en copiarlo",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/a-mapa-antiguo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/m-apreton-confianza.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un billete vale",
+   "sub": "la confianza en él"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Todavía pagas con billetes?"
+  }
+ ]
+}

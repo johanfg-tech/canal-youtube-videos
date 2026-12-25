@@ -1,0 +1,1002 @@
+{
+ "palabras": [
+  {
+   "texto": "Un",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 0.19,
+   "fin": 0.48,
+   "corte": false
+  },
+  {
+   "texto": "hombre",
+   "inicio": 0.48,
+   "fin": 0.87,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 0.87,
+   "fin": 1.15,
+   "corte": false
+  },
+  {
+   "texto": "caer",
+   "inicio": 1.16,
+   "fin": 1.44,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 1.44,
+   "fin": 1.59,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.59,
+   "fin": 1.78,
+   "corte": false
+  },
+  {
+   "texto": "libra",
+   "inicio": 1.78,
+   "fin": 2.12,
+   "corte": false
+  },
+  {
+   "texto": "esterlina…",
+   "inicio": 2.12,
+   "fin": 2.65,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 2.65,
+   "fin": 3.21,
+   "corte": false
+  },
+  {
+   "texto": "ganó",
+   "inicio": 3.21,
+   "fin": 3.5,
+   "corte": false
+  },
+  {
+   "texto": "1.000",
+   "inicio": 3.5,
+   "fin": 4.08,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 4.08,
+   "fin": 4.56,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.56,
+   "fin": 4.75,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 4.75,
+   "fin": 5.18,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.18,
+   "fin": 5.38,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.38,
+   "fin": 5.57,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 5.57,
+   "fin": 5.81,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 6.27,
+   "fin": 6.52,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 6.52,
+   "fin": 6.97,
+   "corte": false
+  },
+  {
+   "texto": "George",
+   "inicio": 6.97,
+   "fin": 7.48,
+   "corte": false
+  },
+  {
+   "texto": "Soros.",
+   "inicio": 7.48,
+   "fin": 7.93,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 8.37,
+   "fin": 8.57,
+   "corte": false
+  },
+  {
+   "texto": "1992,",
+   "inicio": 8.57,
+   "fin": 9.2,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 9.2,
+   "fin": 9.41,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 9.41,
+   "fin": 9.77,
+   "corte": false
+  },
+  {
+   "texto": "Unido",
+   "inicio": 9.77,
+   "fin": 10.31,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 10.31,
+   "fin": 10.73,
+   "corte": false
+  },
+  {
+   "texto": "atado",
+   "inicio": 10.73,
+   "fin": 11.09,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 11.09,
+   "fin": 11.25,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 11.25,
+   "fin": 11.46,
+   "corte": false
+  },
+  {
+   "texto": "sistema",
+   "inicio": 11.46,
+   "fin": 11.92,
+   "corte": false
+  },
+  {
+   "texto": "europeo",
+   "inicio": 11.92,
+   "fin": 12.39,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 12.39,
+   "fin": 12.65,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 12.65,
+   "fin": 12.86,
+   "corte": false
+  },
+  {
+   "texto": "obligaba",
+   "inicio": 12.86,
+   "fin": 13.38,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 13.38,
+   "fin": 13.54,
+   "corte": false
+  },
+  {
+   "texto": "mantener",
+   "inicio": 13.54,
+   "fin": 14.06,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 14.06,
+   "fin": 14.26,
+   "corte": false
+  },
+  {
+   "texto": "libra",
+   "inicio": 14.27,
+   "fin": 14.63,
+   "corte": false
+  },
+  {
+   "texto": "cara.",
+   "inicio": 14.63,
+   "fin": 14.94,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 15.41,
+   "fin": 15.71,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 15.71,
+   "fin": 15.9,
+   "corte": false
+  },
+  {
+   "texto": "economía",
+   "inicio": 15.9,
+   "fin": 16.39,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 16.39,
+   "fin": 16.78,
+   "corte": false
+  },
+  {
+   "texto": "débil,",
+   "inicio": 16.78,
+   "fin": 17.41,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.41,
+   "fin": 17.55,
+   "corte": false
+  },
+  {
+   "texto": "Soros",
+   "inicio": 17.55,
+   "fin": 17.89,
+   "corte": false
+  },
+  {
+   "texto": "pensó",
+   "inicio": 17.89,
+   "fin": 18.23,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 18.24,
+   "fin": 18.48,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 18.48,
+   "fin": 18.72,
+   "corte": false
+  },
+  {
+   "texto": "libra",
+   "inicio": 18.72,
+   "fin": 19.06,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 19.06,
+   "fin": 19.26,
+   "corte": false
+  },
+  {
+   "texto": "aguantaría.",
+   "inicio": 19.26,
+   "fin": 19.84,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 20.29,
+   "fin": 20.51,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.51,
+   "fin": 20.73,
+   "corte": false
+  },
+  {
+   "texto": "invirtió",
+   "inicio": 20.73,
+   "fin": 21.17,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 21.17,
+   "fin": 21.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.47,
+   "fin": 21.65,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 21.65,
+   "fin": 22.09,
+   "corte": false
+  },
+  {
+   "texto": "esperando",
+   "inicio": 22.09,
+   "fin": 22.57,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 22.57,
+   "fin": 22.79,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.79,
+   "fin": 22.96,
+   "corte": false
+  },
+  {
+   "texto": "libra",
+   "inicio": 22.96,
+   "fin": 23.27,
+   "corte": false
+  },
+  {
+   "texto": "bajara.",
+   "inicio": 23.27,
+   "fin": 23.62,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 24.05,
+   "fin": 24.23,
+   "corte": false
+  },
+  {
+   "texto": "Banco",
+   "inicio": 24.23,
+   "fin": 24.55,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.55,
+   "fin": 24.73,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra",
+   "inicio": 24.73,
+   "fin": 25.27,
+   "corte": false
+  },
+  {
+   "texto": "gastó",
+   "inicio": 25.27,
+   "fin": 25.59,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 25.59,
+   "fin": 25.81,
+   "corte": false
+  },
+  {
+   "texto": "reservas",
+   "inicio": 25.81,
+   "fin": 26.27,
+   "corte": false
+  },
+  {
+   "texto": "comprando",
+   "inicio": 26.27,
+   "fin": 26.76,
+   "corte": false
+  },
+  {
+   "texto": "libras",
+   "inicio": 26.76,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 27.13,
+   "fin": 27.43,
+   "corte": false
+  },
+  {
+   "texto": "subió",
+   "inicio": 27.43,
+   "fin": 27.75,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 27.75,
+   "fin": 27.97,
+   "corte": false
+  },
+  {
+   "texto": "tipos",
+   "inicio": 27.97,
+   "fin": 28.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.29,
+   "fin": 28.47,
+   "corte": false
+  },
+  {
+   "texto": "interés",
+   "inicio": 28.47,
+   "fin": 29.0,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.0,
+   "fin": 29.18,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 29.18,
+   "fin": 29.36,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 29.36,
+   "fin": 29.63,
+   "corte": false
+  },
+  {
+   "texto": "día.",
+   "inicio": 29.63,
+   "fin": 29.86,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 30.3,
+   "fin": 30.48,
+   "corte": false
+  },
+  {
+   "texto": "sirvió",
+   "inicio": 30.48,
+   "fin": 30.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.86,
+   "fin": 31.04,
+   "corte": false
+  },
+  {
+   "texto": "nada.",
+   "inicio": 31.04,
+   "fin": 31.32,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 31.76,
+   "fin": 31.98,
+   "corte": false
+  },
+  {
+   "texto": "16",
+   "inicio": 31.98,
+   "fin": 32.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.54,
+   "fin": 32.76,
+   "corte": false
+  },
+  {
+   "texto": "septiembre",
+   "inicio": 32.76,
+   "fin": 33.42,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.42,
+   "fin": 33.64,
+   "corte": false
+  },
+  {
+   "texto": "1992,",
+   "inicio": 33.64,
+   "fin": 34.31,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.31,
+   "fin": 34.53,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 34.53,
+   "fin": 35.15,
+   "corte": false
+  },
+  {
+   "texto": "Unido",
+   "inicio": 35.15,
+   "fin": 35.54,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 35.54,
+   "fin": 35.76,
+   "corte": false
+  },
+  {
+   "texto": "rindió",
+   "inicio": 35.76,
+   "fin": 36.21,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 36.21,
+   "fin": 36.57,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 36.57,
+   "fin": 36.9,
+   "corte": false
+  },
+  {
+   "texto": "caer",
+   "inicio": 36.9,
+   "fin": 37.24,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.24,
+   "fin": 37.46,
+   "corte": false
+  },
+  {
+   "texto": "libra.",
+   "inicio": 37.46,
+   "fin": 37.85,
+   "corte": true
+  },
+  {
+   "texto": "Ese",
+   "inicio": 38.27,
+   "fin": 38.53,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 38.53,
+   "fin": 38.78,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 38.78,
+   "fin": 38.98,
+   "corte": false
+  },
+  {
+   "texto": "conoce",
+   "inicio": 38.99,
+   "fin": 39.39,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 39.39,
+   "fin": 39.7,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 39.7,
+   "fin": 39.9,
+   "corte": false
+  },
+  {
+   "texto": "Miércoles",
+   "inicio": 39.9,
+   "fin": 40.46,
+   "corte": false
+  },
+  {
+   "texto": "Negro.",
+   "inicio": 40.46,
+   "fin": 40.81,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 41.18,
+   "fin": 41.31,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 41.31,
+   "fin": 41.44,
+   "corte": false
+  },
+  {
+   "texto": "Soros",
+   "inicio": 41.44,
+   "fin": 41.74,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 41.74,
+   "fin": 41.91,
+   "corte": false
+  },
+  {
+   "texto": "llamaron",
+   "inicio": 41.91,
+   "fin": 42.34,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 42.34,
+   "fin": 42.69,
+   "corte": false
+  },
+  {
+   "texto": "hombre",
+   "inicio": 42.69,
+   "fin": 43.03,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.03,
+   "fin": 43.25,
+   "corte": false
+  },
+  {
+   "texto": "quebró",
+   "inicio": 43.25,
+   "fin": 43.59,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 43.59,
+   "fin": 43.76,
+   "corte": false
+  },
+  {
+   "texto": "Banco",
+   "inicio": 43.77,
+   "fin": 44.07,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.07,
+   "fin": 44.24,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra.",
+   "inicio": 44.24,
+   "fin": 44.75,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 45.21,
+   "fin": 45.38,
+   "corte": false
+  },
+  {
+   "texto": "crees",
+   "inicio": 45.39,
+   "fin": 45.69,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 45.69,
+   "fin": 45.9,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 45.9,
+   "fin": 46.07,
+   "corte": false
+  },
+  {
+   "texto": "inversor",
+   "inicio": 46.07,
+   "fin": 46.5,
+   "corte": false
+  },
+  {
+   "texto": "debería",
+   "inicio": 46.5,
+   "fin": 46.89,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 46.89,
+   "fin": 47.35,
+   "corte": false
+  },
+  {
+   "texto": "tanto",
+   "inicio": 47.35,
+   "fin": 47.65,
+   "corte": false
+  },
+  {
+   "texto": "poder?",
+   "inicio": 47.65,
+   "fin": 47.95,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Un solo hombre hizo caer a la libra esterlina… y ganó 1.000 millones de dólares en un día.",
+   "inicio": 0.0,
+   "fin": 5.81
+  },
+  {
+   "texto": "Se llama George Soros.",
+   "inicio": 6.27,
+   "fin": 7.93
+  },
+  {
+   "texto": "En 1992, el Reino Unido estaba atado a un sistema europeo que lo obligaba a mantener la libra cara.",
+   "inicio": 8.37,
+   "fin": 14.94
+  },
+  {
+   "texto": "Pero su economía estaba débil, y Soros pensó que esa libra no aguantaría.",
+   "inicio": 15.41,
+   "fin": 19.84
+  },
+  {
+   "texto": "Así que invirtió miles de millones esperando que la libra bajara.",
+   "inicio": 20.29,
+   "fin": 23.62
+  },
+  {
+   "texto": "El Banco de Inglaterra gastó sus reservas comprando libras y subió los tipos de interés en un solo día.",
+   "inicio": 24.05,
+   "fin": 29.86
+  },
+  {
+   "texto": "No sirvió de nada.",
+   "inicio": 30.3,
+   "fin": 31.32
+  },
+  {
+   "texto": "El 16 de septiembre de 1992, el Reino Unido se rindió y dejó caer la libra.",
+   "inicio": 31.76,
+   "fin": 37.85
+  },
+  {
+   "texto": "Ese día se conoce como el Miércoles Negro.",
+   "inicio": 38.27,
+   "fin": 40.81
+  },
+  {
+   "texto": "Y a Soros lo llamaron el hombre que quebró al Banco de Inglaterra.",
+   "inicio": 41.18,
+   "fin": 44.75
+  },
+  {
+   "texto": "¿Tú crees que un inversor debería tener tanto poder?",
+   "inicio": 45.21,
+   "fin": 47.95
+  }
+ ],
+ "duracion": 48.12,
+ "voz": "narraciones/soros.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Hizo caer",
+    "a la LIBRA"
+   ],
+   "resaltar": "LIBRA",
+   "img": {
+    "src": "ia/fd/libra-cae.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/m-banquero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "George Soros",
+   "sub": "inversor"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Reino Unido,",
+   "valor": 1992,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "libra atada a Europa",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/banco-inglaterra.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Economía débil",
+   "sub": "la libra no aguantaría"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/m-maletin-dinero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Miles de millones",
+   "sub": "a que la libra bajara"
+  },
+  {
+   "tipo": "lista",
+   "frase": 5,
+   "titulo": "El Banco de Inglaterra",
+   "items": [
+    {
+     "texto": "Gasta sus reservas",
+     "img": "ia/s16/caja-fuerte.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Sube los tipos de interés",
+     "img": "ia/s16/c-cuota-sube.png",
+     "en": 2.2
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-caja-misterio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No sirvió de nada"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/libra-cae.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "16 de septiembre",
+   "sub": "la libra se rinde"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-flecha-roja-cae.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Miércoles Negro",
+   "sub": "1992"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Lo que ganó Soros",
+   "valor": 1000,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " M$",
+   "etiqueta": "millones de dólares",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/m-maletin-dinero.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tanto poder para un inversor?"
+  }
+ ]
+}

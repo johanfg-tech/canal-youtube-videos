@@ -1,0 +1,892 @@
+{
+ "palabras": [
+  {
+   "texto": "Existe",
+   "inicio": 0.0,
+   "fin": 0.37,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.38,
+   "fin": 0.56,
+   "corte": false
+  },
+  {
+   "texto": "billete",
+   "inicio": 0.56,
+   "fin": 0.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.98,
+   "fin": 1.17,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 1.17,
+   "fin": 1.68,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 1.68,
+   "fin": 2.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.15,
+   "fin": 2.34,
+   "corte": false
+  },
+  {
+   "texto": "libras,",
+   "inicio": 2.34,
+   "fin": 2.96,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 2.96,
+   "fin": 3.1,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 3.1,
+   "fin": 3.38,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 3.38,
+   "fin": 3.71,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 3.71,
+   "fin": 3.9,
+   "corte": false
+  },
+  {
+   "texto": "ha",
+   "inicio": 3.9,
+   "fin": 4.08,
+   "corte": false
+  },
+  {
+   "texto": "visto.",
+   "inicio": 4.09,
+   "fin": 4.41,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 4.87,
+   "fin": 5.05,
+   "corte": false
+  },
+  {
+   "texto": "imprime",
+   "inicio": 5.05,
+   "fin": 5.46,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.46,
+   "fin": 5.64,
+   "corte": false
+  },
+  {
+   "texto": "Banco",
+   "inicio": 5.64,
+   "fin": 5.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.95,
+   "fin": 6.13,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra",
+   "inicio": 6.13,
+   "fin": 6.67,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 6.67,
+   "fin": 6.8,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 6.8,
+   "fin": 6.98,
+   "corte": false
+  },
+  {
+   "texto": "llaman",
+   "inicio": 6.98,
+   "fin": 7.51,
+   "corte": false
+  },
+  {
+   "texto": "Titán.",
+   "inicio": 7.51,
+   "fin": 7.82,
+   "corte": true
+  },
+  {
+   "texto": "También",
+   "inicio": 8.31,
+   "fin": 8.73,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 8.74,
+   "fin": 8.97,
+   "corte": false
+  },
+  {
+   "texto": "otro",
+   "inicio": 8.97,
+   "fin": 9.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.26,
+   "fin": 9.45,
+   "corte": false
+  },
+  {
+   "texto": "1",
+   "inicio": 9.45,
+   "fin": 9.88,
+   "corte": false
+  },
+  {
+   "texto": "millón",
+   "inicio": 9.88,
+   "fin": 10.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.26,
+   "fin": 10.61,
+   "corte": false
+  },
+  {
+   "texto": "libras,",
+   "inicio": 10.61,
+   "fin": 10.99,
+   "corte": false
+  },
+  {
+   "texto": "llamado",
+   "inicio": 10.99,
+   "fin": 11.42,
+   "corte": false
+  },
+  {
+   "texto": "Gigante.",
+   "inicio": 11.42,
+   "fin": 11.85,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 12.28,
+   "fin": 12.46,
+   "corte": false
+  },
+  {
+   "texto": "circulan:",
+   "inicio": 12.46,
+   "fin": 12.9,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 12.9,
+   "fin": 13.45,
+   "corte": false
+  },
+  {
+   "texto": "puedes",
+   "inicio": 13.45,
+   "fin": 13.8,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 13.8,
+   "fin": 14.11,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 14.11,
+   "fin": 14.33,
+   "corte": false
+  },
+  {
+   "texto": "ellos",
+   "inicio": 14.33,
+   "fin": 14.63,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.63,
+   "fin": 14.81,
+   "corte": false
+  },
+  {
+   "texto": "ninguna",
+   "inicio": 14.81,
+   "fin": 15.2,
+   "corte": false
+  },
+  {
+   "texto": "tienda.",
+   "inicio": 15.2,
+   "fin": 15.55,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 15.94,
+   "fin": 16.1,
+   "corte": false
+  },
+  {
+   "texto": "guardan",
+   "inicio": 16.1,
+   "fin": 16.46,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 16.46,
+   "fin": 16.61,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 16.61,
+   "fin": 16.81,
+   "corte": false
+  },
+  {
+   "texto": "cámaras",
+   "inicio": 16.81,
+   "fin": 17.17,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 17.17,
+   "fin": 17.36,
+   "corte": false
+  },
+  {
+   "texto": "Banco",
+   "inicio": 17.36,
+   "fin": 17.64,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.64,
+   "fin": 17.8,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra.",
+   "inicio": 17.8,
+   "fin": 18.27,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 18.95,
+   "fin": 19.15,
+   "corte": false
+  },
+  {
+   "texto": "Escocia",
+   "inicio": 19.15,
+   "fin": 19.59,
+   "corte": false
+  },
+  {
+   "texto": "e",
+   "inicio": 19.6,
+   "fin": 19.74,
+   "corte": false
+  },
+  {
+   "texto": "Irlanda",
+   "inicio": 19.74,
+   "fin": 20.19,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 20.19,
+   "fin": 20.44,
+   "corte": false
+  },
+  {
+   "texto": "Norte,",
+   "inicio": 20.44,
+   "fin": 20.79,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 20.79,
+   "fin": 21.37,
+   "corte": false
+  },
+  {
+   "texto": "bancos",
+   "inicio": 21.37,
+   "fin": 21.77,
+   "corte": false
+  },
+  {
+   "texto": "privados",
+   "inicio": 21.77,
+   "fin": 22.26,
+   "corte": false
+  },
+  {
+   "texto": "imprimen",
+   "inicio": 22.26,
+   "fin": 22.76,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 22.76,
+   "fin": 23.01,
+   "corte": false
+  },
+  {
+   "texto": "propios",
+   "inicio": 23.01,
+   "fin": 23.46,
+   "corte": false
+  },
+  {
+   "texto": "billetes.",
+   "inicio": 23.46,
+   "fin": 23.96,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 24.32,
+   "fin": 24.56,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.56,
+   "fin": 24.76,
+   "corte": false
+  },
+  {
+   "texto": "esos",
+   "inicio": 24.76,
+   "fin": 25.0,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 25.0,
+   "fin": 25.41,
+   "corte": false
+  },
+  {
+   "texto": "valgan",
+   "inicio": 25.41,
+   "fin": 25.73,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.73,
+   "fin": 25.89,
+   "corte": false
+  },
+  {
+   "texto": "verdad,",
+   "inicio": 25.9,
+   "fin": 26.22,
+   "corte": false
+  },
+  {
+   "texto": "tienen",
+   "inicio": 26.22,
+   "fin": 26.78,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 26.78,
+   "fin": 26.98,
+   "corte": false
+  },
+  {
+   "texto": "estar",
+   "inicio": 26.98,
+   "fin": 27.26,
+   "corte": false
+  },
+  {
+   "texto": "respaldados",
+   "inicio": 27.26,
+   "fin": 27.79,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 27.79,
+   "fin": 27.99,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 27.99,
+   "fin": 28.4,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 28.4,
+   "fin": 28.6,
+   "corte": false
+  },
+  {
+   "texto": "Banco",
+   "inicio": 28.6,
+   "fin": 28.88,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.88,
+   "fin": 29.04,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra.",
+   "inicio": 29.05,
+   "fin": 29.53,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 29.89,
+   "fin": 30.14,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 30.15,
+   "fin": 30.39,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 30.4,
+   "fin": 30.59,
+   "corte": false
+  },
+  {
+   "texto": "guardan",
+   "inicio": 30.6,
+   "fin": 31.05,
+   "corte": false
+  },
+  {
+   "texto": "Titanes",
+   "inicio": 31.05,
+   "fin": 31.5,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.5,
+   "fin": 31.65,
+   "corte": false
+  },
+  {
+   "texto": "Gigantes:",
+   "inicio": 31.65,
+   "fin": 32.15,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 32.15,
+   "fin": 32.65,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 32.65,
+   "fin": 32.9,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.9,
+   "fin": 33.1,
+   "corte": false
+  },
+  {
+   "texto": "esos",
+   "inicio": 33.1,
+   "fin": 33.4,
+   "corte": false
+  },
+  {
+   "texto": "bancos",
+   "inicio": 33.4,
+   "fin": 33.8,
+   "corte": false
+  },
+  {
+   "texto": "quebrara,",
+   "inicio": 33.81,
+   "fin": 34.46,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 34.46,
+   "fin": 34.66,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 34.66,
+   "fin": 35.01,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 35.01,
+   "fin": 35.21,
+   "corte": false
+  },
+  {
+   "texto": "perdería",
+   "inicio": 35.21,
+   "fin": 35.71,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 35.71,
+   "fin": 35.91,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 35.91,
+   "fin": 36.31,
+   "corte": true
+  },
+  {
+   "texto": "Así,",
+   "inicio": 36.69,
+   "fin": 36.95,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 36.96,
+   "fin": 37.4,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 37.4,
+   "fin": 37.72,
+   "corte": false
+  },
+  {
+   "texto": "billete",
+   "inicio": 37.72,
+   "fin": 38.2,
+   "corte": false
+  },
+  {
+   "texto": "respalda",
+   "inicio": 38.2,
+   "fin": 38.73,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 38.73,
+   "fin": 39.26,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.26,
+   "fin": 39.47,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 39.47,
+   "fin": 40.0,
+   "corte": false
+  },
+  {
+   "texto": "pequeños.",
+   "inicio": 40.0,
+   "fin": 40.53,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 41.0,
+   "fin": 41.23,
+   "corte": false
+  },
+  {
+   "texto": "harías",
+   "inicio": 41.23,
+   "fin": 41.58,
+   "corte": false
+  },
+  {
+   "texto": "tú",
+   "inicio": 41.59,
+   "fin": 41.76,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 41.77,
+   "fin": 41.99,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 41.99,
+   "fin": 42.17,
+   "corte": false
+  },
+  {
+   "texto": "billete",
+   "inicio": 42.17,
+   "fin": 42.57,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.57,
+   "fin": 42.75,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 42.75,
+   "fin": 43.25,
+   "corte": false
+  },
+  {
+   "texto": "millones?",
+   "inicio": 43.25,
+   "fin": 43.7,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Existe un billete de 100 millones de libras, y casi nadie lo ha visto.",
+   "inicio": 0.0,
+   "fin": 4.41
+  },
+  {
+   "texto": "Lo imprime el Banco de Inglaterra y lo llaman Titán.",
+   "inicio": 4.87,
+   "fin": 7.82
+  },
+  {
+   "texto": "También hay otro de 1 millón de libras, llamado Gigante.",
+   "inicio": 8.31,
+   "fin": 11.85
+  },
+  {
+   "texto": "No circulan: no puedes pagar con ellos en ninguna tienda.",
+   "inicio": 12.28,
+   "fin": 15.55
+  },
+  {
+   "texto": "Se guardan en las cámaras del Banco de Inglaterra.",
+   "inicio": 15.94,
+   "fin": 18.27
+  },
+  {
+   "texto": "En Escocia e Irlanda del Norte, algunos bancos privados imprimen sus propios billetes.",
+   "inicio": 18.95,
+   "fin": 23.96
+  },
+  {
+   "texto": "Para que esos billetes valgan de verdad, tienen que estar respaldados por billetes del Banco de Inglaterra.",
+   "inicio": 24.32,
+   "fin": 29.53
+  },
+  {
+   "texto": "Por eso se guardan Titanes y Gigantes: si uno de esos bancos quebrara, la gente no perdería su dinero.",
+   "inicio": 29.89,
+   "fin": 36.31
+  },
+  {
+   "texto": "Así, un solo billete respalda millones de billetes pequeños.",
+   "inicio": 36.69,
+   "fin": 40.53
+  },
+  {
+   "texto": "¿Qué harías tú con un billete de 100 millones?",
+   "inicio": 41.0,
+   "fin": 43.7
+  }
+ ],
+ "duracion": 43.89,
+ "voz": "narraciones/billete-titan.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Un billete de",
+    "100 MILLONES"
+   ],
+   "resaltar": "100 MILLONES",
+   "img": {
+    "src": "ia/fd/billete-enorme.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/billete-enorme.png",
+    "size": 760,
+    "y": 820
+   },
+   "texto": "Titán",
+   "sub": "Banco de Inglaterra"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "También el Gigante:",
+   "valor": 1,
+   "decimales": 0,
+   "prefijo": "£",
+   "sufijo": "",
+   "etiqueta": "millón de libras",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/billete-enorme.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No circulan",
+   "sub": "no sirven en tiendas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/boveda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Guardados en",
+   "sub": "la cámara acorazada"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/billetes-montana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Escocia e Irlanda del Norte",
+   "sub": "bancos que imprimen billetes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/boveda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Tienen que estar",
+   "sub": "respaldados"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-salvavidas-banco.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Si un banco quiebra",
+   "sub": "tu dinero sigue valiendo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/billetes-montana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "1 billete",
+   "sub": "respalda millones"
+  },
+  {
+   "tipo": "remate",
+   "frase": 9,
+   "pregunta": "¿Qué harías con 100 millones?"
+  }
+ ]
+}

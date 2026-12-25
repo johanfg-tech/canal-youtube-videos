@@ -1,0 +1,1000 @@
+{
+ "palabras": [
+  {
+   "texto": "Lamborghini",
+   "inicio": 0.0,
+   "fin": 0.6,
+   "corte": false
+  },
+  {
+   "texto": "existe",
+   "inicio": 0.6,
+   "fin": 0.96,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 0.96,
+   "fin": 1.33,
+   "corte": false
+  },
+  {
+   "texto": "Enzo",
+   "inicio": 1.33,
+   "fin": 1.6,
+   "corte": false
+  },
+  {
+   "texto": "Ferrari",
+   "inicio": 1.61,
+   "fin": 2.02,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 2.02,
+   "fin": 2.2,
+   "corte": false
+  },
+  {
+   "texto": "dio",
+   "inicio": 2.2,
+   "fin": 2.43,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 2.43,
+   "fin": 2.66,
+   "corte": false
+  },
+  {
+   "texto": "mala",
+   "inicio": 2.66,
+   "fin": 2.93,
+   "corte": false
+  },
+  {
+   "texto": "respuesta",
+   "inicio": 2.94,
+   "fin": 3.44,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 3.44,
+   "fin": 3.58,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 3.58,
+   "fin": 3.76,
+   "corte": false
+  },
+  {
+   "texto": "fabricante",
+   "inicio": 3.76,
+   "fin": 4.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.31,
+   "fin": 4.49,
+   "corte": false
+  },
+  {
+   "texto": "tractores.",
+   "inicio": 4.49,
+   "fin": 5.0,
+   "corte": true
+  },
+  {
+   "texto": "Ferruccio",
+   "inicio": 5.23,
+   "fin": 5.71,
+   "corte": false
+  },
+  {
+   "texto": "Lamborghini",
+   "inicio": 5.71,
+   "fin": 6.27,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 6.27,
+   "fin": 6.44,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 6.44,
+   "fin": 6.7,
+   "corte": false
+  },
+  {
+   "texto": "rico",
+   "inicio": 6.7,
+   "fin": 6.96,
+   "corte": false
+  },
+  {
+   "texto": "fabricando",
+   "inicio": 6.96,
+   "fin": 7.48,
+   "corte": false
+  },
+  {
+   "texto": "tractores",
+   "inicio": 7.49,
+   "fin": 7.96,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.96,
+   "fin": 8.13,
+   "corte": false
+  },
+  {
+   "texto": "Italia",
+   "inicio": 8.14,
+   "fin": 8.48,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 8.48,
+   "fin": 8.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.87,
+   "fin": 9.04,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 9.05,
+   "fin": 9.22,
+   "corte": false
+  },
+  {
+   "texto": "guerra.",
+   "inicio": 9.22,
+   "fin": 9.56,
+   "corte": true
+  },
+  {
+   "texto": "Le",
+   "inicio": 9.8,
+   "fin": 10.01,
+   "corte": false
+  },
+  {
+   "texto": "encantaban",
+   "inicio": 10.01,
+   "fin": 10.64,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 10.64,
+   "fin": 10.9,
+   "corte": false
+  },
+  {
+   "texto": "coches",
+   "inicio": 10.9,
+   "fin": 11.32,
+   "corte": false
+  },
+  {
+   "texto": "deportivos,",
+   "inicio": 11.32,
+   "fin": 11.95,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.95,
+   "fin": 12.11,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 12.11,
+   "fin": 12.47,
+   "corte": false
+  },
+  {
+   "texto": "varios",
+   "inicio": 12.47,
+   "fin": 12.89,
+   "corte": false
+  },
+  {
+   "texto": "Ferrari.",
+   "inicio": 12.89,
+   "fin": 13.36,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 13.59,
+   "fin": 13.86,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.86,
+   "fin": 14.03,
+   "corte": false
+  },
+  {
+   "texto": "embrague",
+   "inicio": 14.03,
+   "fin": 14.46,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.47,
+   "fin": 14.64,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 14.64,
+   "fin": 14.81,
+   "corte": false
+  },
+  {
+   "texto": "Ferrari",
+   "inicio": 14.81,
+   "fin": 15.21,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 15.21,
+   "fin": 15.38,
+   "corte": false
+  },
+  {
+   "texto": "estropeaba",
+   "inicio": 15.38,
+   "fin": 16.05,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 16.05,
+   "fin": 16.27,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 16.27,
+   "fin": 16.4,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 16.4,
+   "fin": 16.66,
+   "corte": false
+  },
+  {
+   "texto": "vez.",
+   "inicio": 16.66,
+   "fin": 16.88,
+   "corte": true
+  },
+  {
+   "texto": "Según",
+   "inicio": 17.34,
+   "fin": 17.62,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 17.62,
+   "fin": 17.95,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 17.95,
+   "fin": 18.11,
+   "corte": false
+  },
+  {
+   "texto": "historia,",
+   "inicio": 18.11,
+   "fin": 18.52,
+   "corte": false
+  },
+  {
+   "texto": "descubrió",
+   "inicio": 18.52,
+   "fin": 18.97,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 18.97,
+   "fin": 19.18,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 19.18,
+   "fin": 19.38,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 19.38,
+   "fin": 19.63,
+   "corte": false
+  },
+  {
+   "texto": "igual",
+   "inicio": 19.63,
+   "fin": 19.91,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 19.91,
+   "fin": 20.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.08,
+   "fin": 20.24,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 20.24,
+   "fin": 20.44,
+   "corte": false
+  },
+  {
+   "texto": "tractores,",
+   "inicio": 20.45,
+   "fin": 21.16,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 21.16,
+   "fin": 21.29,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 21.29,
+   "fin": 21.45,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 21.45,
+   "fin": 21.61,
+   "corte": false
+  },
+  {
+   "texto": "dijo",
+   "inicio": 21.61,
+   "fin": 21.98,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 21.98,
+   "fin": 22.14,
+   "corte": false
+  },
+  {
+   "texto": "propio",
+   "inicio": 22.14,
+   "fin": 22.47,
+   "corte": false
+  },
+  {
+   "texto": "Enzo",
+   "inicio": 22.47,
+   "fin": 22.72,
+   "corte": false
+  },
+  {
+   "texto": "Ferrari.",
+   "inicio": 22.72,
+   "fin": 23.38,
+   "corte": true
+  },
+  {
+   "texto": "Ferrari",
+   "inicio": 23.52,
+   "fin": 23.89,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 23.89,
+   "fin": 24.06,
+   "corte": false
+  },
+  {
+   "texto": "habría",
+   "inicio": 24.06,
+   "fin": 24.4,
+   "corte": false
+  },
+  {
+   "texto": "respondido",
+   "inicio": 24.4,
+   "fin": 24.9,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 24.9,
+   "fin": 25.15,
+   "corte": false
+  },
+  {
+   "texto": "así:",
+   "inicio": 25.15,
+   "fin": 25.86,
+   "corte": false
+  },
+  {
+   "texto": "tú",
+   "inicio": 25.87,
+   "fin": 26.03,
+   "corte": false
+  },
+  {
+   "texto": "ocúpate",
+   "inicio": 26.03,
+   "fin": 26.41,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.41,
+   "fin": 26.58,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 26.58,
+   "fin": 26.79,
+   "corte": false
+  },
+  {
+   "texto": "tractores,",
+   "inicio": 26.79,
+   "fin": 27.4,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.4,
+   "fin": 27.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.61,
+   "fin": 27.78,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 27.78,
+   "fin": 27.99,
+   "corte": false
+  },
+  {
+   "texto": "coches",
+   "inicio": 27.99,
+   "fin": 28.32,
+   "corte": false
+  },
+  {
+   "texto": "me",
+   "inicio": 28.32,
+   "fin": 28.49,
+   "corte": false
+  },
+  {
+   "texto": "ocupo",
+   "inicio": 28.49,
+   "fin": 28.78,
+   "corte": false
+  },
+  {
+   "texto": "yo.",
+   "inicio": 28.79,
+   "fin": 29.25,
+   "corte": true
+  },
+  {
+   "texto": "Lamborghini",
+   "inicio": 29.39,
+   "fin": 29.95,
+   "corte": false
+  },
+  {
+   "texto": "decidió",
+   "inicio": 29.95,
+   "fin": 30.34,
+   "corte": false
+  },
+  {
+   "texto": "demostrarle",
+   "inicio": 30.34,
+   "fin": 30.91,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 30.91,
+   "fin": 31.12,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 31.13,
+   "fin": 31.3,
+   "corte": false
+  },
+  {
+   "texto": "equivocaba.",
+   "inicio": 31.3,
+   "fin": 31.82,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 32.07,
+   "fin": 32.27,
+   "corte": false
+  },
+  {
+   "texto": "1963",
+   "inicio": 32.27,
+   "fin": 32.87,
+   "corte": false
+  },
+  {
+   "texto": "fundó",
+   "inicio": 32.88,
+   "fin": 33.23,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 33.23,
+   "fin": 33.43,
+   "corte": false
+  },
+  {
+   "texto": "propia",
+   "inicio": 33.43,
+   "fin": 34.03,
+   "corte": false
+  },
+  {
+   "texto": "marca",
+   "inicio": 34.03,
+   "fin": 34.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.39,
+   "fin": 34.59,
+   "corte": false
+  },
+  {
+   "texto": "deportivos,",
+   "inicio": 34.59,
+   "fin": 35.19,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 35.19,
+   "fin": 35.34,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 35.34,
+   "fin": 35.69,
+   "corte": false
+  },
+  {
+   "texto": "kilómetros",
+   "inicio": 35.69,
+   "fin": 36.58,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.59,
+   "fin": 36.79,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.79,
+   "fin": 36.99,
+   "corte": false
+  },
+  {
+   "texto": "fábrica",
+   "inicio": 36.99,
+   "fin": 37.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.44,
+   "fin": 37.64,
+   "corte": false
+  },
+  {
+   "texto": "Ferrari.",
+   "inicio": 37.64,
+   "fin": 38.09,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 38.58,
+   "fin": 38.79,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 38.8,
+   "fin": 39.01,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 39.01,
+   "fin": 39.22,
+   "corte": false
+  },
+  {
+   "texto": "marcas",
+   "inicio": 39.22,
+   "fin": 39.57,
+   "corte": false
+  },
+  {
+   "texto": "siguen",
+   "inicio": 39.57,
+   "fin": 39.91,
+   "corte": false
+  },
+  {
+   "texto": "siendo",
+   "inicio": 39.91,
+   "fin": 40.25,
+   "corte": false
+  },
+  {
+   "texto": "rivales.",
+   "inicio": 40.25,
+   "fin": 40.64,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 40.9,
+   "fin": 41.05,
+   "corte": false
+  },
+  {
+   "texto": "veces,",
+   "inicio": 41.05,
+   "fin": 41.41,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 41.41,
+   "fin": 41.61,
+   "corte": false
+  },
+  {
+   "texto": "cliente",
+   "inicio": 41.61,
+   "fin": 42.07,
+   "corte": false
+  },
+  {
+   "texto": "enfadado",
+   "inicio": 42.07,
+   "fin": 42.58,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 42.58,
+   "fin": 42.79,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 42.79,
+   "fin": 42.99,
+   "corte": false
+  },
+  {
+   "texto": "próximo",
+   "inicio": 42.99,
+   "fin": 43.45,
+   "corte": false
+  },
+  {
+   "texto": "competidor.",
+   "inicio": 43.45,
+   "fin": 44.07,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 44.36,
+   "fin": 44.63,
+   "corte": false
+  },
+  {
+   "texto": "eres",
+   "inicio": 44.64,
+   "fin": 44.86,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 44.86,
+   "fin": 45.05,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 45.05,
+   "fin": 45.2,
+   "corte": false
+  },
+  {
+   "texto": "Ferrari",
+   "inicio": 45.2,
+   "fin": 45.54,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 45.54,
+   "fin": 45.81,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 45.81,
+   "fin": 45.96,
+   "corte": false
+  },
+  {
+   "texto": "Lamborghini?",
+   "inicio": 45.96,
+   "fin": 46.6,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Lamborghini existe porque Enzo Ferrari le dio una mala respuesta a un fabricante de tractores.",
+   "inicio": 0.0,
+   "fin": 5.0
+  },
+  {
+   "texto": "Ferruccio Lamborghini se hizo rico fabricando tractores en Italia después de la guerra.",
+   "inicio": 5.23,
+   "fin": 9.56
+  },
+  {
+   "texto": "Le encantaban los coches deportivos, y tenía varios Ferrari.",
+   "inicio": 9.8,
+   "fin": 13.36
+  },
+  {
+   "texto": "Pero el embrague de su Ferrari se estropeaba una y otra vez.",
+   "inicio": 13.59,
+   "fin": 16.88
+  },
+  {
+   "texto": "Según cuenta la historia, descubrió que era casi igual al de sus tractores, y se lo dijo al propio Enzo Ferrari.",
+   "inicio": 17.34,
+   "fin": 23.38
+  },
+  {
+   "texto": "Ferrari le habría respondido algo así: tú ocúpate de tus tractores, que de los coches me ocupo yo.",
+   "inicio": 23.52,
+   "fin": 29.25
+  },
+  {
+   "texto": "Lamborghini decidió demostrarle que se equivocaba.",
+   "inicio": 29.39,
+   "fin": 31.82
+  },
+  {
+   "texto": "En 1963 fundó su propia marca de deportivos, a pocos kilómetros de la fábrica de Ferrari.",
+   "inicio": 32.07,
+   "fin": 38.09
+  },
+  {
+   "texto": "Hoy las dos marcas siguen siendo rivales.",
+   "inicio": 38.58,
+   "fin": 40.64
+  },
+  {
+   "texto": "A veces, un cliente enfadado es tu próximo competidor.",
+   "inicio": 40.9,
+   "fin": 44.07
+  },
+  {
+   "texto": "¿Tú eres más de Ferrari o de Lamborghini?",
+   "inicio": 44.36,
+   "fin": 46.6
+  }
+ ],
+ "duracion": 46.6,
+ "voz": "narraciones/lamborghini.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Por culpa",
+    "de un INSULTO"
+   ],
+   "resaltar": "INSULTO",
+   "img": {
+    "src": "ia/fd/deportivo-amarillo.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/tractor-rojo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ferruccio Lamborghini",
+   "sub": "rico con tractores"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/deportivo-amarillo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Le encantaban",
+   "sub": "los deportivos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/embrague.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El embrague",
+   "sub": "se rompía una y otra vez"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 4,
+   "titulo": "Casi la misma pieza",
+   "a": {
+    "etiqueta": "Su deportivo",
+    "valor": "embrague",
+    "altura": 0.6,
+    "color": "#ff5d5d",
+    "img": "ia/fd/deportivo-amarillo.png"
+   },
+   "b": {
+    "etiqueta": "Sus tractores",
+    "valor": "embrague",
+    "altura": 0.6,
+    "color": "#ffd23f",
+    "img": "ia/fd/tractor-rojo.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/tractor-rojo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Tú ocúpate",
+   "sub": "de tus tractores»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/g-puno-alto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Se lo iba",
+   "sub": "a demostrar"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Funda su marca en",
+   "valor": 1963,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "cerca de la fábrica rival",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/deportivo-amarillo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/k-boxeador.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Rivales",
+   "sub": "hasta hoy"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/g-hombre-enfadado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un cliente enfadado",
+   "sub": "tu próximo rival"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Ferrari o Lamborghini?"
+  }
+ ]
+}

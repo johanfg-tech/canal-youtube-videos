@@ -1,0 +1,144 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Si es CARO",
+   "sabe mejor"
+  ],
+  "resaltar": "CARO",
+  "img": {
+   "src": "ia/fd/copa-vino.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/k-cerebro-brilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Y se ve",
+  "sub": "en el cerebro"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Caltech y Stanford,",
+  "valor": 2008,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "un experimento",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/m-universidad.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/k-cerebro-brilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Probaban vinos",
+  "sub": "con el cerebro escaneado"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/copa-vino.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El truco:",
+  "sub": "vinos repetidos"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "El mismo vino",
+  "a": {
+   "etiqueta": "Etiqueta",
+   "valor": "90 $",
+   "altura": 0.85,
+   "color": "#2ee59d",
+   "img": "ia/fd/copa-vino.png"
+  },
+  "b": {
+   "etiqueta": "Etiqueta",
+   "valor": "10 $",
+   "altura": 0.15,
+   "color": "#ff5d5d",
+   "img": "ia/fd/copa-vino.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/copa-vino.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El «caro»",
+  "sub": "les gustaba más"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/k-cerebro-brilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El placer",
+  "sub": "se activaba más"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El precio",
+  "sub": "cambia lo que sentimos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/bolsa-lujo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El precio alto",
+  "sub": "es parte del producto"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 10,
+  "img": {
+   "src": "ia/fd/copa-vino.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Truco:",
+  "sub": "prueba sin mirar la etiqueta"
+ },
+ {
+  "tipo": "remate",
+  "frase": 11,
+  "pregunta": "¿Notarías la diferencia?"
+ }
+]

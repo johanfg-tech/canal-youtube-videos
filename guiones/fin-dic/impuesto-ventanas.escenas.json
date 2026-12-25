@@ -1,0 +1,141 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Un impuesto",
+   "a las VENTANAS"
+  ],
+  "resaltar": "VENTANAS",
+  "img": {
+   "src": "ia/fd/casa-ventanas-tapadas.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Inglaterra,",
+  "valor": 1696,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "impuesto a las ventanas",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/casa-ventanas-tapadas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/casa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más ventanas",
+  "sub": "más impuesto"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/inspector-ventanas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Bastaba",
+  "sub": "con contarlas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Qué hizo",
+  "sub": "la gente?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/casa-ventanas-tapadas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¡Ladrillos!",
+  "sub": "ventanas tapiadas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/k-cortina-oscura.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Casas oscuras",
+  "sub": "y sin ventilación"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Se abolió en",
+  "valor": 1851,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "más de 150 años",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/casa-ventanas-tapadas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/casa-ventanas-tapadas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Aún se ven",
+  "sub": "ventanas tapadas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/sello-impuestos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un impuesto",
+  "sub": "cambia lo que haces"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 10,
+  "img": {
+   "src": "ia/s16/m-lupa-letra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Siempre buscamos",
+  "sub": "cómo evitarlo"
+ },
+ {
+  "tipo": "remate",
+  "frase": 11,
+  "pregunta": "¿El impuesto más absurdo?"
+ }
+]

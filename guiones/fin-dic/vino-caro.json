@@ -1,0 +1,1058 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 0.19,
+   "fin": 0.51,
+   "corte": false
+  },
+  {
+   "texto": "vino",
+   "inicio": 0.51,
+   "fin": 0.78,
+   "corte": false
+  },
+  {
+   "texto": "sabe",
+   "inicio": 0.78,
+   "fin": 1.06,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 1.06,
+   "fin": 1.38,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 1.38,
+   "fin": 1.57,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 1.57,
+   "fin": 1.75,
+   "corte": false
+  },
+  {
+   "texto": "dicen",
+   "inicio": 1.75,
+   "fin": 2.07,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.08,
+   "fin": 2.3,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 2.31,
+   "fin": 2.49,
+   "corte": false
+  },
+  {
+   "texto": "caro.",
+   "inicio": 2.49,
+   "fin": 2.77,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 3.17,
+   "fin": 3.3,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 3.3,
+   "fin": 3.47,
+   "corte": false
+  },
+  {
+   "texto": "ve",
+   "inicio": 3.48,
+   "fin": 3.65,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.65,
+   "fin": 3.82,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 3.82,
+   "fin": 4.0,
+   "corte": false
+  },
+  {
+   "texto": "cerebro.",
+   "inicio": 4.0,
+   "fin": 4.39,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 4.79,
+   "fin": 4.98,
+   "corte": false
+  },
+  {
+   "texto": "2008,",
+   "inicio": 4.98,
+   "fin": 5.57,
+   "corte": false
+  },
+  {
+   "texto": "investigadores",
+   "inicio": 5.57,
+   "fin": 6.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.36,
+   "fin": 6.56,
+   "corte": false
+  },
+  {
+   "texto": "Caltech",
+   "inicio": 6.56,
+   "fin": 7.0,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 7.0,
+   "fin": 7.15,
+   "corte": false
+  },
+  {
+   "texto": "Stanford",
+   "inicio": 7.15,
+   "fin": 7.64,
+   "corte": false
+  },
+  {
+   "texto": "hicieron",
+   "inicio": 7.64,
+   "fin": 8.14,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.14,
+   "fin": 8.33,
+   "corte": false
+  },
+  {
+   "texto": "experimento.",
+   "inicio": 8.33,
+   "fin": 8.97,
+   "corte": true
+  },
+  {
+   "texto": "Dieron",
+   "inicio": 9.29,
+   "fin": 9.63,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 9.63,
+   "fin": 9.76,
+   "corte": false
+  },
+  {
+   "texto": "probar",
+   "inicio": 9.76,
+   "fin": 10.1,
+   "corte": false
+  },
+  {
+   "texto": "vinos",
+   "inicio": 10.11,
+   "fin": 10.4,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 10.41,
+   "fin": 10.53,
+   "corte": false
+  },
+  {
+   "texto": "voluntarios",
+   "inicio": 10.53,
+   "fin": 11.09,
+   "corte": false
+  },
+  {
+   "texto": "mientras",
+   "inicio": 11.09,
+   "fin": 11.52,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 11.52,
+   "fin": 11.73,
+   "corte": false
+  },
+  {
+   "texto": "escaneaban",
+   "inicio": 11.73,
+   "fin": 12.25,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 12.25,
+   "fin": 12.42,
+   "corte": false
+  },
+  {
+   "texto": "cerebro.",
+   "inicio": 12.42,
+   "fin": 12.81,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 13.12,
+   "fin": 13.31,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 13.31,
+   "fin": 13.54,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 13.54,
+   "fin": 13.73,
+   "corte": false
+  },
+  {
+   "texto": "sabían",
+   "inicio": 13.73,
+   "fin": 14.11,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 14.11,
+   "fin": 14.34,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.34,
+   "fin": 14.57,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 14.58,
+   "fin": 15.0,
+   "corte": false
+  },
+  {
+   "texto": "vinos",
+   "inicio": 15.0,
+   "fin": 15.32,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 15.33,
+   "fin": 15.51,
+   "corte": false
+  },
+  {
+   "texto": "repetían",
+   "inicio": 15.51,
+   "fin": 15.98,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 15.98,
+   "fin": 16.21,
+   "corte": false
+  },
+  {
+   "texto": "distinto",
+   "inicio": 16.22,
+   "fin": 16.68,
+   "corte": false
+  },
+  {
+   "texto": "precio.",
+   "inicio": 16.68,
+   "fin": 17.06,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 17.4,
+   "fin": 17.58,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 17.58,
+   "fin": 17.88,
+   "corte": false
+  },
+  {
+   "texto": "vino",
+   "inicio": 17.88,
+   "fin": 18.14,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 18.14,
+   "fin": 18.31,
+   "corte": false
+  },
+  {
+   "texto": "presentaba",
+   "inicio": 18.31,
+   "fin": 18.83,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 18.84,
+   "fin": 19.09,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 19.1,
+   "fin": 19.4,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 19.4,
+   "fin": 19.66,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.66,
+   "fin": 19.83,
+   "corte": false
+  },
+  {
+   "texto": "90",
+   "inicio": 19.83,
+   "fin": 20.27,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 20.27,
+   "fin": 20.66,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.66,
+   "fin": 20.95,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 20.95,
+   "fin": 21.25,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 21.25,
+   "fin": 21.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.51,
+   "fin": 21.68,
+   "corte": false
+  },
+  {
+   "texto": "10.",
+   "inicio": 21.69,
+   "fin": 22.12,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 22.47,
+   "fin": 22.84,
+   "corte": false
+  },
+  {
+   "texto": "creían",
+   "inicio": 22.84,
+   "fin": 23.2,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 23.2,
+   "fin": 23.43,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 23.43,
+   "fin": 23.66,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.66,
+   "fin": 23.84,
+   "corte": false
+  },
+  {
+   "texto": "caro,",
+   "inicio": 23.84,
+   "fin": 24.31,
+   "corte": false
+  },
+  {
+   "texto": "decían",
+   "inicio": 24.31,
+   "fin": 24.67,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.67,
+   "fin": 24.9,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 24.9,
+   "fin": 25.13,
+   "corte": false
+  },
+  {
+   "texto": "gustaba",
+   "inicio": 25.13,
+   "fin": 25.54,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 25.54,
+   "fin": 25.77,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 26.07,
+   "fin": 26.21,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 26.21,
+   "fin": 26.39,
+   "corte": false
+  },
+  {
+   "texto": "mentían:",
+   "inicio": 26.39,
+   "fin": 26.81,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.81,
+   "fin": 27.26,
+   "corte": false
+  },
+  {
+   "texto": "zona",
+   "inicio": 27.26,
+   "fin": 27.53,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 27.54,
+   "fin": 27.77,
+   "corte": false
+  },
+  {
+   "texto": "cerebro",
+   "inicio": 27.77,
+   "fin": 28.18,
+   "corte": false
+  },
+  {
+   "texto": "relacionada",
+   "inicio": 28.18,
+   "fin": 28.78,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 28.78,
+   "fin": 29.01,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.01,
+   "fin": 29.2,
+   "corte": false
+  },
+  {
+   "texto": "placer",
+   "inicio": 29.2,
+   "fin": 29.57,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.57,
+   "fin": 29.88,
+   "corte": false
+  },
+  {
+   "texto": "activaba",
+   "inicio": 29.88,
+   "fin": 30.34,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 30.34,
+   "fin": 30.57,
+   "corte": true
+  },
+  {
+   "texto": "O",
+   "inicio": 30.87,
+   "fin": 31.01,
+   "corte": false
+  },
+  {
+   "texto": "sea,",
+   "inicio": 31.01,
+   "fin": 31.54,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 31.54,
+   "fin": 31.73,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 31.73,
+   "fin": 32.11,
+   "corte": false
+  },
+  {
+   "texto": "cambia",
+   "inicio": 32.11,
+   "fin": 32.65,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 32.65,
+   "fin": 32.84,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 32.84,
+   "fin": 33.08,
+   "corte": false
+  },
+  {
+   "texto": "sentimos.",
+   "inicio": 33.08,
+   "fin": 33.55,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 33.85,
+   "fin": 34.07,
+   "corte": false
+  },
+  {
+   "texto": "marcas",
+   "inicio": 34.07,
+   "fin": 34.43,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 34.44,
+   "fin": 34.61,
+   "corte": false
+  },
+  {
+   "texto": "saben,",
+   "inicio": 34.62,
+   "fin": 35.14,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 35.14,
+   "fin": 35.28,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 35.28,
+   "fin": 35.5,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 35.51,
+   "fin": 35.73,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 35.73,
+   "fin": 35.91,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 35.91,
+   "fin": 36.27,
+   "corte": false
+  },
+  {
+   "texto": "alto",
+   "inicio": 36.27,
+   "fin": 36.54,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 36.54,
+   "fin": 36.95,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 36.95,
+   "fin": 37.13,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 37.13,
+   "fin": 37.44,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 37.44,
+   "fin": 37.67,
+   "corte": false
+  },
+  {
+   "texto": "producto.",
+   "inicio": 37.67,
+   "fin": 38.12,
+   "corte": true
+  },
+  {
+   "texto": "Truco:",
+   "inicio": 38.25,
+   "fin": 39.02,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 39.02,
+   "fin": 39.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.74,
+   "fin": 39.91,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 39.91,
+   "fin": 40.2,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.21,
+   "fin": 40.37,
+   "corte": false
+  },
+  {
+   "texto": "más,",
+   "inicio": 40.37,
+   "fin": 40.58,
+   "corte": false
+  },
+  {
+   "texto": "prueba",
+   "inicio": 40.58,
+   "fin": 41.15,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 41.15,
+   "fin": 41.32,
+   "corte": false
+  },
+  {
+   "texto": "versión",
+   "inicio": 41.32,
+   "fin": 41.7,
+   "corte": false
+  },
+  {
+   "texto": "barata",
+   "inicio": 41.7,
+   "fin": 42.03,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 42.03,
+   "fin": 42.24,
+   "corte": false
+  },
+  {
+   "texto": "mirar",
+   "inicio": 42.24,
+   "fin": 42.54,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 42.54,
+   "fin": 42.7,
+   "corte": false
+  },
+  {
+   "texto": "etiqueta.",
+   "inicio": 42.71,
+   "fin": 43.13,
+   "corte": true
+  },
+  {
+   "texto": "¿Crees",
+   "inicio": 43.49,
+   "fin": 43.8,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.8,
+   "fin": 44.03,
+   "corte": false
+  },
+  {
+   "texto": "notarías",
+   "inicio": 44.03,
+   "fin": 44.47,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 44.47,
+   "fin": 44.65,
+   "corte": false
+  },
+  {
+   "texto": "diferencia",
+   "inicio": 44.65,
+   "fin": 45.18,
+   "corte": false
+  },
+  {
+   "texto": "entre",
+   "inicio": 45.18,
+   "fin": 45.49,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 45.49,
+   "fin": 45.67,
+   "corte": false
+  },
+  {
+   "texto": "vino",
+   "inicio": 45.67,
+   "fin": 45.93,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 45.94,
+   "fin": 46.2,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 46.2,
+   "fin": 46.33,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 46.33,
+   "fin": 46.56,
+   "corte": false
+  },
+  {
+   "texto": "barato?",
+   "inicio": 46.56,
+   "fin": 46.91,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El mismo vino sabe mejor si te dicen que es caro.",
+   "inicio": 0.0,
+   "fin": 2.77
+  },
+  {
+   "texto": "Y se ve en el cerebro.",
+   "inicio": 3.17,
+   "fin": 4.39
+  },
+  {
+   "texto": "En 2008, investigadores de Caltech y Stanford hicieron un experimento.",
+   "inicio": 4.79,
+   "fin": 8.97
+  },
+  {
+   "texto": "Dieron a probar vinos a voluntarios mientras les escaneaban el cerebro.",
+   "inicio": 9.29,
+   "fin": 12.81
+  },
+  {
+   "texto": "Lo que no sabían era que algunos vinos se repetían con distinto precio.",
+   "inicio": 13.12,
+   "fin": 17.06
+  },
+  {
+   "texto": "El mismo vino se presentaba unas veces como de 90 dólares y otras como de 10.",
+   "inicio": 17.4,
+   "fin": 22.12
+  },
+  {
+   "texto": "Cuando creían que era el caro, decían que les gustaba más.",
+   "inicio": 22.47,
+   "fin": 25.77
+  },
+  {
+   "texto": "Y no mentían: la zona del cerebro relacionada con el placer se activaba más.",
+   "inicio": 26.07,
+   "fin": 30.57
+  },
+  {
+   "texto": "O sea, el precio cambia lo que sentimos.",
+   "inicio": 30.87,
+   "fin": 33.55
+  },
+  {
+   "texto": "Las marcas lo saben, y por eso un precio alto también es parte del producto.",
+   "inicio": 33.85,
+   "fin": 38.12
+  },
+  {
+   "texto": "Truco: antes de pagar de más, prueba la versión barata sin mirar la etiqueta.",
+   "inicio": 38.25,
+   "fin": 43.13
+  },
+  {
+   "texto": "¿Crees que notarías la diferencia entre un vino caro y uno barato?",
+   "inicio": 43.49,
+   "fin": 46.91
+  }
+ ],
+ "duracion": 47.07,
+ "voz": "narraciones/vino-caro.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Si es CARO",
+    "sabe mejor"
+   ],
+   "resaltar": "CARO",
+   "img": {
+    "src": "ia/fd/copa-vino.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/k-cerebro-brilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Y se ve",
+   "sub": "en el cerebro"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Caltech y Stanford,",
+   "valor": 2008,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "un experimento",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/m-universidad.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/k-cerebro-brilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Probaban vinos",
+   "sub": "con el cerebro escaneado"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/copa-vino.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El truco:",
+   "sub": "vinos repetidos"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "El mismo vino",
+   "a": {
+    "etiqueta": "Etiqueta",
+    "valor": "90 $",
+    "altura": 0.85,
+    "color": "#2ee59d",
+    "img": "ia/fd/copa-vino.png"
+   },
+   "b": {
+    "etiqueta": "Etiqueta",
+    "valor": "10 $",
+    "altura": 0.15,
+    "color": "#ff5d5d",
+    "img": "ia/fd/copa-vino.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/copa-vino.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El «caro»",
+   "sub": "les gustaba más"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/k-cerebro-brilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El placer",
+   "sub": "se activaba más"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El precio",
+   "sub": "cambia lo que sentimos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/bolsa-lujo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El precio alto",
+   "sub": "es parte del producto"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/fd/copa-vino.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Truco:",
+   "sub": "prueba sin mirar la etiqueta"
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿Notarías la diferencia?"
+  }
+ ]
+}

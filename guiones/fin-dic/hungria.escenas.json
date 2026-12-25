@@ -1,0 +1,142 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "La PEOR inflación",
+   "de la historia"
+  ],
+  "resaltar": "PEOR",
+  "img": {
+   "src": "ia/fd/carretilla-billetes.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Hungría,",
+  "valor": 1946,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "tras la guerra",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/billete-enorme.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/k-ciudad-ruinas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "País destruido",
+  "sub": "e imprenta sin parar"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Los precios se duplicaban cada",
+  "valor": 15,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "horas",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/k-reloj-rapido.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 4,
+  "titulo": "El precio del pan",
+  "a": {
+   "etiqueta": "Mañana",
+   "valor": "x1",
+   "altura": 0.45,
+   "color": "#4da3ff",
+   "img": "ia/fd/pan.png"
+  },
+  "b": {
+   "etiqueta": "Noche",
+   "valor": "x2",
+   "altura": 0.9,
+   "color": "#ff5d5d",
+   "img": "ia/fd/pan.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/billete-enorme.png",
+   "size": 760,
+   "y": 820
+  },
+  "texto": "100 trillones",
+  "sub": "un 1 y 20 ceros"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/a-ceros-volando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nunca circuló"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/a-billete-nuevo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nueva moneda: el forinto",
+  "sub": "agosto de 1946"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Le quitaron",
+  "valor": 29,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "ceros al pengő",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/a-ceros-volando.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-banco-antiguo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Por eso vigilan",
+  "sub": "la inflación"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿La inflación más alta que viviste?"
+ }
+]

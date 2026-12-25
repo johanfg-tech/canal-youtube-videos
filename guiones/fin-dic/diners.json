@@ -1,0 +1,985 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta",
+   "inicio": 0.18,
+   "fin": 0.6,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.6,
+   "fin": 0.78,
+   "corte": false
+  },
+  {
+   "texto": "crédito",
+   "inicio": 0.78,
+   "fin": 1.19,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 1.2,
+   "fin": 1.52,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 1.52,
+   "fin": 1.88,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.88,
+   "fin": 2.07,
+   "corte": false
+  },
+  {
+   "texto": "hombre",
+   "inicio": 2.07,
+   "fin": 2.43,
+   "corte": false
+  },
+  {
+   "texto": "olvidó",
+   "inicio": 2.44,
+   "fin": 2.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 2.8,
+   "fin": 2.99,
+   "corte": false
+  },
+  {
+   "texto": "cartera.",
+   "inicio": 2.99,
+   "fin": 3.4,
+   "corte": true
+  },
+  {
+   "texto": "Cuenta",
+   "inicio": 3.7,
+   "fin": 4.1,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 4.1,
+   "fin": 4.3,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 4.3,
+   "fin": 4.8,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 4.8,
+   "fin": 5.05,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.05,
+   "fin": 5.25,
+   "corte": false
+  },
+  {
+   "texto": "1949,",
+   "inicio": 5.25,
+   "fin": 5.85,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.85,
+   "fin": 6.05,
+   "corte": false
+  },
+  {
+   "texto": "empresario",
+   "inicio": 6.05,
+   "fin": 6.65,
+   "corte": false
+  },
+  {
+   "texto": "Frank",
+   "inicio": 6.65,
+   "fin": 7.0,
+   "corte": false
+  },
+  {
+   "texto": "McNamara",
+   "inicio": 7.0,
+   "fin": 7.5,
+   "corte": false
+  },
+  {
+   "texto": "cenaba",
+   "inicio": 7.5,
+   "fin": 7.9,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 7.9,
+   "fin": 8.15,
+   "corte": false
+  },
+  {
+   "texto": "clientes",
+   "inicio": 8.15,
+   "fin": 8.65,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 8.65,
+   "fin": 8.85,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.85,
+   "fin": 9.05,
+   "corte": false
+  },
+  {
+   "texto": "restaurante",
+   "inicio": 9.05,
+   "fin": 9.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.7,
+   "fin": 9.9,
+   "corte": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 9.9,
+   "fin": 10.25,
+   "corte": false
+  },
+  {
+   "texto": "York.",
+   "inicio": 10.25,
+   "fin": 10.55,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 11.0,
+   "fin": 11.44,
+   "corte": false
+  },
+  {
+   "texto": "llegó",
+   "inicio": 11.44,
+   "fin": 11.83,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.83,
+   "fin": 12.28,
+   "corte": false
+  },
+  {
+   "texto": "cuenta…",
+   "inicio": 12.28,
+   "fin": 12.72,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 12.72,
+   "fin": 12.94,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 12.94,
+   "fin": 13.33,
+   "corte": false
+  },
+  {
+   "texto": "cómo",
+   "inicio": 13.33,
+   "fin": 13.92,
+   "corte": false
+  },
+  {
+   "texto": "pagar.",
+   "inicio": 13.92,
+   "fin": 14.31,
+   "corte": true
+  },
+  {
+   "texto": "Pasó",
+   "inicio": 14.52,
+   "fin": 14.79,
+   "corte": false
+  },
+  {
+   "texto": "tanta",
+   "inicio": 14.79,
+   "fin": 15.1,
+   "corte": false
+  },
+  {
+   "texto": "vergüenza",
+   "inicio": 15.11,
+   "fin": 15.73,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.73,
+   "fin": 15.96,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 15.96,
+   "fin": 16.23,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 16.23,
+   "fin": 16.69,
+   "corte": false
+  },
+  {
+   "texto": "idea:",
+   "inicio": 16.69,
+   "fin": 16.96,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 16.97,
+   "fin": 17.19,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta",
+   "inicio": 17.19,
+   "fin": 17.6,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 17.6,
+   "fin": 17.87,
+   "corte": false
+  },
+  {
+   "texto": "comer",
+   "inicio": 17.87,
+   "fin": 18.18,
+   "corte": false
+  },
+  {
+   "texto": "ahora",
+   "inicio": 18.18,
+   "fin": 18.67,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 18.67,
+   "fin": 18.8,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 18.8,
+   "fin": 19.12,
+   "corte": false
+  },
+  {
+   "texto": "después.",
+   "inicio": 19.12,
+   "fin": 19.52,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 19.83,
+   "fin": 20.03,
+   "corte": false
+  },
+  {
+   "texto": "1950",
+   "inicio": 20.03,
+   "fin": 20.64,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 20.64,
+   "fin": 20.99,
+   "corte": false
+  },
+  {
+   "texto": "Diners",
+   "inicio": 20.99,
+   "fin": 21.39,
+   "corte": false
+  },
+  {
+   "texto": "Club,",
+   "inicio": 21.39,
+   "fin": 21.69,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.69,
+   "fin": 21.94,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 21.94,
+   "fin": 22.14,
+   "corte": false
+  },
+  {
+   "texto": "inglés",
+   "inicio": 22.15,
+   "fin": 22.94,
+   "corte": false
+  },
+  {
+   "texto": "quiere",
+   "inicio": 22.94,
+   "fin": 23.34,
+   "corte": false
+  },
+  {
+   "texto": "decir",
+   "inicio": 23.34,
+   "fin": 23.69,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.69,
+   "fin": 23.89,
+   "corte": false
+  },
+  {
+   "texto": "club",
+   "inicio": 23.9,
+   "fin": 24.34,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.34,
+   "fin": 24.54,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 24.54,
+   "fin": 24.79,
+   "corte": false
+  },
+  {
+   "texto": "comensales.",
+   "inicio": 24.79,
+   "fin": 25.39,
+   "corte": true
+  },
+  {
+   "texto": "Empezó",
+   "inicio": 25.65,
+   "fin": 26.04,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 26.04,
+   "fin": 26.29,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 26.29,
+   "fin": 26.58,
+   "corte": false
+  },
+  {
+   "texto": "200",
+   "inicio": 26.58,
+   "fin": 27.12,
+   "corte": false
+  },
+  {
+   "texto": "socios",
+   "inicio": 27.13,
+   "fin": 27.52,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 27.52,
+   "fin": 27.67,
+   "corte": false
+  },
+  {
+   "texto": "27",
+   "inicio": 27.67,
+   "fin": 28.16,
+   "corte": false
+  },
+  {
+   "texto": "restaurantes",
+   "inicio": 28.16,
+   "fin": 28.85,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 28.85,
+   "fin": 29.05,
+   "corte": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 29.05,
+   "fin": 29.39,
+   "corte": false
+  },
+  {
+   "texto": "York.",
+   "inicio": 29.39,
+   "fin": 29.69,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 29.93,
+   "fin": 30.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.15,
+   "fin": 30.33,
+   "corte": false
+  },
+  {
+   "texto": "cartón,",
+   "inicio": 30.33,
+   "fin": 30.69,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.69,
+   "fin": 30.96,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.97,
+   "fin": 31.14,
+   "corte": false
+  },
+  {
+   "texto": "restaurante",
+   "inicio": 31.15,
+   "fin": 31.73,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 31.73,
+   "fin": 32.09,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 32.09,
+   "fin": 32.32,
+   "corte": false
+  },
+  {
+   "texto": "comisión",
+   "inicio": 32.32,
+   "fin": 32.77,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 32.77,
+   "fin": 33.12,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 33.12,
+   "fin": 33.39,
+   "corte": false
+  },
+  {
+   "texto": "cena.",
+   "inicio": 33.39,
+   "fin": 33.66,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 34.05,
+   "fin": 34.28,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 34.28,
+   "fin": 34.67,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 34.67,
+   "fin": 35.01,
+   "corte": false
+  },
+  {
+   "texto": "llegaron",
+   "inicio": 35.01,
+   "fin": 35.57,
+   "corte": false
+  },
+  {
+   "texto": "American",
+   "inicio": 35.57,
+   "fin": 36.14,
+   "corte": false
+  },
+  {
+   "texto": "Express,",
+   "inicio": 36.14,
+   "fin": 36.64,
+   "corte": false
+  },
+  {
+   "texto": "Visa",
+   "inicio": 36.64,
+   "fin": 36.98,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 36.98,
+   "fin": 37.15,
+   "corte": false
+  },
+  {
+   "texto": "Mastercard.",
+   "inicio": 37.15,
+   "fin": 37.83,
+   "corte": true
+  },
+  {
+   "texto": "Algunos",
+   "inicio": 38.07,
+   "fin": 38.47,
+   "corte": false
+  },
+  {
+   "texto": "historiadores",
+   "inicio": 38.47,
+   "fin": 39.13,
+   "corte": false
+  },
+  {
+   "texto": "dicen",
+   "inicio": 39.13,
+   "fin": 39.44,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 39.44,
+   "fin": 39.66,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 39.66,
+   "fin": 39.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.84,
+   "fin": 40.01,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 40.01,
+   "fin": 40.19,
+   "corte": false
+  },
+  {
+   "texto": "cartera",
+   "inicio": 40.19,
+   "fin": 40.58,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 40.59,
+   "fin": 40.76,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 40.76,
+   "fin": 40.98,
+   "corte": false
+  },
+  {
+   "texto": "leyenda",
+   "inicio": 40.98,
+   "fin": 41.38,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 41.38,
+   "fin": 41.6,
+   "corte": false
+  },
+  {
+   "texto": "realidad.",
+   "inicio": 41.6,
+   "fin": 42.04,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 42.28,
+   "fin": 42.68,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 42.68,
+   "fin": 42.84,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 42.85,
+   "fin": 43.09,
+   "corte": false
+  },
+  {
+   "texto": "cambió",
+   "inicio": 43.1,
+   "fin": 43.43,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 43.43,
+   "fin": 43.68,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 43.68,
+   "fin": 44.05,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 44.06,
+   "fin": 44.22,
+   "corte": false
+  },
+  {
+   "texto": "forma",
+   "inicio": 44.22,
+   "fin": 44.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 44.51,
+   "fin": 44.68,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 44.68,
+   "fin": 44.89,
+   "corte": false
+  },
+  {
+   "texto": "pagamos.",
+   "inicio": 44.89,
+   "fin": 45.26,
+   "corte": true
+  },
+  {
+   "texto": "¿Sabías",
+   "inicio": 45.53,
+   "fin": 45.9,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 45.9,
+   "fin": 46.09,
+   "corte": false
+  },
+  {
+   "texto": "dónde",
+   "inicio": 46.09,
+   "fin": 46.42,
+   "corte": false
+  },
+  {
+   "texto": "venía",
+   "inicio": 46.42,
+   "fin": 46.74,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 46.74,
+   "fin": 46.93,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta",
+   "inicio": 46.93,
+   "fin": 47.35,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 47.35,
+   "fin": 47.54,
+   "corte": false
+  },
+  {
+   "texto": "crédito?",
+   "inicio": 47.54,
+   "fin": 47.96,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La tarjeta de crédito nació porque un hombre olvidó la cartera.",
+   "inicio": 0.0,
+   "fin": 3.4
+  },
+  {
+   "texto": "Cuenta la historia que en 1949, el empresario Frank McNamara cenaba con clientes en un restaurante de Nueva York.",
+   "inicio": 3.7,
+   "fin": 10.55
+  },
+  {
+   "texto": "Cuando llegó la cuenta… no tenía cómo pagar.",
+   "inicio": 11.0,
+   "fin": 14.31
+  },
+  {
+   "texto": "Pasó tanta vergüenza que tuvo una idea: una tarjeta para comer ahora y pagar después.",
+   "inicio": 14.52,
+   "fin": 19.52
+  },
+  {
+   "texto": "En 1950 nació Diners Club, que en inglés quiere decir el club de los comensales.",
+   "inicio": 19.83,
+   "fin": 25.39
+  },
+  {
+   "texto": "Empezó con unos 200 socios y 27 restaurantes en Nueva York.",
+   "inicio": 25.65,
+   "fin": 29.69
+  },
+  {
+   "texto": "Era de cartón, y el restaurante pagaba una comisión por cada cena.",
+   "inicio": 29.93,
+   "fin": 33.66
+  },
+  {
+   "texto": "En pocos años llegaron American Express, Visa y Mastercard.",
+   "inicio": 34.05,
+   "fin": 37.83
+  },
+  {
+   "texto": "Algunos historiadores dicen que lo de la cartera es más leyenda que realidad.",
+   "inicio": 38.07,
+   "fin": 42.04
+  },
+  {
+   "texto": "Pero la idea cambió para siempre la forma en que pagamos.",
+   "inicio": 42.28,
+   "fin": 45.26
+  },
+  {
+   "texto": "¿Sabías de dónde venía la tarjeta de crédito?",
+   "inicio": 45.53,
+   "fin": 47.96
+  }
+ ],
+ "duracion": 47.96,
+ "voz": "narraciones/diners.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Nació por olvidar",
+    "la CARTERA"
+   ],
+   "resaltar": "CARTERA",
+   "img": {
+    "src": "ia/fd/cartera-olvidada.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/a-cafe-elegante.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nueva York, 1949",
+   "sub": "Frank McNamara"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/cuenta-restaurante.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Llegó la cuenta…",
+   "sub": "y no tenía cómo pagar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/tarjeta-carton.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Come ahora",
+   "sub": "paga después"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Nace Diners Club en",
+   "valor": 1950,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "el club de los comensales",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/tarjeta-carton.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "Al empezar",
+   "a": {
+    "etiqueta": "Socios",
+    "valor": "~200",
+    "altura": 0.9,
+    "color": "#4da3ff"
+   },
+   "b": {
+    "etiqueta": "Restaurantes",
+    "valor": "27",
+    "altura": 0.35,
+    "color": "#2ee59d"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/tarjeta-carton.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "De cartón",
+   "sub": "el restaurante pagaba comisión"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/pago-tarjeta.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Luego llegaron",
+   "sub": "Amex, Visa, Mastercard"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Leyenda?",
+   "sub": "dicen algunos historiadores"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/pago-tarjeta.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cambió cómo pagamos"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Lo sabías?"
+  }
+ ]
+}

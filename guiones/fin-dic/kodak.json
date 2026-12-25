@@ -1,0 +1,953 @@
+{
+ "palabras": [
+  {
+   "texto": "Kodak",
+   "inicio": 0.0,
+   "fin": 0.37,
+   "corte": false
+  },
+  {
+   "texto": "inventó",
+   "inicio": 0.37,
+   "fin": 0.85,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 0.85,
+   "fin": 1.06,
+   "corte": false
+  },
+  {
+   "texto": "cámara",
+   "inicio": 1.06,
+   "fin": 1.48,
+   "corte": false
+  },
+  {
+   "texto": "digital…",
+   "inicio": 1.48,
+   "fin": 2.4,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 2.4,
+   "fin": 2.56,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 2.56,
+   "fin": 2.77,
+   "corte": false
+  },
+  {
+   "texto": "cámara",
+   "inicio": 2.77,
+   "fin": 3.19,
+   "corte": false
+  },
+  {
+   "texto": "digital",
+   "inicio": 3.19,
+   "fin": 3.82,
+   "corte": false
+  },
+  {
+   "texto": "acabó",
+   "inicio": 3.82,
+   "fin": 4.19,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 4.19,
+   "fin": 4.46,
+   "corte": false
+  },
+  {
+   "texto": "Kodak.",
+   "inicio": 4.46,
+   "fin": 4.83,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 5.17,
+   "fin": 5.4,
+   "corte": false
+  },
+  {
+   "texto": "1975,",
+   "inicio": 5.41,
+   "fin": 6.1,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 6.1,
+   "fin": 6.33,
+   "corte": false
+  },
+  {
+   "texto": "ingeniero",
+   "inicio": 6.33,
+   "fin": 7.09,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.09,
+   "fin": 7.33,
+   "corte": false
+  },
+  {
+   "texto": "Kodak,",
+   "inicio": 7.33,
+   "fin": 7.73,
+   "corte": false
+  },
+  {
+   "texto": "Steve",
+   "inicio": 7.73,
+   "fin": 8.27,
+   "corte": false
+  },
+  {
+   "texto": "Sasson,",
+   "inicio": 8.27,
+   "fin": 8.73,
+   "corte": false
+  },
+  {
+   "texto": "construyó",
+   "inicio": 8.73,
+   "fin": 9.37,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 9.37,
+   "fin": 9.6,
+   "corte": false
+  },
+  {
+   "texto": "primera",
+   "inicio": 9.6,
+   "fin": 10.12,
+   "corte": false
+  },
+  {
+   "texto": "cámara",
+   "inicio": 10.12,
+   "fin": 10.59,
+   "corte": false
+  },
+  {
+   "texto": "digital.",
+   "inicio": 10.59,
+   "fin": 11.11,
+   "corte": true
+  },
+  {
+   "texto": "Pesaba",
+   "inicio": 11.39,
+   "fin": 11.79,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 11.79,
+   "fin": 12.08,
+   "corte": false
+  },
+  {
+   "texto": "4",
+   "inicio": 12.09,
+   "fin": 12.53,
+   "corte": false
+  },
+  {
+   "texto": "kilos,",
+   "inicio": 12.53,
+   "fin": 12.88,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 12.88,
+   "fin": 13.13,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 13.13,
+   "fin": 13.38,
+   "corte": false
+  },
+  {
+   "texto": "tamaño",
+   "inicio": 13.38,
+   "fin": 13.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.77,
+   "fin": 13.97,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 13.97,
+   "fin": 14.22,
+   "corte": false
+  },
+  {
+   "texto": "tostadora",
+   "inicio": 14.22,
+   "fin": 14.76,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 14.77,
+   "fin": 14.91,
+   "corte": false
+  },
+  {
+   "texto": "tardaba",
+   "inicio": 14.91,
+   "fin": 15.36,
+   "corte": false
+  },
+  {
+   "texto": "23",
+   "inicio": 15.36,
+   "fin": 15.86,
+   "corte": false
+  },
+  {
+   "texto": "segundos",
+   "inicio": 15.86,
+   "fin": 16.35,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 16.35,
+   "fin": 16.55,
+   "corte": false
+  },
+  {
+   "texto": "guardar",
+   "inicio": 16.55,
+   "fin": 17.0,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 17.0,
+   "fin": 17.25,
+   "corte": false
+  },
+  {
+   "texto": "foto",
+   "inicio": 17.25,
+   "fin": 17.54,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 17.55,
+   "fin": 17.74,
+   "corte": false
+  },
+  {
+   "texto": "blanco",
+   "inicio": 17.74,
+   "fin": 18.14,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 18.14,
+   "fin": 18.29,
+   "corte": false
+  },
+  {
+   "texto": "negro.",
+   "inicio": 18.29,
+   "fin": 18.64,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 18.95,
+   "fin": 19.17,
+   "corte": false
+  },
+  {
+   "texto": "jefes",
+   "inicio": 19.17,
+   "fin": 19.47,
+   "corte": false
+  },
+  {
+   "texto": "pensaron",
+   "inicio": 19.47,
+   "fin": 19.9,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 19.9,
+   "fin": 20.12,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 20.12,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "querría",
+   "inicio": 20.42,
+   "fin": 20.81,
+   "corte": false
+  },
+  {
+   "texto": "ver",
+   "inicio": 20.81,
+   "fin": 21.03,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 21.03,
+   "fin": 21.25,
+   "corte": false
+  },
+  {
+   "texto": "fotos",
+   "inicio": 21.25,
+   "fin": 21.55,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 21.55,
+   "fin": 21.72,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 21.72,
+   "fin": 21.89,
+   "corte": false
+  },
+  {
+   "texto": "televisor.",
+   "inicio": 21.9,
+   "fin": 22.67,
+   "corte": true
+  },
+  {
+   "texto": "Kodak",
+   "inicio": 22.82,
+   "fin": 23.15,
+   "corte": false
+  },
+  {
+   "texto": "ganaba",
+   "inicio": 23.15,
+   "fin": 23.53,
+   "corte": false
+  },
+  {
+   "texto": "muchísimo",
+   "inicio": 23.53,
+   "fin": 24.05,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 24.05,
+   "fin": 24.43,
+   "corte": false
+  },
+  {
+   "texto": "vendiendo",
+   "inicio": 24.43,
+   "fin": 24.95,
+   "corte": false
+  },
+  {
+   "texto": "carretes,",
+   "inicio": 24.96,
+   "fin": 25.43,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.43,
+   "fin": 25.57,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 25.57,
+   "fin": 25.76,
+   "corte": false
+  },
+  {
+   "texto": "cámara",
+   "inicio": 25.76,
+   "fin": 26.14,
+   "corte": false
+  },
+  {
+   "texto": "digital",
+   "inicio": 26.14,
+   "fin": 26.57,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 26.57,
+   "fin": 26.76,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 26.76,
+   "fin": 26.99,
+   "corte": false
+  },
+  {
+   "texto": "necesitaba.",
+   "inicio": 27.0,
+   "fin": 27.56,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 27.85,
+   "fin": 28.05,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 28.05,
+   "fin": 28.25,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.25,
+   "fin": 28.41,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 28.41,
+   "fin": 28.65,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 28.65,
+   "fin": 28.81,
+   "corte": false
+  },
+  {
+   "texto": "quedó",
+   "inicio": 28.81,
+   "fin": 29.09,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.09,
+   "fin": 29.25,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 29.25,
+   "fin": 29.41,
+   "corte": false
+  },
+  {
+   "texto": "cajón.",
+   "inicio": 29.41,
+   "fin": 30.02,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 30.14,
+   "fin": 30.41,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 30.41,
+   "fin": 30.72,
+   "corte": false
+  },
+  {
+   "texto": "marcas",
+   "inicio": 30.72,
+   "fin": 31.08,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 31.08,
+   "fin": 31.26,
+   "corte": false
+  },
+  {
+   "texto": "esperaron.",
+   "inicio": 31.26,
+   "fin": 31.75,
+   "corte": true
+  },
+  {
+   "texto": "Llegaron",
+   "inicio": 31.96,
+   "fin": 32.42,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.42,
+   "fin": 32.65,
+   "corte": false
+  },
+  {
+   "texto": "cámaras",
+   "inicio": 32.65,
+   "fin": 33.06,
+   "corte": false
+  },
+  {
+   "texto": "digitales,",
+   "inicio": 33.06,
+   "fin": 33.56,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 33.56,
+   "fin": 33.7,
+   "corte": false
+  },
+  {
+   "texto": "luego",
+   "inicio": 33.7,
+   "fin": 34.02,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 34.02,
+   "fin": 34.25,
+   "corte": false
+  },
+  {
+   "texto": "móviles",
+   "inicio": 34.25,
+   "fin": 34.66,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 34.66,
+   "fin": 34.89,
+   "corte": false
+  },
+  {
+   "texto": "cámara.",
+   "inicio": 34.89,
+   "fin": 35.25,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 35.69,
+   "fin": 35.87,
+   "corte": false
+  },
+  {
+   "texto": "enero",
+   "inicio": 35.87,
+   "fin": 36.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.17,
+   "fin": 36.34,
+   "corte": false
+  },
+  {
+   "texto": "2012,",
+   "inicio": 36.34,
+   "fin": 36.86,
+   "corte": false
+  },
+  {
+   "texto": "Kodak",
+   "inicio": 36.86,
+   "fin": 37.45,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 37.45,
+   "fin": 37.62,
+   "corte": false
+  },
+  {
+   "texto": "declaró",
+   "inicio": 37.62,
+   "fin": 38.01,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 38.01,
+   "fin": 38.18,
+   "corte": false
+  },
+  {
+   "texto": "bancarrota.",
+   "inicio": 38.18,
+   "fin": 38.7,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 39.19,
+   "fin": 39.37,
+   "corte": false
+  },
+  {
+   "texto": "lección:",
+   "inicio": 39.37,
+   "fin": 40.1,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 40.1,
+   "fin": 40.28,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 40.28,
+   "fin": 40.45,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 40.45,
+   "fin": 40.63,
+   "corte": false
+  },
+  {
+   "texto": "reinventas",
+   "inicio": 40.63,
+   "fin": 41.15,
+   "corte": false
+  },
+  {
+   "texto": "tú,",
+   "inicio": 41.16,
+   "fin": 41.33,
+   "corte": false
+  },
+  {
+   "texto": "otro",
+   "inicio": 41.33,
+   "fin": 41.88,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 41.88,
+   "fin": 42.06,
+   "corte": false
+  },
+  {
+   "texto": "hará",
+   "inicio": 42.06,
+   "fin": 42.32,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 42.32,
+   "fin": 42.54,
+   "corte": false
+  },
+  {
+   "texto": "ti.",
+   "inicio": 42.54,
+   "fin": 42.72,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 43.03,
+   "fin": 43.26,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 43.26,
+   "fin": 43.67,
+   "corte": false
+  },
+  {
+   "texto": "crees",
+   "inicio": 43.67,
+   "fin": 43.99,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.99,
+   "fin": 44.22,
+   "corte": false
+  },
+  {
+   "texto": "será",
+   "inicio": 44.22,
+   "fin": 44.49,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 44.49,
+   "fin": 44.67,
+   "corte": false
+  },
+  {
+   "texto": "próxima",
+   "inicio": 44.67,
+   "fin": 45.08,
+   "corte": false
+  },
+  {
+   "texto": "Kodak?",
+   "inicio": 45.08,
+   "fin": 45.4,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Kodak inventó la cámara digital… y la cámara digital acabó con Kodak.",
+   "inicio": 0.0,
+   "fin": 4.83
+  },
+  {
+   "texto": "En 1975, un ingeniero de Kodak, Steve Sasson, construyó la primera cámara digital.",
+   "inicio": 5.17,
+   "fin": 11.11
+  },
+  {
+   "texto": "Pesaba casi 4 kilos, era del tamaño de una tostadora y tardaba 23 segundos en guardar una foto en blanco y negro.",
+   "inicio": 11.39,
+   "fin": 18.64
+  },
+  {
+   "texto": "Los jefes pensaron que nadie querría ver sus fotos en un televisor.",
+   "inicio": 18.95,
+   "fin": 22.67
+  },
+  {
+   "texto": "Kodak ganaba muchísimo dinero vendiendo carretes, y la cámara digital no los necesitaba.",
+   "inicio": 22.82,
+   "fin": 27.56
+  },
+  {
+   "texto": "Así que la idea se quedó en un cajón.",
+   "inicio": 27.85,
+   "fin": 30.02
+  },
+  {
+   "texto": "Pero otras marcas no esperaron.",
+   "inicio": 30.14,
+   "fin": 31.75
+  },
+  {
+   "texto": "Llegaron las cámaras digitales, y luego los móviles con cámara.",
+   "inicio": 31.96,
+   "fin": 35.25
+  },
+  {
+   "texto": "En enero de 2012, Kodak se declaró en bancarrota.",
+   "inicio": 35.69,
+   "fin": 38.7
+  },
+  {
+   "texto": "La lección: si no te reinventas tú, otro lo hará por ti.",
+   "inicio": 39.19,
+   "fin": 42.72
+  },
+  {
+   "texto": "¿Qué empresa crees que será la próxima Kodak?",
+   "inicio": 43.03,
+   "fin": 45.4
+  }
+ ],
+ "duracion": 45.4,
+ "voz": "narraciones/kodak.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La inventó…",
+    "y lo HUNDIÓ"
+   ],
+   "resaltar": "HUNDIÓ",
+   "img": {
+    "src": "ia/fd/camara-tostadora.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "La primera cámara digital",
+   "valor": 1975,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Steve Sasson, ingeniero de Kodak",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/camara-tostadora.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "lista",
+   "frase": 2,
+   "titulo": "El prototipo",
+   "items": [
+    {
+     "texto": "Casi 4 kilos",
+     "img": "ia/fd/camara-tostadora.png",
+     "en": 0.2
+    },
+    {
+     "texto": "Tamaño de una tostadora",
+     "img": "ia/fd/camara-tostadora.png",
+     "en": 1.6
+    },
+    {
+     "texto": "23 segundos por foto",
+     "img": "ia/s16/k-reloj-rapido.png",
+     "en": 3.6
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/g-noticias-tv.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«¿Fotos en un televisor?»",
+   "sub": "pensaron los jefes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/carrete.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El negocio",
+   "sub": "eran los carretes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-caja-misterio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Al cajón"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/movil-camara.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Otras marcas",
+   "sub": "no esperaron"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/movil-camara.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cámaras digitales",
+   "sub": "y luego móviles"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Bancarrota en",
+   "valor": 2012,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "enero",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/c-fabrica-cerrada.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-planta-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Reinvéntate",
+   "sub": "o lo hará otro"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Quién será la próxima Kodak?"
+  }
+ ]
+}

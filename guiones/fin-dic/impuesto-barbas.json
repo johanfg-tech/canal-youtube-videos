@@ -1,0 +1,931 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "Rusia",
+   "inicio": 0.21,
+   "fin": 0.58,
+   "corte": false
+  },
+  {
+   "texto": "hubo",
+   "inicio": 0.58,
+   "fin": 0.89,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.9,
+   "fin": 1.11,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 1.11,
+   "fin": 1.63,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 1.63,
+   "fin": 1.89,
+   "corte": false
+  },
+  {
+   "texto": "llevar",
+   "inicio": 1.9,
+   "fin": 2.32,
+   "corte": false
+  },
+  {
+   "texto": "barba.",
+   "inicio": 2.32,
+   "fin": 2.68,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.17,
+   "fin": 3.41,
+   "corte": false
+  },
+  {
+   "texto": "1698,",
+   "inicio": 3.41,
+   "fin": 4.12,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.12,
+   "fin": 4.36,
+   "corte": false
+  },
+  {
+   "texto": "zar",
+   "inicio": 4.36,
+   "fin": 4.65,
+   "corte": false
+  },
+  {
+   "texto": "Pedro",
+   "inicio": 4.65,
+   "fin": 5.07,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.07,
+   "fin": 5.3,
+   "corte": false
+  },
+  {
+   "texto": "Grande",
+   "inicio": 5.31,
+   "fin": 5.91,
+   "corte": false
+  },
+  {
+   "texto": "volvió",
+   "inicio": 5.91,
+   "fin": 6.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.39,
+   "fin": 6.62,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 6.62,
+   "fin": 6.86,
+   "corte": false
+  },
+  {
+   "texto": "largo",
+   "inicio": 6.86,
+   "fin": 7.28,
+   "corte": false
+  },
+  {
+   "texto": "viaje",
+   "inicio": 7.28,
+   "fin": 7.69,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 7.69,
+   "fin": 7.99,
+   "corte": false
+  },
+  {
+   "texto": "Europa.",
+   "inicio": 7.99,
+   "fin": 8.85,
+   "corte": true
+  },
+  {
+   "texto": "Quería",
+   "inicio": 8.99,
+   "fin": 9.37,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 9.37,
+   "fin": 9.6,
+   "corte": false
+  },
+  {
+   "texto": "Rusia",
+   "inicio": 9.61,
+   "fin": 9.94,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 9.94,
+   "fin": 10.13,
+   "corte": false
+  },
+  {
+   "texto": "pareciera",
+   "inicio": 10.13,
+   "fin": 10.65,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 10.65,
+   "fin": 10.79,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 10.79,
+   "fin": 11.03,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 11.03,
+   "fin": 11.41,
+   "corte": false
+  },
+  {
+   "texto": "europeos,",
+   "inicio": 11.41,
+   "fin": 12.04,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 12.04,
+   "fin": 12.37,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.37,
+   "fin": 12.56,
+   "corte": false
+  },
+  {
+   "texto": "moda",
+   "inicio": 12.56,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 12.85,
+   "fin": 13.08,
+   "corte": false
+  },
+  {
+   "texto": "ir",
+   "inicio": 13.08,
+   "fin": 13.27,
+   "corte": false
+  },
+  {
+   "texto": "afeitado.",
+   "inicio": 13.27,
+   "fin": 13.75,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 14.21,
+   "fin": 14.44,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.44,
+   "fin": 14.67,
+   "corte": false
+  },
+  {
+   "texto": "ordenó",
+   "inicio": 14.67,
+   "fin": 15.03,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 15.03,
+   "fin": 15.17,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 15.17,
+   "fin": 15.4,
+   "corte": false
+  },
+  {
+   "texto": "nobles",
+   "inicio": 15.4,
+   "fin": 15.76,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.76,
+   "fin": 15.99,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 15.99,
+   "fin": 16.17,
+   "corte": false
+  },
+  {
+   "texto": "cortaran",
+   "inicio": 16.17,
+   "fin": 16.62,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 16.62,
+   "fin": 16.8,
+   "corte": false
+  },
+  {
+   "texto": "barba.",
+   "inicio": 16.81,
+   "fin": 17.12,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 17.53,
+   "fin": 17.66,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.66,
+   "fin": 17.8,
+   "corte": false
+  },
+  {
+   "texto": "quien",
+   "inicio": 17.8,
+   "fin": 18.11,
+   "corte": false
+  },
+  {
+   "texto": "quisiera",
+   "inicio": 18.12,
+   "fin": 18.57,
+   "corte": false
+  },
+  {
+   "texto": "conservarla,",
+   "inicio": 18.57,
+   "fin": 19.32,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 19.32,
+   "fin": 19.5,
+   "corte": false
+  },
+  {
+   "texto": "cobró",
+   "inicio": 19.5,
+   "fin": 19.81,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 19.81,
+   "fin": 19.99,
+   "corte": false
+  },
+  {
+   "texto": "impuesto.",
+   "inicio": 19.99,
+   "fin": 20.44,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 21.05,
+   "fin": 21.28,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.28,
+   "fin": 21.51,
+   "corte": false
+  },
+  {
+   "texto": "pagaban",
+   "inicio": 21.51,
+   "fin": 21.92,
+   "corte": false
+  },
+  {
+   "texto": "recibían",
+   "inicio": 21.92,
+   "fin": 22.37,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 22.37,
+   "fin": 22.6,
+   "corte": false
+  },
+  {
+   "texto": "ficha",
+   "inicio": 22.6,
+   "fin": 22.91,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.91,
+   "fin": 23.1,
+   "corte": false
+  },
+  {
+   "texto": "metal",
+   "inicio": 23.1,
+   "fin": 23.41,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 23.41,
+   "fin": 23.64,
+   "corte": false
+  },
+  {
+   "texto": "demostraba",
+   "inicio": 23.64,
+   "fin": 24.19,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.19,
+   "fin": 24.41,
+   "corte": false
+  },
+  {
+   "texto": "podían",
+   "inicio": 24.41,
+   "fin": 24.78,
+   "corte": false
+  },
+  {
+   "texto": "llevar",
+   "inicio": 24.78,
+   "fin": 25.14,
+   "corte": false
+  },
+  {
+   "texto": "barba.",
+   "inicio": 25.14,
+   "fin": 25.46,
+   "corte": true
+  },
+  {
+   "texto": "Cuanto",
+   "inicio": 26.02,
+   "fin": 26.45,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 26.45,
+   "fin": 26.72,
+   "corte": false
+  },
+  {
+   "texto": "rico",
+   "inicio": 26.72,
+   "fin": 27.04,
+   "corte": false
+  },
+  {
+   "texto": "eras,",
+   "inicio": 27.04,
+   "fin": 27.54,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 27.54,
+   "fin": 27.81,
+   "corte": false
+  },
+  {
+   "texto": "pagabas.",
+   "inicio": 27.81,
+   "fin": 28.29,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 28.77,
+   "fin": 29.02,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 29.02,
+   "fin": 29.65,
+   "corte": false
+  },
+  {
+   "texto": "duró",
+   "inicio": 29.65,
+   "fin": 30.02,
+   "corte": false
+  },
+  {
+   "texto": "décadas,",
+   "inicio": 30.02,
+   "fin": 30.79,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 30.79,
+   "fin": 31.23,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 31.23,
+   "fin": 31.54,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 31.54,
+   "fin": 31.79,
+   "corte": false
+  },
+  {
+   "texto": "abolió",
+   "inicio": 31.79,
+   "fin": 32.29,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.29,
+   "fin": 32.54,
+   "corte": false
+  },
+  {
+   "texto": "1772.",
+   "inicio": 32.54,
+   "fin": 33.29,
+   "corte": true
+  },
+  {
+   "texto": "Pedro",
+   "inicio": 33.84,
+   "fin": 34.15,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.15,
+   "fin": 34.32,
+   "corte": false
+  },
+  {
+   "texto": "Grande",
+   "inicio": 34.33,
+   "fin": 34.68,
+   "corte": false
+  },
+  {
+   "texto": "usó",
+   "inicio": 34.68,
+   "fin": 34.9,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 34.9,
+   "fin": 35.12,
+   "corte": false
+  },
+  {
+   "texto": "impuestos",
+   "inicio": 35.12,
+   "fin": 35.61,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 35.61,
+   "fin": 35.87,
+   "corte": false
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 35.87,
+   "fin": 36.27,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 36.27,
+   "fin": 36.49,
+   "corte": false
+  },
+  {
+   "texto": "costumbres",
+   "inicio": 36.49,
+   "fin": 37.02,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.02,
+   "fin": 37.35,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 37.35,
+   "fin": 37.62,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 37.62,
+   "fin": 37.8,
+   "corte": false
+  },
+  {
+   "texto": "país.",
+   "inicio": 37.8,
+   "fin": 38.06,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 38.5,
+   "fin": 38.72,
+   "corte": false
+  },
+  {
+   "texto": "pasa",
+   "inicio": 38.72,
+   "fin": 38.98,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 38.99,
+   "fin": 39.25,
+   "corte": false
+  },
+  {
+   "texto": "parecido",
+   "inicio": 39.25,
+   "fin": 39.7,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 39.7,
+   "fin": 39.92,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 39.92,
+   "fin": 40.14,
+   "corte": false
+  },
+  {
+   "texto": "impuestos",
+   "inicio": 40.14,
+   "fin": 40.63,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 40.64,
+   "fin": 40.81,
+   "corte": false
+  },
+  {
+   "texto": "tabaco",
+   "inicio": 40.81,
+   "fin": 41.17,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 41.17,
+   "fin": 41.3,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 41.3,
+   "fin": 41.44,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 41.44,
+   "fin": 41.66,
+   "corte": false
+  },
+  {
+   "texto": "bebidas",
+   "inicio": 41.66,
+   "fin": 42.06,
+   "corte": false
+  },
+  {
+   "texto": "azucaradas.",
+   "inicio": 42.06,
+   "fin": 42.6,
+   "corte": true
+  },
+  {
+   "texto": "¿Pagarías",
+   "inicio": 43.1,
+   "fin": 43.53,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 43.53,
+   "fin": 43.7,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 43.7,
+   "fin": 44.13,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 44.14,
+   "fin": 44.35,
+   "corte": false
+  },
+  {
+   "texto": "mantener",
+   "inicio": 44.35,
+   "fin": 44.78,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 44.78,
+   "fin": 44.96,
+   "corte": false
+  },
+  {
+   "texto": "estilo?",
+   "inicio": 44.96,
+   "fin": 45.3,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En Rusia hubo un impuesto por llevar barba.",
+   "inicio": 0.0,
+   "fin": 2.68
+  },
+  {
+   "texto": "En 1698, el zar Pedro el Grande volvió de un largo viaje por Europa.",
+   "inicio": 3.17,
+   "fin": 8.85
+  },
+  {
+   "texto": "Quería que Rusia se pareciera a los países europeos, donde la moda era ir afeitado.",
+   "inicio": 8.99,
+   "fin": 13.75
+  },
+  {
+   "texto": "Así que ordenó a los nobles que se cortaran la barba.",
+   "inicio": 14.21,
+   "fin": 17.12
+  },
+  {
+   "texto": "Y a quien quisiera conservarla, le cobró un impuesto.",
+   "inicio": 17.53,
+   "fin": 20.44
+  },
+  {
+   "texto": "Los que pagaban recibían una ficha de metal que demostraba que podían llevar barba.",
+   "inicio": 21.05,
+   "fin": 25.46
+  },
+  {
+   "texto": "Cuanto más rico eras, más pagabas.",
+   "inicio": 26.02,
+   "fin": 28.29
+  },
+  {
+   "texto": "El impuesto duró décadas, hasta que se abolió en 1772.",
+   "inicio": 28.77,
+   "fin": 33.29
+  },
+  {
+   "texto": "Pedro el Grande usó los impuestos para cambiar las costumbres de todo un país.",
+   "inicio": 33.84,
+   "fin": 38.06
+  },
+  {
+   "texto": "Hoy pasa algo parecido con los impuestos al tabaco o a las bebidas azucaradas.",
+   "inicio": 38.5,
+   "fin": 42.6
+  },
+  {
+   "texto": "¿Pagarías un impuesto por mantener tu estilo?",
+   "inicio": 43.1,
+   "fin": 45.3
+  }
+ ],
+ "duracion": 45.56,
+ "voz": "narraciones/impuesto-barbas.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Un impuesto",
+    "por la BARBA"
+   ],
+   "resaltar": "BARBA",
+   "img": {
+    "src": "ia/fd/hombre-barba-ruso.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Pedro el Grande vuelve de Europa en",
+   "valor": 1698,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/a-mapa-antiguo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/navaja-afeitar.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En Europa:",
+   "sub": "todos afeitados"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/navaja-afeitar.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Cortaos",
+   "sub": "la barba»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/hombre-barba-ruso.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Quieres barba?",
+   "sub": "paga"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/ficha-barba.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una ficha de metal",
+   "sub": "permiso de barba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/a-podio-ricos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Más rico",
+   "sub": "más pagabas"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Abolido en",
+   "valor": 1772,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "duró décadas",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/ficha-barba.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/sello-impuestos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Impuestos para",
+   "sub": "cambiar costumbres"
+  },
+  {
+   "tipo": "lista",
+   "frase": 9,
+   "titulo": "Hoy también",
+   "items": [
+    {
+     "texto": "Tabaco",
+     "img": "ia/s16/c-cartel-precio.png",
+     "en": 0.6
+    },
+    {
+     "texto": "Bebidas azucaradas",
+     "img": "ia/fd/vaso-refresco.png",
+     "en": 1.6
+    }
+   ]
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Pagarías por tu estilo?"
+  }
+ ]
+}

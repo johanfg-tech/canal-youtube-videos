@@ -1,0 +1,987 @@
+{
+ "palabras": [
+  {
+   "texto": "Tener",
+   "inicio": 0.0,
+   "fin": 0.35,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 0.35,
+   "fin": 0.75,
+   "corte": false
+  },
+  {
+   "texto": "opciones",
+   "inicio": 0.75,
+   "fin": 1.25,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 1.25,
+   "fin": 1.6,
+   "corte": false
+  },
+  {
+   "texto": "hacer",
+   "inicio": 1.6,
+   "fin": 1.94,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 1.95,
+   "fin": 2.19,
+   "corte": false
+  },
+  {
+   "texto": "compres",
+   "inicio": 2.2,
+   "fin": 2.64,
+   "corte": false
+  },
+  {
+   "texto": "menos.",
+   "inicio": 2.64,
+   "fin": 2.99,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.42,
+   "fin": 3.62,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 3.62,
+   "fin": 3.82,
+   "corte": false
+  },
+  {
+   "texto": "supermercado",
+   "inicio": 3.82,
+   "fin": 4.52,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.52,
+   "fin": 4.72,
+   "corte": false
+  },
+  {
+   "texto": "California,",
+   "inicio": 4.72,
+   "fin": 5.32,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 5.32,
+   "fin": 5.57,
+   "corte": false
+  },
+  {
+   "texto": "investigadoras,",
+   "inicio": 5.57,
+   "fin": 6.37,
+   "corte": false
+  },
+  {
+   "texto": "Iyengar",
+   "inicio": 6.37,
+   "fin": 6.96,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 6.96,
+   "fin": 7.11,
+   "corte": false
+  },
+  {
+   "texto": "Lepper,",
+   "inicio": 7.11,
+   "fin": 7.51,
+   "corte": false
+  },
+  {
+   "texto": "montaron",
+   "inicio": 7.51,
+   "fin": 8.35,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.35,
+   "fin": 8.55,
+   "corte": false
+  },
+  {
+   "texto": "puesto",
+   "inicio": 8.55,
+   "fin": 8.95,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 8.95,
+   "fin": 9.25,
+   "corte": false
+  },
+  {
+   "texto": "probar",
+   "inicio": 9.25,
+   "fin": 9.65,
+   "corte": false
+  },
+  {
+   "texto": "mermeladas.",
+   "inicio": 9.65,
+   "fin": 10.25,
+   "corte": true
+  },
+  {
+   "texto": "Unos",
+   "inicio": 10.7,
+   "fin": 11.02,
+   "corte": false
+  },
+  {
+   "texto": "días",
+   "inicio": 11.02,
+   "fin": 11.34,
+   "corte": false
+  },
+  {
+   "texto": "ponían",
+   "inicio": 11.34,
+   "fin": 11.76,
+   "corte": false
+  },
+  {
+   "texto": "24",
+   "inicio": 11.77,
+   "fin": 12.3,
+   "corte": false
+  },
+  {
+   "texto": "sabores",
+   "inicio": 12.3,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "distintos,",
+   "inicio": 12.78,
+   "fin": 13.36,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.36,
+   "fin": 13.68,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 13.68,
+   "fin": 14.05,
+   "corte": false
+  },
+  {
+   "texto": "días",
+   "inicio": 14.05,
+   "fin": 14.37,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 14.37,
+   "fin": 14.69,
+   "corte": false
+  },
+  {
+   "texto": "6.",
+   "inicio": 14.69,
+   "fin": 15.17,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 15.67,
+   "fin": 15.96,
+   "corte": false
+  },
+  {
+   "texto": "24",
+   "inicio": 15.96,
+   "fin": 16.54,
+   "corte": false
+  },
+  {
+   "texto": "sabores",
+   "inicio": 16.54,
+   "fin": 17.06,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 17.07,
+   "fin": 17.3,
+   "corte": false
+  },
+  {
+   "texto": "paraba",
+   "inicio": 17.3,
+   "fin": 17.76,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 17.76,
+   "fin": 18.05,
+   "corte": false
+  },
+  {
+   "texto": "gente:",
+   "inicio": 18.05,
+   "fin": 18.79,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.79,
+   "fin": 19.02,
+   "corte": false
+  },
+  {
+   "texto": "60",
+   "inicio": 19.02,
+   "fin": 19.6,
+   "corte": false
+  },
+  {
+   "texto": "%,",
+   "inicio": 19.6,
+   "fin": 19.72,
+   "corte": false
+  },
+  {
+   "texto": "contra",
+   "inicio": 19.72,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 20.42,
+   "fin": 20.65,
+   "corte": false
+  },
+  {
+   "texto": "40",
+   "inicio": 20.65,
+   "fin": 21.23,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 21.23,
+   "fin": 21.34,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 21.35,
+   "fin": 21.63,
+   "corte": false
+  },
+  {
+   "texto": "6.",
+   "inicio": 21.64,
+   "fin": 22.16,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 22.62,
+   "fin": 22.86,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.86,
+   "fin": 22.98,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.98,
+   "fin": 23.14,
+   "corte": false
+  },
+  {
+   "texto": "hora",
+   "inicio": 23.15,
+   "fin": 23.38,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.39,
+   "fin": 23.54,
+   "corte": false
+  },
+  {
+   "texto": "comprar,",
+   "inicio": 23.55,
+   "fin": 24.13,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 24.13,
+   "fin": 24.37,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 24.37,
+   "fin": 24.53,
+   "corte": false
+  },
+  {
+   "texto": "contrario.",
+   "inicio": 24.53,
+   "fin": 24.97,
+   "corte": true
+  },
+  {
+   "texto": "De",
+   "inicio": 25.42,
+   "fin": 25.6,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 25.6,
+   "fin": 25.82,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 25.82,
+   "fin": 26.05,
+   "corte": false
+  },
+  {
+   "texto": "probaron",
+   "inicio": 26.05,
+   "fin": 26.5,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 26.5,
+   "fin": 26.72,
+   "corte": false
+  },
+  {
+   "texto": "6",
+   "inicio": 26.72,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "sabores,",
+   "inicio": 27.13,
+   "fin": 27.68,
+   "corte": false
+  },
+  {
+   "texto": "compró",
+   "inicio": 27.68,
+   "fin": 28.04,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 28.04,
+   "fin": 28.22,
+   "corte": false
+  },
+  {
+   "texto": "30",
+   "inicio": 28.22,
+   "fin": 28.67,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 28.67,
+   "fin": 28.76,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 29.17,
+   "fin": 29.46,
+   "corte": false
+  },
+  {
+   "texto": "24",
+   "inicio": 29.46,
+   "fin": 30.03,
+   "corte": false
+  },
+  {
+   "texto": "sabores,",
+   "inicio": 30.03,
+   "fin": 30.69,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 30.69,
+   "fin": 31.03,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 31.03,
+   "fin": 31.26,
+   "corte": false
+  },
+  {
+   "texto": "3",
+   "inicio": 31.26,
+   "fin": 31.77,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 31.77,
+   "fin": 31.89,
+   "corte": true
+  },
+  {
+   "texto": "Demasiadas",
+   "inicio": 32.35,
+   "fin": 32.95,
+   "corte": false
+  },
+  {
+   "texto": "opciones",
+   "inicio": 32.95,
+   "fin": 33.45,
+   "corte": false
+  },
+  {
+   "texto": "nos",
+   "inicio": 33.45,
+   "fin": 33.7,
+   "corte": false
+  },
+  {
+   "texto": "agobian,",
+   "inicio": 33.7,
+   "fin": 34.15,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.15,
+   "fin": 34.54,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 34.54,
+   "fin": 34.74,
+   "corte": false
+  },
+  {
+   "texto": "final",
+   "inicio": 34.74,
+   "fin": 35.09,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 35.09,
+   "fin": 35.29,
+   "corte": false
+  },
+  {
+   "texto": "elegimos",
+   "inicio": 35.29,
+   "fin": 35.79,
+   "corte": false
+  },
+  {
+   "texto": "ninguna.",
+   "inicio": 35.79,
+   "fin": 36.24,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 36.64,
+   "fin": 36.83,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 36.83,
+   "fin": 37.15,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.15,
+   "fin": 37.34,
+   "corte": false
+  },
+  {
+   "texto": "paradoja",
+   "inicio": 37.34,
+   "fin": 37.8,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.8,
+   "fin": 37.99,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.99,
+   "fin": 38.18,
+   "corte": false
+  },
+  {
+   "texto": "elección,",
+   "inicio": 38.18,
+   "fin": 38.64,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 38.64,
+   "fin": 39.29,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 39.29,
+   "fin": 39.62,
+   "corte": false
+  },
+  {
+   "texto": "estudios",
+   "inicio": 39.62,
+   "fin": 40.08,
+   "corte": false
+  },
+  {
+   "texto": "dicen",
+   "inicio": 40.08,
+   "fin": 40.41,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.41,
+   "fin": 40.64,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 40.64,
+   "fin": 40.83,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 40.83,
+   "fin": 41.25,
+   "corte": false
+  },
+  {
+   "texto": "ocurre.",
+   "inicio": 41.25,
+   "fin": 41.62,
+   "corte": true
+  },
+  {
+   "texto": "Truco:",
+   "inicio": 42.19,
+   "fin": 42.48,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 42.49,
+   "fin": 43.24,
+   "corte": false
+  },
+  {
+   "texto": "vayas",
+   "inicio": 43.24,
+   "fin": 43.53,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 43.53,
+   "fin": 43.66,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 43.66,
+   "fin": 44.03,
+   "corte": false
+  },
+  {
+   "texto": "algo,",
+   "inicio": 44.03,
+   "fin": 44.28,
+   "corte": false
+  },
+  {
+   "texto": "limita",
+   "inicio": 44.28,
+   "fin": 44.77,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 44.77,
+   "fin": 44.98,
+   "corte": false
+  },
+  {
+   "texto": "opciones",
+   "inicio": 44.98,
+   "fin": 45.4,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 45.4,
+   "fin": 45.52,
+   "corte": false
+  },
+  {
+   "texto": "3",
+   "inicio": 45.52,
+   "fin": 46.02,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 46.02,
+   "fin": 46.46,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 46.46,
+   "fin": 46.62,
+   "corte": false
+  },
+  {
+   "texto": "empezar",
+   "inicio": 46.62,
+   "fin": 47.0,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 47.0,
+   "fin": 47.12,
+   "corte": false
+  },
+  {
+   "texto": "mirar.",
+   "inicio": 47.12,
+   "fin": 47.41,
+   "corte": true
+  },
+  {
+   "texto": "¿A",
+   "inicio": 47.98,
+   "fin": 48.1,
+   "corte": false
+  },
+  {
+   "texto": "ti",
+   "inicio": 48.1,
+   "fin": 48.27,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 48.27,
+   "fin": 48.44,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 48.44,
+   "fin": 48.78,
+   "corte": false
+  },
+  {
+   "texto": "decidir",
+   "inicio": 48.79,
+   "fin": 49.17,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 49.17,
+   "fin": 49.51,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 49.51,
+   "fin": 49.72,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 49.72,
+   "fin": 50.06,
+   "corte": false
+  },
+  {
+   "texto": "opciones?",
+   "inicio": 50.06,
+   "fin": 50.49,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Tener muchas opciones puede hacer que compres menos.",
+   "inicio": 0.0,
+   "fin": 2.99
+  },
+  {
+   "texto": "En un supermercado de California, dos investigadoras, Iyengar y Lepper, montaron un puesto para probar mermeladas.",
+   "inicio": 3.42,
+   "fin": 10.25
+  },
+  {
+   "texto": "Unos días ponían 24 sabores distintos, y otros días solo 6.",
+   "inicio": 10.7,
+   "fin": 15.17
+  },
+  {
+   "texto": "Con 24 sabores se paraba más gente: un 60 %, contra un 40 % con 6.",
+   "inicio": 15.67,
+   "fin": 22.16
+  },
+  {
+   "texto": "Pero a la hora de comprar, pasó lo contrario.",
+   "inicio": 22.62,
+   "fin": 24.97
+  },
+  {
+   "texto": "De los que probaron con 6 sabores, compró un 30 %.",
+   "inicio": 25.42,
+   "fin": 28.76
+  },
+  {
+   "texto": "Con 24 sabores, solo un 3 %.",
+   "inicio": 29.17,
+   "fin": 31.89
+  },
+  {
+   "texto": "Demasiadas opciones nos agobian, y al final no elegimos ninguna.",
+   "inicio": 32.35,
+   "fin": 36.24
+  },
+  {
+   "texto": "Se llama la paradoja de la elección, aunque otros estudios dicen que no siempre ocurre.",
+   "inicio": 36.64,
+   "fin": 41.62
+  },
+  {
+   "texto": "Truco: cuando vayas a comprar algo, limita tus opciones a 3 antes de empezar a mirar.",
+   "inicio": 42.19,
+   "fin": 47.41
+  },
+  {
+   "texto": "¿A ti te cuesta decidir cuando hay muchas opciones?",
+   "inicio": 47.98,
+   "fin": 50.49
+  }
+ ],
+ "duracion": 50.68,
+ "voz": "narraciones/mermeladas.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Más opciones,",
+    "MENOS compras"
+   ],
+   "resaltar": "MENOS",
+   "img": {
+    "src": "ia/fd/tarros-mermelada.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/tarros-mermelada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Iyengar y Lepper",
+   "sub": "un puesto de mermeladas"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 2,
+   "titulo": "Dos puestos",
+   "a": {
+    "etiqueta": "Grande",
+    "valor": "24 sabores",
+    "altura": 0.85,
+    "color": "#ff5d5d",
+    "img": "ia/fd/tarros-mermelada.png"
+   },
+   "b": {
+    "etiqueta": "Pequeño",
+    "valor": "6 sabores",
+    "altura": 0.3,
+    "color": "#2ee59d",
+    "img": "ia/fd/tarros-mermelada.png"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 3,
+   "titulo": "Se paraban a probar",
+   "a": {
+    "etiqueta": "24 sabores",
+    "valor": "60 %",
+    "altura": 0.6,
+    "color": "#ff5d5d",
+    "img": "ia/fd/tarros-mermelada.png"
+   },
+   "b": {
+    "etiqueta": "6 sabores",
+    "valor": "40 %",
+    "altura": 0.4,
+    "color": "#2ee59d",
+    "img": "ia/fd/tarros-mermelada.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-flechas-opuestas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pero al comprar…"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "Compraron",
+   "a": {
+    "etiqueta": "6 sabores",
+    "valor": "30 %",
+    "altura": 0.9,
+    "color": "#2ee59d",
+    "img": "ia/fd/tarros-mermelada.png"
+   },
+   "b": {
+    "etiqueta": "24 sabores",
+    "valor": "…",
+    "altura": 0.05,
+    "color": "#ff5d5d",
+    "img": "ia/fd/tarros-mermelada.png"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 6,
+   "titulo": "Compraron",
+   "a": {
+    "etiqueta": "6 sabores",
+    "valor": "30 %",
+    "altura": 0.9,
+    "color": "#2ee59d",
+    "img": "ia/fd/tarros-mermelada.png"
+   },
+   "b": {
+    "etiqueta": "24 sabores",
+    "valor": "3 %",
+    "altura": 0.09,
+    "color": "#ff5d5d",
+    "img": "ia/fd/tarros-mermelada.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nos agobiamos",
+   "sub": "y no elegimos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-balanza-duda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Paradoja",
+   "sub": "de la elección"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Truco: limita tus opciones a",
+   "valor": 3,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "antes de mirar",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Te cuesta decidir?"
+  }
+ ]
+}

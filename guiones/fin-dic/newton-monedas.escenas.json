@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Por qué",
+   "tienen RAYITAS?"
+  ],
+  "resaltar": "RAYITAS",
+  "img": {
+   "src": "ia/fd/moneda-estriada.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/n-newton.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Por Isaac Newton"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/moneda-recortada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Plata",
+  "sub": "y bordes irregulares"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/moneda-recortada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Les recortaban",
+  "sub": "el borde"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/g-gente-desconfia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Monedas más ligeras",
+  "sub": "nadie se fiaba"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Newton entra en la Casa de la Moneda",
+  "valor": 1696,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "unos 30 años allí",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/n-newton-maestro.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/moneda-estriada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Monedas a máquina",
+  "sub": "redondas y estriadas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/moneda-estriada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si recortabas",
+  "sub": "se notaba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/m-detective.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cazador",
+  "sub": "de falsificadores"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/moneda-estriada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Por eso",
+  "sub": "el borde con rayitas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 10,
+  "img": {
+   "src": "ia/s16/n-newton-lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El genio de la gravedad",
+  "sub": "policía del dinero"
+ },
+ {
+  "tipo": "remate",
+  "frase": 11,
+  "pregunta": "¿Te habías fijado?"
+ }
+]

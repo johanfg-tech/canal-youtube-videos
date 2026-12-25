@@ -1,0 +1,1120 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Alguna",
+   "inicio": 0.0,
+   "fin": 0.35,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 0.35,
+   "fin": 0.57,
+   "corte": false
+  },
+  {
+   "texto": "seguiste",
+   "inicio": 0.57,
+   "fin": 1.01,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 1.01,
+   "fin": 1.23,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 1.23,
+   "fin": 1.5,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 1.5,
+   "fin": 1.76,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 1.76,
+   "fin": 2.11,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 2.12,
+   "fin": 2.29,
+   "corte": false
+  },
+  {
+   "texto": "habías",
+   "inicio": 2.29,
+   "fin": 2.64,
+   "corte": false
+  },
+  {
+   "texto": "gastado",
+   "inicio": 2.64,
+   "fin": 3.04,
+   "corte": false
+  },
+  {
+   "texto": "mucho?",
+   "inicio": 3.04,
+   "fin": 3.69,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 3.83,
+   "fin": 4.04,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 4.04,
+   "fin": 4.4,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 4.4,
+   "fin": 4.61,
+   "corte": false
+  },
+  {
+   "texto": "falacia",
+   "inicio": 4.61,
+   "fin": 5.07,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 5.07,
+   "fin": 5.33,
+   "corte": false
+  },
+  {
+   "texto": "Concorde.",
+   "inicio": 5.33,
+   "fin": 5.85,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 6.2,
+   "fin": 6.39,
+   "corte": false
+  },
+  {
+   "texto": "Concorde",
+   "inicio": 6.39,
+   "fin": 6.87,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 6.87,
+   "fin": 7.11,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 7.11,
+   "fin": 7.3,
+   "corte": false
+  },
+  {
+   "texto": "avión",
+   "inicio": 7.3,
+   "fin": 7.64,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.64,
+   "fin": 7.83,
+   "corte": false
+  },
+  {
+   "texto": "pasajeros",
+   "inicio": 7.83,
+   "fin": 8.35,
+   "corte": false
+  },
+  {
+   "texto": "supersónico,",
+   "inicio": 8.35,
+   "fin": 8.97,
+   "corte": false
+  },
+  {
+   "texto": "creado",
+   "inicio": 8.97,
+   "fin": 9.35,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 9.36,
+   "fin": 9.59,
+   "corte": false
+  },
+  {
+   "texto": "Francia",
+   "inicio": 9.59,
+   "fin": 10.02,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.02,
+   "fin": 10.17,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 10.17,
+   "fin": 10.36,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 10.36,
+   "fin": 10.69,
+   "corte": false
+  },
+  {
+   "texto": "Unido.",
+   "inicio": 10.69,
+   "fin": 11.03,
+   "corte": true
+  },
+  {
+   "texto": "Volaba",
+   "inicio": 11.31,
+   "fin": 11.64,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.64,
+   "fin": 11.81,
+   "corte": false
+  },
+  {
+   "texto": "Londres",
+   "inicio": 11.81,
+   "fin": 12.18,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 12.18,
+   "fin": 12.31,
+   "corte": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 12.31,
+   "fin": 12.6,
+   "corte": false
+  },
+  {
+   "texto": "York",
+   "inicio": 12.6,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 12.85,
+   "fin": 13.02,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 13.02,
+   "fin": 13.27,
+   "corte": false
+  },
+  {
+   "texto": "3",
+   "inicio": 13.27,
+   "fin": 13.64,
+   "corte": false
+  },
+  {
+   "texto": "horas",
+   "inicio": 13.64,
+   "fin": 13.93,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.93,
+   "fin": 14.06,
+   "corte": false
+  },
+  {
+   "texto": "media.",
+   "inicio": 14.06,
+   "fin": 14.35,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 14.6,
+   "fin": 15.0,
+   "corte": false
+  },
+  {
+   "texto": "durante",
+   "inicio": 15.0,
+   "fin": 15.4,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 15.4,
+   "fin": 15.57,
+   "corte": false
+  },
+  {
+   "texto": "desarrollo,",
+   "inicio": 15.57,
+   "fin": 16.1,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 16.1,
+   "fin": 16.32,
+   "corte": false
+  },
+  {
+   "texto": "costes",
+   "inicio": 16.32,
+   "fin": 16.68,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.68,
+   "fin": 16.85,
+   "corte": false
+  },
+  {
+   "texto": "dispararon",
+   "inicio": 16.85,
+   "fin": 17.38,
+   "corte": false
+  },
+  {
+   "texto": "muchísimo",
+   "inicio": 17.38,
+   "fin": 17.87,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 17.87,
+   "fin": 18.09,
+   "corte": false
+  },
+  {
+   "texto": "encima",
+   "inicio": 18.09,
+   "fin": 18.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.44,
+   "fin": 18.62,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 18.62,
+   "fin": 18.79,
+   "corte": false
+  },
+  {
+   "texto": "previsto.",
+   "inicio": 18.79,
+   "fin": 19.23,
+   "corte": true
+  },
+  {
+   "texto": "Muy",
+   "inicio": 19.54,
+   "fin": 19.77,
+   "corte": false
+  },
+  {
+   "texto": "pronto",
+   "inicio": 19.77,
+   "fin": 20.15,
+   "corte": false
+  },
+  {
+   "texto": "quedó",
+   "inicio": 20.15,
+   "fin": 20.48,
+   "corte": false
+  },
+  {
+   "texto": "claro",
+   "inicio": 20.48,
+   "fin": 20.82,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.82,
+   "fin": 21.05,
+   "corte": false
+  },
+  {
+   "texto": "nunca",
+   "inicio": 21.05,
+   "fin": 21.39,
+   "corte": false
+  },
+  {
+   "texto": "sería",
+   "inicio": 21.39,
+   "fin": 21.72,
+   "corte": false
+  },
+  {
+   "texto": "rentable.",
+   "inicio": 21.72,
+   "fin": 22.19,
+   "corte": true
+  },
+  {
+   "texto": "Aun",
+   "inicio": 22.57,
+   "fin": 22.8,
+   "corte": false
+  },
+  {
+   "texto": "así,",
+   "inicio": 22.81,
+   "fin": 23.04,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 23.04,
+   "fin": 23.27,
+   "corte": false
+  },
+  {
+   "texto": "gobiernos",
+   "inicio": 23.27,
+   "fin": 23.78,
+   "corte": false
+  },
+  {
+   "texto": "siguieron",
+   "inicio": 23.79,
+   "fin": 24.3,
+   "corte": false
+  },
+  {
+   "texto": "gastando,",
+   "inicio": 24.3,
+   "fin": 24.76,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 24.77,
+   "fin": 25.29,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 25.29,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "habían",
+   "inicio": 25.48,
+   "fin": 25.85,
+   "corte": false
+  },
+  {
+   "texto": "invertido",
+   "inicio": 25.85,
+   "fin": 26.36,
+   "corte": false
+  },
+  {
+   "texto": "demasiado",
+   "inicio": 26.36,
+   "fin": 26.88,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 26.88,
+   "fin": 27.16,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 27.16,
+   "fin": 27.44,
+   "corte": false
+  },
+  {
+   "texto": "parar.",
+   "inicio": 27.44,
+   "fin": 27.76,
+   "corte": true
+  },
+  {
+   "texto": "Solo",
+   "inicio": 28.09,
+   "fin": 28.36,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 28.36,
+   "fin": 28.54,
+   "corte": false
+  },
+  {
+   "texto": "fabricaron",
+   "inicio": 28.54,
+   "fin": 29.08,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 29.08,
+   "fin": 29.53,
+   "corte": false
+  },
+  {
+   "texto": "aviones,",
+   "inicio": 29.53,
+   "fin": 29.94,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.94,
+   "fin": 30.32,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.32,
+   "fin": 30.5,
+   "corte": false
+  },
+  {
+   "texto": "2003",
+   "inicio": 30.5,
+   "fin": 31.04,
+   "corte": false
+  },
+  {
+   "texto": "dejaron",
+   "inicio": 31.04,
+   "fin": 31.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.45,
+   "fin": 31.63,
+   "corte": false
+  },
+  {
+   "texto": "volar.",
+   "inicio": 31.63,
+   "fin": 31.94,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 32.48,
+   "fin": 32.72,
+   "corte": false
+  },
+  {
+   "texto": "economistas",
+   "inicio": 32.72,
+   "fin": 33.32,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 33.32,
+   "fin": 33.51,
+   "corte": false
+  },
+  {
+   "texto": "llaman",
+   "inicio": 33.51,
+   "fin": 34.03,
+   "corte": false
+  },
+  {
+   "texto": "coste",
+   "inicio": 34.04,
+   "fin": 34.36,
+   "corte": false
+  },
+  {
+   "texto": "hundido:",
+   "inicio": 34.36,
+   "fin": 35.01,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.01,
+   "fin": 35.2,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 35.2,
+   "fin": 35.57,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 35.57,
+   "fin": 35.8,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 35.81,
+   "fin": 35.99,
+   "corte": false
+  },
+  {
+   "texto": "gastaste",
+   "inicio": 35.99,
+   "fin": 36.46,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 36.46,
+   "fin": 36.64,
+   "corte": false
+  },
+  {
+   "texto": "vuelve,",
+   "inicio": 36.64,
+   "fin": 37.25,
+   "corte": false
+  },
+  {
+   "texto": "decidas",
+   "inicio": 37.25,
+   "fin": 37.67,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 37.67,
+   "fin": 37.86,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 37.86,
+   "fin": 38.09,
+   "corte": false
+  },
+  {
+   "texto": "decidas.",
+   "inicio": 38.09,
+   "fin": 38.51,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 38.75,
+   "fin": 39.11,
+   "corte": false
+  },
+  {
+   "texto": "eso,",
+   "inicio": 39.11,
+   "fin": 39.34,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 39.34,
+   "fin": 39.52,
+   "corte": false
+  },
+  {
+   "texto": "pregunta",
+   "inicio": 39.53,
+   "fin": 39.98,
+   "corte": false
+  },
+  {
+   "texto": "correcta",
+   "inicio": 39.99,
+   "fin": 40.44,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 40.45,
+   "fin": 40.63,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 40.63,
+   "fin": 40.94,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 40.94,
+   "fin": 41.3,
+   "corte": false
+  },
+  {
+   "texto": "llevas",
+   "inicio": 41.3,
+   "fin": 41.67,
+   "corte": false
+  },
+  {
+   "texto": "gastado,",
+   "inicio": 41.67,
+   "fin": 42.25,
+   "corte": false
+  },
+  {
+   "texto": "sino",
+   "inicio": 42.25,
+   "fin": 42.52,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 42.52,
+   "fin": 42.71,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 42.71,
+   "fin": 42.98,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 42.98,
+   "fin": 43.17,
+   "corte": false
+  },
+  {
+   "texto": "pena",
+   "inicio": 43.17,
+   "fin": 43.44,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 43.44,
+   "fin": 43.63,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.63,
+   "fin": 43.86,
+   "corte": false
+  },
+  {
+   "texto": "falta.",
+   "inicio": 43.86,
+   "fin": 44.44,
+   "corte": true
+  },
+  {
+   "texto": "Pasa",
+   "inicio": 44.59,
+   "fin": 44.86,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 44.86,
+   "fin": 45.09,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 45.09,
+   "fin": 45.31,
+   "corte": false
+  },
+  {
+   "texto": "película",
+   "inicio": 45.32,
+   "fin": 45.77,
+   "corte": false
+  },
+  {
+   "texto": "aburrida,",
+   "inicio": 45.77,
+   "fin": 46.22,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 46.23,
+   "fin": 46.45,
+   "corte": false
+  },
+  {
+   "texto": "carrera",
+   "inicio": 46.45,
+   "fin": 46.86,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 46.86,
+   "fin": 47.09,
+   "corte": false
+  },
+  {
+   "texto": "odias",
+   "inicio": 47.09,
+   "fin": 47.41,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 47.41,
+   "fin": 47.54,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 47.55,
+   "fin": 47.77,
+   "corte": false
+  },
+  {
+   "texto": "inversión",
+   "inicio": 47.77,
+   "fin": 48.27,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 48.27,
+   "fin": 48.5,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 48.5,
+   "fin": 48.68,
+   "corte": false
+  },
+  {
+   "texto": "funciona.",
+   "inicio": 48.68,
+   "fin": 49.14,
+   "corte": true
+  },
+  {
+   "texto": "¿En",
+   "inicio": 49.44,
+   "fin": 49.63,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 49.63,
+   "fin": 49.86,
+   "corte": false
+  },
+  {
+   "texto": "seguiste",
+   "inicio": 49.87,
+   "fin": 50.33,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 50.33,
+   "fin": 50.61,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 50.62,
+   "fin": 50.99,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 50.99,
+   "fin": 51.18,
+   "corte": false
+  },
+  {
+   "texto": "habías",
+   "inicio": 51.18,
+   "fin": 51.55,
+   "corte": false
+  },
+  {
+   "texto": "gastado",
+   "inicio": 51.55,
+   "fin": 51.97,
+   "corte": false
+  },
+  {
+   "texto": "mucho?",
+   "inicio": 51.97,
+   "fin": 52.3,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Alguna vez seguiste con algo solo porque ya habías gastado mucho?",
+   "inicio": 0.0,
+   "fin": 3.69
+  },
+  {
+   "texto": "Se llama la falacia del Concorde.",
+   "inicio": 3.83,
+   "fin": 5.85
+  },
+  {
+   "texto": "El Concorde fue un avión de pasajeros supersónico, creado por Francia y el Reino Unido.",
+   "inicio": 6.2,
+   "fin": 11.03
+  },
+  {
+   "texto": "Volaba de Londres a Nueva York en unas 3 horas y media.",
+   "inicio": 11.31,
+   "fin": 14.35
+  },
+  {
+   "texto": "Pero durante su desarrollo, los costes se dispararon muchísimo por encima de lo previsto.",
+   "inicio": 14.6,
+   "fin": 19.23
+  },
+  {
+   "texto": "Muy pronto quedó claro que nunca sería rentable.",
+   "inicio": 19.54,
+   "fin": 22.19
+  },
+  {
+   "texto": "Aun así, los gobiernos siguieron gastando, porque ya habían invertido demasiado como para parar.",
+   "inicio": 22.57,
+   "fin": 27.76
+  },
+  {
+   "texto": "Solo se fabricaron 20 aviones, y en 2003 dejaron de volar.",
+   "inicio": 28.09,
+   "fin": 31.94
+  },
+  {
+   "texto": "Los economistas lo llaman coste hundido: el dinero que ya gastaste no vuelve, decidas lo que decidas.",
+   "inicio": 32.48,
+   "fin": 38.51
+  },
+  {
+   "texto": "Por eso, la pregunta correcta no es cuánto llevas gastado, sino si vale la pena lo que falta.",
+   "inicio": 38.75,
+   "fin": 44.44
+  },
+  {
+   "texto": "Pasa con una película aburrida, una carrera que odias o una inversión que no funciona.",
+   "inicio": 44.59,
+   "fin": 49.14
+  },
+  {
+   "texto": "¿En qué seguiste solo porque ya habías gastado mucho?",
+   "inicio": 49.44,
+   "fin": 52.3
+  }
+ ],
+ "duracion": 52.43,
+ "voz": "narraciones/concorde.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Seguiste solo",
+    "por lo GASTADO?"
+   ],
+   "resaltar": "GASTADO",
+   "img": {
+    "src": "ia/fd/avion-supersonico.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/avion-supersonico.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Falacia",
+   "sub": "del Concorde"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/avion-supersonico.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Supersónico",
+   "sub": "Francia y Reino Unido"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Londres - Nueva York",
+   "valor": 3.5,
+   "decimales": 1,
+   "prefijo": "",
+   "sufijo": " h",
+   "etiqueta": "horas",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/avion-supersonico.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/a-cohete-precios.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los costes",
+   "sub": "se dispararon"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-flecha-roja-cae.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nunca sería",
+   "sub": "rentable"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/a-dinero-agujero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Siguieron gastando",
+   "sub": "«ya invertimos mucho»"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Dejó de volar en",
+   "valor": 2003,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "solo 20 aviones",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/avion-supersonico.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/piedra-hundida.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Coste hundido",
+   "sub": "ese dinero no vuelve"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-dos-caminos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Vale la pena",
+   "sub": "lo que falta?"
+  },
+  {
+   "tipo": "lista",
+   "frase": 10,
+   "titulo": "Pasa con…",
+   "items": [
+    {
+     "texto": "Una película aburrida",
+     "img": "ia/fd/palomitas.png",
+     "en": 0.2
+    },
+    {
+     "texto": "Una carrera que odias",
+     "img": "ia/s16/birrete.png",
+     "en": 1.4
+    },
+    {
+     "texto": "Una mala inversión",
+     "img": "ia/s16/c-flecha-roja-cae.png",
+     "en": 2.7
+    }
+   ]
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿En qué te pasó?"
+  }
+ ]
+}

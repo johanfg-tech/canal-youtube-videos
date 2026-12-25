@@ -1,0 +1,1001 @@
+{
+ "palabras": [
+  {
+   "texto": "Hubo",
+   "inicio": 0.0,
+   "fin": 0.25,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.25,
+   "fin": 0.42,
+   "corte": false
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 0.42,
+   "fin": 0.76,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 0.76,
+   "fin": 0.93,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.93,
+   "fin": 1.14,
+   "corte": false
+  },
+  {
+   "texto": "pagabas",
+   "inicio": 1.14,
+   "fin": 1.52,
+   "corte": false
+  },
+  {
+   "texto": "impuestos",
+   "inicio": 1.52,
+   "fin": 1.99,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 1.99,
+   "fin": 2.2,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 2.2,
+   "fin": 2.41,
+   "corte": false
+  },
+  {
+   "texto": "ventanas",
+   "inicio": 2.41,
+   "fin": 2.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.84,
+   "fin": 3.0,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 3.0,
+   "fin": 3.17,
+   "corte": false
+  },
+  {
+   "texto": "casa.",
+   "inicio": 3.17,
+   "fin": 3.43,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.72,
+   "fin": 3.95,
+   "corte": false
+  },
+  {
+   "texto": "1696,",
+   "inicio": 3.95,
+   "fin": 4.64,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra",
+   "inicio": 4.64,
+   "fin": 5.32,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 5.33,
+   "fin": 5.84,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.84,
+   "fin": 6.07,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 6.07,
+   "fin": 6.64,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 6.64,
+   "fin": 6.81,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 6.81,
+   "fin": 7.1,
+   "corte": false
+  },
+  {
+   "texto": "ventanas.",
+   "inicio": 7.1,
+   "fin": 7.67,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 8.05,
+   "fin": 8.23,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 8.23,
+   "fin": 8.51,
+   "corte": false
+  },
+  {
+   "texto": "parecía",
+   "inicio": 8.51,
+   "fin": 8.92,
+   "corte": false
+  },
+  {
+   "texto": "lógica:",
+   "inicio": 8.92,
+   "fin": 9.65,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 9.65,
+   "fin": 9.88,
+   "corte": false
+  },
+  {
+   "texto": "casas",
+   "inicio": 9.88,
+   "fin": 10.2,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 10.2,
+   "fin": 10.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.61,
+   "fin": 10.8,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 10.8,
+   "fin": 11.03,
+   "corte": false
+  },
+  {
+   "texto": "ricos",
+   "inicio": 11.03,
+   "fin": 11.35,
+   "corte": false
+  },
+  {
+   "texto": "tenían",
+   "inicio": 11.35,
+   "fin": 11.72,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 11.72,
+   "fin": 11.95,
+   "corte": false
+  },
+  {
+   "texto": "ventanas,",
+   "inicio": 11.95,
+   "fin": 12.41,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 12.41,
+   "fin": 12.64,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 12.64,
+   "fin": 12.87,
+   "corte": false
+  },
+  {
+   "texto": "pagarían",
+   "inicio": 12.87,
+   "fin": 13.33,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 13.33,
+   "fin": 13.56,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 13.89,
+   "fin": 14.01,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 14.01,
+   "fin": 14.22,
+   "corte": false
+  },
+  {
+   "texto": "fácil",
+   "inicio": 14.22,
+   "fin": 14.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.51,
+   "fin": 14.68,
+   "corte": false
+  },
+  {
+   "texto": "cobrar:",
+   "inicio": 14.68,
+   "fin": 15.01,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 15.01,
+   "fin": 15.5,
+   "corte": false
+  },
+  {
+   "texto": "inspectores",
+   "inicio": 15.5,
+   "fin": 16.04,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 16.04,
+   "fin": 16.29,
+   "corte": false
+  },
+  {
+   "texto": "tenían",
+   "inicio": 16.29,
+   "fin": 16.62,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.62,
+   "fin": 16.83,
+   "corte": false
+  },
+  {
+   "texto": "contar",
+   "inicio": 16.83,
+   "fin": 17.16,
+   "corte": false
+  },
+  {
+   "texto": "desde",
+   "inicio": 17.16,
+   "fin": 17.45,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 17.45,
+   "fin": 17.62,
+   "corte": false
+  },
+  {
+   "texto": "calle.",
+   "inicio": 17.62,
+   "fin": 17.91,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 18.46,
+   "fin": 18.63,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 18.63,
+   "fin": 18.84,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 18.84,
+   "fin": 18.98,
+   "corte": false
+  },
+  {
+   "texto": "gente?",
+   "inicio": 18.98,
+   "fin": 19.22,
+   "corte": true
+  },
+  {
+   "texto": "Tapiar",
+   "inicio": 19.62,
+   "fin": 19.98,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 19.98,
+   "fin": 20.21,
+   "corte": false
+  },
+  {
+   "texto": "ventanas",
+   "inicio": 20.21,
+   "fin": 20.66,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 20.66,
+   "fin": 20.89,
+   "corte": false
+  },
+  {
+   "texto": "ladrillos.",
+   "inicio": 20.89,
+   "fin": 21.39,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 21.59,
+   "fin": 21.85,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 21.85,
+   "fin": 22.26,
+   "corte": false
+  },
+  {
+   "texto": "casas",
+   "inicio": 22.26,
+   "fin": 22.62,
+   "corte": false
+  },
+  {
+   "texto": "quedaron",
+   "inicio": 22.62,
+   "fin": 23.14,
+   "corte": false
+  },
+  {
+   "texto": "oscuras",
+   "inicio": 23.14,
+   "fin": 23.6,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.61,
+   "fin": 23.76,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 23.76,
+   "fin": 24.02,
+   "corte": false
+  },
+  {
+   "texto": "poca",
+   "inicio": 24.02,
+   "fin": 24.33,
+   "corte": false
+  },
+  {
+   "texto": "ventilación,",
+   "inicio": 24.33,
+   "fin": 25.15,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.15,
+   "fin": 25.31,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 25.31,
+   "fin": 25.57,
+   "corte": false
+  },
+  {
+   "texto": "perjudicaba",
+   "inicio": 25.57,
+   "fin": 26.24,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.24,
+   "fin": 26.44,
+   "corte": false
+  },
+  {
+   "texto": "salud.",
+   "inicio": 26.44,
+   "fin": 26.8,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 27.12,
+   "fin": 27.4,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 27.4,
+   "fin": 28.09,
+   "corte": false
+  },
+  {
+   "texto": "duró",
+   "inicio": 28.09,
+   "fin": 28.5,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 28.5,
+   "fin": 28.84,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.85,
+   "fin": 29.12,
+   "corte": false
+  },
+  {
+   "texto": "150",
+   "inicio": 29.12,
+   "fin": 30.01,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 30.01,
+   "fin": 30.42,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 30.43,
+   "fin": 30.91,
+   "corte": false
+  },
+  {
+   "texto": "1851.",
+   "inicio": 30.91,
+   "fin": 32.09,
+   "corte": true
+  },
+  {
+   "texto": "Todavía",
+   "inicio": 32.22,
+   "fin": 32.65,
+   "corte": false
+  },
+  {
+   "texto": "hoy,",
+   "inicio": 32.65,
+   "fin": 32.88,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.88,
+   "fin": 33.07,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 33.07,
+   "fin": 33.49,
+   "corte": false
+  },
+  {
+   "texto": "edificios",
+   "inicio": 33.49,
+   "fin": 34.01,
+   "corte": false
+  },
+  {
+   "texto": "antiguos",
+   "inicio": 34.01,
+   "fin": 34.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.48,
+   "fin": 34.67,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra",
+   "inicio": 34.67,
+   "fin": 35.23,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 35.24,
+   "fin": 35.42,
+   "corte": false
+  },
+  {
+   "texto": "ven",
+   "inicio": 35.42,
+   "fin": 35.66,
+   "corte": false
+  },
+  {
+   "texto": "ventanas",
+   "inicio": 35.66,
+   "fin": 36.13,
+   "corte": false
+  },
+  {
+   "texto": "tapadas.",
+   "inicio": 36.13,
+   "fin": 36.55,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 36.83,
+   "fin": 37.02,
+   "corte": false
+  },
+  {
+   "texto": "economistas",
+   "inicio": 37.02,
+   "fin": 37.52,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 37.52,
+   "fin": 37.67,
+   "corte": false
+  },
+  {
+   "texto": "usan",
+   "inicio": 37.67,
+   "fin": 37.9,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 37.9,
+   "fin": 38.13,
+   "corte": false
+  },
+  {
+   "texto": "ejemplo",
+   "inicio": 38.13,
+   "fin": 38.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.47,
+   "fin": 38.63,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 38.63,
+   "fin": 38.78,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 38.78,
+   "fin": 39.16,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 39.16,
+   "fin": 39.35,
+   "corte": false
+  },
+  {
+   "texto": "cambia",
+   "inicio": 39.35,
+   "fin": 39.81,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 39.81,
+   "fin": 39.96,
+   "corte": false
+  },
+  {
+   "texto": "comportamiento",
+   "inicio": 39.96,
+   "fin": 40.57,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.57,
+   "fin": 40.73,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 40.73,
+   "fin": 40.88,
+   "corte": false
+  },
+  {
+   "texto": "gente.",
+   "inicio": 40.88,
+   "fin": 41.15,
+   "corte": true
+  },
+  {
+   "texto": "Cada",
+   "inicio": 41.35,
+   "fin": 41.62,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 41.62,
+   "fin": 41.85,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 41.85,
+   "fin": 42.07,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 42.07,
+   "fin": 42.25,
+   "corte": false
+  },
+  {
+   "texto": "pone",
+   "inicio": 42.25,
+   "fin": 42.52,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 42.52,
+   "fin": 42.7,
+   "corte": false
+  },
+  {
+   "texto": "impuesto,",
+   "inicio": 42.7,
+   "fin": 43.15,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.15,
+   "fin": 43.33,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 43.33,
+   "fin": 43.64,
+   "corte": false
+  },
+  {
+   "texto": "busca",
+   "inicio": 43.64,
+   "fin": 44.15,
+   "corte": false
+  },
+  {
+   "texto": "cómo",
+   "inicio": 44.15,
+   "fin": 44.42,
+   "corte": false
+  },
+  {
+   "texto": "evitarlo.",
+   "inicio": 44.42,
+   "fin": 44.87,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 45.19,
+   "fin": 45.55,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 45.55,
+   "fin": 46.01,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 46.01,
+   "fin": 46.19,
+   "corte": false
+  },
+  {
+   "texto": "parece",
+   "inicio": 46.19,
+   "fin": 46.56,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 46.56,
+   "fin": 46.74,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 46.74,
+   "fin": 46.97,
+   "corte": false
+  },
+  {
+   "texto": "absurdo?",
+   "inicio": 46.97,
+   "fin": 47.39,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Hubo un tiempo en que pagabas impuestos por las ventanas de tu casa.",
+   "inicio": 0.0,
+   "fin": 3.43
+  },
+  {
+   "texto": "En 1696, Inglaterra creó un impuesto a las ventanas.",
+   "inicio": 3.72,
+   "fin": 7.67
+  },
+  {
+   "texto": "La idea parecía lógica: las casas grandes de los ricos tenían más ventanas, así que pagarían más.",
+   "inicio": 8.05,
+   "fin": 13.56
+  },
+  {
+   "texto": "Y era fácil de cobrar: los inspectores solo tenían que contar desde la calle.",
+   "inicio": 13.89,
+   "fin": 17.91
+  },
+  {
+   "texto": "¿Qué hizo la gente?",
+   "inicio": 18.46,
+   "fin": 19.22
+  },
+  {
+   "texto": "Tapiar las ventanas con ladrillos.",
+   "inicio": 19.62,
+   "fin": 21.39
+  },
+  {
+   "texto": "Así muchas casas quedaron oscuras y con poca ventilación, y eso perjudicaba la salud.",
+   "inicio": 21.59,
+   "fin": 26.8
+  },
+  {
+   "texto": "El impuesto duró más de 150 años, hasta 1851.",
+   "inicio": 27.12,
+   "fin": 32.09
+  },
+  {
+   "texto": "Todavía hoy, en algunos edificios antiguos de Inglaterra se ven ventanas tapadas.",
+   "inicio": 32.22,
+   "fin": 36.55
+  },
+  {
+   "texto": "Los economistas lo usan como ejemplo de un impuesto que cambia el comportamiento de la gente.",
+   "inicio": 36.83,
+   "fin": 41.15
+  },
+  {
+   "texto": "Cada vez que se pone un impuesto, la gente busca cómo evitarlo.",
+   "inicio": 41.35,
+   "fin": 44.87
+  },
+  {
+   "texto": "¿Qué impuesto te parece el más absurdo?",
+   "inicio": 45.19,
+   "fin": 47.39
+  }
+ ],
+ "duracion": 47.39,
+ "voz": "narraciones/impuesto-ventanas.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Un impuesto",
+    "a las VENTANAS"
+   ],
+   "resaltar": "VENTANAS",
+   "img": {
+    "src": "ia/fd/casa-ventanas-tapadas.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Inglaterra,",
+   "valor": 1696,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "impuesto a las ventanas",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/casa-ventanas-tapadas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/casa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Más ventanas",
+   "sub": "más impuesto"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/inspector-ventanas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Bastaba",
+   "sub": "con contarlas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Qué hizo",
+   "sub": "la gente?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/casa-ventanas-tapadas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¡Ladrillos!",
+   "sub": "ventanas tapiadas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/k-cortina-oscura.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Casas oscuras",
+   "sub": "y sin ventilación"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Se abolió en",
+   "valor": 1851,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "más de 150 años",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/casa-ventanas-tapadas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/casa-ventanas-tapadas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Aún se ven",
+   "sub": "ventanas tapadas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/sello-impuestos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un impuesto",
+   "sub": "cambia lo que haces"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/s16/m-lupa-letra.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Siempre buscamos",
+   "sub": "cómo evitarlo"
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿El impuesto más absurdo?"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El 1.er cajero",
+   "SIN tarjeta"
+  ],
+  "resaltar": "SIN",
+  "img": {
+   "src": "ia/fd/cajero-retro.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/cajero-retro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "27 de junio de 1967",
+  "sub": "Enfield, Londres"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-banco-cerrado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Banco cerrado",
+  "sub": "y se le ocurrió la idea"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/cheque-brillante.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cheques especiales",
+  "sub": "comprados antes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/cheque-brillante.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Con carbono 14",
+  "sub": "radiactivo, para reconocerlos"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Máximo por retiro",
+  "valor": 10,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " £",
+  "etiqueta": "libras",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/teclado-pin.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/g-noticias-tv.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Primer usuario",
+  "sub": "el actor Reg Varney"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "El PIN tiene",
+  "valor": 4,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "cifras: las que recordaba su esposa",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/teclado-pin.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/cajero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Millones de cajeros",
+  "sub": "en todo el mundo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/a-banco-cerrado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todo por",
+  "sub": "un banco cerrado"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Usas todavía el cajero?"
+ }
+]

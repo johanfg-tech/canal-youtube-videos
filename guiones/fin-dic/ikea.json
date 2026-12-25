@@ -1,0 +1,971 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.2,
+   "fin": 0.4,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.4,
+   "fin": 0.57,
+   "corte": false
+  },
+  {
+   "texto": "mueble",
+   "inicio": 0.57,
+   "fin": 0.89,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.89,
+   "fin": 1.09,
+   "corte": false
+  },
+  {
+   "texto": "montaste",
+   "inicio": 1.09,
+   "fin": 1.49,
+   "corte": false
+  },
+  {
+   "texto": "tú",
+   "inicio": 1.49,
+   "fin": 1.84,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 1.84,
+   "fin": 2.0,
+   "corte": false
+  },
+  {
+   "texto": "parece",
+   "inicio": 2.0,
+   "fin": 2.32,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 2.32,
+   "fin": 2.6,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.6,
+   "fin": 2.8,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 2.81,
+   "fin": 3.01,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 3.01,
+   "fin": 3.17,
+   "corte": false
+  },
+  {
+   "texto": "hecho?",
+   "inicio": 3.17,
+   "fin": 3.45,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 3.72,
+   "fin": 4.0,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 4.0,
+   "fin": 4.48,
+   "corte": false
+  },
+  {
+   "texto": "efecto",
+   "inicio": 4.48,
+   "fin": 5.03,
+   "corte": false
+  },
+  {
+   "texto": "IKEA.",
+   "inicio": 5.03,
+   "fin": 5.44,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 5.71,
+   "fin": 5.93,
+   "corte": false
+  },
+  {
+   "texto": "2012,",
+   "inicio": 5.93,
+   "fin": 6.57,
+   "corte": false
+  },
+  {
+   "texto": "tres",
+   "inicio": 6.58,
+   "fin": 7.05,
+   "corte": false
+  },
+  {
+   "texto": "investigadores,",
+   "inicio": 7.05,
+   "fin": 8.14,
+   "corte": false
+  },
+  {
+   "texto": "Norton,",
+   "inicio": 8.14,
+   "fin": 8.57,
+   "corte": false
+  },
+  {
+   "texto": "Mochon",
+   "inicio": 8.57,
+   "fin": 9.0,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 9.0,
+   "fin": 9.16,
+   "corte": false
+  },
+  {
+   "texto": "Ariely,",
+   "inicio": 9.16,
+   "fin": 9.59,
+   "corte": false
+  },
+  {
+   "texto": "hicieron",
+   "inicio": 9.59,
+   "fin": 10.13,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 10.13,
+   "fin": 10.34,
+   "corte": false
+  },
+  {
+   "texto": "experimento.",
+   "inicio": 10.34,
+   "fin": 11.04,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 11.36,
+   "fin": 11.49,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 11.49,
+   "fin": 11.76,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 11.76,
+   "fin": 12.19,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 12.19,
+   "fin": 12.41,
+   "corte": false
+  },
+  {
+   "texto": "pidieron",
+   "inicio": 12.41,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "montar",
+   "inicio": 12.85,
+   "fin": 13.2,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 13.2,
+   "fin": 13.42,
+   "corte": false
+  },
+  {
+   "texto": "caja",
+   "inicio": 13.42,
+   "fin": 13.68,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.68,
+   "fin": 13.85,
+   "corte": false
+  },
+  {
+   "texto": "IKEA,",
+   "inicio": 13.86,
+   "fin": 14.31,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 14.32,
+   "fin": 14.45,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 14.45,
+   "fin": 14.58,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 14.58,
+   "fin": 14.88,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 14.88,
+   "fin": 15.06,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.06,
+   "fin": 15.23,
+   "corte": false
+  },
+  {
+   "texto": "dieron",
+   "inicio": 15.23,
+   "fin": 15.58,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 15.58,
+   "fin": 15.76,
+   "corte": false
+  },
+  {
+   "texto": "montada.",
+   "inicio": 15.76,
+   "fin": 16.15,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 16.44,
+   "fin": 16.7,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.7,
+   "fin": 16.97,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 16.97,
+   "fin": 17.17,
+   "corte": false
+  },
+  {
+   "texto": "montaron",
+   "inicio": 17.18,
+   "fin": 17.7,
+   "corte": false
+  },
+  {
+   "texto": "estaban",
+   "inicio": 17.7,
+   "fin": 18.17,
+   "corte": false
+  },
+  {
+   "texto": "dispuestos",
+   "inicio": 18.17,
+   "fin": 18.79,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 18.8,
+   "fin": 18.95,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 18.95,
+   "fin": 19.32,
+   "corte": false
+  },
+  {
+   "texto": "hasta",
+   "inicio": 19.32,
+   "fin": 19.68,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 19.68,
+   "fin": 19.89,
+   "corte": false
+  },
+  {
+   "texto": "63",
+   "inicio": 19.89,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 20.42,
+   "fin": 20.52,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 20.52,
+   "fin": 20.78,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 20.78,
+   "fin": 21.04,
+   "corte": false
+  },
+  {
+   "texto": "ella.",
+   "inicio": 21.04,
+   "fin": 21.64,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 21.77,
+   "fin": 21.99,
+   "corte": false
+  },
+  {
+   "texto": "figuras",
+   "inicio": 21.99,
+   "fin": 22.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.39,
+   "fin": 22.56,
+   "corte": false
+  },
+  {
+   "texto": "origami",
+   "inicio": 22.56,
+   "fin": 22.96,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 22.96,
+   "fin": 23.22,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 23.22,
+   "fin": 23.48,
+   "corte": false
+  },
+  {
+   "texto": "parecido:",
+   "inicio": 23.48,
+   "fin": 24.13,
+   "corte": false
+  },
+  {
+   "texto": "valoraban",
+   "inicio": 24.13,
+   "fin": 24.61,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 24.61,
+   "fin": 24.83,
+   "corte": false
+  },
+  {
+   "texto": "suyas,",
+   "inicio": 24.83,
+   "fin": 25.14,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 25.14,
+   "fin": 25.49,
+   "corte": false
+  },
+  {
+   "texto": "fueran",
+   "inicio": 25.49,
+   "fin": 25.84,
+   "corte": false
+  },
+  {
+   "texto": "feas,",
+   "inicio": 25.84,
+   "fin": 26.1,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 26.11,
+   "fin": 26.52,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 26.52,
+   "fin": 26.79,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 26.79,
+   "fin": 27.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.01,
+   "fin": 27.18,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 27.18,
+   "fin": 27.36,
+   "corte": false
+  },
+  {
+   "texto": "experto.",
+   "inicio": 27.36,
+   "fin": 27.75,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 28.18,
+   "fin": 28.46,
+   "corte": false
+  },
+  {
+   "texto": "ojo:",
+   "inicio": 28.46,
+   "fin": 28.91,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 28.91,
+   "fin": 29.1,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 29.1,
+   "fin": 29.29,
+   "corte": false
+  },
+  {
+   "texto": "terminaban",
+   "inicio": 29.29,
+   "fin": 29.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.86,
+   "fin": 30.05,
+   "corte": false
+  },
+  {
+   "texto": "montarlo,",
+   "inicio": 30.05,
+   "fin": 30.65,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.65,
+   "fin": 30.84,
+   "corte": false
+  },
+  {
+   "texto": "efecto",
+   "inicio": 30.84,
+   "fin": 31.22,
+   "corte": false
+  },
+  {
+   "texto": "desaparecía.",
+   "inicio": 31.22,
+   "fin": 31.84,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 32.1,
+   "fin": 32.34,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 32.34,
+   "fin": 32.58,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 32.58,
+   "fin": 32.96,
+   "corte": false
+  },
+  {
+   "texto": "marcas",
+   "inicio": 32.96,
+   "fin": 33.34,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 33.34,
+   "fin": 33.53,
+   "corte": false
+  },
+  {
+   "texto": "dejan",
+   "inicio": 33.53,
+   "fin": 33.87,
+   "corte": false
+  },
+  {
+   "texto": "personalizar,",
+   "inicio": 33.87,
+   "fin": 34.54,
+   "corte": false
+  },
+  {
+   "texto": "elegir",
+   "inicio": 34.54,
+   "fin": 34.92,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.92,
+   "fin": 35.06,
+   "corte": false
+  },
+  {
+   "texto": "montar:",
+   "inicio": 35.06,
+   "fin": 35.45,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 35.45,
+   "fin": 35.64,
+   "corte": false
+  },
+  {
+   "texto": "encariñas",
+   "inicio": 35.64,
+   "fin": 36.48,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 36.48,
+   "fin": 36.72,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 36.72,
+   "fin": 36.91,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 36.92,
+   "fin": 37.15,
+   "corte": false
+  },
+  {
+   "texto": "construyes.",
+   "inicio": 37.15,
+   "fin": 37.73,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 37.91,
+   "fin": 38.03,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 38.03,
+   "fin": 38.25,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 38.25,
+   "fin": 38.46,
+   "corte": false
+  },
+  {
+   "texto": "nos",
+   "inicio": 38.46,
+   "fin": 38.67,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 38.67,
+   "fin": 39.01,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 39.01,
+   "fin": 39.35,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 39.35,
+   "fin": 39.52,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 39.52,
+   "fin": 39.73,
+   "corte": false
+  },
+  {
+   "texto": "hicimos",
+   "inicio": 39.73,
+   "fin": 40.11,
+   "corte": false
+  },
+  {
+   "texto": "nosotros",
+   "inicio": 40.12,
+   "fin": 40.54,
+   "corte": false
+  },
+  {
+   "texto": "mismos",
+   "inicio": 40.54,
+   "fin": 40.88,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 40.88,
+   "fin": 41.01,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 41.01,
+   "fin": 41.18,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 41.18,
+   "fin": 41.52,
+   "corte": false
+  },
+  {
+   "texto": "real.",
+   "inicio": 41.52,
+   "fin": 41.77,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 42.07,
+   "fin": 42.22,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 42.22,
+   "fin": 42.56,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 42.56,
+   "fin": 42.71,
+   "corte": false
+  },
+  {
+   "texto": "tienes",
+   "inicio": 42.71,
+   "fin": 43.01,
+   "corte": false
+  },
+  {
+   "texto": "cariño",
+   "inicio": 43.01,
+   "fin": 43.31,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 43.31,
+   "fin": 43.42,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 43.42,
+   "fin": 43.65,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.65,
+   "fin": 43.83,
+   "corte": false
+  },
+  {
+   "texto": "montaste",
+   "inicio": 43.83,
+   "fin": 44.21,
+   "corte": false
+  },
+  {
+   "texto": "tú?",
+   "inicio": 44.21,
+   "fin": 44.36,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué un mueble que montaste tú te parece mejor que uno ya hecho?",
+   "inicio": 0.0,
+   "fin": 3.45
+  },
+  {
+   "texto": "Se llama efecto IKEA.",
+   "inicio": 3.72,
+   "fin": 5.44
+  },
+  {
+   "texto": "En 2012, tres investigadores, Norton, Mochon y Ariely, hicieron un experimento.",
+   "inicio": 5.71,
+   "fin": 11.04
+  },
+  {
+   "texto": "A unas personas les pidieron montar una caja de IKEA, y a otras se la dieron ya montada.",
+   "inicio": 11.36,
+   "fin": 16.15
+  },
+  {
+   "texto": "Los que la montaron estaban dispuestos a pagar hasta un 63 % más por ella.",
+   "inicio": 16.44,
+   "fin": 21.64
+  },
+  {
+   "texto": "Con figuras de origami pasó algo parecido: valoraban las suyas, aunque fueran feas, casi como las de un experto.",
+   "inicio": 21.77,
+   "fin": 27.75
+  },
+  {
+   "texto": "Pero ojo: si no terminaban de montarlo, el efecto desaparecía.",
+   "inicio": 28.18,
+   "fin": 31.84
+  },
+  {
+   "texto": "Por eso muchas marcas te dejan personalizar, elegir y montar: te encariñas con lo que construyes.",
+   "inicio": 32.1,
+   "fin": 37.73
+  },
+  {
+   "texto": "Y por eso nos cuesta vender lo que hicimos nosotros mismos a su precio real.",
+   "inicio": 37.91,
+   "fin": 41.77
+  },
+  {
+   "texto": "¿Tú también le tienes cariño a algo que montaste tú?",
+   "inicio": 42.07,
+   "fin": 44.36
+  }
+ ],
+ "duracion": 44.51,
+ "voz": "narraciones/ikea.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Lo montaste tú…",
+    "y VALE más"
+   ],
+   "resaltar": "VALE",
+   "img": {
+    "src": "ia/fd/mueble-montado.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/caja-plana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Efecto IKEA"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-economistas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Norton, Mochon y Ariely",
+   "sub": "2012"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 3,
+   "titulo": "El experimento",
+   "a": {
+    "etiqueta": "Ya montada",
+    "valor": "Grupo 1",
+    "altura": 0.5,
+    "color": "#4da3ff",
+    "img": "ia/fd/mueble-montado.png"
+   },
+   "b": {
+    "etiqueta": "La montan ellos",
+    "valor": "Grupo 2",
+    "altura": 0.5,
+    "color": "#ffd23f",
+    "img": "ia/fd/caja-plana.png"
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Pagaban hasta",
+   "valor": 63,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "más por la que montaron",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/mueble-montado.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/grulla-origami.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Origami feo",
+   "sub": "valorado casi como de experto"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/caja-plana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Si no lo terminaban",
+   "sub": "el efecto desaparecía"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/mueble-montado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Personalizar, elegir, montar",
+   "sub": "te encariñas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nos cuesta vender",
+   "sub": "lo que hicimos"
+  },
+  {
+   "tipo": "remate",
+   "frase": 9,
+   "pregunta": "¿Algo que montaste tú?"
+  }
+ ]
+}

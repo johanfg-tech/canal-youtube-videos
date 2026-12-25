@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Un impuesto",
+   "por la BARBA"
+  ],
+  "resaltar": "BARBA",
+  "img": {
+   "src": "ia/fd/hombre-barba-ruso.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Pedro el Grande vuelve de Europa en",
+  "valor": 1698,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/a-mapa-antiguo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/navaja-afeitar.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En Europa:",
+  "sub": "todos afeitados"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/navaja-afeitar.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Cortaos",
+  "sub": "la barba»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/hombre-barba-ruso.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Quieres barba?",
+  "sub": "paga"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/ficha-barba.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una ficha de metal",
+  "sub": "permiso de barba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/a-podio-ricos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más rico",
+  "sub": "más pagabas"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Abolido en",
+  "valor": 1772,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "duró décadas",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/ficha-barba.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/sello-impuestos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Impuestos para",
+  "sub": "cambiar costumbres"
+ },
+ {
+  "tipo": "lista",
+  "frase": 9,
+  "titulo": "Hoy también",
+  "items": [
+   {
+    "texto": "Tabaco",
+    "img": "ia/s16/c-cartel-precio.png",
+    "enFrase": 9,
+    "mas": 0.6
+   },
+   {
+    "texto": "Bebidas azucaradas",
+    "img": "ia/fd/vaso-refresco.png",
+    "enFrase": 9,
+    "mas": 1.6
+   }
+  ]
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Pagarías por tu estilo?"
+ }
+]

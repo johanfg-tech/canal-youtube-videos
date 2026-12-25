@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Empezó en",
+   "un GARAJE"
+  ],
+  "resaltar": "GARAJE",
+  "img": {
+   "src": "ia/fd/garaje-cajas.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Bezos en Wall Street,",
+  "valor": 1994,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "un buen trabajo",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/g-wall-street.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/g-grafico-vertical.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Internet crecía",
+  "sub": "a toda velocidad"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/garaje-cajas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Seattle",
+  "sub": "un garaje"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/n-libros.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Libros:",
+  "sub": "millones de títulos"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Primer libro vendido en",
+  "valor": 1995,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "por internet",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/n-libros.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-flecha-roja-cae.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Años",
+  "sub": "perdiendo dinero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo reinvertía",
+  "sub": "casi todo"
+ },
+ {
+  "tipo": "lista",
+  "frase": 8,
+  "titulo": "Hoy",
+  "items": [
+   {
+    "texto": "Vende casi de todo",
+    "img": "ia/fd/carrito-lleno.png",
+    "enFrase": 8,
+    "mas": 0.3
+   },
+   {
+    "texto": "Servicios en la nube",
+    "img": "ia/s16/g-nube-descarga.png",
+    "enFrase": 8,
+    "mas": 2.6
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una idea",
+  "sub": "y paciencia"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tú compras por internet?"
+ }
+]

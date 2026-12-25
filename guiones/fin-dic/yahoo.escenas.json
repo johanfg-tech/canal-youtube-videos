@@ -1,0 +1,151 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Rechazó 44.600",
+   "y vendió por 4.480"
+  ],
+  "resaltar": "4.480",
+  "img": {
+   "src": "ia/fd/cheque-rechazado.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Microsoft quiere Yahoo en",
+  "valor": 2008,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "uno de los gigantes de internet",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/g-wall-street.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Oferta de Microsoft",
+  "valor": 44600,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " M$",
+  "etiqueta": "millones de dólares",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/a-cheque-gigante.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/cheque-rechazado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Yahoo: «No»",
+  "sub": "valemos más"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-flecha-roja-cae.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Yahoo pierde",
+  "sub": "usuarios cada año"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Verizon compra en",
+  "valor": 2016,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "por 4.480 millones",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/a-billete-encoge.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 6,
+  "titulo": "Casi 10 veces menos",
+  "a": {
+   "etiqueta": "Oferta 2008",
+   "valor": "44.600 M$",
+   "altura": 0.9,
+   "color": "#2ee59d",
+   "img": "ia/s16/m-montana-billetes.png"
+  },
+  "b": {
+   "etiqueta": "Venta 2016",
+   "valor": "4.480 M$",
+   "altura": 0.12,
+   "color": "#ff5d5d",
+   "img": "ia/s16/c-cartera-vacia.png"
+  }
+ },
+ {
+  "tipo": "lista",
+  "frase": 7,
+  "titulo": "Otras ocasiones perdidas",
+  "items": [
+   {
+    "texto": "Comprar Google",
+    "img": "ia/fd/ordenador-1999.png",
+    "enFrase": 7,
+    "mas": 0.8
+   },
+   {
+    "texto": "Comprar Facebook",
+    "img": "ia/fd/movil-filtros.png",
+    "enFrase": 7,
+    "mas": 2.6
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/g-tren-se-va.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una buena oferta",
+  "sub": "puede no volver"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/reloj-arena.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Esperar",
+  "sub": "tiene un precio"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tú habrías aceptado?"
+ }
+]

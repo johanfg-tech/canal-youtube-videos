@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Pagar por ratas",
+   "trajo MÁS ratas"
+  ],
+  "resaltar": "MÁS",
+  "img": {
+   "src": "ia/fd/rata-sin-cola.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Hanói, colonia francesa,",
+  "valor": 1902,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/a-mapa-antiguo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/rata-sin-cola.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Alcantarillas nuevas",
+  "sub": "y ratas por todas partes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/sobre-dinero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Miedo a la peste:",
+  "sub": "recompensa por rata"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/rata-sin-cola.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Para cobrar:",
+  "sub": "entregar la cola"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Colas en un solo día",
+  "valor": 20000,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": "",
+  "etiqueta": "en junio",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/rata-sin-cola.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/rata-sin-cola.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ratas vivas",
+  "sub": "sin cola"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/rata-sin-cola.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cortaban la cola",
+  "sub": "y las soltaban"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/n-dinero-multiplica.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Hasta las criaban",
+  "sub": "para cobrar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/g-boomerang.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Incentivo perverso",
+  "sub": "el premio da lo contrario"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Conoces un caso así?"
+ }
+]

@@ -1,0 +1,1103 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.21,
+   "fin": 0.42,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 0.42,
+   "fin": 0.62,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 0.62,
+   "fin": 1.0,
+   "corte": false
+  },
+  {
+   "texto": "tienen",
+   "inicio": 1.0,
+   "fin": 1.33,
+   "corte": false
+  },
+  {
+   "texto": "rayitas",
+   "inicio": 1.33,
+   "fin": 1.7,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.7,
+   "fin": 1.87,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 1.87,
+   "fin": 2.03,
+   "corte": false
+  },
+  {
+   "texto": "borde?",
+   "inicio": 2.04,
+   "fin": 2.33,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 2.8,
+   "fin": 3.0,
+   "corte": false
+  },
+  {
+   "texto": "parte,",
+   "inicio": 3.01,
+   "fin": 3.36,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 3.36,
+   "fin": 3.73,
+   "corte": false
+  },
+  {
+   "texto": "Isaac",
+   "inicio": 3.73,
+   "fin": 4.09,
+   "corte": false
+  },
+  {
+   "texto": "Newton.",
+   "inicio": 4.09,
+   "fin": 4.49,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 4.89,
+   "fin": 5.02,
+   "corte": false
+  },
+  {
+   "texto": "finales",
+   "inicio": 5.02,
+   "fin": 5.43,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 5.43,
+   "fin": 5.65,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 5.65,
+   "fin": 5.97,
+   "corte": false
+  },
+  {
+   "texto": "diecisiete,",
+   "inicio": 5.97,
+   "fin": 6.51,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 6.51,
+   "fin": 6.73,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 6.74,
+   "fin": 7.14,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.14,
+   "fin": 7.32,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra",
+   "inicio": 7.32,
+   "fin": 7.86,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 7.86,
+   "fin": 8.13,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.13,
+   "fin": 8.31,
+   "corte": false
+  },
+  {
+   "texto": "plata",
+   "inicio": 8.31,
+   "fin": 8.63,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.63,
+   "fin": 8.76,
+   "corte": false
+  },
+  {
+   "texto": "tenían",
+   "inicio": 8.76,
+   "fin": 9.12,
+   "corte": false
+  },
+  {
+   "texto": "bordes",
+   "inicio": 9.12,
+   "fin": 9.48,
+   "corte": false
+  },
+  {
+   "texto": "irregulares.",
+   "inicio": 9.48,
+   "fin": 10.07,
+   "corte": true
+  },
+  {
+   "texto": "Mucha",
+   "inicio": 10.33,
+   "fin": 10.65,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 10.65,
+   "fin": 10.97,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 10.97,
+   "fin": 11.2,
+   "corte": false
+  },
+  {
+   "texto": "recortaba",
+   "inicio": 11.2,
+   "fin": 11.71,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 11.71,
+   "fin": 11.89,
+   "corte": false
+  },
+  {
+   "texto": "poquito",
+   "inicio": 11.89,
+   "fin": 12.3,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 12.3,
+   "fin": 12.53,
+   "corte": false
+  },
+  {
+   "texto": "borde,",
+   "inicio": 12.53,
+   "fin": 12.85,
+   "corte": false
+  },
+  {
+   "texto": "juntaba",
+   "inicio": 12.85,
+   "fin": 13.53,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 13.53,
+   "fin": 13.71,
+   "corte": false
+  },
+  {
+   "texto": "plata",
+   "inicio": 13.71,
+   "fin": 14.03,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 14.03,
+   "fin": 14.3,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 14.3,
+   "fin": 14.49,
+   "corte": false
+  },
+  {
+   "texto": "vendía.",
+   "inicio": 14.49,
+   "fin": 14.85,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 15.11,
+   "fin": 15.35,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 15.35,
+   "fin": 15.78,
+   "corte": false
+  },
+  {
+   "texto": "iban",
+   "inicio": 15.78,
+   "fin": 16.06,
+   "corte": false
+  },
+  {
+   "texto": "perdiendo",
+   "inicio": 16.06,
+   "fin": 16.59,
+   "corte": false
+  },
+  {
+   "texto": "peso,",
+   "inicio": 16.59,
+   "fin": 17.07,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.07,
+   "fin": 17.21,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 17.21,
+   "fin": 17.54,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 17.55,
+   "fin": 17.74,
+   "corte": false
+  },
+  {
+   "texto": "fiaba",
+   "inicio": 17.74,
+   "fin": 18.07,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.07,
+   "fin": 18.26,
+   "corte": false
+  },
+  {
+   "texto": "ellas.",
+   "inicio": 18.26,
+   "fin": 18.59,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 18.87,
+   "fin": 19.07,
+   "corte": false
+  },
+  {
+   "texto": "1696,",
+   "inicio": 19.07,
+   "fin": 19.67,
+   "corte": false
+  },
+  {
+   "texto": "Newton",
+   "inicio": 19.67,
+   "fin": 20.07,
+   "corte": false
+  },
+  {
+   "texto": "entró",
+   "inicio": 20.07,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 20.42,
+   "fin": 20.57,
+   "corte": false
+  },
+  {
+   "texto": "trabajar",
+   "inicio": 20.57,
+   "fin": 21.22,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 21.22,
+   "fin": 21.42,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.42,
+   "fin": 21.62,
+   "corte": false
+  },
+  {
+   "texto": "Casa",
+   "inicio": 21.62,
+   "fin": 21.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.92,
+   "fin": 22.12,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.12,
+   "fin": 22.32,
+   "corte": false
+  },
+  {
+   "texto": "Moneda,",
+   "inicio": 22.32,
+   "fin": 22.72,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 22.72,
+   "fin": 23.22,
+   "corte": false
+  },
+  {
+   "texto": "estuvo",
+   "inicio": 23.22,
+   "fin": 23.62,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 23.62,
+   "fin": 23.92,
+   "corte": false
+  },
+  {
+   "texto": "30",
+   "inicio": 23.92,
+   "fin": 24.42,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 24.42,
+   "fin": 24.72,
+   "corte": true
+  },
+  {
+   "texto": "Impulsó",
+   "inicio": 24.94,
+   "fin": 25.35,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 25.35,
+   "fin": 25.53,
+   "corte": false
+  },
+  {
+   "texto": "sustitución",
+   "inicio": 25.53,
+   "fin": 26.12,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.12,
+   "fin": 26.3,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 26.31,
+   "fin": 26.53,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 26.53,
+   "fin": 26.94,
+   "corte": false
+  },
+  {
+   "texto": "viejas",
+   "inicio": 26.94,
+   "fin": 27.3,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 27.31,
+   "fin": 27.53,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 27.53,
+   "fin": 27.94,
+   "corte": false
+  },
+  {
+   "texto": "hechas",
+   "inicio": 27.94,
+   "fin": 28.3,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 28.31,
+   "fin": 28.44,
+   "corte": false
+  },
+  {
+   "texto": "máquina,",
+   "inicio": 28.44,
+   "fin": 29.13,
+   "corte": false
+  },
+  {
+   "texto": "perfectamente",
+   "inicio": 29.13,
+   "fin": 29.81,
+   "corte": false
+  },
+  {
+   "texto": "redondas",
+   "inicio": 29.81,
+   "fin": 30.26,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.27,
+   "fin": 30.4,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 30.4,
+   "fin": 30.63,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.63,
+   "fin": 30.81,
+   "corte": false
+  },
+  {
+   "texto": "borde",
+   "inicio": 30.81,
+   "fin": 31.13,
+   "corte": false
+  },
+  {
+   "texto": "estriado.",
+   "inicio": 31.13,
+   "fin": 31.58,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 31.83,
+   "fin": 32.02,
+   "corte": false
+  },
+  {
+   "texto": "alguien",
+   "inicio": 32.02,
+   "fin": 32.43,
+   "corte": false
+  },
+  {
+   "texto": "recortaba",
+   "inicio": 32.43,
+   "fin": 32.94,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 32.94,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "borde,",
+   "inicio": 33.13,
+   "fin": 33.45,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 33.45,
+   "fin": 33.63,
+   "corte": false
+  },
+  {
+   "texto": "notaba",
+   "inicio": 33.63,
+   "fin": 34.0,
+   "corte": false
+  },
+  {
+   "texto": "enseguida.",
+   "inicio": 34.0,
+   "fin": 34.51,
+   "corte": true
+  },
+  {
+   "texto": "Newton",
+   "inicio": 34.76,
+   "fin": 35.13,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 35.13,
+   "fin": 35.54,
+   "corte": false
+  },
+  {
+   "texto": "persiguió",
+   "inicio": 35.54,
+   "fin": 36.05,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 36.05,
+   "fin": 36.23,
+   "corte": false
+  },
+  {
+   "texto": "persona",
+   "inicio": 36.23,
+   "fin": 36.65,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 36.65,
+   "fin": 36.78,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 36.79,
+   "fin": 37.01,
+   "corte": false
+  },
+  {
+   "texto": "falsificadores,",
+   "inicio": 37.02,
+   "fin": 37.75,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 37.75,
+   "fin": 37.89,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 37.89,
+   "fin": 38.3,
+   "corte": false
+  },
+  {
+   "texto": "acabaron",
+   "inicio": 38.3,
+   "fin": 38.76,
+   "corte": false
+  },
+  {
+   "texto": "condenados",
+   "inicio": 38.76,
+   "fin": 39.31,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 39.31,
+   "fin": 39.45,
+   "corte": false
+  },
+  {
+   "texto": "muerte.",
+   "inicio": 39.45,
+   "fin": 39.82,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 40.08,
+   "fin": 40.3,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 40.3,
+   "fin": 40.51,
+   "corte": false
+  },
+  {
+   "texto": "todavía",
+   "inicio": 40.51,
+   "fin": 40.9,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 40.9,
+   "fin": 41.11,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 41.11,
+   "fin": 41.46,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 41.46,
+   "fin": 41.84,
+   "corte": false
+  },
+  {
+   "texto": "tienen",
+   "inicio": 41.84,
+   "fin": 42.19,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 42.19,
+   "fin": 42.36,
+   "corte": false
+  },
+  {
+   "texto": "borde",
+   "inicio": 42.36,
+   "fin": 42.66,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 42.66,
+   "fin": 42.87,
+   "corte": false
+  },
+  {
+   "texto": "rayitas,",
+   "inicio": 42.88,
+   "fin": 43.26,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 43.26,
+   "fin": 43.77,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 43.77,
+   "fin": 43.94,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 43.95,
+   "fin": 44.12,
+   "corte": false
+  },
+  {
+   "texto": "sean",
+   "inicio": 44.12,
+   "fin": 44.37,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.38,
+   "fin": 44.55,
+   "corte": false
+  },
+  {
+   "texto": "plata.",
+   "inicio": 44.55,
+   "fin": 44.85,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 45.13,
+   "fin": 45.3,
+   "corte": false
+  },
+  {
+   "texto": "genio",
+   "inicio": 45.3,
+   "fin": 45.6,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 45.6,
+   "fin": 45.77,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 45.77,
+   "fin": 45.94,
+   "corte": false
+  },
+  {
+   "texto": "gravedad",
+   "inicio": 45.94,
+   "fin": 46.37,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 46.38,
+   "fin": 46.93,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 46.94,
+   "fin": 47.15,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 47.15,
+   "fin": 47.32,
+   "corte": false
+  },
+  {
+   "texto": "policía",
+   "inicio": 47.32,
+   "fin": 47.71,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 47.71,
+   "fin": 47.93,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 47.93,
+   "fin": 48.27,
+   "corte": true
+  },
+  {
+   "texto": "¿Te",
+   "inicio": 48.59,
+   "fin": 48.74,
+   "corte": false
+  },
+  {
+   "texto": "habías",
+   "inicio": 48.74,
+   "fin": 49.05,
+   "corte": false
+  },
+  {
+   "texto": "fijado",
+   "inicio": 49.05,
+   "fin": 49.35,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 49.35,
+   "fin": 49.5,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 49.5,
+   "fin": 49.66,
+   "corte": false
+  },
+  {
+   "texto": "borde",
+   "inicio": 49.66,
+   "fin": 49.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 49.92,
+   "fin": 50.07,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 50.08,
+   "fin": 50.26,
+   "corte": false
+  },
+  {
+   "texto": "monedas?",
+   "inicio": 50.27,
+   "fin": 50.61,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué las monedas tienen rayitas en el borde?",
+   "inicio": 0.0,
+   "fin": 2.33
+  },
+  {
+   "texto": "En parte, por Isaac Newton.",
+   "inicio": 2.8,
+   "fin": 4.49
+  },
+  {
+   "texto": "A finales del siglo diecisiete, las monedas de Inglaterra eran de plata y tenían bordes irregulares.",
+   "inicio": 4.89,
+   "fin": 10.07
+  },
+  {
+   "texto": "Mucha gente les recortaba un poquito del borde, juntaba la plata y la vendía.",
+   "inicio": 10.33,
+   "fin": 14.85
+  },
+  {
+   "texto": "Las monedas iban perdiendo peso, y nadie se fiaba de ellas.",
+   "inicio": 15.11,
+   "fin": 18.59
+  },
+  {
+   "texto": "En 1696, Newton entró a trabajar en la Casa de la Moneda, donde estuvo unos 30 años.",
+   "inicio": 18.87,
+   "fin": 24.72
+  },
+  {
+   "texto": "Impulsó la sustitución de las monedas viejas por monedas hechas a máquina, perfectamente redondas y con el borde estriado.",
+   "inicio": 24.94,
+   "fin": 31.58
+  },
+  {
+   "texto": "Si alguien recortaba el borde, se notaba enseguida.",
+   "inicio": 31.83,
+   "fin": 34.51
+  },
+  {
+   "texto": "Newton también persiguió en persona a los falsificadores, y algunos acabaron condenados a muerte.",
+   "inicio": 34.76,
+   "fin": 39.82
+  },
+  {
+   "texto": "Por eso todavía hoy muchas monedas tienen el borde con rayitas, aunque ya no sean de plata.",
+   "inicio": 40.08,
+   "fin": 44.85
+  },
+  {
+   "texto": "El genio de la gravedad también fue el policía del dinero.",
+   "inicio": 45.13,
+   "fin": 48.27
+  },
+  {
+   "texto": "¿Te habías fijado en el borde de tus monedas?",
+   "inicio": 48.59,
+   "fin": 50.61
+  }
+ ],
+ "duracion": 50.76,
+ "voz": "narraciones/newton-monedas.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Por qué",
+    "tienen RAYITAS?"
+   ],
+   "resaltar": "RAYITAS",
+   "img": {
+    "src": "ia/fd/moneda-estriada.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/n-newton.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Por Isaac Newton"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/moneda-recortada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Plata",
+   "sub": "y bordes irregulares"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/moneda-recortada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Les recortaban",
+   "sub": "el borde"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/g-gente-desconfia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Monedas más ligeras",
+   "sub": "nadie se fiaba"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Newton entra en la Casa de la Moneda",
+   "valor": 1696,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "unos 30 años allí",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/n-newton-maestro.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/moneda-estriada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Monedas a máquina",
+   "sub": "redondas y estriadas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/moneda-estriada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Si recortabas",
+   "sub": "se notaba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/m-detective.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cazador",
+   "sub": "de falsificadores"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/moneda-estriada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Por eso",
+   "sub": "el borde con rayitas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/s16/n-newton-lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El genio de la gravedad",
+   "sub": "policía del dinero"
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿Te habías fijado?"
+  }
+ ]
+}

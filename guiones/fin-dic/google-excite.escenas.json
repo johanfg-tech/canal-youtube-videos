@@ -1,0 +1,134 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Google por",
+   "MENOS de 1 millón"
+  ],
+  "resaltar": "MENOS",
+  "img": {
+   "src": "ia/fd/ordenador-1999.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Google en",
+  "valor": 1999,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "un buscador pequeño de Stanford",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/ordenador-1999.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/k-estudiante-noche.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Querían seguir",
+  "sub": "estudiando"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Se lo ofrecen a Excite por",
+  "valor": 1,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " M$",
+  "etiqueta": "millón de dólares",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/a-cheque-gigante.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/cheque-rechazado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Excite: «No»"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Rebaja del precio",
+  "valor": 750000,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "según Vinod Khosla",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/a-cheque-gigante.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/cheque-rechazado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Otra vez",
+  "sub": "«No»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/n-burbuja-explota.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Excite se hunde",
+  "sub": "burbuja de internet"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/g-cohete-sube.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Google",
+  "sub": "billones de dólares"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/cheque-rechazado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El peor «no»",
+  "sub": "de la historia"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Y si Excite dice que sí?"
+ }
+]

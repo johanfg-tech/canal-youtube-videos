@@ -1,0 +1,1178 @@
+{
+ "palabras": [
+  {
+   "texto": "Esta",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "noche,",
+   "inicio": 0.19,
+   "fin": 0.42,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 0.42,
+   "fin": 0.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.74,
+   "fin": 0.87,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 0.87,
+   "fin": 1.19,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 1.19,
+   "fin": 1.32,
+   "corte": false
+  },
+  {
+   "texto": "comerán",
+   "inicio": 1.32,
+   "fin": 1.6,
+   "corte": false
+  },
+  {
+   "texto": "12",
+   "inicio": 1.6,
+   "fin": 1.92,
+   "corte": false
+  },
+  {
+   "texto": "uvas",
+   "inicio": 1.93,
+   "fin": 2.12,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 2.12,
+   "fin": 2.25,
+   "corte": false
+  },
+  {
+   "texto": "12",
+   "inicio": 2.25,
+   "fin": 2.57,
+   "corte": false
+  },
+  {
+   "texto": "segundos.",
+   "inicio": 2.57,
+   "fin": 2.89,
+   "corte": true
+  },
+  {
+   "texto": "¿Sabes",
+   "inicio": 2.89,
+   "fin": 3.8,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.8,
+   "fin": 3.95,
+   "corte": false
+  },
+  {
+   "texto": "dónde",
+   "inicio": 3.95,
+   "fin": 4.23,
+   "corte": false
+  },
+  {
+   "texto": "viene?",
+   "inicio": 4.23,
+   "fin": 4.5,
+   "corte": true
+  },
+  {
+   "texto": "Madrid,",
+   "inicio": 4.5,
+   "fin": 5.13,
+   "corte": false
+  },
+  {
+   "texto": "1882.",
+   "inicio": 5.13,
+   "fin": 6.08,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 6.08,
+   "fin": 6.26,
+   "corte": false
+  },
+  {
+   "texto": "ricos",
+   "inicio": 6.26,
+   "fin": 6.5,
+   "corte": false
+  },
+  {
+   "texto": "copiaban",
+   "inicio": 6.5,
+   "fin": 6.85,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 6.85,
+   "fin": 7.03,
+   "corte": false
+  },
+  {
+   "texto": "moda",
+   "inicio": 7.03,
+   "fin": 7.59,
+   "corte": false
+  },
+  {
+   "texto": "francesa:",
+   "inicio": 7.59,
+   "fin": 7.94,
+   "corte": false
+  },
+  {
+   "texto": "uvas",
+   "inicio": 7.94,
+   "fin": 8.15,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.15,
+   "fin": 8.25,
+   "corte": false
+  },
+  {
+   "texto": "champán",
+   "inicio": 8.25,
+   "fin": 8.57,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 8.57,
+   "fin": 8.78,
+   "corte": false
+  },
+  {
+   "texto": "despedir",
+   "inicio": 8.78,
+   "fin": 9.13,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 9.13,
+   "fin": 9.27,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 9.27,
+   "fin": 9.45,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 9.45,
+   "fin": 9.56,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 9.56,
+   "fin": 9.7,
+   "corte": false
+  },
+  {
+   "texto": "pueblo",
+   "inicio": 9.7,
+   "fin": 9.99,
+   "corte": false
+  },
+  {
+   "texto": "decidió",
+   "inicio": 9.99,
+   "fin": 10.32,
+   "corte": false
+  },
+  {
+   "texto": "burlarse",
+   "inicio": 10.32,
+   "fin": 10.69,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.69,
+   "fin": 10.83,
+   "corte": false
+  },
+  {
+   "texto": "ellos.",
+   "inicio": 10.83,
+   "fin": 11.09,
+   "corte": true
+  },
+  {
+   "texto": "Fueron",
+   "inicio": 11.09,
+   "fin": 11.37,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 11.37,
+   "fin": 11.47,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.47,
+   "fin": 11.98,
+   "corte": false
+  },
+  {
+   "texto": "Puerta",
+   "inicio": 11.99,
+   "fin": 12.26,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 12.26,
+   "fin": 12.44,
+   "corte": false
+  },
+  {
+   "texto": "Sol",
+   "inicio": 12.44,
+   "fin": 12.61,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 12.61,
+   "fin": 12.71,
+   "corte": false
+  },
+  {
+   "texto": "comerse",
+   "inicio": 12.71,
+   "fin": 13.03,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 13.03,
+   "fin": 13.56,
+   "corte": false
+  },
+  {
+   "texto": "uvas",
+   "inicio": 13.56,
+   "fin": 13.77,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 13.77,
+   "fin": 13.91,
+   "corte": false
+  },
+  {
+   "texto": "ritmo",
+   "inicio": 13.91,
+   "fin": 14.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.16,
+   "fin": 14.29,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 14.29,
+   "fin": 14.47,
+   "corte": false
+  },
+  {
+   "texto": "campanadas",
+   "inicio": 14.47,
+   "fin": 15.35,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 15.36,
+   "fin": 15.53,
+   "corte": false
+  },
+  {
+   "texto": "reloj.",
+   "inicio": 15.53,
+   "fin": 15.77,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 15.77,
+   "fin": 16.03,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 16.04,
+   "fin": 16.21,
+   "corte": false
+  },
+  {
+   "texto": "costumbre",
+   "inicio": 16.21,
+   "fin": 16.69,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.7,
+   "fin": 17.26,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 17.26,
+   "fin": 17.52,
+   "corte": false
+  },
+  {
+   "texto": "famosa",
+   "inicio": 17.52,
+   "fin": 17.87,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 17.87,
+   "fin": 18.05,
+   "corte": false
+  },
+  {
+   "texto": "1909.",
+   "inicio": 18.05,
+   "fin": 18.58,
+   "corte": true
+  },
+  {
+   "texto": "Ese",
+   "inicio": 18.58,
+   "fin": 18.75,
+   "corte": false
+  },
+  {
+   "texto": "año,",
+   "inicio": 18.75,
+   "fin": 18.93,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 18.93,
+   "fin": 19.11,
+   "corte": false
+  },
+  {
+   "texto": "agricultores",
+   "inicio": 19.11,
+   "fin": 19.6,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.6,
+   "fin": 19.75,
+   "corte": false
+  },
+  {
+   "texto": "Alicante",
+   "inicio": 19.75,
+   "fin": 20.1,
+   "corte": false
+  },
+  {
+   "texto": "tuvieron",
+   "inicio": 20.1,
+   "fin": 20.45,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 20.46,
+   "fin": 20.63,
+   "corte": false
+  },
+  {
+   "texto": "cosecha",
+   "inicio": 20.63,
+   "fin": 20.95,
+   "corte": false
+  },
+  {
+   "texto": "enorme.",
+   "inicio": 20.95,
+   "fin": 21.54,
+   "corte": true
+  },
+  {
+   "texto": "Les",
+   "inicio": 21.54,
+   "fin": 21.71,
+   "corte": false
+  },
+  {
+   "texto": "sobraban",
+   "inicio": 21.71,
+   "fin": 22.06,
+   "corte": false
+  },
+  {
+   "texto": "toneladas",
+   "inicio": 22.06,
+   "fin": 22.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.45,
+   "fin": 22.58,
+   "corte": false
+  },
+  {
+   "texto": "uvas,",
+   "inicio": 22.58,
+   "fin": 22.79,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.79,
+   "fin": 22.9,
+   "corte": false
+  },
+  {
+   "texto": "tuvieron",
+   "inicio": 22.9,
+   "fin": 23.24,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 23.25,
+   "fin": 23.42,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 23.42,
+   "fin": 23.63,
+   "corte": false
+  },
+  {
+   "texto": "brillante:",
+   "inicio": 23.63,
+   "fin": 24.01,
+   "corte": false
+  },
+  {
+   "texto": "venderlas",
+   "inicio": 24.01,
+   "fin": 24.39,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 24.39,
+   "fin": 24.6,
+   "corte": false
+  },
+  {
+   "texto": "uvas",
+   "inicio": 24.6,
+   "fin": 24.81,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.81,
+   "fin": 24.95,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.95,
+   "fin": 25.09,
+   "corte": false
+  },
+  {
+   "texto": "suerte.",
+   "inicio": 25.09,
+   "fin": 25.37,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 25.37,
+   "fin": 25.54,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 25.54,
+   "fin": 25.68,
+   "corte": false
+  },
+  {
+   "texto": "éxito:",
+   "inicio": 25.68,
+   "fin": 26.34,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 26.34,
+   "fin": 26.51,
+   "corte": false
+  },
+  {
+   "texto": "uva",
+   "inicio": 26.52,
+   "fin": 26.69,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 26.69,
+   "fin": 26.86,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 26.87,
+   "fin": 27.08,
+   "corte": false
+  },
+  {
+   "texto": "campanada,",
+   "inicio": 27.08,
+   "fin": 27.46,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 27.46,
+   "fin": 27.57,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 27.57,
+   "fin": 27.71,
+   "corte": false
+  },
+  {
+   "texto": "deseo",
+   "inicio": 27.71,
+   "fin": 27.95,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 27.95,
+   "fin": 28.13,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 28.13,
+   "fin": 28.34,
+   "corte": false
+  },
+  {
+   "texto": "uva.",
+   "inicio": 28.34,
+   "fin": 28.51,
+   "corte": true
+  },
+  {
+   "texto": "Desde",
+   "inicio": 28.51,
+   "fin": 28.76,
+   "corte": false
+  },
+  {
+   "texto": "España,",
+   "inicio": 28.76,
+   "fin": 29.04,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.04,
+   "fin": 29.18,
+   "corte": false
+  },
+  {
+   "texto": "tradición",
+   "inicio": 29.18,
+   "fin": 29.57,
+   "corte": false
+  },
+  {
+   "texto": "cruzó",
+   "inicio": 29.57,
+   "fin": 29.82,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.82,
+   "fin": 29.96,
+   "corte": false
+  },
+  {
+   "texto": "océano",
+   "inicio": 29.96,
+   "fin": 30.24,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.24,
+   "fin": 30.34,
+   "corte": false
+  },
+  {
+   "texto": "llegó",
+   "inicio": 30.34,
+   "fin": 30.59,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 30.59,
+   "fin": 31.06,
+   "corte": false
+  },
+  {
+   "texto": "toda",
+   "inicio": 31.06,
+   "fin": 31.27,
+   "corte": false
+  },
+  {
+   "texto": "Latinoamérica.",
+   "inicio": 31.27,
+   "fin": 31.8,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 31.8,
+   "fin": 31.97,
+   "corte": false
+  },
+  {
+   "texto": "hay",
+   "inicio": 31.97,
+   "fin": 32.14,
+   "corte": false
+  },
+  {
+   "texto": "quien",
+   "inicio": 32.14,
+   "fin": 32.38,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 32.38,
+   "fin": 32.52,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.52,
+   "fin": 32.69,
+   "corte": false
+  },
+  {
+   "texto": "come",
+   "inicio": 32.69,
+   "fin": 32.89,
+   "corte": false
+  },
+  {
+   "texto": "debajo",
+   "inicio": 32.89,
+   "fin": 33.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.17,
+   "fin": 33.3,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.3,
+   "fin": 33.44,
+   "corte": false
+  },
+  {
+   "texto": "mesa,",
+   "inicio": 33.44,
+   "fin": 33.64,
+   "corte": false
+  },
+  {
+   "texto": "quien",
+   "inicio": 33.64,
+   "fin": 33.88,
+   "corte": false
+  },
+  {
+   "texto": "sale",
+   "inicio": 33.88,
+   "fin": 34.09,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 34.09,
+   "fin": 34.7,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 34.7,
+   "fin": 34.87,
+   "corte": false
+  },
+  {
+   "texto": "maleta",
+   "inicio": 34.87,
+   "fin": 35.14,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 35.14,
+   "fin": 35.24,
+   "corte": false
+  },
+  {
+   "texto": "dar",
+   "inicio": 35.24,
+   "fin": 35.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 35.41,
+   "fin": 35.55,
+   "corte": false
+  },
+  {
+   "texto": "vuelta",
+   "inicio": 35.55,
+   "fin": 35.82,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 35.82,
+   "fin": 35.92,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 35.93,
+   "fin": 36.06,
+   "corte": false
+  },
+  {
+   "texto": "manzana…",
+   "inicio": 36.06,
+   "fin": 36.37,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 36.37,
+   "fin": 36.47,
+   "corte": false
+  },
+  {
+   "texto": "quien",
+   "inicio": 36.47,
+   "fin": 36.71,
+   "corte": false
+  },
+  {
+   "texto": "estrena",
+   "inicio": 36.71,
+   "fin": 37.02,
+   "corte": false
+  },
+  {
+   "texto": "ropa",
+   "inicio": 37.02,
+   "fin": 37.22,
+   "corte": false
+  },
+  {
+   "texto": "amarilla",
+   "inicio": 37.22,
+   "fin": 37.56,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 37.56,
+   "fin": 37.77,
+   "corte": false
+  },
+  {
+   "texto": "atraer",
+   "inicio": 37.77,
+   "fin": 38.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 38.41,
+   "fin": 38.55,
+   "corte": false
+  },
+  {
+   "texto": "suerte.",
+   "inicio": 38.55,
+   "fin": 38.82,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 38.82,
+   "fin": 39.0,
+   "corte": false
+  },
+  {
+   "texto": "cosecha",
+   "inicio": 39.0,
+   "fin": 39.31,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 39.31,
+   "fin": 39.48,
+   "corte": false
+  },
+  {
+   "texto": "sobraba",
+   "inicio": 39.48,
+   "fin": 39.79,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 39.79,
+   "fin": 39.93,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 39.93,
+   "fin": 40.31,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.32,
+   "fin": 40.45,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 40.45,
+   "fin": 40.63,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.63,
+   "fin": 40.77,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 40.77,
+   "fin": 40.94,
+   "corte": false
+  },
+  {
+   "texto": "mejores",
+   "inicio": 40.94,
+   "fin": 41.25,
+   "corte": false
+  },
+  {
+   "texto": "trucos",
+   "inicio": 41.25,
+   "fin": 41.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.53,
+   "fin": 41.67,
+   "corte": false
+  },
+  {
+   "texto": "marketing",
+   "inicio": 41.67,
+   "fin": 42.05,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.05,
+   "fin": 42.19,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 42.19,
+   "fin": 42.33,
+   "corte": false
+  },
+  {
+   "texto": "historia.",
+   "inicio": 42.33,
+   "fin": 42.68,
+   "corte": true
+  },
+  {
+   "texto": "Gracias",
+   "inicio": 42.68,
+   "fin": 43.01,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 43.01,
+   "fin": 43.2,
+   "corte": false
+  },
+  {
+   "texto": "acompañarnos",
+   "inicio": 43.2,
+   "fin": 43.72,
+   "corte": false
+  },
+  {
+   "texto": "este",
+   "inicio": 43.72,
+   "fin": 43.94,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 43.94,
+   "fin": 44.13,
+   "corte": true
+  },
+  {
+   "texto": "Nos",
+   "inicio": 44.13,
+   "fin": 44.38,
+   "corte": false
+  },
+  {
+   "texto": "vemos",
+   "inicio": 44.38,
+   "fin": 44.74,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 44.75,
+   "fin": 44.95,
+   "corte": false
+  },
+  {
+   "texto": "2027.",
+   "inicio": 44.95,
+   "fin": 46.05,
+   "corte": true
+  },
+  {
+   "texto": "¿Ya",
+   "inicio": 46.05,
+   "fin": 46.18,
+   "corte": false
+  },
+  {
+   "texto": "tienes",
+   "inicio": 46.18,
+   "fin": 46.45,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 46.45,
+   "fin": 46.62,
+   "corte": false
+  },
+  {
+   "texto": "12",
+   "inicio": 46.62,
+   "fin": 46.95,
+   "corte": false
+  },
+  {
+   "texto": "uvas",
+   "inicio": 46.95,
+   "fin": 47.15,
+   "corte": false
+  },
+  {
+   "texto": "listas?",
+   "inicio": 47.16,
+   "fin": 47.42,
+   "corte": true
+  },
+  {
+   "texto": "¡Feliz",
+   "inicio": 47.42,
+   "fin": 47.71,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 47.71,
+   "fin": 47.91,
+   "corte": false
+  },
+  {
+   "texto": "nuevo!",
+   "inicio": 47.91,
+   "fin": 48.2,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Esta noche, millones de personas se comerán 12 uvas en 12 segundos.",
+   "inicio": 0.0,
+   "fin": 2.89
+  },
+  {
+   "texto": "¿Sabes de dónde viene?",
+   "inicio": 2.89,
+   "fin": 4.5
+  },
+  {
+   "texto": "Madrid, 1882.",
+   "inicio": 4.5,
+   "fin": 6.08
+  },
+  {
+   "texto": "Los ricos copiaban una moda francesa: uvas y champán para despedir el año.",
+   "inicio": 6.08,
+   "fin": 9.45
+  },
+  {
+   "texto": "Y el pueblo decidió burlarse de ellos.",
+   "inicio": 9.45,
+   "fin": 11.09
+  },
+  {
+   "texto": "Fueron a la Puerta del Sol a comerse las uvas al ritmo de las campanadas del reloj.",
+   "inicio": 11.09,
+   "fin": 15.77
+  },
+  {
+   "texto": "Pero la costumbre se hizo famosa en 1909.",
+   "inicio": 15.77,
+   "fin": 18.58
+  },
+  {
+   "texto": "Ese año, los agricultores de Alicante tuvieron una cosecha enorme.",
+   "inicio": 18.58,
+   "fin": 21.54
+  },
+  {
+   "texto": "Les sobraban toneladas de uvas, y tuvieron una idea brillante: venderlas como uvas de la suerte.",
+   "inicio": 21.54,
+   "fin": 25.37
+  },
+  {
+   "texto": "Fue un éxito: una uva por cada campanada, y un deseo por cada uva.",
+   "inicio": 25.37,
+   "fin": 28.51
+  },
+  {
+   "texto": "Desde España, la tradición cruzó el océano y llegó a toda Latinoamérica.",
+   "inicio": 28.51,
+   "fin": 31.8
+  },
+  {
+   "texto": "Hoy hay quien se las come debajo de la mesa, quien sale con una maleta a dar la vuelta a la manzana… y quien estrena ropa amarilla para atraer la suerte.",
+   "inicio": 31.8,
+   "fin": 38.82
+  },
+  {
+   "texto": "Una cosecha que sobraba se convirtió en uno de los mejores trucos de marketing de la historia.",
+   "inicio": 38.82,
+   "fin": 42.68
+  },
+  {
+   "texto": "Gracias por acompañarnos este año.",
+   "inicio": 42.68,
+   "fin": 44.13
+  },
+  {
+   "texto": "Nos vemos en 2027.",
+   "inicio": 44.13,
+   "fin": 46.05
+  },
+  {
+   "texto": "¿Ya tienes tus 12 uvas listas?",
+   "inicio": 46.05,
+   "fin": 47.42
+  },
+  {
+   "texto": "¡Feliz año nuevo!",
+   "inicio": 47.42,
+   "fin": 48.2
+  }
+ ],
+ "duracion": 48.2
+}

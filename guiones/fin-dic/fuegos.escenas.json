@@ -1,0 +1,160 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Cuánto cuestan",
+   "los FUEGOS de Sídney?"
+  ],
+  "resaltar": "FUEGOS",
+  "img": {
+   "src": "ia/fd/opera-sidney.png",
+   "size": 660,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/puente-fuegos.png|ia/fd/fuegos.png",
+   "size": 720,
+   "y": 820
+  },
+  "texto": "De las primeras en recibir el año",
+  "sub": "millones lo ven"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Gasto de la ciudad",
+  "valor": 4.5,
+  "decimales": 1,
+  "prefijo": "~$",
+  "sufijo": " M",
+  "etiqueta": "unos 7 millones de dólares australianos",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/fuegos.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Repartido en 12 minutos",
+  "valor": 375000,
+  "prefijo": "$",
+  "etiqueta": "por minuto",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/reloj-medianoche.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Es decir…",
+  "valor": 6250,
+  "prefijo": "+$",
+  "etiqueta": "por segundo",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/fuegos.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "titulo",
+  "frase": 5,
+  "lineas": [
+   "¿Vale la",
+   "PENA?"
+  ],
+  "resaltar": "PENA?",
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Lo ven en persona",
+  "valor": 1.5,
+  "decimales": 1,
+  "prefijo": "~",
+  "sufijo": " millones",
+  "etiqueta": "de personas",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/multitud.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/hotel-lleno.png|ia/fd/barco-fiesta.png|ia/fd/copas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todo lleno",
+  "sub": "hoteles, restaurantes, barcos"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 9,
+  "titulo": "Dólares australianos",
+  "a": {
+   "etiqueta": "Gasto",
+   "valor": "7 M",
+   "altura": 0.12,
+   "color": "#ff5d5d"
+  },
+  "b": {
+   "etiqueta": "Deja en la ciudad",
+   "valor": "130 M",
+   "altura": 1,
+   "color": "#2ee59d"
+  },
+  "pie": "según la alcaldía"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 10,
+  "antes": "Por cada dólar en fuegos",
+  "valor": 19,
+  "prefijo": "~$",
+  "etiqueta": "vuelven a la ciudad",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/billetes-montana.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 11,
+  "img": {
+   "src": "ia/s16/frasco-monedas.png|ia/fd/copas.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "En casa: ponle límite",
+  "sub": "antes de empezar"
+ },
+ {
+  "tipo": "remate",
+  "frase": 12,
+  "pregunta": "¿Cuánto vas a gastar tú?"
+ }
+]

@@ -1,0 +1,161 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Propósitos que",
+   "MUEREN en enero"
+  ],
+  "resaltar": "MUEREN",
+  "img": {
+   "src": "ia/fd/lista-propositos.png",
+   "size": 600,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/zapatillas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Strava",
+  "sub": "millones de actividades"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/calendario-enero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "2.ª semana de enero",
+  "sub": "muchos abandonan"
+ },
+ {
+  "tipo": "titulo",
+  "frase": 3,
+  "lineas": [
+   "El día de los",
+   "que se RINDEN"
+  ],
+  "resaltar": "RINDEN",
+  "img": {
+   "src": "ia/fd/sofa.png",
+   "size": 640,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "titulo",
+  "frase": 4,
+  "lineas": [
+   "Pero hay una",
+   "BUENA noticia"
+  ],
+  "resaltar": "BUENA",
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 560,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/libros-medicina.png|ia/fd/lista-propositos.png",
+   "size": 660,
+   "y": 820
+  },
+  "texto": "Universidad de Scranton",
+  "sub": "6 meses de seguimiento"
+ },
+ {
+  "tipo": "barras",
+  "frase": 6,
+  "titulo": "Lo cumplían a los 6 meses",
+  "max": 50,
+  "items": [
+   {
+    "etiqueta": "Con propósito",
+    "valor": 46,
+    "texto": "46 %",
+    "color": "#2ee59d",
+    "img": "ia/fd/lista-propositos.png"
+   }
+  ]
+ },
+ {
+  "tipo": "barras",
+  "frase": 7,
+  "titulo": "Lo cumplían a los 6 meses",
+  "max": 50,
+  "items": [
+   {
+    "etiqueta": "Con propósito",
+    "valor": 46,
+    "texto": "46 %",
+    "color": "#2ee59d",
+    "img": "ia/fd/lista-propositos.png"
+   },
+   {
+    "etiqueta": "Sin propósito",
+    "valor": 4,
+    "texto": "4 %",
+    "color": "#ff5d5d",
+    "img": "ia/fd/sofa.png"
+   }
+  ],
+  "pie": "proponérselo funciona"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/lista-propositos.png",
+   "size": 680,
+   "y": 820
+  },
+  "texto": "Proponérselo funciona",
+  "sub": "si lo haces bien"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/hucha-auto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Dinero",
+  "sub": "sin fuerza de voluntad"
+ },
+ {
+  "tipo": "lista",
+  "frase": 10,
+  "titulo": "El truco",
+  "items": [
+   {
+    "texto": "Transferencia automática el día de cobro",
+    "img": "ia/fd/hucha-auto.png",
+    "enFrase": 10,
+    "mas": 0.4
+   },
+   {
+    "texto": "Empieza con poco",
+    "img": "ia/s16/frasco-monedas.png",
+    "enFrase": 11,
+    "mas": 0.3
+   }
+  ]
+ },
+ {
+  "tipo": "remate",
+  "frase": 12,
+  "pregunta": "¿Tu propósito con el dinero?"
+ }
+]

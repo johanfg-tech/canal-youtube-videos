@@ -1,0 +1,870 @@
+{
+ "palabras": [
+  {
+   "texto": "Hubo",
+   "inicio": 0.0,
+   "fin": 0.27,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.27,
+   "fin": 0.45,
+   "corte": false
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 0.45,
+   "fin": 0.8,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 0.8,
+   "fin": 0.98,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.98,
+   "fin": 1.2,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 1.21,
+   "fin": 1.38,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 1.38,
+   "fin": 1.74,
+   "corte": false
+  },
+  {
+   "texto": "crecía",
+   "inicio": 1.74,
+   "fin": 2.1,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 2.1,
+   "fin": 2.28,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 2.28,
+   "fin": 2.5,
+   "corte": false
+  },
+  {
+   "texto": "árboles.",
+   "inicio": 2.5,
+   "fin": 2.9,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 3.27,
+   "fin": 3.51,
+   "corte": false
+  },
+  {
+   "texto": "aztecas",
+   "inicio": 3.51,
+   "fin": 3.94,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 3.94,
+   "fin": 4.09,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 4.09,
+   "fin": 4.33,
+   "corte": false
+  },
+  {
+   "texto": "mayas",
+   "inicio": 4.33,
+   "fin": 4.67,
+   "corte": false
+  },
+  {
+   "texto": "usaban",
+   "inicio": 4.67,
+   "fin": 5.06,
+   "corte": false
+  },
+  {
+   "texto": "granos",
+   "inicio": 5.06,
+   "fin": 5.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.45,
+   "fin": 5.64,
+   "corte": false
+  },
+  {
+   "texto": "cacao",
+   "inicio": 5.64,
+   "fin": 5.98,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 5.98,
+   "fin": 6.27,
+   "corte": false
+  },
+  {
+   "texto": "moneda.",
+   "inicio": 6.27,
+   "fin": 6.66,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 7.01,
+   "fin": 7.22,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 7.22,
+   "fin": 7.39,
+   "corte": false
+  },
+  {
+   "texto": "grano",
+   "inicio": 7.39,
+   "fin": 7.68,
+   "corte": false
+  },
+  {
+   "texto": "podías",
+   "inicio": 7.68,
+   "fin": 8.02,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 8.02,
+   "fin": 8.39,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.4,
+   "fin": 8.56,
+   "corte": false
+  },
+  {
+   "texto": "tomate.",
+   "inicio": 8.56,
+   "fin": 8.9,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 9.26,
+   "fin": 9.5,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 9.5,
+   "fin": 9.68,
+   "corte": false
+  },
+  {
+   "texto": "conejo,",
+   "inicio": 9.68,
+   "fin": 10.06,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 10.06,
+   "fin": 10.38,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 10.39,
+   "fin": 10.81,
+   "corte": false
+  },
+  {
+   "texto": "registros,",
+   "inicio": 10.81,
+   "fin": 11.32,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 11.32,
+   "fin": 11.63,
+   "corte": false
+  },
+  {
+   "texto": "pagaban",
+   "inicio": 11.63,
+   "fin": 12.05,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 12.06,
+   "fin": 12.34,
+   "corte": false
+  },
+  {
+   "texto": "30.",
+   "inicio": 12.34,
+   "fin": 12.8,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 13.13,
+   "fin": 13.29,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.29,
+   "fin": 13.51,
+   "corte": false
+  },
+  {
+   "texto": "pavo",
+   "inicio": 13.51,
+   "fin": 13.83,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 13.83,
+   "fin": 14.21,
+   "corte": false
+  },
+  {
+   "texto": "costar",
+   "inicio": 14.21,
+   "fin": 14.64,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 14.64,
+   "fin": 15.23,
+   "corte": false
+  },
+  {
+   "texto": "granos",
+   "inicio": 15.23,
+   "fin": 15.66,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 15.66,
+   "fin": 15.82,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 15.82,
+   "fin": 16.09,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 16.42,
+   "fin": 16.61,
+   "corte": false
+  },
+  {
+   "texto": "cacao",
+   "inicio": 16.61,
+   "fin": 16.94,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 16.94,
+   "fin": 17.18,
+   "corte": false
+  },
+  {
+   "texto": "valioso",
+   "inicio": 17.18,
+   "fin": 17.6,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 17.6,
+   "fin": 17.98,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 17.98,
+   "fin": 18.17,
+   "corte": false
+  },
+  {
+   "texto": "crecía",
+   "inicio": 18.17,
+   "fin": 18.55,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 18.55,
+   "fin": 18.74,
+   "corte": false
+  },
+  {
+   "texto": "todas",
+   "inicio": 18.74,
+   "fin": 19.07,
+   "corte": false
+  },
+  {
+   "texto": "partes,",
+   "inicio": 19.07,
+   "fin": 19.45,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.45,
+   "fin": 19.8,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 19.8,
+   "fin": 20.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.13,
+   "fin": 20.36,
+   "corte": false
+  },
+  {
+   "texto": "traerlo",
+   "inicio": 20.36,
+   "fin": 20.79,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.79,
+   "fin": 20.98,
+   "corte": false
+  },
+  {
+   "texto": "lejos.",
+   "inicio": 20.98,
+   "fin": 21.31,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 21.61,
+   "fin": 21.84,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 21.84,
+   "fin": 22.08,
+   "corte": false
+  },
+  {
+   "texto": "ricos",
+   "inicio": 22.08,
+   "fin": 22.42,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 22.42,
+   "fin": 22.61,
+   "corte": false
+  },
+  {
+   "texto": "bebían",
+   "inicio": 22.61,
+   "fin": 22.99,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 22.99,
+   "fin": 23.18,
+   "corte": false
+  },
+  {
+   "texto": "dinero:",
+   "inicio": 23.18,
+   "fin": 23.56,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.56,
+   "fin": 24.07,
+   "corte": false
+  },
+  {
+   "texto": "chocolate",
+   "inicio": 24.07,
+   "fin": 24.59,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 24.6,
+   "fin": 24.83,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 24.83,
+   "fin": 25.07,
+   "corte": false
+  },
+  {
+   "texto": "bebida",
+   "inicio": 25.07,
+   "fin": 25.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.45,
+   "fin": 25.64,
+   "corte": false
+  },
+  {
+   "texto": "nobles.",
+   "inicio": 25.64,
+   "fin": 26.02,
+   "corte": true
+  },
+  {
+   "texto": "Y,",
+   "inicio": 26.32,
+   "fin": 26.48,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 26.48,
+   "fin": 26.79,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 26.79,
+   "fin": 27.04,
+   "corte": false
+  },
+  {
+   "texto": "cualquier",
+   "inicio": 27.04,
+   "fin": 27.61,
+   "corte": false
+  },
+  {
+   "texto": "dinero,",
+   "inicio": 27.61,
+   "fin": 28.17,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 28.18,
+   "fin": 28.53,
+   "corte": false
+  },
+  {
+   "texto": "falsificadores.",
+   "inicio": 28.54,
+   "fin": 29.36,
+   "corte": true
+  },
+  {
+   "texto": "Vaciaban",
+   "inicio": 29.65,
+   "fin": 30.12,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 30.12,
+   "fin": 30.36,
+   "corte": false
+  },
+  {
+   "texto": "granos",
+   "inicio": 30.36,
+   "fin": 30.74,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.74,
+   "fin": 30.88,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 30.88,
+   "fin": 31.11,
+   "corte": false
+  },
+  {
+   "texto": "rellenaban",
+   "inicio": 31.11,
+   "fin": 31.68,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.68,
+   "fin": 31.87,
+   "corte": false
+  },
+  {
+   "texto": "tierra",
+   "inicio": 31.87,
+   "fin": 32.25,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 32.25,
+   "fin": 32.39,
+   "corte": false
+  },
+  {
+   "texto": "arena.",
+   "inicio": 32.39,
+   "fin": 32.72,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 33.1,
+   "fin": 33.48,
+   "corte": false
+  },
+  {
+   "texto": "llegaron",
+   "inicio": 33.48,
+   "fin": 33.95,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.95,
+   "fin": 34.19,
+   "corte": false
+  },
+  {
+   "texto": "españoles,",
+   "inicio": 34.19,
+   "fin": 34.83,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.84,
+   "fin": 35.02,
+   "corte": false
+  },
+  {
+   "texto": "cacao",
+   "inicio": 35.03,
+   "fin": 35.36,
+   "corte": false
+  },
+  {
+   "texto": "siguió",
+   "inicio": 35.36,
+   "fin": 35.74,
+   "corte": false
+  },
+  {
+   "texto": "usándose",
+   "inicio": 35.74,
+   "fin": 36.21,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 36.21,
+   "fin": 36.5,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 36.5,
+   "fin": 36.87,
+   "corte": false
+  },
+  {
+   "texto": "durante",
+   "inicio": 36.88,
+   "fin": 37.3,
+   "corte": false
+  },
+  {
+   "texto": "siglos.",
+   "inicio": 37.3,
+   "fin": 37.68,
+   "corte": true
+  },
+  {
+   "texto": "¿Te",
+   "inicio": 38.01,
+   "fin": 38.19,
+   "corte": false
+  },
+  {
+   "texto": "imaginas",
+   "inicio": 38.19,
+   "fin": 38.64,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 38.64,
+   "fin": 38.95,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 38.95,
+   "fin": 39.18,
+   "corte": false
+  },
+  {
+   "texto": "chocolate?",
+   "inicio": 39.18,
+   "fin": 39.67,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Hubo un tiempo en que el dinero crecía en los árboles.",
+   "inicio": 0.0,
+   "fin": 2.9
+  },
+  {
+   "texto": "Los aztecas y los mayas usaban granos de cacao como moneda.",
+   "inicio": 3.27,
+   "fin": 6.66
+  },
+  {
+   "texto": "Con un grano podías comprar un tomate.",
+   "inicio": 7.01,
+   "fin": 8.9
+  },
+  {
+   "texto": "Por un conejo, según algunos registros, se pagaban unos 30.",
+   "inicio": 9.26,
+   "fin": 12.8
+  },
+  {
+   "texto": "Y un pavo podía costar 100 granos o más.",
+   "inicio": 13.13,
+   "fin": 16.09
+  },
+  {
+   "texto": "El cacao era valioso porque no crecía en todas partes, y había que traerlo de lejos.",
+   "inicio": 16.42,
+   "fin": 21.31
+  },
+  {
+   "texto": "Los más ricos se bebían su dinero: el chocolate era una bebida de nobles.",
+   "inicio": 21.61,
+   "fin": 26.02
+  },
+  {
+   "texto": "Y, como con cualquier dinero, había falsificadores.",
+   "inicio": 26.32,
+   "fin": 29.36
+  },
+  {
+   "texto": "Vaciaban los granos y los rellenaban de tierra o arena.",
+   "inicio": 29.65,
+   "fin": 32.72
+  },
+  {
+   "texto": "Cuando llegaron los españoles, el cacao siguió usándose como moneda durante siglos.",
+   "inicio": 33.1,
+   "fin": 37.68
+  },
+  {
+   "texto": "¿Te imaginas pagar con chocolate?",
+   "inicio": 38.01,
+   "fin": 39.67
+  }
+ ],
+ "duracion": 39.89,
+ "voz": "narraciones/cacao-moneda.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El dinero crecía",
+    "en los ÁRBOLES"
+   ],
+   "resaltar": "ÁRBOLES",
+   "img": {
+    "src": "ia/fd/mazorca-cacao.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/granos-cacao.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Aztecas y mayas",
+   "sub": "pagaban con cacao"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Un tomate",
+   "valor": 1,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "grano de cacao",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/tomate.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Un conejo",
+   "valor": 30,
+   "decimales": 0,
+   "prefijo": "~",
+   "sufijo": "",
+   "etiqueta": "granos",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/conejo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Un pavo",
+   "valor": 100,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": "",
+   "etiqueta": "granos o más",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/pavo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/mazorca-cacao.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No crecía",
+   "sub": "en todas partes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/taza-chocolate.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Se bebían",
+   "sub": "su dinero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/m-detective.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "También había",
+   "sub": "falsificadores"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/grano-arena.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Vacíos",
+   "sub": "y rellenos de arena"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/n-galeon-espanol.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Con los españoles",
+   "sub": "siguió siendo moneda"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Pagarías con chocolate?"
+  }
+ ]
+}

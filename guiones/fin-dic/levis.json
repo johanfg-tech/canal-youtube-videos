@@ -1,0 +1,914 @@
+{
+ "palabras": [
+  {
+   "texto": "Los",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "vaqueros",
+   "inicio": 0.2,
+   "fin": 0.6,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 0.61,
+   "fin": 0.77,
+   "corte": false
+  },
+  {
+   "texto": "inventaron",
+   "inicio": 0.77,
+   "fin": 1.25,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 1.25,
+   "fin": 1.49,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 1.49,
+   "fin": 1.69,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 1.69,
+   "fin": 1.85,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 1.85,
+   "fin": 2.01,
+   "corte": false
+  },
+  {
+   "texto": "rompieran",
+   "inicio": 2.02,
+   "fin": 2.46,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 2.46,
+   "fin": 2.66,
+   "corte": false
+  },
+  {
+   "texto": "bolsillos.",
+   "inicio": 2.66,
+   "fin": 3.1,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.41,
+   "fin": 3.59,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 3.6,
+   "fin": 3.78,
+   "corte": false
+  },
+  {
+   "texto": "fiebre",
+   "inicio": 3.78,
+   "fin": 4.14,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 4.14,
+   "fin": 4.37,
+   "corte": false
+  },
+  {
+   "texto": "oro",
+   "inicio": 4.37,
+   "fin": 4.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.59,
+   "fin": 4.78,
+   "corte": false
+  },
+  {
+   "texto": "California,",
+   "inicio": 4.78,
+   "fin": 5.32,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 5.32,
+   "fin": 5.55,
+   "corte": false
+  },
+  {
+   "texto": "mineros",
+   "inicio": 5.55,
+   "fin": 5.96,
+   "corte": false
+  },
+  {
+   "texto": "rompían",
+   "inicio": 5.96,
+   "fin": 6.37,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 6.37,
+   "fin": 6.59,
+   "corte": false
+  },
+  {
+   "texto": "pantalones",
+   "inicio": 6.59,
+   "fin": 7.14,
+   "corte": false
+  },
+  {
+   "texto": "enseguida.",
+   "inicio": 7.14,
+   "fin": 7.64,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 8.12,
+   "fin": 8.3,
+   "corte": false
+  },
+  {
+   "texto": "sastre",
+   "inicio": 8.3,
+   "fin": 8.67,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.67,
+   "fin": 8.86,
+   "corte": false
+  },
+  {
+   "texto": "Nevada,",
+   "inicio": 8.86,
+   "fin": 9.36,
+   "corte": false
+  },
+  {
+   "texto": "Jacob",
+   "inicio": 9.36,
+   "fin": 9.68,
+   "corte": false
+  },
+  {
+   "texto": "Davis,",
+   "inicio": 9.68,
+   "fin": 10.0,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 10.0,
+   "fin": 10.56,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.57,
+   "fin": 10.8,
+   "corte": false
+  },
+  {
+   "texto": "idea:",
+   "inicio": 10.8,
+   "fin": 11.46,
+   "corte": false
+  },
+  {
+   "texto": "reforzar",
+   "inicio": 11.47,
+   "fin": 11.93,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 11.93,
+   "fin": 12.16,
+   "corte": false
+  },
+  {
+   "texto": "bolsillos",
+   "inicio": 12.16,
+   "fin": 12.67,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 12.67,
+   "fin": 12.9,
+   "corte": false
+  },
+  {
+   "texto": "remaches",
+   "inicio": 12.9,
+   "fin": 13.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.36,
+   "fin": 13.55,
+   "corte": false
+  },
+  {
+   "texto": "metal.",
+   "inicio": 13.55,
+   "fin": 13.87,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 14.2,
+   "fin": 14.61,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 14.61,
+   "fin": 14.78,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 14.78,
+   "fin": 15.07,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 15.07,
+   "fin": 15.41,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 15.42,
+   "fin": 15.67,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 15.67,
+   "fin": 15.97,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.97,
+   "fin": 16.14,
+   "corte": false
+  },
+  {
+   "texto": "patente.",
+   "inicio": 16.14,
+   "fin": 16.52,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 16.76,
+   "fin": 16.98,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.98,
+   "fin": 17.2,
+   "corte": false
+  },
+  {
+   "texto": "escribió",
+   "inicio": 17.2,
+   "fin": 17.64,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.64,
+   "fin": 17.77,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 17.77,
+   "fin": 17.95,
+   "corte": false
+  },
+  {
+   "texto": "proveedor",
+   "inicio": 17.95,
+   "fin": 18.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.43,
+   "fin": 18.61,
+   "corte": false
+  },
+  {
+   "texto": "tela,",
+   "inicio": 18.61,
+   "fin": 19.03,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 19.03,
+   "fin": 19.2,
+   "corte": false
+  },
+  {
+   "texto": "comerciante",
+   "inicio": 19.2,
+   "fin": 19.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.78,
+   "fin": 19.95,
+   "corte": false
+  },
+  {
+   "texto": "San",
+   "inicio": 19.95,
+   "fin": 20.17,
+   "corte": false
+  },
+  {
+   "texto": "Francisco",
+   "inicio": 20.17,
+   "fin": 20.65,
+   "corte": false
+  },
+  {
+   "texto": "llamado",
+   "inicio": 20.65,
+   "fin": 21.05,
+   "corte": false
+  },
+  {
+   "texto": "Levi",
+   "inicio": 21.05,
+   "fin": 21.31,
+   "corte": false
+  },
+  {
+   "texto": "Strauss.",
+   "inicio": 21.31,
+   "fin": 21.7,
+   "corte": true
+  },
+  {
+   "texto": "Le",
+   "inicio": 21.96,
+   "fin": 22.17,
+   "corte": false
+  },
+  {
+   "texto": "propuso",
+   "inicio": 22.17,
+   "fin": 22.63,
+   "corte": false
+  },
+  {
+   "texto": "pagarla",
+   "inicio": 22.63,
+   "fin": 23.09,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 23.09,
+   "fin": 23.24,
+   "corte": false
+  },
+  {
+   "texto": "medias",
+   "inicio": 23.24,
+   "fin": 23.65,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.65,
+   "fin": 23.8,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 23.8,
+   "fin": 24.05,
+   "corte": false
+  },
+  {
+   "texto": "socios.",
+   "inicio": 24.06,
+   "fin": 24.46,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 24.71,
+   "fin": 24.93,
+   "corte": false
+  },
+  {
+   "texto": "1873",
+   "inicio": 24.93,
+   "fin": 25.6,
+   "corte": false
+  },
+  {
+   "texto": "consiguieron",
+   "inicio": 25.6,
+   "fin": 26.38,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.38,
+   "fin": 26.6,
+   "corte": false
+  },
+  {
+   "texto": "patente",
+   "inicio": 26.61,
+   "fin": 27.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.11,
+   "fin": 27.33,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 27.33,
+   "fin": 27.61,
+   "corte": false
+  },
+  {
+   "texto": "pantalones",
+   "inicio": 27.61,
+   "fin": 28.28,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 28.28,
+   "fin": 28.55,
+   "corte": false
+  },
+  {
+   "texto": "remaches.",
+   "inicio": 28.56,
+   "fin": 29.11,
+   "corte": true
+  },
+  {
+   "texto": "Usaban",
+   "inicio": 29.33,
+   "fin": 29.7,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 29.7,
+   "fin": 29.94,
+   "corte": false
+  },
+  {
+   "texto": "tela",
+   "inicio": 29.94,
+   "fin": 30.22,
+   "corte": false
+  },
+  {
+   "texto": "resistente",
+   "inicio": 30.22,
+   "fin": 30.78,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.78,
+   "fin": 30.97,
+   "corte": false
+  },
+  {
+   "texto": "algodón,",
+   "inicio": 30.97,
+   "fin": 31.39,
+   "corte": false
+  },
+  {
+   "texto": "teñida",
+   "inicio": 31.39,
+   "fin": 31.94,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.94,
+   "fin": 32.13,
+   "corte": false
+  },
+  {
+   "texto": "azul.",
+   "inicio": 32.13,
+   "fin": 32.41,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 32.81,
+   "fin": 32.99,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 32.99,
+   "fin": 33.21,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 33.21,
+   "fin": 33.51,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 33.51,
+   "fin": 33.78,
+   "corte": false
+  },
+  {
+   "texto": "ropa",
+   "inicio": 33.78,
+   "fin": 34.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.04,
+   "fin": 34.21,
+   "corte": false
+  },
+  {
+   "texto": "trabajo",
+   "inicio": 34.21,
+   "fin": 34.61,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 34.61,
+   "fin": 34.78,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 34.78,
+   "fin": 35.27,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 35.27,
+   "fin": 35.44,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 35.44,
+   "fin": 35.62,
+   "corte": false
+  },
+  {
+   "texto": "prenda",
+   "inicio": 35.62,
+   "fin": 35.97,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 35.97,
+   "fin": 36.19,
+   "corte": false
+  },
+  {
+   "texto": "popular",
+   "inicio": 36.19,
+   "fin": 36.58,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 36.58,
+   "fin": 36.8,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 36.8,
+   "fin": 37.11,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 37.41,
+   "fin": 37.66,
+   "corte": false
+  },
+  {
+   "texto": "remaches",
+   "inicio": 37.66,
+   "fin": 38.16,
+   "corte": false
+  },
+  {
+   "texto": "todavía",
+   "inicio": 38.16,
+   "fin": 38.61,
+   "corte": false
+  },
+  {
+   "texto": "siguen",
+   "inicio": 38.61,
+   "fin": 39.01,
+   "corte": false
+  },
+  {
+   "texto": "ahí,",
+   "inicio": 39.01,
+   "fin": 39.25,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 39.25,
+   "fin": 39.67,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 39.67,
+   "fin": 39.92,
+   "corte": false
+  },
+  {
+   "texto": "bolsillos.",
+   "inicio": 39.92,
+   "fin": 40.46,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuántos",
+   "inicio": 40.92,
+   "fin": 41.25,
+   "corte": false
+  },
+  {
+   "texto": "vaqueros",
+   "inicio": 41.25,
+   "fin": 41.61,
+   "corte": false
+  },
+  {
+   "texto": "tienes",
+   "inicio": 41.62,
+   "fin": 41.91,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 41.91,
+   "fin": 42.05,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 42.05,
+   "fin": 42.2,
+   "corte": false
+  },
+  {
+   "texto": "armario?",
+   "inicio": 42.2,
+   "fin": 42.53,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Los vaqueros se inventaron para que no se rompieran los bolsillos.",
+   "inicio": 0.0,
+   "fin": 3.1
+  },
+  {
+   "texto": "En la fiebre del oro de California, los mineros rompían sus pantalones enseguida.",
+   "inicio": 3.41,
+   "fin": 7.64
+  },
+  {
+   "texto": "Un sastre de Nevada, Jacob Davis, tuvo una idea: reforzar los bolsillos con remaches de metal.",
+   "inicio": 8.12,
+   "fin": 13.87
+  },
+  {
+   "texto": "Pero no tenía dinero para pagar la patente.",
+   "inicio": 14.2,
+   "fin": 16.52
+  },
+  {
+   "texto": "Así que escribió a su proveedor de tela, un comerciante de San Francisco llamado Levi Strauss.",
+   "inicio": 16.76,
+   "fin": 21.7
+  },
+  {
+   "texto": "Le propuso pagarla a medias y ser socios.",
+   "inicio": 21.96,
+   "fin": 24.46
+  },
+  {
+   "texto": "En 1873 consiguieron la patente de los pantalones con remaches.",
+   "inicio": 24.71,
+   "fin": 29.11
+  },
+  {
+   "texto": "Usaban una tela resistente de algodón, teñida de azul.",
+   "inicio": 29.33,
+   "fin": 32.41
+  },
+  {
+   "texto": "Lo que nació como ropa de trabajo se convirtió en la prenda más popular del mundo.",
+   "inicio": 32.81,
+   "fin": 37.11
+  },
+  {
+   "texto": "Los remaches todavía siguen ahí, en los bolsillos.",
+   "inicio": 37.41,
+   "fin": 40.46
+  },
+  {
+   "texto": "¿Cuántos vaqueros tienes en tu armario?",
+   "inicio": 40.92,
+   "fin": 42.53
+  }
+ ],
+ "duracion": 42.53,
+ "voz": "narraciones/levis.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Para que no",
+    "se ROMPIERAN"
+   ],
+   "resaltar": "ROMPIERAN",
+   "img": {
+    "src": "ia/fd/pantalon-vaquero.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/batea-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Fiebre del oro",
+   "sub": "pantalones rotos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/remache.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Jacob Davis:",
+   "sub": "remaches en los bolsillos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sin dinero",
+   "sub": "para la patente"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/maquina-coser.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Escribe a",
+   "sub": "Levi Strauss"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/a-apreton-billetes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pagarla a medias",
+   "sub": "y ser socios"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Patente de los remaches en",
+   "valor": 1873,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Davis y Strauss",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/remache.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/pantalon-vaquero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Algodón resistente",
+   "sub": "teñido de azul"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-gente-calle.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ropa de trabajo",
+   "sub": "la prenda del mundo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/remache.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los remaches",
+   "sub": "siguen ahí"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuántos vaqueros tienes?"
+  }
+ ]
+}

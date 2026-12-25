@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Nació bajo",
+   "un ÁRBOL"
+  ],
+  "resaltar": "ÁRBOL",
+  "img": {
+   "src": "ia/fd/arbol-platano.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Wall Street,",
+  "valor": 1792,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "acciones en la calle",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/n-londres-1700.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-precios-locos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sin reglas",
+  "sub": "cada uno cobraba lo suyo"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Corredores bajo el árbol",
+  "valor": 24,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "firman un acuerdo",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/corredores-arbol.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/m-apreton-confianza.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Comercio entre ellos",
+  "sub": "comisión fija"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/arbol-platano.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Acuerdo",
+  "sub": "de Buttonwood"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/n-cafe-londres.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Al aire libre",
+  "sub": "o en un café"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/fachada-bolsa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La Bolsa",
+  "sub": "de Nueva York"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La más grande",
+  "sub": "del mundo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/corredores-arbol.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "24 personas",
+  "sub": "bajo un árbol"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Has invertido en bolsa?"
+ }
+]

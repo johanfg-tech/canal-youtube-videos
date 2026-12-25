@@ -1,0 +1,125 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Para que no",
+   "se ROMPIERAN"
+  ],
+  "resaltar": "ROMPIERAN",
+  "img": {
+   "src": "ia/fd/pantalon-vaquero.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/batea-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Fiebre del oro",
+  "sub": "pantalones rotos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/remache.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Jacob Davis:",
+  "sub": "remaches en los bolsillos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sin dinero",
+  "sub": "para la patente"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/maquina-coser.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Escribe a",
+  "sub": "Levi Strauss"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/a-apreton-billetes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pagarla a medias",
+  "sub": "y ser socios"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Patente de los remaches en",
+  "valor": 1873,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Davis y Strauss",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/remache.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/pantalon-vaquero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Algodón resistente",
+  "sub": "teñido de azul"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-gente-calle.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ropa de trabajo",
+  "sub": "la prenda del mundo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/remache.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los remaches",
+  "sub": "siguen ahí"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuántos vaqueros tienes?"
+ }
+]

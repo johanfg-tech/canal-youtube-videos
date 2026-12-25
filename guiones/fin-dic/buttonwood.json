@@ -1,0 +1,925 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "bolsa",
+   "inicio": 0.2,
+   "fin": 0.54,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.54,
+   "fin": 0.73,
+   "corte": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 0.73,
+   "fin": 1.07,
+   "corte": false
+  },
+  {
+   "texto": "York",
+   "inicio": 1.07,
+   "fin": 1.37,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 1.37,
+   "fin": 1.71,
+   "corte": false
+  },
+  {
+   "texto": "bajo",
+   "inicio": 1.71,
+   "fin": 2.0,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 2.0,
+   "fin": 2.19,
+   "corte": false
+  },
+  {
+   "texto": "árbol.",
+   "inicio": 2.2,
+   "fin": 2.54,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 2.82,
+   "fin": 3.04,
+   "corte": false
+  },
+  {
+   "texto": "1792,",
+   "inicio": 3.04,
+   "fin": 3.69,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.69,
+   "fin": 3.91,
+   "corte": false
+  },
+  {
+   "texto": "Wall",
+   "inicio": 3.91,
+   "fin": 4.24,
+   "corte": false
+  },
+  {
+   "texto": "Street,",
+   "inicio": 4.24,
+   "fin": 4.68,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 4.68,
+   "fin": 5.0,
+   "corte": false
+  },
+  {
+   "texto": "comerciantes",
+   "inicio": 5.01,
+   "fin": 5.77,
+   "corte": false
+  },
+  {
+   "texto": "compraban",
+   "inicio": 5.77,
+   "fin": 6.37,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 6.37,
+   "fin": 6.53,
+   "corte": false
+  },
+  {
+   "texto": "vendían",
+   "inicio": 6.53,
+   "fin": 7.03,
+   "corte": false
+  },
+  {
+   "texto": "acciones",
+   "inicio": 7.03,
+   "fin": 7.57,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 7.57,
+   "fin": 7.79,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 7.79,
+   "fin": 8.01,
+   "corte": false
+  },
+  {
+   "texto": "calle.",
+   "inicio": 8.01,
+   "fin": 8.39,
+   "corte": true
+  },
+  {
+   "texto": "No",
+   "inicio": 8.64,
+   "fin": 8.84,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 8.84,
+   "fin": 9.19,
+   "corte": false
+  },
+  {
+   "texto": "reglas,",
+   "inicio": 9.19,
+   "fin": 9.58,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 9.58,
+   "fin": 9.73,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 9.73,
+   "fin": 10.02,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 10.02,
+   "fin": 10.27,
+   "corte": false
+  },
+  {
+   "texto": "cobraba",
+   "inicio": 10.27,
+   "fin": 10.71,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 10.72,
+   "fin": 10.91,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 10.91,
+   "fin": 11.16,
+   "corte": false
+  },
+  {
+   "texto": "quería.",
+   "inicio": 11.16,
+   "fin": 11.55,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 11.74,
+   "fin": 11.97,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.97,
+   "fin": 12.19,
+   "corte": false
+  },
+  {
+   "texto": "24",
+   "inicio": 12.19,
+   "fin": 12.64,
+   "corte": false
+  },
+  {
+   "texto": "corredores",
+   "inicio": 12.64,
+   "fin": 13.18,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 13.18,
+   "fin": 13.36,
+   "corte": false
+  },
+  {
+   "texto": "reunieron",
+   "inicio": 13.36,
+   "fin": 13.85,
+   "corte": false
+  },
+  {
+   "texto": "bajo",
+   "inicio": 13.85,
+   "fin": 14.12,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 14.12,
+   "fin": 14.3,
+   "corte": false
+  },
+  {
+   "texto": "árbol,",
+   "inicio": 14.3,
+   "fin": 14.62,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 14.62,
+   "fin": 14.8,
+   "corte": false
+  },
+  {
+   "texto": "plátano",
+   "inicio": 14.8,
+   "fin": 15.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.51,
+   "fin": 15.69,
+   "corte": false
+  },
+  {
+   "texto": "sombra,",
+   "inicio": 15.69,
+   "fin": 16.05,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 16.05,
+   "fin": 16.49,
+   "corte": false
+  },
+  {
+   "texto": "firmaron",
+   "inicio": 16.5,
+   "fin": 16.94,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 16.95,
+   "fin": 17.12,
+   "corte": false
+  },
+  {
+   "texto": "acuerdo.",
+   "inicio": 17.12,
+   "fin": 17.53,
+   "corte": true
+  },
+  {
+   "texto": "Prometieron",
+   "inicio": 17.74,
+   "fin": 18.38,
+   "corte": false
+  },
+  {
+   "texto": "comerciar",
+   "inicio": 18.38,
+   "fin": 18.92,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 18.92,
+   "fin": 19.21,
+   "corte": false
+  },
+  {
+   "texto": "entre",
+   "inicio": 19.21,
+   "fin": 19.56,
+   "corte": false
+  },
+  {
+   "texto": "ellos",
+   "inicio": 19.56,
+   "fin": 19.9,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.9,
+   "fin": 20.05,
+   "corte": false
+  },
+  {
+   "texto": "cobrar",
+   "inicio": 20.05,
+   "fin": 20.44,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 20.44,
+   "fin": 20.69,
+   "corte": false
+  },
+  {
+   "texto": "comisión",
+   "inicio": 20.69,
+   "fin": 21.18,
+   "corte": false
+  },
+  {
+   "texto": "fija.",
+   "inicio": 21.18,
+   "fin": 21.48,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 21.71,
+   "fin": 21.87,
+   "corte": false
+  },
+  {
+   "texto": "conoce",
+   "inicio": 21.87,
+   "fin": 22.19,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 22.19,
+   "fin": 22.43,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 22.43,
+   "fin": 22.58,
+   "corte": false
+  },
+  {
+   "texto": "Acuerdo",
+   "inicio": 22.59,
+   "fin": 22.94,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.94,
+   "fin": 23.1,
+   "corte": false
+  },
+  {
+   "texto": "Buttonwood,",
+   "inicio": 23.1,
+   "fin": 23.58,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 23.58,
+   "fin": 23.78,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.78,
+   "fin": 24.2,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 24.2,
+   "fin": 24.52,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 24.52,
+   "fin": 24.72,
+   "corte": false
+  },
+  {
+   "texto": "árbol",
+   "inicio": 24.72,
+   "fin": 24.99,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 25.0,
+   "fin": 25.15,
+   "corte": false
+  },
+  {
+   "texto": "inglés.",
+   "inicio": 25.15,
+   "fin": 25.47,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 25.76,
+   "fin": 25.93,
+   "corte": false
+  },
+  {
+   "texto": "principio",
+   "inicio": 25.93,
+   "fin": 26.38,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 26.38,
+   "fin": 26.55,
+   "corte": false
+  },
+  {
+   "texto": "reunían",
+   "inicio": 26.55,
+   "fin": 26.92,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 26.92,
+   "fin": 27.08,
+   "corte": false
+  },
+  {
+   "texto": "aire",
+   "inicio": 27.08,
+   "fin": 27.33,
+   "corte": false
+  },
+  {
+   "texto": "libre,",
+   "inicio": 27.33,
+   "fin": 27.62,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 27.62,
+   "fin": 27.86,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 27.86,
+   "fin": 28.03,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 28.03,
+   "fin": 28.23,
+   "corte": false
+  },
+  {
+   "texto": "cafetería",
+   "inicio": 28.23,
+   "fin": 28.69,
+   "corte": false
+  },
+  {
+   "texto": "cercana.",
+   "inicio": 28.69,
+   "fin": 29.06,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 29.52,
+   "fin": 29.77,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 29.77,
+   "fin": 30.01,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 30.01,
+   "fin": 30.3,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 30.31,
+   "fin": 30.55,
+   "corte": false
+  },
+  {
+   "texto": "grupo",
+   "inicio": 30.55,
+   "fin": 30.89,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 30.89,
+   "fin": 31.09,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 31.09,
+   "fin": 31.62,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.62,
+   "fin": 31.82,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.82,
+   "fin": 32.01,
+   "corte": false
+  },
+  {
+   "texto": "Bolsa",
+   "inicio": 32.01,
+   "fin": 32.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.36,
+   "fin": 32.55,
+   "corte": false
+  },
+  {
+   "texto": "Nueva",
+   "inicio": 32.55,
+   "fin": 33.06,
+   "corte": false
+  },
+  {
+   "texto": "York.",
+   "inicio": 33.06,
+   "fin": 33.35,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 33.47,
+   "fin": 33.71,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 33.71,
+   "fin": 33.89,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.89,
+   "fin": 34.08,
+   "corte": false
+  },
+  {
+   "texto": "bolsa",
+   "inicio": 34.08,
+   "fin": 34.4,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 34.4,
+   "fin": 34.63,
+   "corte": false
+  },
+  {
+   "texto": "grande",
+   "inicio": 34.63,
+   "fin": 35.0,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 35.01,
+   "fin": 35.24,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 35.24,
+   "fin": 35.79,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 35.92,
+   "fin": 36.07,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 36.08,
+   "fin": 36.38,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 36.39,
+   "fin": 36.8,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 36.8,
+   "fin": 37.06,
+   "corte": false
+  },
+  {
+   "texto": "24",
+   "inicio": 37.06,
+   "fin": 37.57,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 37.58,
+   "fin": 38.09,
+   "corte": false
+  },
+  {
+   "texto": "bajo",
+   "inicio": 38.09,
+   "fin": 38.4,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 38.4,
+   "fin": 38.61,
+   "corte": false
+  },
+  {
+   "texto": "árbol.",
+   "inicio": 38.61,
+   "fin": 38.97,
+   "corte": true
+  },
+  {
+   "texto": "¿Alguna",
+   "inicio": 39.36,
+   "fin": 39.68,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 39.68,
+   "fin": 39.87,
+   "corte": false
+  },
+  {
+   "texto": "has",
+   "inicio": 39.87,
+   "fin": 40.07,
+   "corte": false
+  },
+  {
+   "texto": "invertido",
+   "inicio": 40.07,
+   "fin": 40.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.51,
+   "fin": 40.67,
+   "corte": false
+  },
+  {
+   "texto": "bolsa?",
+   "inicio": 40.67,
+   "fin": 40.94,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La bolsa de Nueva York nació bajo un árbol.",
+   "inicio": 0.0,
+   "fin": 2.54
+  },
+  {
+   "texto": "En 1792, en Wall Street, unos comerciantes compraban y vendían acciones en la calle.",
+   "inicio": 2.82,
+   "fin": 8.39
+  },
+  {
+   "texto": "No había reglas, y cada uno cobraba lo que quería.",
+   "inicio": 8.64,
+   "fin": 11.55
+  },
+  {
+   "texto": "Así que 24 corredores se reunieron bajo un árbol, un plátano de sombra, y firmaron un acuerdo.",
+   "inicio": 11.74,
+   "fin": 17.53
+  },
+  {
+   "texto": "Prometieron comerciar solo entre ellos y cobrar una comisión fija.",
+   "inicio": 17.74,
+   "fin": 21.48
+  },
+  {
+   "texto": "Se conoce como el Acuerdo de Buttonwood, por el nombre del árbol en inglés.",
+   "inicio": 21.71,
+   "fin": 25.47
+  },
+  {
+   "texto": "Al principio se reunían al aire libre, o en una cafetería cercana.",
+   "inicio": 25.76,
+   "fin": 29.06
+  },
+  {
+   "texto": "Con los años, ese grupo se convirtió en la Bolsa de Nueva York.",
+   "inicio": 29.52,
+   "fin": 33.35
+  },
+  {
+   "texto": "Hoy es la bolsa más grande del mundo.",
+   "inicio": 33.47,
+   "fin": 35.79
+  },
+  {
+   "texto": "Y todo empezó con 24 personas bajo un árbol.",
+   "inicio": 35.92,
+   "fin": 38.97
+  },
+  {
+   "texto": "¿Alguna vez has invertido en bolsa?",
+   "inicio": 39.36,
+   "fin": 40.94
+  }
+ ],
+ "duracion": 41.09,
+ "voz": "narraciones/buttonwood.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Nació bajo",
+    "un ÁRBOL"
+   ],
+   "resaltar": "ÁRBOL",
+   "img": {
+    "src": "ia/fd/arbol-platano.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Wall Street,",
+   "valor": 1792,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "acciones en la calle",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/n-londres-1700.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-precios-locos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sin reglas",
+   "sub": "cada uno cobraba lo suyo"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Corredores bajo el árbol",
+   "valor": 24,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "firman un acuerdo",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/corredores-arbol.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/m-apreton-confianza.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Comercio entre ellos",
+   "sub": "comisión fija"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/arbol-platano.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Acuerdo",
+   "sub": "de Buttonwood"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/n-cafe-londres.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Al aire libre",
+   "sub": "o en un café"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/fachada-bolsa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La Bolsa",
+   "sub": "de Nueva York"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La más grande",
+   "sub": "del mundo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/corredores-arbol.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "24 personas",
+   "sub": "bajo un árbol"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Has invertido en bolsa?"
+  }
+ ]
+}

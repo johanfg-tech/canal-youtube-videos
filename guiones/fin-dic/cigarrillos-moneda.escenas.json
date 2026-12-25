@@ -1,0 +1,139 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El dinero eran",
+   "CIGARRILLOS"
+  ],
+  "resaltar": "CIGARRILLOS",
+  "img": {
+   "src": "ia/fd/cigarrillos.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/a-escribiendo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Richard Radford",
+  "sub": "economista y prisionero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/chocolate.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Paquetes",
+  "sub": "comida, chocolate, jabón"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/trueque.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Empiezan",
+  "sub": "a intercambiar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/cigarrillos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todo se pagaba",
+  "sub": "en cigarrillos"
+ },
+ {
+  "tipo": "lista",
+  "frase": 5,
+  "titulo": "Un buen dinero",
+  "items": [
+   {
+    "texto": "Fácil de contar",
+    "img": "ia/fd/cigarrillos.png",
+    "enFrase": 5,
+    "mas": 0.3
+   },
+   {
+    "texto": "Fácil de llevar",
+    "img": "ia/fd/cigarrillos.png",
+    "enFrase": 5,
+    "mas": 1.3
+   },
+   {
+    "texto": "Fácil de dividir",
+    "img": "ia/fd/cigarrillos.png",
+    "enFrase": 5,
+    "mas": 2.3
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Precios",
+  "sub": "ofertas y comerciantes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/a-cohete-precios.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Llegan paquetes:",
+  "sub": "¡inflación!"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-flecha-roja-cae.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Escasean:",
+  "sub": "bajan los precios"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "Radford publica en",
+  "valor": 1945,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "una economía desde cero",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué usaríamos sin billetes?"
+ }
+]

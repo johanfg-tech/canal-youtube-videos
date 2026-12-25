@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Adiós a las",
+   "compras IMPULSIVAS"
+  ],
+  "resaltar": "IMPULSIVAS",
+  "img": {
+   "src": "ia/fd/carrito-lleno.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "La regla de los",
+  "valor": 30,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "días",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/calendario-enero.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/carrito-lleno.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No lo compres",
+  "sub": "en ese momento"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/lista-propositos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Apúntalo",
+  "sub": "fecha y precio"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Espera",
+  "valor": 30,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " días",
+  "etiqueta": "días",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/calendario-enero.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/k-pulgar-arriba.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Aún lo quieres?",
+  "sub": "cómpralo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-hombre-alivio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Casi siempre",
+  "sub": "ya no apetece"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-reloj-rapido.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las ganas",
+  "sub": "pasan rápido"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Cosas pequeñas: espera",
+  "valor": 48,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " h",
+  "etiqueta": "horas",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/reloj-arena.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Solo compras",
+  "sub": "que de verdad quieres"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tu última compra impulsiva?"
+ }
+]

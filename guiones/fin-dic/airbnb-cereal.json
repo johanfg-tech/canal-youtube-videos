@@ -1,0 +1,936 @@
+{
+ "palabras": [
+  {
+   "texto": "Airbnb",
+   "inicio": 0.0,
+   "fin": 0.44,
+   "corte": false
+  },
+  {
+   "texto": "sobrevivió",
+   "inicio": 0.44,
+   "fin": 1.09,
+   "corte": false
+  },
+  {
+   "texto": "gracias",
+   "inicio": 1.09,
+   "fin": 1.58,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 1.58,
+   "fin": 1.75,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 1.75,
+   "fin": 2.07,
+   "corte": false
+  },
+  {
+   "texto": "cajas",
+   "inicio": 2.07,
+   "fin": 2.46,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.46,
+   "fin": 2.67,
+   "corte": false
+  },
+  {
+   "texto": "cereales.",
+   "inicio": 2.68,
+   "fin": 3.22,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.45,
+   "fin": 3.62,
+   "corte": false
+  },
+  {
+   "texto": "2008,",
+   "inicio": 3.62,
+   "fin": 4.13,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 4.13,
+   "fin": 4.34,
+   "corte": false
+  },
+  {
+   "texto": "fundadores",
+   "inicio": 4.34,
+   "fin": 5.04,
+   "corte": false
+  },
+  {
+   "texto": "alquilaban",
+   "inicio": 5.04,
+   "fin": 5.56,
+   "corte": false
+  },
+  {
+   "texto": "colchones",
+   "inicio": 5.56,
+   "fin": 6.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.03,
+   "fin": 6.2,
+   "corte": false
+  },
+  {
+   "texto": "aire",
+   "inicio": 6.2,
+   "fin": 6.45,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 6.45,
+   "fin": 6.62,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 6.63,
+   "fin": 6.8,
+   "corte": false
+  },
+  {
+   "texto": "piso",
+   "inicio": 6.8,
+   "fin": 7.05,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.05,
+   "fin": 7.22,
+   "corte": false
+  },
+  {
+   "texto": "San",
+   "inicio": 7.22,
+   "fin": 7.44,
+   "corte": false
+  },
+  {
+   "texto": "Francisco.",
+   "inicio": 7.44,
+   "fin": 7.91,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 8.18,
+   "fin": 8.38,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 8.38,
+   "fin": 8.82,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 8.82,
+   "fin": 9.11,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 9.11,
+   "fin": 9.31,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 9.31,
+   "fin": 9.65,
+   "corte": false
+  },
+  {
+   "texto": "clientes,",
+   "inicio": 9.65,
+   "fin": 10.14,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.14,
+   "fin": 10.29,
+   "corte": false
+  },
+  {
+   "texto": "ellos",
+   "inicio": 10.29,
+   "fin": 10.63,
+   "corte": false
+  },
+  {
+   "texto": "estaban",
+   "inicio": 10.63,
+   "fin": 11.07,
+   "corte": false
+  },
+  {
+   "texto": "llenos",
+   "inicio": 11.08,
+   "fin": 11.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.47,
+   "fin": 11.66,
+   "corte": false
+  },
+  {
+   "texto": "deudas",
+   "inicio": 11.66,
+   "fin": 12.06,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 12.06,
+   "fin": 12.25,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 12.25,
+   "fin": 12.5,
+   "corte": false
+  },
+  {
+   "texto": "tarjetas.",
+   "inicio": 12.5,
+   "fin": 12.99,
+   "corte": true
+  },
+  {
+   "texto": "Ese",
+   "inicio": 13.37,
+   "fin": 13.61,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 13.61,
+   "fin": 13.85,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 13.85,
+   "fin": 14.18,
+   "corte": false
+  },
+  {
+   "texto": "elecciones",
+   "inicio": 14.19,
+   "fin": 14.76,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.76,
+   "fin": 14.96,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 14.96,
+   "fin": 15.39,
+   "corte": false
+  },
+  {
+   "texto": "Unidos.",
+   "inicio": 15.39,
+   "fin": 15.77,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 15.97,
+   "fin": 16.21,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.22,
+   "fin": 16.46,
+   "corte": false
+  },
+  {
+   "texto": "diseñaron",
+   "inicio": 16.46,
+   "fin": 16.99,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 16.99,
+   "fin": 17.28,
+   "corte": false
+  },
+  {
+   "texto": "cajas",
+   "inicio": 17.28,
+   "fin": 17.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.62,
+   "fin": 17.81,
+   "corte": false
+  },
+  {
+   "texto": "cereales",
+   "inicio": 17.81,
+   "fin": 18.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.29,
+   "fin": 18.48,
+   "corte": false
+  },
+  {
+   "texto": "edición",
+   "inicio": 18.48,
+   "fin": 18.92,
+   "corte": false
+  },
+  {
+   "texto": "limitada,",
+   "inicio": 18.92,
+   "fin": 19.4,
+   "corte": false
+  },
+  {
+   "texto": "inspiradas",
+   "inicio": 19.4,
+   "fin": 19.98,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 19.98,
+   "fin": 20.17,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 20.17,
+   "fin": 20.41,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 20.42,
+   "fin": 20.66,
+   "corte": false
+  },
+  {
+   "texto": "candidatos.",
+   "inicio": 20.66,
+   "fin": 21.23,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 21.43,
+   "fin": 21.67,
+   "corte": false
+  },
+  {
+   "texto": "vendieron",
+   "inicio": 21.67,
+   "fin": 22.18,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.18,
+   "fin": 22.32,
+   "corte": false
+  },
+  {
+   "texto": "40",
+   "inicio": 22.32,
+   "fin": 22.79,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 22.8,
+   "fin": 23.22,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 23.22,
+   "fin": 23.5,
+   "corte": false
+  },
+  {
+   "texto": "una.",
+   "inicio": 23.5,
+   "fin": 23.74,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 24.15,
+   "fin": 24.38,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 24.38,
+   "fin": 24.6,
+   "corte": false
+  },
+  {
+   "texto": "consiguieron",
+   "inicio": 24.6,
+   "fin": 25.24,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 25.24,
+   "fin": 25.51,
+   "corte": false
+  },
+  {
+   "texto": "30.000",
+   "inicio": 25.51,
+   "fin": 26.1,
+   "corte": false
+  },
+  {
+   "texto": "dólares,",
+   "inicio": 26.1,
+   "fin": 26.51,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 26.51,
+   "fin": 26.74,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 26.74,
+   "fin": 26.96,
+   "corte": false
+  },
+  {
+   "texto": "permitieron",
+   "inicio": 26.96,
+   "fin": 27.55,
+   "corte": false
+  },
+  {
+   "texto": "seguir",
+   "inicio": 27.55,
+   "fin": 27.92,
+   "corte": false
+  },
+  {
+   "texto": "adelante.",
+   "inicio": 27.92,
+   "fin": 28.37,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 28.71,
+   "fin": 28.86,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 28.86,
+   "fin": 29.27,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.28,
+   "fin": 29.48,
+   "corte": false
+  },
+  {
+   "texto": "presentaron",
+   "inicio": 29.48,
+   "fin": 30.15,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 30.15,
+   "fin": 30.31,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 30.31,
+   "fin": 30.57,
+   "corte": false
+  },
+  {
+   "texto": "aceleradora",
+   "inicio": 30.57,
+   "fin": 31.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.24,
+   "fin": 31.44,
+   "corte": false
+  },
+  {
+   "texto": "empresas,",
+   "inicio": 31.45,
+   "fin": 31.96,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.96,
+   "fin": 32.17,
+   "corte": false
+  },
+  {
+   "texto": "caja",
+   "inicio": 32.17,
+   "fin": 32.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.48,
+   "fin": 32.68,
+   "corte": false
+  },
+  {
+   "texto": "cereales",
+   "inicio": 32.69,
+   "fin": 33.2,
+   "corte": false
+  },
+  {
+   "texto": "llamó",
+   "inicio": 33.2,
+   "fin": 33.85,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.86,
+   "fin": 34.06,
+   "corte": false
+  },
+  {
+   "texto": "atención.",
+   "inicio": 34.06,
+   "fin": 34.58,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 34.81,
+   "fin": 35.06,
+   "corte": false
+  },
+  {
+   "texto": "aceptaron,",
+   "inicio": 35.06,
+   "fin": 35.6,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 35.6,
+   "fin": 35.75,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.75,
+   "fin": 35.94,
+   "corte": false
+  },
+  {
+   "texto": "resto",
+   "inicio": 35.94,
+   "fin": 36.29,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 36.29,
+   "fin": 36.74,
+   "corte": false
+  },
+  {
+   "texto": "historia:",
+   "inicio": 36.74,
+   "fin": 37.23,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 37.23,
+   "fin": 37.48,
+   "corte": false
+  },
+  {
+   "texto": "Airbnb",
+   "inicio": 37.48,
+   "fin": 37.87,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 37.87,
+   "fin": 38.16,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 38.16,
+   "fin": 38.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.51,
+   "fin": 38.7,
+   "corte": false
+  },
+  {
+   "texto": "millones.",
+   "inicio": 38.71,
+   "fin": 39.2,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 39.53,
+   "fin": 39.66,
+   "corte": false
+  },
+  {
+   "texto": "veces,",
+   "inicio": 39.66,
+   "fin": 39.97,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 39.97,
+   "fin": 40.15,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.15,
+   "fin": 40.37,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 40.37,
+   "fin": 40.54,
+   "corte": false
+  },
+  {
+   "texto": "salva",
+   "inicio": 40.54,
+   "fin": 40.85,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 40.85,
+   "fin": 41.03,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 41.03,
+   "fin": 41.2,
+   "corte": false
+  },
+  {
+   "texto": "creatividad,",
+   "inicio": 41.2,
+   "fin": 41.99,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 41.99,
+   "fin": 42.16,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 42.16,
+   "fin": 42.34,
+   "corte": false
+  },
+  {
+   "texto": "plan.",
+   "inicio": 42.34,
+   "fin": 42.6,
+   "corte": true
+  },
+  {
+   "texto": "¿Has",
+   "inicio": 42.95,
+   "fin": 43.22,
+   "corte": false
+  },
+  {
+   "texto": "usado",
+   "inicio": 43.22,
+   "fin": 43.59,
+   "corte": false
+  },
+  {
+   "texto": "Airbnb",
+   "inicio": 43.59,
+   "fin": 44.01,
+   "corte": false
+  },
+  {
+   "texto": "alguna",
+   "inicio": 44.01,
+   "fin": 44.44,
+   "corte": false
+  },
+  {
+   "texto": "vez?",
+   "inicio": 44.44,
+   "fin": 44.7,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Airbnb sobrevivió gracias a unas cajas de cereales.",
+   "inicio": 0.0,
+   "fin": 3.22
+  },
+  {
+   "texto": "En 2008, sus fundadores alquilaban colchones de aire en su piso de San Francisco.",
+   "inicio": 3.45,
+   "fin": 7.91
+  },
+  {
+   "texto": "La empresa casi no tenía clientes, y ellos estaban llenos de deudas en sus tarjetas.",
+   "inicio": 8.18,
+   "fin": 12.99
+  },
+  {
+   "texto": "Ese año había elecciones en Estados Unidos.",
+   "inicio": 13.37,
+   "fin": 15.77
+  },
+  {
+   "texto": "Así que diseñaron unas cajas de cereales de edición limitada, inspiradas en los dos candidatos.",
+   "inicio": 15.97,
+   "fin": 21.23
+  },
+  {
+   "texto": "Las vendieron a 40 dólares cada una.",
+   "inicio": 21.43,
+   "fin": 23.74
+  },
+  {
+   "texto": "Con eso consiguieron unos 30.000 dólares, que les permitieron seguir adelante.",
+   "inicio": 24.15,
+   "fin": 28.37
+  },
+  {
+   "texto": "Y cuando se presentaron a una aceleradora de empresas, la caja de cereales llamó la atención.",
+   "inicio": 28.71,
+   "fin": 34.58
+  },
+  {
+   "texto": "Los aceptaron, y el resto es historia: hoy Airbnb vale miles de millones.",
+   "inicio": 34.81,
+   "fin": 39.2
+  },
+  {
+   "texto": "A veces, lo que te salva es la creatividad, no el plan.",
+   "inicio": 39.53,
+   "fin": 42.6
+  },
+  {
+   "texto": "¿Has usado Airbnb alguna vez?",
+   "inicio": 42.95,
+   "fin": 44.7
+  }
+ ],
+ "duracion": 44.83,
+ "voz": "narraciones/airbnb-cereal.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La salvaron",
+    "unos CEREALES"
+   ],
+   "resaltar": "CEREALES",
+   "img": {
+    "src": "ia/fd/caja-cereal.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "San Francisco,",
+   "valor": 2008,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "colchones de aire",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/colchon-aire.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/c-hombre-deudas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pocos clientes",
+   "sub": "y deudas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/k-votacion.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Año",
+   "sub": "de elecciones"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/caja-cereal.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cereales",
+   "sub": "de edición limitada"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Precio por caja",
+   "valor": 40,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/caja-cereal.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Lo que consiguieron",
+   "valor": 30000,
+   "decimales": 0,
+   "prefijo": "~",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/caja-cereal.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La caja",
+   "sub": "llamó la atención"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-cohete-sube.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Hoy vale",
+   "sub": "miles de millones"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/m-bombilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Creatividad",
+   "sub": "antes que el plan"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Has usado Airbnb?"
+  }
+ ]
+}

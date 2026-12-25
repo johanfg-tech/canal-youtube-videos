@@ -1,0 +1,925 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.17,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 0.17,
+   "fin": 0.34,
+   "corte": false
+  },
+  {
+   "texto": "Segunda",
+   "inicio": 0.34,
+   "fin": 0.71,
+   "corte": false
+  },
+  {
+   "texto": "Guerra",
+   "inicio": 0.71,
+   "fin": 1.05,
+   "corte": false
+  },
+  {
+   "texto": "Mundial,",
+   "inicio": 1.05,
+   "fin": 1.66,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.66,
+   "fin": 1.82,
+   "corte": false
+  },
+  {
+   "texto": "algunos",
+   "inicio": 1.82,
+   "fin": 2.2,
+   "corte": false
+  },
+  {
+   "texto": "campos",
+   "inicio": 2.2,
+   "fin": 2.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.54,
+   "fin": 2.7,
+   "corte": false
+  },
+  {
+   "texto": "prisioneros,",
+   "inicio": 2.7,
+   "fin": 3.53,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 3.53,
+   "fin": 3.69,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 3.69,
+   "fin": 4.16,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 4.16,
+   "fin": 4.41,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 4.41,
+   "fin": 4.62,
+   "corte": false
+  },
+  {
+   "texto": "cigarrillos.",
+   "inicio": 4.62,
+   "fin": 5.16,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 5.44,
+   "fin": 5.64,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 5.64,
+   "fin": 6.23,
+   "corte": false
+  },
+  {
+   "texto": "Richard",
+   "inicio": 6.24,
+   "fin": 6.68,
+   "corte": false
+  },
+  {
+   "texto": "Radford",
+   "inicio": 6.68,
+   "fin": 7.12,
+   "corte": false
+  },
+  {
+   "texto": "estuvo",
+   "inicio": 7.13,
+   "fin": 7.52,
+   "corte": false
+  },
+  {
+   "texto": "prisionero",
+   "inicio": 7.52,
+   "fin": 8.11,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 8.12,
+   "fin": 8.31,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 8.31,
+   "fin": 8.56,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.56,
+   "fin": 8.76,
+   "corte": false
+  },
+  {
+   "texto": "esos",
+   "inicio": 8.76,
+   "fin": 9.05,
+   "corte": false
+  },
+  {
+   "texto": "campos.",
+   "inicio": 9.06,
+   "fin": 9.45,
+   "corte": true
+  },
+  {
+   "texto": "Allí,",
+   "inicio": 9.91,
+   "fin": 10.18,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 10.18,
+   "fin": 10.58,
+   "corte": false
+  },
+  {
+   "texto": "presos",
+   "inicio": 10.58,
+   "fin": 10.94,
+   "corte": false
+  },
+  {
+   "texto": "recibían",
+   "inicio": 10.95,
+   "fin": 11.4,
+   "corte": false
+  },
+  {
+   "texto": "paquetes",
+   "inicio": 11.4,
+   "fin": 11.86,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 11.86,
+   "fin": 12.09,
+   "corte": false
+  },
+  {
+   "texto": "comida,",
+   "inicio": 12.09,
+   "fin": 12.45,
+   "corte": false
+  },
+  {
+   "texto": "chocolate,",
+   "inicio": 12.45,
+   "fin": 12.95,
+   "corte": false
+  },
+  {
+   "texto": "jabón",
+   "inicio": 12.95,
+   "fin": 13.27,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.27,
+   "fin": 13.41,
+   "corte": false
+  },
+  {
+   "texto": "cigarrillos.",
+   "inicio": 13.41,
+   "fin": 14.0,
+   "corte": true
+  },
+  {
+   "texto": "Pronto",
+   "inicio": 14.15,
+   "fin": 14.61,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 14.61,
+   "fin": 15.51,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 15.51,
+   "fin": 15.68,
+   "corte": false
+  },
+  {
+   "texto": "intercambiarlos",
+   "inicio": 15.68,
+   "fin": 16.67,
+   "corte": false
+  },
+  {
+   "texto": "entre",
+   "inicio": 16.68,
+   "fin": 17.08,
+   "corte": false
+  },
+  {
+   "texto": "ellos.",
+   "inicio": 17.08,
+   "fin": 17.49,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 17.88,
+   "fin": 18.01,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 18.01,
+   "fin": 18.23,
+   "corte": false
+  },
+  {
+   "texto": "cigarrillos",
+   "inicio": 18.23,
+   "fin": 18.8,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 18.8,
+   "fin": 18.97,
+   "corte": false
+  },
+  {
+   "texto": "convirtieron",
+   "inicio": 18.98,
+   "fin": 19.59,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 19.59,
+   "fin": 19.77,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.77,
+   "fin": 19.94,
+   "corte": false
+  },
+  {
+   "texto": "moneda:",
+   "inicio": 19.94,
+   "fin": 20.52,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 20.52,
+   "fin": 20.98,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 20.98,
+   "fin": 21.15,
+   "corte": false
+  },
+  {
+   "texto": "pagaba",
+   "inicio": 21.16,
+   "fin": 21.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 21.51,
+   "fin": 21.68,
+   "corte": false
+  },
+  {
+   "texto": "cigarrillos.",
+   "inicio": 21.68,
+   "fin": 22.26,
+   "corte": true
+  },
+  {
+   "texto": "Tenían",
+   "inicio": 22.47,
+   "fin": 22.84,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 22.84,
+   "fin": 23.03,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 23.03,
+   "fin": 23.26,
+   "corte": false
+  },
+  {
+   "texto": "necesita",
+   "inicio": 23.26,
+   "fin": 23.73,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 23.73,
+   "fin": 23.92,
+   "corte": false
+  },
+  {
+   "texto": "buen",
+   "inicio": 23.92,
+   "fin": 24.2,
+   "corte": false
+  },
+  {
+   "texto": "dinero:",
+   "inicio": 24.2,
+   "fin": 24.8,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 24.8,
+   "fin": 25.08,
+   "corte": false
+  },
+  {
+   "texto": "fáciles",
+   "inicio": 25.08,
+   "fin": 25.5,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.5,
+   "fin": 25.69,
+   "corte": false
+  },
+  {
+   "texto": "contar,",
+   "inicio": 25.69,
+   "fin": 26.06,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.06,
+   "fin": 26.25,
+   "corte": false
+  },
+  {
+   "texto": "llevar",
+   "inicio": 26.25,
+   "fin": 26.62,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 26.63,
+   "fin": 26.9,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.9,
+   "fin": 27.09,
+   "corte": false
+  },
+  {
+   "texto": "dividir.",
+   "inicio": 27.09,
+   "fin": 27.51,
+   "corte": true
+  },
+  {
+   "texto": "Hasta",
+   "inicio": 27.8,
+   "fin": 28.19,
+   "corte": false
+  },
+  {
+   "texto": "aparecieron",
+   "inicio": 28.19,
+   "fin": 28.92,
+   "corte": false
+  },
+  {
+   "texto": "precios,",
+   "inicio": 28.92,
+   "fin": 29.42,
+   "corte": false
+  },
+  {
+   "texto": "ofertas",
+   "inicio": 29.42,
+   "fin": 29.92,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.92,
+   "fin": 30.09,
+   "corte": false
+  },
+  {
+   "texto": "comerciantes.",
+   "inicio": 30.09,
+   "fin": 30.87,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 31.13,
+   "fin": 31.52,
+   "corte": false
+  },
+  {
+   "texto": "llegaban",
+   "inicio": 31.52,
+   "fin": 32.0,
+   "corte": false
+  },
+  {
+   "texto": "paquetes",
+   "inicio": 32.01,
+   "fin": 32.49,
+   "corte": false
+  },
+  {
+   "texto": "nuevos,",
+   "inicio": 32.49,
+   "fin": 32.88,
+   "corte": false
+  },
+  {
+   "texto": "sobraban",
+   "inicio": 32.88,
+   "fin": 33.36,
+   "corte": false
+  },
+  {
+   "texto": "cigarrillos",
+   "inicio": 33.36,
+   "fin": 33.99,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 33.99,
+   "fin": 34.14,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 34.14,
+   "fin": 34.38,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 34.38,
+   "fin": 34.81,
+   "corte": false
+  },
+  {
+   "texto": "subían:",
+   "inicio": 34.82,
+   "fin": 35.43,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 35.43,
+   "fin": 35.77,
+   "corte": false
+  },
+  {
+   "texto": "inflación.",
+   "inicio": 35.77,
+   "fin": 36.3,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 36.56,
+   "fin": 36.69,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 36.69,
+   "fin": 36.87,
+   "corte": false
+  },
+  {
+   "texto": "escaseaban,",
+   "inicio": 36.87,
+   "fin": 37.4,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 37.4,
+   "fin": 37.81,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 37.81,
+   "fin": 38.21,
+   "corte": false
+  },
+  {
+   "texto": "bajaban.",
+   "inicio": 38.21,
+   "fin": 38.61,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 38.92,
+   "fin": 39.16,
+   "corte": false
+  },
+  {
+   "texto": "1945,",
+   "inicio": 39.16,
+   "fin": 39.85,
+   "corte": false
+  },
+  {
+   "texto": "Radford",
+   "inicio": 39.85,
+   "fin": 40.38,
+   "corte": false
+  },
+  {
+   "texto": "publicó",
+   "inicio": 40.38,
+   "fin": 40.9,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 40.9,
+   "fin": 41.13,
+   "corte": false
+  },
+  {
+   "texto": "famoso",
+   "inicio": 41.13,
+   "fin": 41.6,
+   "corte": false
+  },
+  {
+   "texto": "artículo",
+   "inicio": 41.6,
+   "fin": 42.18,
+   "corte": false
+  },
+  {
+   "texto": "contando",
+   "inicio": 42.18,
+   "fin": 42.76,
+   "corte": false
+  },
+  {
+   "texto": "cómo",
+   "inicio": 42.76,
+   "fin": 43.11,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 43.11,
+   "fin": 43.67,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 43.67,
+   "fin": 43.96,
+   "corte": false
+  },
+  {
+   "texto": "economía",
+   "inicio": 43.96,
+   "fin": 44.54,
+   "corte": false
+  },
+  {
+   "texto": "desde",
+   "inicio": 44.54,
+   "fin": 44.95,
+   "corte": false
+  },
+  {
+   "texto": "cero.",
+   "inicio": 44.95,
+   "fin": 45.29,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 45.58,
+   "fin": 45.91,
+   "corte": false
+  },
+  {
+   "texto": "crees",
+   "inicio": 45.91,
+   "fin": 46.2,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 46.2,
+   "fin": 46.41,
+   "corte": false
+  },
+  {
+   "texto": "usaríamos",
+   "inicio": 46.41,
+   "fin": 46.87,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 46.87,
+   "fin": 47.12,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 47.12,
+   "fin": 47.45,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 47.45,
+   "fin": 47.62,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 47.62,
+   "fin": 47.78,
+   "corte": false
+  },
+  {
+   "texto": "existieran",
+   "inicio": 47.79,
+   "fin": 48.29,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 48.29,
+   "fin": 48.49,
+   "corte": false
+  },
+  {
+   "texto": "billetes?",
+   "inicio": 48.49,
+   "fin": 48.91,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En la Segunda Guerra Mundial, en algunos campos de prisioneros, el dinero eran los cigarrillos.",
+   "inicio": 0.0,
+   "fin": 5.16
+  },
+  {
+   "texto": "El economista Richard Radford estuvo prisionero en uno de esos campos.",
+   "inicio": 5.44,
+   "fin": 9.45
+  },
+  {
+   "texto": "Allí, los presos recibían paquetes con comida, chocolate, jabón y cigarrillos.",
+   "inicio": 9.91,
+   "fin": 14.0
+  },
+  {
+   "texto": "Pronto empezaron a intercambiarlos entre ellos.",
+   "inicio": 14.15,
+   "fin": 17.49
+  },
+  {
+   "texto": "Y los cigarrillos se convirtieron en la moneda: todo se pagaba en cigarrillos.",
+   "inicio": 17.88,
+   "fin": 22.26
+  },
+  {
+   "texto": "Tenían lo que necesita un buen dinero: eran fáciles de contar, de llevar y de dividir.",
+   "inicio": 22.47,
+   "fin": 27.51
+  },
+  {
+   "texto": "Hasta aparecieron precios, ofertas y comerciantes.",
+   "inicio": 27.8,
+   "fin": 30.87
+  },
+  {
+   "texto": "Cuando llegaban paquetes nuevos, sobraban cigarrillos y los precios subían: había inflación.",
+   "inicio": 31.13,
+   "fin": 36.3
+  },
+  {
+   "texto": "Y si escaseaban, los precios bajaban.",
+   "inicio": 36.56,
+   "fin": 38.61
+  },
+  {
+   "texto": "En 1945, Radford publicó un famoso artículo contando cómo nació una economía desde cero.",
+   "inicio": 38.92,
+   "fin": 45.29
+  },
+  {
+   "texto": "¿Qué crees que usaríamos como dinero si no existieran los billetes?",
+   "inicio": 45.58,
+   "fin": 48.91
+  }
+ ],
+ "duracion": 49.08,
+ "voz": "narraciones/cigarrillos-moneda.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "El dinero eran",
+    "CIGARRILLOS"
+   ],
+   "resaltar": "CIGARRILLOS",
+   "img": {
+    "src": "ia/fd/cigarrillos.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/a-escribiendo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Richard Radford",
+   "sub": "economista y prisionero"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/chocolate.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Paquetes",
+   "sub": "comida, chocolate, jabón"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/trueque.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Empiezan",
+   "sub": "a intercambiar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/cigarrillos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Todo se pagaba",
+   "sub": "en cigarrillos"
+  },
+  {
+   "tipo": "lista",
+   "frase": 5,
+   "titulo": "Un buen dinero",
+   "items": [
+    {
+     "texto": "Fácil de contar",
+     "img": "ia/fd/cigarrillos.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Fácil de llevar",
+     "img": "ia/fd/cigarrillos.png",
+     "en": 1.3
+    },
+    {
+     "texto": "Fácil de dividir",
+     "img": "ia/fd/cigarrillos.png",
+     "en": 2.3
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Precios",
+   "sub": "ofertas y comerciantes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/a-cohete-precios.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Llegan paquetes:",
+   "sub": "¡inflación!"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-flecha-roja-cae.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Escasean:",
+   "sub": "bajan los precios"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Radford publica en",
+   "valor": 1945,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "una economía desde cero",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué usaríamos sin billetes?"
+  }
+ ]
+}

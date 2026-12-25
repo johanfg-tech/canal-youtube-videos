@@ -1,0 +1,144 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Pagas",
+   "DOS veces"
+  ],
+  "resaltar": "DOS",
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/c-dos-caminos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Coste",
+  "sub": "de oportunidad"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/c-dos-caminos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo que dejas",
+  "sub": "al elegir otra cosa"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Un capricho al día",
+  "valor": 5,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/vaso-cafe.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Al año",
+  "valor": 1800,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/fajo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/etiqueta-precio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El precio",
+  "sub": "que ves"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo que podrías",
+  "sub": "haber hecho"
+ },
+ {
+  "tipo": "lista",
+  "frase": 7,
+  "titulo": "Con ese dinero…",
+  "items": [
+   {
+    "texto": "Un viaje",
+    "img": "ia/s16/maleta.png",
+    "enFrase": 7,
+    "mas": 0.2
+   },
+   {
+    "texto": "Fondo de emergencia",
+    "img": "ia/s16/caja-fuerte.png",
+    "enFrase": 7,
+    "mas": 1.2
+   },
+   {
+    "texto": "Una inversión",
+    "img": "ia/s16/c-planta-crece.png",
+    "enFrase": 7,
+    "mas": 2.4
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-balanza-duda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿A qué",
+  "sub": "renuncias?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-dos-caminos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Truco:",
+  "sub": "piensa en la alternativa"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿A qué renuncias tú?"
+ }
+]

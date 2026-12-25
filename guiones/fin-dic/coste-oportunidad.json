@@ -1,0 +1,912 @@
+{
+ "palabras": [
+  {
+   "texto": "Cada",
+   "inicio": 0.0,
+   "fin": 0.28,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 0.28,
+   "fin": 0.51,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.52,
+   "fin": 0.75,
+   "corte": false
+  },
+  {
+   "texto": "compras",
+   "inicio": 0.75,
+   "fin": 1.17,
+   "corte": false
+  },
+  {
+   "texto": "algo,",
+   "inicio": 1.17,
+   "fin": 1.59,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.59,
+   "fin": 1.78,
+   "corte": false
+  },
+  {
+   "texto": "realidad",
+   "inicio": 1.78,
+   "fin": 2.25,
+   "corte": false
+  },
+  {
+   "texto": "estás",
+   "inicio": 2.25,
+   "fin": 2.57,
+   "corte": false
+  },
+  {
+   "texto": "pagando",
+   "inicio": 2.58,
+   "fin": 3.0,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 3.0,
+   "fin": 3.23,
+   "corte": false
+  },
+  {
+   "texto": "veces.",
+   "inicio": 3.23,
+   "fin": 3.56,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 3.76,
+   "fin": 3.96,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 3.96,
+   "fin": 4.3,
+   "corte": false
+  },
+  {
+   "texto": "coste",
+   "inicio": 4.3,
+   "fin": 4.8,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.8,
+   "fin": 5.0,
+   "corte": false
+  },
+  {
+   "texto": "oportunidad.",
+   "inicio": 5.0,
+   "fin": 5.64,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 5.86,
+   "fin": 6.04,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 6.04,
+   "fin": 6.23,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 6.23,
+   "fin": 6.46,
+   "corte": false
+  },
+  {
+   "texto": "dejas",
+   "inicio": 6.46,
+   "fin": 6.79,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.79,
+   "fin": 6.98,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 6.98,
+   "fin": 7.3,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 7.3,
+   "fin": 7.53,
+   "corte": false
+  },
+  {
+   "texto": "elegir",
+   "inicio": 7.54,
+   "fin": 7.91,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 7.91,
+   "fin": 8.19,
+   "corte": false
+  },
+  {
+   "texto": "cosa.",
+   "inicio": 8.19,
+   "fin": 8.47,
+   "corte": true
+  },
+  {
+   "texto": "Imagina",
+   "inicio": 8.7,
+   "fin": 9.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 9.13,
+   "fin": 9.37,
+   "corte": false
+  },
+  {
+   "texto": "gastas",
+   "inicio": 9.37,
+   "fin": 9.75,
+   "corte": false
+  },
+  {
+   "texto": "5",
+   "inicio": 9.75,
+   "fin": 10.18,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 10.19,
+   "fin": 10.62,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 10.62,
+   "fin": 10.81,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 10.81,
+   "fin": 11.05,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 11.05,
+   "fin": 11.24,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 11.24,
+   "fin": 11.53,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.53,
+   "fin": 11.77,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 11.77,
+   "fin": 11.96,
+   "corte": false
+  },
+  {
+   "texto": "necesitas.",
+   "inicio": 11.96,
+   "fin": 12.49,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 12.68,
+   "fin": 12.91,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 12.92,
+   "fin": 13.21,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 13.21,
+   "fin": 13.51,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 13.51,
+   "fin": 13.86,
+   "corte": false
+  },
+  {
+   "texto": "1.800",
+   "inicio": 13.87,
+   "fin": 14.58,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 14.58,
+   "fin": 15.11,
+   "corte": true
+  },
+  {
+   "texto": "Ese",
+   "inicio": 15.32,
+   "fin": 15.54,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 15.54,
+   "fin": 15.72,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 15.72,
+   "fin": 15.89,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 15.89,
+   "fin": 16.24,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.24,
+   "fin": 16.46,
+   "corte": false
+  },
+  {
+   "texto": "ves.",
+   "inicio": 16.46,
+   "fin": 16.68,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 17.07,
+   "fin": 17.31,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.32,
+   "fin": 17.48,
+   "corte": false
+  },
+  {
+   "texto": "coste",
+   "inicio": 17.48,
+   "fin": 17.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.77,
+   "fin": 17.94,
+   "corte": false
+  },
+  {
+   "texto": "oportunidad",
+   "inicio": 17.94,
+   "fin": 18.47,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 18.48,
+   "fin": 18.64,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 18.64,
+   "fin": 19.08,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 19.08,
+   "fin": 19.24,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 19.25,
+   "fin": 19.45,
+   "corte": false
+  },
+  {
+   "texto": "podrías",
+   "inicio": 19.45,
+   "fin": 19.82,
+   "corte": false
+  },
+  {
+   "texto": "haber",
+   "inicio": 19.82,
+   "fin": 20.11,
+   "corte": false
+  },
+  {
+   "texto": "hecho",
+   "inicio": 20.11,
+   "fin": 20.4,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 20.4,
+   "fin": 20.61,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 20.61,
+   "fin": 20.82,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 20.82,
+   "fin": 21.39,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 21.53,
+   "fin": 21.72,
+   "corte": false
+  },
+  {
+   "texto": "viaje,",
+   "inicio": 21.73,
+   "fin": 22.06,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 22.06,
+   "fin": 22.26,
+   "corte": false
+  },
+  {
+   "texto": "fondo",
+   "inicio": 22.26,
+   "fin": 22.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.6,
+   "fin": 22.79,
+   "corte": false
+  },
+  {
+   "texto": "emergencia,",
+   "inicio": 22.79,
+   "fin": 23.37,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 23.37,
+   "fin": 23.51,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 23.51,
+   "fin": 23.75,
+   "corte": false
+  },
+  {
+   "texto": "inversión",
+   "inicio": 23.76,
+   "fin": 24.29,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.29,
+   "fin": 24.53,
+   "corte": false
+  },
+  {
+   "texto": "crece",
+   "inicio": 24.53,
+   "fin": 24.87,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 24.87,
+   "fin": 25.11,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 25.11,
+   "fin": 25.35,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 25.35,
+   "fin": 25.64,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 25.86,
+   "fin": 26.1,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 26.1,
+   "fin": 26.33,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 26.33,
+   "fin": 26.57,
+   "corte": false
+  },
+  {
+   "texto": "economistas",
+   "inicio": 26.57,
+   "fin": 27.18,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 27.18,
+   "fin": 27.36,
+   "corte": false
+  },
+  {
+   "texto": "preguntan",
+   "inicio": 27.37,
+   "fin": 27.88,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 27.88,
+   "fin": 28.26,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 28.26,
+   "fin": 28.63,
+   "corte": false
+  },
+  {
+   "texto": "algo,",
+   "inicio": 28.63,
+   "fin": 29.07,
+   "corte": false
+  },
+  {
+   "texto": "sino",
+   "inicio": 29.07,
+   "fin": 29.35,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 29.35,
+   "fin": 29.49,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 29.49,
+   "fin": 29.88,
+   "corte": false
+  },
+  {
+   "texto": "renuncias",
+   "inicio": 29.88,
+   "fin": 30.39,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 30.39,
+   "fin": 30.63,
+   "corte": false
+  },
+  {
+   "texto": "tenerlo.",
+   "inicio": 30.63,
+   "fin": 31.05,
+   "corte": true
+  },
+  {
+   "texto": "Truco:",
+   "inicio": 31.62,
+   "fin": 31.93,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 31.93,
+   "fin": 32.49,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.49,
+   "fin": 32.66,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 32.67,
+   "fin": 32.89,
+   "corte": false
+  },
+  {
+   "texto": "compra",
+   "inicio": 32.89,
+   "fin": 33.24,
+   "corte": false
+  },
+  {
+   "texto": "grande,",
+   "inicio": 33.24,
+   "fin": 33.59,
+   "corte": false
+  },
+  {
+   "texto": "piensa",
+   "inicio": 33.59,
+   "fin": 34.12,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 34.12,
+   "fin": 34.3,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 34.3,
+   "fin": 34.56,
+   "corte": false
+  },
+  {
+   "texto": "cosa",
+   "inicio": 34.56,
+   "fin": 34.83,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.83,
+   "fin": 35.05,
+   "corte": false
+  },
+  {
+   "texto": "podrías",
+   "inicio": 35.05,
+   "fin": 35.45,
+   "corte": false
+  },
+  {
+   "texto": "hacer",
+   "inicio": 35.45,
+   "fin": 35.76,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 35.76,
+   "fin": 35.98,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 35.98,
+   "fin": 36.2,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 36.2,
+   "fin": 36.51,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 36.51,
+   "fin": 36.86,
+   "corte": true
+  },
+  {
+   "texto": "¿A",
+   "inicio": 37.14,
+   "fin": 37.28,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 37.28,
+   "fin": 37.51,
+   "corte": false
+  },
+  {
+   "texto": "renuncias",
+   "inicio": 37.51,
+   "fin": 38.01,
+   "corte": false
+  },
+  {
+   "texto": "tú",
+   "inicio": 38.01,
+   "fin": 38.2,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 38.2,
+   "fin": 38.43,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 38.43,
+   "fin": 38.66,
+   "corte": false
+  },
+  {
+   "texto": "caprichos?",
+   "inicio": 38.66,
+   "fin": 39.17,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Cada vez que compras algo, en realidad estás pagando dos veces.",
+   "inicio": 0.0,
+   "fin": 3.56
+  },
+  {
+   "texto": "Se llama coste de oportunidad.",
+   "inicio": 3.76,
+   "fin": 5.64
+  },
+  {
+   "texto": "Es lo que dejas de tener por elegir otra cosa.",
+   "inicio": 5.86,
+   "fin": 8.47
+  },
+  {
+   "texto": "Imagina que gastas 5 dólares al día en algo que no necesitas.",
+   "inicio": 8.7,
+   "fin": 12.49
+  },
+  {
+   "texto": "Al año son unos 1.800 dólares.",
+   "inicio": 12.68,
+   "fin": 15.11
+  },
+  {
+   "texto": "Ese es el precio que ves.",
+   "inicio": 15.32,
+   "fin": 16.68
+  },
+  {
+   "texto": "Pero el coste de oportunidad es todo lo que podrías haber hecho con ese dinero.",
+   "inicio": 17.07,
+   "fin": 21.39
+  },
+  {
+   "texto": "Un viaje, un fondo de emergencia, o una inversión que crece con los años.",
+   "inicio": 21.53,
+   "fin": 25.64
+  },
+  {
+   "texto": "Por eso los economistas no preguntan cuánto cuesta algo, sino a qué renuncias por tenerlo.",
+   "inicio": 25.86,
+   "fin": 31.05
+  },
+  {
+   "texto": "Truco: antes de una compra grande, piensa en otra cosa que podrías hacer con ese mismo dinero.",
+   "inicio": 31.62,
+   "fin": 36.86
+  },
+  {
+   "texto": "¿A qué renuncias tú por tus caprichos?",
+   "inicio": 37.14,
+   "fin": 39.17
+  }
+ ],
+ "duracion": 39.31,
+ "voz": "narraciones/coste-oportunidad.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Pagas",
+    "DOS veces"
+   ],
+   "resaltar": "DOS",
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/c-dos-caminos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Coste",
+   "sub": "de oportunidad"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/c-dos-caminos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo que dejas",
+   "sub": "al elegir otra cosa"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Un capricho al día",
+   "valor": 5,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/vaso-cafe.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Al año",
+   "valor": 1800,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/etiqueta-precio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El precio",
+   "sub": "que ves"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo que podrías",
+   "sub": "haber hecho"
+  },
+  {
+   "tipo": "lista",
+   "frase": 7,
+   "titulo": "Con ese dinero…",
+   "items": [
+    {
+     "texto": "Un viaje",
+     "img": "ia/s16/maleta.png",
+     "en": 0.2
+    },
+    {
+     "texto": "Fondo de emergencia",
+     "img": "ia/s16/caja-fuerte.png",
+     "en": 1.2
+    },
+    {
+     "texto": "Una inversión",
+     "img": "ia/s16/c-planta-crece.png",
+     "en": 2.4
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-balanza-duda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿A qué",
+   "sub": "renuncias?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-dos-caminos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Truco:",
+   "sub": "piensa en la alternativa"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿A qué renuncias tú?"
+  }
+ ]
+}

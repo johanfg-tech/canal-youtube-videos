@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "La moneda",
+   "más VALIOSA"
+  ],
+  "resaltar": "VALIOSA",
+  "img": {
+   "src": "ia/fd/moneda-oro-arabe.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/moneda-oro-arabe.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El dinar",
+  "sub": "kuwaití"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "1 dinar kuwaití",
+  "valor": 3,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/moneda-oro-arabe.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Dinar de Baréin",
+  "valor": 2.5,
+  "decimales": 1,
+  "prefijo": "+",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/moneda-oro-arabe.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/moneda-oro-arabe.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Muy cerca:",
+  "sub": "el rial de Omán"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/torre-petroleo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Países pequeños",
+  "sub": "con mucho petróleo"
+ },
+ {
+  "tipo": "lista",
+  "frase": 6,
+  "titulo": "Detrás…",
+  "items": [
+   {
+    "texto": "Dinar jordano",
+    "img": "ia/s16/monedas.png",
+    "enFrase": 6,
+    "mas": 0.2
+   },
+   {
+    "texto": "Libra esterlina",
+    "img": "ia/fd/banco-inglaterra.png",
+    "enFrase": 6,
+    "mas": 1.5
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Más valor",
+  "sub": "= más rico?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/billete-1.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Solo dice",
+  "sub": "cuántas por un dólar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/billete-100.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El dólar",
+  "sub": "la más usada"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuánto vale la tuya?"
+ }
+]

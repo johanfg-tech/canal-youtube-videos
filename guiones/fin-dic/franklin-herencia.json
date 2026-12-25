@@ -1,0 +1,957 @@
+{
+ "palabras": [
+  {
+   "texto": "Benjamin",
+   "inicio": 0.0,
+   "fin": 0.52,
+   "corte": false
+  },
+  {
+   "texto": "Franklin",
+   "inicio": 0.52,
+   "fin": 1.04,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 1.04,
+   "fin": 1.35,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 1.35,
+   "fin": 1.61,
+   "corte": false
+  },
+  {
+   "texto": "herencia",
+   "inicio": 1.61,
+   "fin": 2.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.13,
+   "fin": 2.39,
+   "corte": false
+  },
+  {
+   "texto": "tardaría",
+   "inicio": 2.39,
+   "fin": 2.91,
+   "corte": false
+  },
+  {
+   "texto": "200",
+   "inicio": 2.91,
+   "fin": 3.48,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 3.48,
+   "fin": 3.79,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.79,
+   "fin": 4.0,
+   "corte": false
+  },
+  {
+   "texto": "cobrarse.",
+   "inicio": 4.0,
+   "fin": 4.52,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 5.0,
+   "fin": 5.19,
+   "corte": false
+  },
+  {
+   "texto": "morir",
+   "inicio": 5.19,
+   "fin": 5.53,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.53,
+   "fin": 5.72,
+   "corte": false
+  },
+  {
+   "texto": "1790,",
+   "inicio": 5.72,
+   "fin": 6.3,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 6.3,
+   "fin": 6.59,
+   "corte": false
+  },
+  {
+   "texto": "1.000",
+   "inicio": 6.59,
+   "fin": 7.17,
+   "corte": false
+  },
+  {
+   "texto": "libras",
+   "inicio": 7.17,
+   "fin": 7.55,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 7.55,
+   "fin": 7.7,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 7.7,
+   "fin": 7.89,
+   "corte": false
+  },
+  {
+   "texto": "ciudad",
+   "inicio": 7.89,
+   "fin": 8.27,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.28,
+   "fin": 8.47,
+   "corte": false
+  },
+  {
+   "texto": "Boston",
+   "inicio": 8.47,
+   "fin": 8.85,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 8.85,
+   "fin": 9.0,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 9.0,
+   "fin": 9.33,
+   "corte": false
+  },
+  {
+   "texto": "1.000",
+   "inicio": 9.34,
+   "fin": 9.91,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 9.91,
+   "fin": 10.06,
+   "corte": false
+  },
+  {
+   "texto": "Filadelfia.",
+   "inicio": 10.06,
+   "fin": 10.63,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 11.09,
+   "fin": 11.38,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 11.38,
+   "fin": 11.62,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 11.62,
+   "fin": 11.86,
+   "corte": false
+  },
+  {
+   "texto": "condición:",
+   "inicio": 11.86,
+   "fin": 12.77,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 12.77,
+   "fin": 12.96,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 12.96,
+   "fin": 13.15,
+   "corte": false
+  },
+  {
+   "texto": "podían",
+   "inicio": 13.15,
+   "fin": 13.54,
+   "corte": false
+  },
+  {
+   "texto": "gastar",
+   "inicio": 13.54,
+   "fin": 13.92,
+   "corte": false
+  },
+  {
+   "texto": "enseguida.",
+   "inicio": 13.92,
+   "fin": 14.45,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 14.93,
+   "fin": 15.13,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 15.13,
+   "fin": 15.53,
+   "corte": false
+  },
+  {
+   "texto": "debía",
+   "inicio": 15.53,
+   "fin": 15.88,
+   "corte": false
+  },
+  {
+   "texto": "prestarse",
+   "inicio": 15.88,
+   "fin": 16.43,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 16.43,
+   "fin": 16.58,
+   "corte": false
+  },
+  {
+   "texto": "jóvenes",
+   "inicio": 16.58,
+   "fin": 17.02,
+   "corte": false
+  },
+  {
+   "texto": "artesanos,",
+   "inicio": 17.03,
+   "fin": 17.84,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.84,
+   "fin": 17.99,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 17.99,
+   "fin": 18.24,
+   "corte": false
+  },
+  {
+   "texto": "intereses",
+   "inicio": 18.24,
+   "fin": 18.78,
+   "corte": false
+  },
+  {
+   "texto": "irían",
+   "inicio": 18.79,
+   "fin": 19.13,
+   "corte": false
+  },
+  {
+   "texto": "sumándose.",
+   "inicio": 19.13,
+   "fin": 19.68,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 20.25,
+   "fin": 20.37,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 20.37,
+   "fin": 20.57,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 20.57,
+   "fin": 21.01,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 21.01,
+   "fin": 21.42,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 21.42,
+   "fin": 21.62,
+   "corte": false
+  },
+  {
+   "texto": "ciudades",
+   "inicio": 21.62,
+   "fin": 22.02,
+   "corte": false
+  },
+  {
+   "texto": "podrían",
+   "inicio": 22.02,
+   "fin": 22.38,
+   "corte": false
+  },
+  {
+   "texto": "usar",
+   "inicio": 22.39,
+   "fin": 22.63,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 22.63,
+   "fin": 22.83,
+   "corte": false
+  },
+  {
+   "texto": "parte.",
+   "inicio": 22.83,
+   "fin": 23.11,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 23.5,
+   "fin": 23.69,
+   "corte": false
+  },
+  {
+   "texto": "resto",
+   "inicio": 23.69,
+   "fin": 24.01,
+   "corte": false
+  },
+  {
+   "texto": "tendría",
+   "inicio": 24.01,
+   "fin": 24.58,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.59,
+   "fin": 24.82,
+   "corte": false
+  },
+  {
+   "texto": "esperar",
+   "inicio": 24.82,
+   "fin": 25.36,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 25.36,
+   "fin": 25.69,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 25.69,
+   "fin": 26.2,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 26.2,
+   "fin": 26.48,
+   "corte": true
+  },
+  {
+   "texto": "Franklin",
+   "inicio": 26.95,
+   "fin": 27.46,
+   "corte": false
+  },
+  {
+   "texto": "calculó",
+   "inicio": 27.46,
+   "fin": 27.91,
+   "corte": false
+  },
+  {
+   "texto": "que,",
+   "inicio": 27.92,
+   "fin": 28.17,
+   "corte": false
+  },
+  {
+   "texto": "gracias",
+   "inicio": 28.17,
+   "fin": 28.63,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 28.63,
+   "fin": 28.83,
+   "corte": false
+  },
+  {
+   "texto": "interés",
+   "inicio": 28.83,
+   "fin": 29.29,
+   "corte": false
+  },
+  {
+   "texto": "compuesto,",
+   "inicio": 29.29,
+   "fin": 29.99,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.99,
+   "fin": 30.19,
+   "corte": false
+  },
+  {
+   "texto": "convertiría",
+   "inicio": 30.19,
+   "fin": 30.85,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.85,
+   "fin": 31.06,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 31.06,
+   "fin": 31.31,
+   "corte": false
+  },
+  {
+   "texto": "fortuna.",
+   "inicio": 31.31,
+   "fin": 31.91,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 32.4,
+   "fin": 32.64,
+   "corte": false
+  },
+  {
+   "texto": "1990,",
+   "inicio": 32.64,
+   "fin": 33.36,
+   "corte": false
+  },
+  {
+   "texto": "doscientos",
+   "inicio": 33.36,
+   "fin": 34.21,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 34.21,
+   "fin": 34.57,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 34.57,
+   "fin": 35.11,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 35.11,
+   "fin": 35.76,
+   "corte": false
+  },
+  {
+   "texto": "fondos",
+   "inicio": 35.76,
+   "fin": 36.24,
+   "corte": false
+  },
+  {
+   "texto": "sumaban",
+   "inicio": 36.24,
+   "fin": 36.78,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 36.78,
+   "fin": 37.13,
+   "corte": false
+  },
+  {
+   "texto": "6,5",
+   "inicio": 37.14,
+   "fin": 37.73,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 37.73,
+   "fin": 38.33,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.33,
+   "fin": 38.57,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 38.57,
+   "fin": 39.11,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 39.51,
+   "fin": 39.73,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 39.73,
+   "fin": 40.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.04,
+   "fin": 40.22,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 40.22,
+   "fin": 40.39,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.39,
+   "fin": 40.61,
+   "corte": false
+  },
+  {
+   "texto": "Franklin",
+   "inicio": 40.61,
+   "fin": 41.06,
+   "corte": false
+  },
+  {
+   "texto": "esperaba,",
+   "inicio": 41.06,
+   "fin": 41.67,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 41.67,
+   "fin": 42.03,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 42.03,
+   "fin": 42.2,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 42.2,
+   "fin": 42.6,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 42.6,
+   "fin": 42.78,
+   "corte": false
+  },
+  {
+   "texto": "gestionó",
+   "inicio": 42.78,
+   "fin": 43.22,
+   "corte": false
+  },
+  {
+   "texto": "bien,",
+   "inicio": 43.22,
+   "fin": 43.87,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 43.87,
+   "fin": 44.13,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 44.14,
+   "fin": 44.31,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 44.31,
+   "fin": 44.58,
+   "corte": false
+  },
+  {
+   "texto": "funcionó.",
+   "inicio": 44.58,
+   "fin": 45.02,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 45.42,
+   "fin": 45.63,
+   "corte": false
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 45.63,
+   "fin": 46.03,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 46.03,
+   "fin": 46.36,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 46.36,
+   "fin": 46.57,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 46.57,
+   "fin": 46.92,
+   "corte": false
+  },
+  {
+   "texto": "amigo",
+   "inicio": 46.92,
+   "fin": 47.28,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 47.28,
+   "fin": 47.53,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 47.53,
+   "fin": 47.94,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 48.47,
+   "fin": 48.65,
+   "corte": false
+  },
+  {
+   "texto": "dejarías",
+   "inicio": 48.65,
+   "fin": 49.11,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 49.11,
+   "fin": 49.3,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 49.3,
+   "fin": 49.66,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 49.66,
+   "fin": 49.94,
+   "corte": false
+  },
+  {
+   "texto": "dentro",
+   "inicio": 49.94,
+   "fin": 50.31,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 50.31,
+   "fin": 50.49,
+   "corte": false
+  },
+  {
+   "texto": "200",
+   "inicio": 50.49,
+   "fin": 50.99,
+   "corte": false
+  },
+  {
+   "texto": "años?",
+   "inicio": 51.0,
+   "fin": 51.27,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Benjamin Franklin dejó una herencia que tardaría 200 años en cobrarse.",
+   "inicio": 0.0,
+   "fin": 4.52
+  },
+  {
+   "texto": "Al morir en 1790, dejó 1.000 libras a la ciudad de Boston y otras 1.000 a Filadelfia.",
+   "inicio": 5.0,
+   "fin": 10.63
+  },
+  {
+   "texto": "Pero con una condición: no se podían gastar enseguida.",
+   "inicio": 11.09,
+   "fin": 14.45
+  },
+  {
+   "texto": "El dinero debía prestarse a jóvenes artesanos, y los intereses irían sumándose.",
+   "inicio": 14.93,
+   "fin": 19.68
+  },
+  {
+   "texto": "A los 100 años, las ciudades podrían usar una parte.",
+   "inicio": 20.25,
+   "fin": 23.11
+  },
+  {
+   "texto": "El resto tendría que esperar otros 100 años.",
+   "inicio": 23.5,
+   "fin": 26.48
+  },
+  {
+   "texto": "Franklin calculó que, gracias al interés compuesto, se convertiría en una fortuna.",
+   "inicio": 26.95,
+   "fin": 31.91
+  },
+  {
+   "texto": "En 1990, doscientos años después, los fondos sumaban unos 6,5 millones de dólares.",
+   "inicio": 32.4,
+   "fin": 39.11
+  },
+  {
+   "texto": "Fue menos de lo que Franklin esperaba, porque no siempre se gestionó bien, pero la idea funcionó.",
+   "inicio": 39.51,
+   "fin": 45.02
+  },
+  {
+   "texto": "El tiempo es el mejor amigo del dinero.",
+   "inicio": 45.42,
+   "fin": 47.94
+  },
+  {
+   "texto": "¿Tú dejarías un dinero para dentro de 200 años?",
+   "inicio": 48.47,
+   "fin": 51.27
+  }
+ ],
+ "duracion": 51.41,
+ "voz": "narraciones/franklin-herencia.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Una herencia",
+    "a 200 AÑOS"
+   ],
+   "resaltar": "AÑOS",
+   "img": {
+    "src": "ia/fd/anciano-franklin.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 1,
+   "titulo": "Al morir en 1790",
+   "a": {
+    "etiqueta": "Boston",
+    "valor": "1.000 £",
+    "altura": 0.5,
+    "color": "#4da3ff",
+    "img": "ia/s16/m-boston-antiguo.png"
+   },
+   "b": {
+    "etiqueta": "Filadelfia",
+    "valor": "1.000 £",
+    "altura": 0.5,
+    "color": "#4da3ff",
+    "img": "ia/s16/casitas.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/pergamino.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Condición:",
+   "sub": "no gastarlo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/artesano-joven.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Préstamos",
+   "sub": "a jóvenes artesanos"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "A los",
+   "valor": 100,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " años",
+   "etiqueta": "años, usar una parte",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/reloj-arena.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/reloj-arena.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El resto",
+   "sub": "otros 100 años"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Interés",
+   "sub": "compuesto"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "En 1990 los fondos sumaban",
+   "valor": 6.5,
+   "decimales": 1,
+   "prefijo": "~",
+   "sufijo": " M$",
+   "etiqueta": "millones de dólares",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/billetes-montana.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/anciano-franklin.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Menos de lo esperado…",
+   "sub": "pero funcionó"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-planta-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El tiempo",
+   "sub": "mejor amigo del dinero"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Dejarías dinero a 200 años?"
+  }
+ ]
+}

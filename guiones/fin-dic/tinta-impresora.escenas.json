@@ -1,0 +1,144 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Más cara",
+   "que el PERFUME"
+  ],
+  "resaltar": "PERFUME",
+  "img": {
+   "src": "ia/fd/cartucho-tinta.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 1,
+  "titulo": "Por litro",
+  "a": {
+   "etiqueta": "Perfume",
+   "valor": "caro",
+   "altura": 0.55,
+   "color": "#ffd23f",
+   "img": "ia/fd/frasco-perfume.png"
+  },
+  "b": {
+   "etiqueta": "Tinta",
+   "valor": "aún más",
+   "altura": 0.85,
+   "color": "#ff5d5d",
+   "img": "ia/fd/cartucho-tinta.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Por",
+  "sub": "qué?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/impresora.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Impresora barata",
+  "sub": "casi sin ganar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/cartucho-tinta.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El negocio:",
+  "sub": "los cartuchos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/chip.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un chip",
+  "sub": "rechaza otras marcas"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 6,
+  "titulo": "El mismo modelo",
+  "a": {
+   "etiqueta": "Maquinilla",
+   "valor": "barata",
+   "altura": 0.3,
+   "color": "#2ee59d",
+   "img": "ia/fd/maquinilla.png"
+  },
+  "b": {
+   "etiqueta": "Cuchillas",
+   "valor": "caras",
+   "altura": 0.8,
+   "color": "#ff5d5d",
+   "img": "ia/fd/cuchillas.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Mira el coste",
+  "sub": "por página"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 8,
+  "titulo": "A largo plazo",
+  "a": {
+   "etiqueta": "Cartuchos",
+   "valor": "más caro",
+   "altura": 0.8,
+   "color": "#ff5d5d",
+   "img": "ia/fd/cartucho-tinta.png"
+  },
+  "b": {
+   "etiqueta": "Depósito",
+   "valor": "más barato",
+   "altura": 0.35,
+   "color": "#2ee59d",
+   "img": "ia/fd/impresora.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo barato",
+  "sub": "sale caro"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuánto gastas en tinta?"
+ }
+]

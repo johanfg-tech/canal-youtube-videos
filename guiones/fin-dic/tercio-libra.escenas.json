@@ -1,0 +1,136 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Fracasó por",
+   "las MATEMÁTICAS"
+  ],
+  "resaltar": "MATEMÁTICAS",
+  "img": {
+   "src": "ia/fd/hamburguesa-grande.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/hamburguesa-pequena.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "A&W contra",
+  "sub": "el cuarto de libra"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 2,
+  "titulo": "Mismo precio",
+  "a": {
+   "etiqueta": "Cuarto",
+   "valor": "1/4 lb",
+   "altura": 0.45,
+   "color": "#ff5d5d",
+   "img": "ia/fd/hamburguesa-pequena.png"
+  },
+  "b": {
+   "etiqueta": "Tercio",
+   "valor": "1/3 lb",
+   "altura": 0.6,
+   "color": "#2ee59d",
+   "img": "ia/fd/hamburguesa-grande.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/k-pulgar-arriba.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En las catas",
+  "sub": "gustaba más"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/g-tienda-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pero casi nadie",
+  "sub": "la compraba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/m-lupa-letra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Alfred Taubman",
+  "sub": "encarga un estudio"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/k-hombre-sorpresa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Un tercio",
+  "sub": "es menos que un cuarto»"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 7,
+  "titulo": "Lo que veían",
+  "a": {
+   "etiqueta": "1/3",
+   "valor": "3",
+   "altura": 0.4,
+   "color": "#ff5d5d",
+   "img": "ia/fd/hamburguesa-pequena.png"
+  },
+  "b": {
+   "etiqueta": "1/4",
+   "valor": "4",
+   "altura": 0.6,
+   "color": "#2ee59d",
+   "img": "ia/fd/hamburguesa-grande.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/g-hombre-enfadado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Me cobran igual",
+  "sub": "por menos carne»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si no lo entienden",
+  "sub": "no lo compran"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Un tercio o un cuarto?"
+ }
+]

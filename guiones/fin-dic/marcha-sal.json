@@ -1,0 +1,943 @@
+{
+ "palabras": [
+  {
+   "texto": "Gandhi",
+   "inicio": 0.0,
+   "fin": 0.4,
+   "corte": false
+  },
+  {
+   "texto": "desafió",
+   "inicio": 0.4,
+   "fin": 0.84,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 0.84,
+   "fin": 0.99,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.99,
+   "fin": 1.19,
+   "corte": false
+  },
+  {
+   "texto": "imperio",
+   "inicio": 1.19,
+   "fin": 1.63,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 1.63,
+   "fin": 1.88,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.88,
+   "fin": 2.08,
+   "corte": false
+  },
+  {
+   "texto": "puñado",
+   "inicio": 2.08,
+   "fin": 2.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.47,
+   "fin": 2.67,
+   "corte": false
+  },
+  {
+   "texto": "sal.",
+   "inicio": 2.67,
+   "fin": 2.92,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.41,
+   "fin": 3.58,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 3.59,
+   "fin": 3.76,
+   "corte": false
+  },
+  {
+   "texto": "India",
+   "inicio": 3.76,
+   "fin": 4.06,
+   "corte": false
+  },
+  {
+   "texto": "británica,",
+   "inicio": 4.06,
+   "fin": 4.54,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 4.54,
+   "fin": 4.88,
+   "corte": false
+  },
+  {
+   "texto": "prohibido",
+   "inicio": 4.88,
+   "fin": 5.36,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 5.36,
+   "fin": 5.58,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 5.58,
+   "fin": 5.79,
+   "corte": false
+  },
+  {
+   "texto": "indios",
+   "inicio": 5.79,
+   "fin": 6.14,
+   "corte": false
+  },
+  {
+   "texto": "fabricaran",
+   "inicio": 6.14,
+   "fin": 6.66,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 6.66,
+   "fin": 6.83,
+   "corte": false
+  },
+  {
+   "texto": "propia",
+   "inicio": 6.83,
+   "fin": 7.18,
+   "corte": false
+  },
+  {
+   "texto": "sal.",
+   "inicio": 7.18,
+   "fin": 7.39,
+   "corte": true
+  },
+  {
+   "texto": "Tenían",
+   "inicio": 7.73,
+   "fin": 8.19,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 8.19,
+   "fin": 8.39,
+   "corte": false
+  },
+  {
+   "texto": "comprársela",
+   "inicio": 8.4,
+   "fin": 8.93,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 8.93,
+   "fin": 9.1,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 9.1,
+   "fin": 9.51,
+   "corte": false
+  },
+  {
+   "texto": "colonial,",
+   "inicio": 9.51,
+   "fin": 10.12,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.12,
+   "fin": 10.25,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 10.25,
+   "fin": 10.54,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 10.54,
+   "fin": 10.7,
+   "corte": false
+  },
+  {
+   "texto": "impuesto.",
+   "inicio": 10.7,
+   "fin": 11.11,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 11.4,
+   "fin": 11.62,
+   "corte": false
+  },
+  {
+   "texto": "sal",
+   "inicio": 11.62,
+   "fin": 11.9,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.9,
+   "fin": 12.12,
+   "corte": false
+  },
+  {
+   "texto": "necesita",
+   "inicio": 12.12,
+   "fin": 12.68,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 12.68,
+   "fin": 13.17,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.18,
+   "fin": 13.4,
+   "corte": false
+  },
+  {
+   "texto": "mundo,",
+   "inicio": 13.4,
+   "fin": 14.0,
+   "corte": false
+  },
+  {
+   "texto": "ricos",
+   "inicio": 14.0,
+   "fin": 14.39,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 14.39,
+   "fin": 14.55,
+   "corte": false
+  },
+  {
+   "texto": "pobres.",
+   "inicio": 14.55,
+   "fin": 15.0,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 15.16,
+   "fin": 15.4,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.4,
+   "fin": 15.63,
+   "corte": false
+  },
+  {
+   "texto": "Gandhi",
+   "inicio": 15.63,
+   "fin": 16.01,
+   "corte": false
+  },
+  {
+   "texto": "eligió",
+   "inicio": 16.01,
+   "fin": 16.39,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 16.39,
+   "fin": 16.62,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 16.62,
+   "fin": 17.09,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 17.1,
+   "fin": 17.38,
+   "corte": false
+  },
+  {
+   "texto": "protestar.",
+   "inicio": 17.38,
+   "fin": 17.9,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 18.2,
+   "fin": 18.4,
+   "corte": false
+  },
+  {
+   "texto": "1930",
+   "inicio": 18.4,
+   "fin": 18.99,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 18.99,
+   "fin": 19.39,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 19.39,
+   "fin": 19.54,
+   "corte": false
+  },
+  {
+   "texto": "caminar",
+   "inicio": 19.54,
+   "fin": 19.98,
+   "corte": false
+  },
+  {
+   "texto": "hacia",
+   "inicio": 19.98,
+   "fin": 20.33,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.33,
+   "fin": 20.53,
+   "corte": false
+  },
+  {
+   "texto": "mar",
+   "inicio": 20.53,
+   "fin": 20.77,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 20.77,
+   "fin": 21.02,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 21.02,
+   "fin": 21.32,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 21.32,
+   "fin": 21.8,
+   "corte": false
+  },
+  {
+   "texto": "seguidores.",
+   "inicio": 21.8,
+   "fin": 22.4,
+   "corte": true
+  },
+  {
+   "texto": "Fueron",
+   "inicio": 22.61,
+   "fin": 23.07,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 23.07,
+   "fin": 23.42,
+   "corte": false
+  },
+  {
+   "texto": "400",
+   "inicio": 23.42,
+   "fin": 24.06,
+   "corte": false
+  },
+  {
+   "texto": "kilómetros",
+   "inicio": 24.06,
+   "fin": 24.75,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 24.75,
+   "fin": 24.98,
+   "corte": false
+  },
+  {
+   "texto": "24",
+   "inicio": 24.98,
+   "fin": 25.56,
+   "corte": false
+  },
+  {
+   "texto": "días,",
+   "inicio": 25.56,
+   "fin": 25.91,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.91,
+   "fin": 26.08,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 26.08,
+   "fin": 26.71,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 26.71,
+   "fin": 27.0,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 27.0,
+   "fin": 27.23,
+   "corte": false
+  },
+  {
+   "texto": "unía",
+   "inicio": 27.23,
+   "fin": 27.58,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 27.58,
+   "fin": 27.87,
+   "corte": false
+  },
+  {
+   "texto": "gente.",
+   "inicio": 27.87,
+   "fin": 28.27,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 28.61,
+   "fin": 28.78,
+   "corte": false
+  },
+  {
+   "texto": "llegar",
+   "inicio": 28.78,
+   "fin": 29.13,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 29.13,
+   "fin": 29.26,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.26,
+   "fin": 29.43,
+   "corte": false
+  },
+  {
+   "texto": "playa,",
+   "inicio": 29.43,
+   "fin": 29.94,
+   "corte": false
+  },
+  {
+   "texto": "Gandhi",
+   "inicio": 29.94,
+   "fin": 30.28,
+   "corte": false
+  },
+  {
+   "texto": "cogió",
+   "inicio": 30.29,
+   "fin": 30.59,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 30.59,
+   "fin": 30.76,
+   "corte": false
+  },
+  {
+   "texto": "poco",
+   "inicio": 30.76,
+   "fin": 31.02,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.02,
+   "fin": 31.19,
+   "corte": false
+  },
+  {
+   "texto": "sal",
+   "inicio": 31.19,
+   "fin": 31.41,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 31.41,
+   "fin": 31.63,
+   "corte": false
+  },
+  {
+   "texto": "suelo,",
+   "inicio": 31.63,
+   "fin": 32.13,
+   "corte": false
+  },
+  {
+   "texto": "rompiendo",
+   "inicio": 32.13,
+   "fin": 32.61,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 32.61,
+   "fin": 32.78,
+   "corte": false
+  },
+  {
+   "texto": "ley.",
+   "inicio": 32.78,
+   "fin": 33.0,
+   "corte": true
+  },
+  {
+   "texto": "Miles",
+   "inicio": 33.33,
+   "fin": 33.69,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.69,
+   "fin": 33.89,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 33.89,
+   "fin": 34.4,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 34.4,
+   "fin": 34.6,
+   "corte": false
+  },
+  {
+   "texto": "imitaron",
+   "inicio": 34.61,
+   "fin": 35.12,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 35.12,
+   "fin": 35.53,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 35.53,
+   "fin": 35.84,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 35.84,
+   "fin": 36.04,
+   "corte": false
+  },
+  {
+   "texto": "país,",
+   "inicio": 36.04,
+   "fin": 36.35,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 36.35,
+   "fin": 36.5,
+   "corte": false
+  },
+  {
+   "texto": "decenas",
+   "inicio": 36.5,
+   "fin": 36.96,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.96,
+   "fin": 37.16,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 37.16,
+   "fin": 37.52,
+   "corte": false
+  },
+  {
+   "texto": "acabaron",
+   "inicio": 37.52,
+   "fin": 38.03,
+   "corte": false
+  },
+  {
+   "texto": "detenidos.",
+   "inicio": 38.03,
+   "fin": 38.59,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 39.05,
+   "fin": 39.21,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 39.21,
+   "fin": 39.63,
+   "corte": false
+  },
+  {
+   "texto": "pequeño",
+   "inicio": 39.63,
+   "fin": 40.0,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 40.0,
+   "fin": 40.38,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 40.38,
+   "fin": 40.84,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.84,
+   "fin": 41.0,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 41.01,
+   "fin": 41.17,
+   "corte": false
+  },
+  {
+   "texto": "símbolo",
+   "inicio": 41.17,
+   "fin": 41.54,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.55,
+   "fin": 41.71,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 41.71,
+   "fin": 41.88,
+   "corte": false
+  },
+  {
+   "texto": "independencia.",
+   "inicio": 41.88,
+   "fin": 42.5,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 42.86,
+   "fin": 43.2,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 43.2,
+   "fin": 43.6,
+   "corte": false
+  },
+  {
+   "texto": "crees",
+   "inicio": 43.6,
+   "fin": 43.88,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.88,
+   "fin": 44.08,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 44.08,
+   "fin": 44.24,
+   "corte": false
+  },
+  {
+   "texto": "injusto?",
+   "inicio": 44.24,
+   "fin": 44.6,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Gandhi desafió a un imperio por un puñado de sal.",
+   "inicio": 0.0,
+   "fin": 2.92
+  },
+  {
+   "texto": "En la India británica, estaba prohibido que los indios fabricaran su propia sal.",
+   "inicio": 3.41,
+   "fin": 7.39
+  },
+  {
+   "texto": "Tenían que comprársela al gobierno colonial, y pagar un impuesto.",
+   "inicio": 7.73,
+   "fin": 11.11
+  },
+  {
+   "texto": "La sal la necesita todo el mundo, ricos y pobres.",
+   "inicio": 11.4,
+   "fin": 15.0
+  },
+  {
+   "texto": "Así que Gandhi eligió ese impuesto para protestar.",
+   "inicio": 15.16,
+   "fin": 17.9
+  },
+  {
+   "texto": "En 1930 empezó a caminar hacia el mar con unos pocos seguidores.",
+   "inicio": 18.2,
+   "fin": 22.4
+  },
+  {
+   "texto": "Fueron casi 400 kilómetros en 24 días, y cada vez se unía más gente.",
+   "inicio": 22.61,
+   "fin": 28.27
+  },
+  {
+   "texto": "Al llegar a la playa, Gandhi cogió un poco de sal del suelo, rompiendo la ley.",
+   "inicio": 28.61,
+   "fin": 33.0
+  },
+  {
+   "texto": "Miles de personas lo imitaron por todo el país, y decenas de miles acabaron detenidos.",
+   "inicio": 33.33,
+   "fin": 38.59
+  },
+  {
+   "texto": "Un impuesto pequeño se convirtió en un símbolo de la independencia.",
+   "inicio": 39.05,
+   "fin": 42.5
+  },
+  {
+   "texto": "¿Qué impuesto crees que es injusto?",
+   "inicio": 42.86,
+   "fin": 44.6
+  }
+ ],
+ "duracion": 44.75,
+ "voz": "narraciones/marcha-sal.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Contra un imperio",
+    "por SAL"
+   ],
+   "resaltar": "SAL",
+   "img": {
+    "src": "ia/fd/sal-mano.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/sal-mano.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Prohibido",
+   "sub": "fabricar su sal"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/sello-impuestos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Comprarla",
+   "sub": "y pagar impuesto"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/sal-mano.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La necesita",
+   "sub": "todo el mundo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/caminante-sal.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Gandhi elige",
+   "sub": "ese impuesto"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Empieza a caminar en",
+   "valor": 1930,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "hacia el mar",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/caminante-sal.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Kilómetros",
+   "valor": 400,
+   "decimales": 0,
+   "prefijo": "~",
+   "sufijo": "",
+   "etiqueta": "en 24 días",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/caminante-sal.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/playa-sal.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Coge sal",
+   "sub": "y rompe la ley"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-gente-calle.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Miles lo imitan",
+   "sub": "decenas de miles detenidos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/g-puno-alto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Símbolo",
+   "sub": "de la independencia"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué impuesto es injusto?"
+  }
+ ]
+}

@@ -1,0 +1,852 @@
+{
+ "palabras": [
+  {
+   "texto": "Un",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 0.18,
+   "fin": 0.45,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 0.46,
+   "fin": 0.64,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 0.64,
+   "fin": 0.86,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 0.87,
+   "fin": 1.18,
+   "corte": false
+  },
+  {
+   "texto": "costarte",
+   "inicio": 1.18,
+   "fin": 1.64,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 1.64,
+   "fin": 1.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.87,
+   "fin": 2.05,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 2.05,
+   "fin": 2.23,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.23,
+   "fin": 2.46,
+   "corte": false
+  },
+  {
+   "texto": "crees.",
+   "inicio": 2.46,
+   "fin": 2.77,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 3.0,
+   "fin": 3.21,
+   "corte": false
+  },
+  {
+   "texto": "escritor",
+   "inicio": 3.21,
+   "fin": 3.73,
+   "corte": false
+  },
+  {
+   "texto": "financiero",
+   "inicio": 3.73,
+   "fin": 4.36,
+   "corte": false
+  },
+  {
+   "texto": "David",
+   "inicio": 4.36,
+   "fin": 4.73,
+   "corte": false
+  },
+  {
+   "texto": "Bach",
+   "inicio": 4.73,
+   "fin": 5.04,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 5.04,
+   "fin": 5.25,
+   "corte": false
+  },
+  {
+   "texto": "llamó",
+   "inicio": 5.25,
+   "fin": 5.61,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.61,
+   "fin": 5.82,
+   "corte": false
+  },
+  {
+   "texto": "factor",
+   "inicio": 5.82,
+   "fin": 6.4,
+   "corte": false
+  },
+  {
+   "texto": "latte.",
+   "inicio": 6.4,
+   "fin": 6.77,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 7.05,
+   "fin": 7.25,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 7.25,
+   "fin": 7.54,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 7.55,
+   "fin": 7.74,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 7.75,
+   "fin": 7.99,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 8.0,
+   "fin": 8.24,
+   "corte": false
+  },
+  {
+   "texto": "pequeños",
+   "inicio": 8.25,
+   "fin": 8.74,
+   "corte": false
+  },
+  {
+   "texto": "gastos",
+   "inicio": 8.75,
+   "fin": 9.14,
+   "corte": false
+  },
+  {
+   "texto": "diarios,",
+   "inicio": 9.15,
+   "fin": 9.59,
+   "corte": false
+  },
+  {
+   "texto": "sumados,",
+   "inicio": 9.59,
+   "fin": 10.04,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 10.04,
+   "fin": 10.24,
+   "corte": false
+  },
+  {
+   "texto": "convierten",
+   "inicio": 10.24,
+   "fin": 10.84,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 10.84,
+   "fin": 11.04,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 11.04,
+   "fin": 11.39,
+   "corte": false
+  },
+  {
+   "texto": "dinero.",
+   "inicio": 11.39,
+   "fin": 11.79,
+   "corte": true
+  },
+  {
+   "texto": "Imagina",
+   "inicio": 12.11,
+   "fin": 12.53,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 12.53,
+   "fin": 12.71,
+   "corte": false
+  },
+  {
+   "texto": "café",
+   "inicio": 12.71,
+   "fin": 12.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.99,
+   "fin": 13.18,
+   "corte": false
+  },
+  {
+   "texto": "4",
+   "inicio": 13.18,
+   "fin": 13.59,
+   "corte": false
+  },
+  {
+   "texto": "dólares,",
+   "inicio": 13.59,
+   "fin": 14.01,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 14.01,
+   "fin": 14.54,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 14.54,
+   "fin": 14.77,
+   "corte": false
+  },
+  {
+   "texto": "laborable.",
+   "inicio": 14.77,
+   "fin": 15.28,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 15.64,
+   "fin": 15.81,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 15.81,
+   "fin": 16.03,
+   "corte": false
+  },
+  {
+   "texto": "son",
+   "inicio": 16.03,
+   "fin": 16.24,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 16.24,
+   "fin": 16.5,
+   "corte": false
+  },
+  {
+   "texto": "1.000",
+   "inicio": 16.5,
+   "fin": 17.01,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 17.01,
+   "fin": 17.4,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 17.61,
+   "fin": 17.81,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 17.82,
+   "fin": 18.32,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 18.32,
+   "fin": 18.62,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 18.63,
+   "fin": 18.88,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.88,
+   "fin": 19.08,
+   "corte": false
+  },
+  {
+   "texto": "10.000.",
+   "inicio": 19.08,
+   "fin": 19.74,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 20.01,
+   "fin": 20.15,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 20.15,
+   "fin": 20.34,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 20.34,
+   "fin": 20.58,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 20.58,
+   "fin": 20.96,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 20.96,
+   "fin": 21.15,
+   "corte": false
+  },
+  {
+   "texto": "hubiera",
+   "inicio": 21.16,
+   "fin": 21.59,
+   "corte": false
+  },
+  {
+   "texto": "invertido,",
+   "inicio": 21.59,
+   "fin": 22.11,
+   "corte": false
+  },
+  {
+   "texto": "podría",
+   "inicio": 22.11,
+   "fin": 22.5,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 22.5,
+   "fin": 22.73,
+   "corte": false
+  },
+  {
+   "texto": "bastante",
+   "inicio": 22.74,
+   "fin": 23.21,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 23.21,
+   "fin": 23.45,
+   "corte": true
+  },
+  {
+   "texto": "Ojo:",
+   "inicio": 23.92,
+   "fin": 24.13,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 24.13,
+   "fin": 24.54,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 24.54,
+   "fin": 24.71,
+   "corte": false
+  },
+  {
+   "texto": "trata",
+   "inicio": 24.71,
+   "fin": 25.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.0,
+   "fin": 25.17,
+   "corte": false
+  },
+  {
+   "texto": "dejar",
+   "inicio": 25.17,
+   "fin": 25.46,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.46,
+   "fin": 25.63,
+   "corte": false
+  },
+  {
+   "texto": "tomar",
+   "inicio": 25.63,
+   "fin": 25.92,
+   "corte": false
+  },
+  {
+   "texto": "café.",
+   "inicio": 25.92,
+   "fin": 26.17,
+   "corte": true
+  },
+  {
+   "texto": "Algunos",
+   "inicio": 26.51,
+   "fin": 26.88,
+   "corte": false
+  },
+  {
+   "texto": "expertos",
+   "inicio": 26.88,
+   "fin": 27.3,
+   "corte": false
+  },
+  {
+   "texto": "dicen",
+   "inicio": 27.3,
+   "fin": 27.59,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.59,
+   "fin": 27.8,
+   "corte": false
+  },
+  {
+   "texto": "importa",
+   "inicio": 27.8,
+   "fin": 28.17,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 28.17,
+   "fin": 28.38,
+   "corte": false
+  },
+  {
+   "texto": "ahorrar",
+   "inicio": 28.38,
+   "fin": 28.75,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 28.75,
+   "fin": 28.91,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 28.92,
+   "fin": 29.08,
+   "corte": false
+  },
+  {
+   "texto": "grande,",
+   "inicio": 29.08,
+   "fin": 29.41,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 29.41,
+   "fin": 29.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.8,
+   "fin": 29.96,
+   "corte": false
+  },
+  {
+   "texto": "vivienda",
+   "inicio": 29.96,
+   "fin": 30.38,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 30.38,
+   "fin": 30.5,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.5,
+   "fin": 30.67,
+   "corte": false
+  },
+  {
+   "texto": "coche.",
+   "inicio": 30.67,
+   "fin": 30.96,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 31.13,
+   "fin": 31.41,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 31.41,
+   "fin": 31.68,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.68,
+   "fin": 31.87,
+   "corte": false
+  },
+  {
+   "texto": "pena",
+   "inicio": 31.87,
+   "fin": 32.14,
+   "corte": false
+  },
+  {
+   "texto": "saber",
+   "inicio": 32.14,
+   "fin": 32.6,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 32.6,
+   "fin": 32.97,
+   "corte": false
+  },
+  {
+   "texto": "suman",
+   "inicio": 32.97,
+   "fin": 33.29,
+   "corte": false
+  },
+  {
+   "texto": "tus",
+   "inicio": 33.29,
+   "fin": 33.51,
+   "corte": false
+  },
+  {
+   "texto": "pequeños",
+   "inicio": 33.52,
+   "fin": 33.97,
+   "corte": false
+  },
+  {
+   "texto": "gastos.",
+   "inicio": 33.97,
+   "fin": 34.34,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuál",
+   "inicio": 34.84,
+   "fin": 35.1,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 35.11,
+   "fin": 35.28,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 35.28,
+   "fin": 35.46,
+   "corte": false
+  },
+  {
+   "texto": "pequeño",
+   "inicio": 35.46,
+   "fin": 35.86,
+   "corte": false
+  },
+  {
+   "texto": "gasto",
+   "inicio": 35.86,
+   "fin": 36.17,
+   "corte": false
+  },
+  {
+   "texto": "diario?",
+   "inicio": 36.17,
+   "fin": 36.52,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Un café al día puede costarte más de lo que crees.",
+   "inicio": 0.0,
+   "fin": 2.77
+  },
+  {
+   "texto": "El escritor financiero David Bach lo llamó el factor latte.",
+   "inicio": 3.0,
+   "fin": 6.77
+  },
+  {
+   "texto": "La idea es que los pequeños gastos diarios, sumados, se convierten en mucho dinero.",
+   "inicio": 7.05,
+   "fin": 11.79
+  },
+  {
+   "texto": "Imagina un café de 4 dólares, cada día laborable.",
+   "inicio": 12.11,
+   "fin": 15.28
+  },
+  {
+   "texto": "Al año son unos 1.000 dólares.",
+   "inicio": 15.64,
+   "fin": 17.4
+  },
+  {
+   "texto": "En 10 años, más de 10.000.",
+   "inicio": 17.61,
+   "fin": 19.74
+  },
+  {
+   "texto": "Y si ese dinero se hubiera invertido, podría ser bastante más.",
+   "inicio": 20.01,
+   "fin": 23.45
+  },
+  {
+   "texto": "Ojo: no se trata de dejar de tomar café.",
+   "inicio": 23.92,
+   "fin": 26.17
+  },
+  {
+   "texto": "Algunos expertos dicen que importa más ahorrar en lo grande, como la vivienda o el coche.",
+   "inicio": 26.51,
+   "fin": 30.96
+  },
+  {
+   "texto": "Pero vale la pena saber cuánto suman tus pequeños gastos.",
+   "inicio": 31.13,
+   "fin": 34.34
+  },
+  {
+   "texto": "¿Cuál es tu pequeño gasto diario?",
+   "inicio": 34.84,
+   "fin": 36.52
+  }
+ ],
+ "duracion": 36.52,
+ "voz": "narraciones/factor-latte.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Un café al día",
+    "CUESTA más"
+   ],
+   "resaltar": "CUESTA",
+   "img": {
+    "src": "ia/fd/vaso-cafe.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/a-escribiendo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "David Bach",
+   "sub": "el factor latte"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/frasco-monedas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Gastos pequeños",
+   "sub": "suman mucho"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Un café cada día laborable",
+   "valor": 4,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/vaso-cafe.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Al año",
+   "valor": 1000,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "En 10 años",
+   "valor": 10000,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/billetes-montana.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-hucha-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Invertido",
+   "sub": "sería más"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/vaso-cafe.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ojo:",
+   "sub": "no es dejar el café"
+  },
+  {
+   "tipo": "lista",
+   "frase": 8,
+   "titulo": "Importa más ahorrar en…",
+   "items": [
+    {
+     "texto": "La vivienda",
+     "img": "ia/s16/casa.png",
+     "en": 0.6
+    },
+    {
+     "texto": "El coche",
+     "img": "ia/s16/coche.png",
+     "en": 1.6
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sabe cuánto",
+   "sub": "suman tus gastos"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuál es tu gasto diario?"
+  }
+ ]
+}

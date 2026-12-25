@@ -1,0 +1,871 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "pósit",
+   "inicio": 0.19,
+   "fin": 0.52,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 0.52,
+   "fin": 0.85,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.85,
+   "fin": 1.04,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.04,
+   "fin": 1.23,
+   "corte": false
+  },
+  {
+   "texto": "pegamento",
+   "inicio": 1.23,
+   "fin": 1.75,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 1.75,
+   "fin": 1.99,
+   "corte": false
+  },
+  {
+   "texto": "salió",
+   "inicio": 1.99,
+   "fin": 2.32,
+   "corte": false
+  },
+  {
+   "texto": "mal.",
+   "inicio": 2.32,
+   "fin": 2.56,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.12,
+   "fin": 3.35,
+   "corte": false
+  },
+  {
+   "texto": "1968,",
+   "inicio": 3.35,
+   "fin": 4.03,
+   "corte": false
+  },
+  {
+   "texto": "Spencer",
+   "inicio": 4.03,
+   "fin": 4.55,
+   "corte": false
+  },
+  {
+   "texto": "Silver,",
+   "inicio": 4.55,
+   "fin": 5.16,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.16,
+   "fin": 5.39,
+   "corte": false
+  },
+  {
+   "texto": "científico",
+   "inicio": 5.39,
+   "fin": 6.3,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.31,
+   "fin": 6.53,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 6.53,
+   "fin": 6.76,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 6.76,
+   "fin": 7.28,
+   "corte": false
+  },
+  {
+   "texto": "3M,",
+   "inicio": 7.28,
+   "fin": 7.85,
+   "corte": false
+  },
+  {
+   "texto": "intentaba",
+   "inicio": 7.85,
+   "fin": 8.66,
+   "corte": false
+  },
+  {
+   "texto": "crear",
+   "inicio": 8.66,
+   "fin": 9.06,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 9.06,
+   "fin": 9.29,
+   "corte": false
+  },
+  {
+   "texto": "pegamento",
+   "inicio": 9.29,
+   "fin": 9.92,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 9.92,
+   "fin": 10.2,
+   "corte": false
+  },
+  {
+   "texto": "fuerte.",
+   "inicio": 10.2,
+   "fin": 10.66,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 11.1,
+   "fin": 11.37,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 11.38,
+   "fin": 11.56,
+   "corte": false
+  },
+  {
+   "texto": "salió",
+   "inicio": 11.56,
+   "fin": 11.89,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 11.89,
+   "fin": 12.12,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 12.12,
+   "fin": 12.35,
+   "corte": false
+  },
+  {
+   "texto": "débil,",
+   "inicio": 12.35,
+   "fin": 12.93,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 12.93,
+   "fin": 13.16,
+   "corte": false
+  },
+  {
+   "texto": "pegaba",
+   "inicio": 13.16,
+   "fin": 13.53,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.53,
+   "fin": 13.67,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 13.67,
+   "fin": 13.86,
+   "corte": false
+  },
+  {
+   "texto": "despegaba",
+   "inicio": 13.86,
+   "fin": 14.37,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 14.37,
+   "fin": 14.6,
+   "corte": false
+  },
+  {
+   "texto": "dejar",
+   "inicio": 14.6,
+   "fin": 14.93,
+   "corte": false
+  },
+  {
+   "texto": "rastro.",
+   "inicio": 14.93,
+   "fin": 15.3,
+   "corte": true
+  },
+  {
+   "texto": "Nadie",
+   "inicio": 15.7,
+   "fin": 16.09,
+   "corte": false
+  },
+  {
+   "texto": "sabía",
+   "inicio": 16.09,
+   "fin": 16.48,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 16.48,
+   "fin": 16.82,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 16.82,
+   "fin": 17.1,
+   "corte": false
+  },
+  {
+   "texto": "servía.",
+   "inicio": 17.1,
+   "fin": 17.54,
+   "corte": true
+  },
+  {
+   "texto": "Años",
+   "inicio": 18.15,
+   "fin": 18.42,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 18.42,
+   "fin": 18.83,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 18.83,
+   "fin": 19.15,
+   "corte": false
+  },
+  {
+   "texto": "compañero",
+   "inicio": 19.15,
+   "fin": 19.65,
+   "corte": false
+  },
+  {
+   "texto": "Art",
+   "inicio": 19.65,
+   "fin": 19.88,
+   "corte": false
+  },
+  {
+   "texto": "Fry",
+   "inicio": 19.88,
+   "fin": 20.11,
+   "corte": false
+  },
+  {
+   "texto": "cantaba",
+   "inicio": 20.11,
+   "fin": 20.64,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.64,
+   "fin": 20.82,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.82,
+   "fin": 21.0,
+   "corte": false
+  },
+  {
+   "texto": "coro",
+   "inicio": 21.0,
+   "fin": 21.27,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.27,
+   "fin": 21.45,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 21.45,
+   "fin": 21.64,
+   "corte": false
+  },
+  {
+   "texto": "iglesia.",
+   "inicio": 21.64,
+   "fin": 22.04,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 22.46,
+   "fin": 22.69,
+   "corte": false
+  },
+  {
+   "texto": "papelitos",
+   "inicio": 22.69,
+   "fin": 23.19,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 23.19,
+   "fin": 23.42,
+   "corte": false
+  },
+  {
+   "texto": "marcaban",
+   "inicio": 23.42,
+   "fin": 23.88,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 23.88,
+   "fin": 24.06,
+   "corte": false
+  },
+  {
+   "texto": "libro",
+   "inicio": 24.06,
+   "fin": 24.38,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.38,
+   "fin": 24.56,
+   "corte": false
+  },
+  {
+   "texto": "canciones",
+   "inicio": 24.56,
+   "fin": 25.07,
+   "corte": false
+  },
+  {
+   "texto": "siempre",
+   "inicio": 25.07,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 25.48,
+   "fin": 25.66,
+   "corte": false
+  },
+  {
+   "texto": "caían.",
+   "inicio": 25.66,
+   "fin": 25.98,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 26.38,
+   "fin": 26.5,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 26.5,
+   "fin": 26.66,
+   "corte": false
+  },
+  {
+   "texto": "acordó",
+   "inicio": 26.66,
+   "fin": 26.98,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 26.98,
+   "fin": 27.18,
+   "corte": false
+  },
+  {
+   "texto": "pegamento",
+   "inicio": 27.18,
+   "fin": 27.61,
+   "corte": false
+  },
+  {
+   "texto": "débil",
+   "inicio": 27.61,
+   "fin": 27.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.89,
+   "fin": 28.05,
+   "corte": false
+  },
+  {
+   "texto": "Silver.",
+   "inicio": 28.05,
+   "fin": 28.37,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 28.79,
+   "fin": 29.04,
+   "corte": false
+  },
+  {
+   "texto": "nacieron",
+   "inicio": 29.04,
+   "fin": 29.52,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 29.52,
+   "fin": 29.76,
+   "corte": false
+  },
+  {
+   "texto": "notas",
+   "inicio": 29.76,
+   "fin": 30.1,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 30.1,
+   "fin": 30.34,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 30.34,
+   "fin": 30.54,
+   "corte": false
+  },
+  {
+   "texto": "pegan",
+   "inicio": 30.54,
+   "fin": 30.87,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.88,
+   "fin": 31.02,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 31.02,
+   "fin": 31.21,
+   "corte": false
+  },
+  {
+   "texto": "despegan.",
+   "inicio": 31.21,
+   "fin": 31.7,
+   "corte": true
+  },
+  {
+   "texto": "Salieron",
+   "inicio": 32.09,
+   "fin": 32.64,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 32.64,
+   "fin": 32.8,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 32.8,
+   "fin": 33.02,
+   "corte": false
+  },
+  {
+   "texto": "venta",
+   "inicio": 33.02,
+   "fin": 33.4,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.41,
+   "fin": 33.62,
+   "corte": false
+  },
+  {
+   "texto": "1980,",
+   "inicio": 33.63,
+   "fin": 34.55,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 34.55,
+   "fin": 34.71,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 34.71,
+   "fin": 34.99,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 34.99,
+   "fin": 35.21,
+   "corte": false
+  },
+  {
+   "texto": "venden",
+   "inicio": 35.21,
+   "fin": 35.64,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 35.65,
+   "fin": 35.92,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 35.92,
+   "fin": 36.3,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.3,
+   "fin": 36.52,
+   "corte": false
+  },
+  {
+   "texto": "millones.",
+   "inicio": 36.52,
+   "fin": 37.07,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 37.44,
+   "fin": 37.62,
+   "corte": false
+  },
+  {
+   "texto": "error,",
+   "inicio": 37.62,
+   "fin": 37.93,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 37.93,
+   "fin": 38.37,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 38.37,
+   "fin": 38.55,
+   "corte": false
+  },
+  {
+   "texto": "idea",
+   "inicio": 38.55,
+   "fin": 38.82,
+   "corte": false
+  },
+  {
+   "texto": "correcta,",
+   "inicio": 38.82,
+   "fin": 39.47,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 39.47,
+   "fin": 39.79,
+   "corte": false
+  },
+  {
+   "texto": "valer",
+   "inicio": 39.79,
+   "fin": 40.26,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 40.27,
+   "fin": 40.49,
+   "corte": false
+  },
+  {
+   "texto": "fortuna.",
+   "inicio": 40.49,
+   "fin": 40.89,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 41.4,
+   "fin": 41.61,
+   "corte": false
+  },
+  {
+   "texto": "usas",
+   "inicio": 41.61,
+   "fin": 41.94,
+   "corte": false
+  },
+  {
+   "texto": "pósits?",
+   "inicio": 41.94,
+   "fin": 42.53,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El pósit nació de un pegamento que salió mal.",
+   "inicio": 0.0,
+   "fin": 2.56
+  },
+  {
+   "texto": "En 1968, Spencer Silver, un científico de la empresa 3M, intentaba crear un pegamento muy fuerte.",
+   "inicio": 3.12,
+   "fin": 10.66
+  },
+  {
+   "texto": "Pero le salió uno muy débil, que pegaba y se despegaba sin dejar rastro.",
+   "inicio": 11.1,
+   "fin": 15.3
+  },
+  {
+   "texto": "Nadie sabía para qué servía.",
+   "inicio": 15.7,
+   "fin": 17.54
+  },
+  {
+   "texto": "Años después, su compañero Art Fry cantaba en el coro de su iglesia.",
+   "inicio": 18.15,
+   "fin": 22.04
+  },
+  {
+   "texto": "Los papelitos que marcaban su libro de canciones siempre se caían.",
+   "inicio": 22.46,
+   "fin": 25.98
+  },
+  {
+   "texto": "Y se acordó del pegamento débil de Silver.",
+   "inicio": 26.38,
+   "fin": 28.37
+  },
+  {
+   "texto": "Así nacieron las notas que se pegan y se despegan.",
+   "inicio": 28.79,
+   "fin": 31.7
+  },
+  {
+   "texto": "Salieron a la venta en 1980, y hoy se venden por miles de millones.",
+   "inicio": 32.09,
+   "fin": 37.07
+  },
+  {
+   "texto": "Un error, con la idea correcta, puede valer una fortuna.",
+   "inicio": 37.44,
+   "fin": 40.89
+  },
+  {
+   "texto": "¿Tú usas pósits?",
+   "inicio": 41.4,
+   "fin": 42.53
+  }
+ ],
+ "duracion": 42.53,
+ "voz": "narraciones/post-it.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Nació de un",
+    "ERROR"
+   ],
+   "resaltar": "ERROR",
+   "img": {
+    "src": "ia/fd/notas-adhesivas.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Spencer Silver, 3M,",
+   "valor": 1968,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "busca un pegamento fuerte",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/tubo-pegamento.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/tubo-pegamento.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Le sale débil",
+   "sub": "pega y se despega"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/k-hombre-pensativo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Para qué",
+   "sub": "sirve?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s24/notas-musicales.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Art Fry",
+   "sub": "canta en un coro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/libro-canciones.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Los papelitos",
+   "sub": "se caían"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/tubo-pegamento.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¡El pegamento",
+   "sub": "débil!"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/notas-adhesivas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Notas que pegan",
+   "sub": "y se despegan"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "A la venta en",
+   "valor": 1980,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "hoy miles de millones",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/notas-adhesivas.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/m-bombilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un error",
+   "sub": "con la idea correcta"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Usas pósits?"
+  }
+ ]
+}

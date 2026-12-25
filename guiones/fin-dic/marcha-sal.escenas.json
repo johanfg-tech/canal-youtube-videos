@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Contra un imperio",
+   "por SAL"
+  ],
+  "resaltar": "SAL",
+  "img": {
+   "src": "ia/fd/sal-mano.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/sal-mano.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Prohibido",
+  "sub": "fabricar su sal"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/sello-impuestos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Comprarla",
+  "sub": "y pagar impuesto"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/sal-mano.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La necesita",
+  "sub": "todo el mundo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/caminante-sal.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Gandhi elige",
+  "sub": "ese impuesto"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Empieza a caminar en",
+  "valor": 1930,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "hacia el mar",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/caminante-sal.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Kilómetros",
+  "valor": 400,
+  "decimales": 0,
+  "prefijo": "~",
+  "sufijo": "",
+  "etiqueta": "en 24 días",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/caminante-sal.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/playa-sal.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Coge sal",
+  "sub": "y rompe la ley"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-gente-calle.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Miles lo imitan",
+  "sub": "decenas de miles detenidos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/g-puno-alto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Símbolo",
+  "sub": "de la independencia"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué impuesto es injusto?"
+ }
+]

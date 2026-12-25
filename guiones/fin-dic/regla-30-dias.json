@@ -1,0 +1,864 @@
+{
+ "palabras": [
+  {
+   "texto": "Hay",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 0.21,
+   "fin": 0.38,
+   "corte": false
+  },
+  {
+   "texto": "truco",
+   "inicio": 0.38,
+   "fin": 0.67,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 0.67,
+   "fin": 0.88,
+   "corte": false
+  },
+  {
+   "texto": "simple",
+   "inicio": 0.88,
+   "fin": 1.21,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 1.21,
+   "fin": 1.46,
+   "corte": false
+  },
+  {
+   "texto": "dejar",
+   "inicio": 1.47,
+   "fin": 1.76,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.76,
+   "fin": 1.93,
+   "corte": false
+  },
+  {
+   "texto": "hacer",
+   "inicio": 1.93,
+   "fin": 2.22,
+   "corte": false
+  },
+  {
+   "texto": "compras",
+   "inicio": 2.22,
+   "fin": 2.59,
+   "corte": false
+  },
+  {
+   "texto": "impulsivas.",
+   "inicio": 2.6,
+   "fin": 3.1,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 3.31,
+   "fin": 3.52,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 3.52,
+   "fin": 3.88,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 3.88,
+   "fin": 4.08,
+   "corte": false
+  },
+  {
+   "texto": "regla",
+   "inicio": 4.08,
+   "fin": 4.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.45,
+   "fin": 4.65,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 4.65,
+   "fin": 4.91,
+   "corte": false
+  },
+  {
+   "texto": "30",
+   "inicio": 4.91,
+   "fin": 5.42,
+   "corte": false
+  },
+  {
+   "texto": "días.",
+   "inicio": 5.43,
+   "fin": 5.73,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 6.08,
+   "fin": 6.52,
+   "corte": false
+  },
+  {
+   "texto": "quieras",
+   "inicio": 6.52,
+   "fin": 6.87,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 6.87,
+   "fin": 7.22,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 7.23,
+   "fin": 7.46,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 7.46,
+   "fin": 7.65,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 7.65,
+   "fin": 7.81,
+   "corte": false
+  },
+  {
+   "texto": "necesitas,",
+   "inicio": 7.81,
+   "fin": 8.24,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 8.24,
+   "fin": 8.65,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 8.65,
+   "fin": 8.8,
+   "corte": false
+  },
+  {
+   "texto": "compres",
+   "inicio": 8.8,
+   "fin": 9.15,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.15,
+   "fin": 9.31,
+   "corte": false
+  },
+  {
+   "texto": "ese",
+   "inicio": 9.31,
+   "fin": 9.5,
+   "corte": false
+  },
+  {
+   "texto": "momento.",
+   "inicio": 9.51,
+   "fin": 9.86,
+   "corte": true
+  },
+  {
+   "texto": "Apúntalo",
+   "inicio": 10.19,
+   "fin": 10.65,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 10.65,
+   "fin": 10.84,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.84,
+   "fin": 11.07,
+   "corte": false
+  },
+  {
+   "texto": "lista,",
+   "inicio": 11.07,
+   "fin": 11.39,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 11.39,
+   "fin": 11.81,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.81,
+   "fin": 11.99,
+   "corte": false
+  },
+  {
+   "texto": "fecha",
+   "inicio": 12.0,
+   "fin": 12.32,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 12.32,
+   "fin": 12.46,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 12.46,
+   "fin": 12.64,
+   "corte": false
+  },
+  {
+   "texto": "precio.",
+   "inicio": 12.64,
+   "fin": 13.01,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 13.2,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "espera",
+   "inicio": 13.37,
+   "fin": 13.81,
+   "corte": false
+  },
+  {
+   "texto": "30",
+   "inicio": 13.81,
+   "fin": 14.52,
+   "corte": false
+  },
+  {
+   "texto": "días.",
+   "inicio": 14.52,
+   "fin": 14.85,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 15.26,
+   "fin": 15.41,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 15.42,
+   "fin": 15.77,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.77,
+   "fin": 15.93,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 15.93,
+   "fin": 16.08,
+   "corte": false
+  },
+  {
+   "texto": "mes",
+   "inicio": 16.08,
+   "fin": 16.28,
+   "corte": false
+  },
+  {
+   "texto": "todavía",
+   "inicio": 16.28,
+   "fin": 16.63,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 16.63,
+   "fin": 16.79,
+   "corte": false
+  },
+  {
+   "texto": "quieres,",
+   "inicio": 16.79,
+   "fin": 17.28,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 17.28,
+   "fin": 17.39,
+   "corte": false
+  },
+  {
+   "texto": "tienes",
+   "inicio": 17.4,
+   "fin": 17.71,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.71,
+   "fin": 17.87,
+   "corte": false
+  },
+  {
+   "texto": "dinero,",
+   "inicio": 17.87,
+   "fin": 18.47,
+   "corte": false
+  },
+  {
+   "texto": "cómpralo.",
+   "inicio": 18.47,
+   "fin": 18.86,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 19.18,
+   "fin": 19.48,
+   "corte": false
+  },
+  {
+   "texto": "curioso",
+   "inicio": 19.48,
+   "fin": 19.84,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 19.84,
+   "fin": 19.99,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 19.99,
+   "fin": 20.19,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.19,
+   "fin": 20.34,
+   "corte": false
+  },
+  {
+   "texto": "mayoría",
+   "inicio": 20.35,
+   "fin": 20.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.7,
+   "fin": 20.85,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 20.85,
+   "fin": 21.05,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 21.05,
+   "fin": 21.32,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 21.32,
+   "fin": 21.48,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 21.48,
+   "fin": 21.64,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 21.64,
+   "fin": 21.79,
+   "corte": false
+  },
+  {
+   "texto": "apetece.",
+   "inicio": 21.79,
+   "fin": 22.14,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 22.53,
+   "fin": 22.73,
+   "corte": false
+  },
+  {
+   "texto": "ganas",
+   "inicio": 22.73,
+   "fin": 23.01,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.01,
+   "fin": 23.16,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 23.17,
+   "fin": 23.52,
+   "corte": false
+  },
+  {
+   "texto": "suelen",
+   "inicio": 23.52,
+   "fin": 23.84,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 23.84,
+   "fin": 24.03,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 24.04,
+   "fin": 24.19,
+   "corte": false
+  },
+  {
+   "texto": "impulso",
+   "inicio": 24.19,
+   "fin": 24.55,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.55,
+   "fin": 24.75,
+   "corte": false
+  },
+  {
+   "texto": "pasa",
+   "inicio": 24.75,
+   "fin": 24.98,
+   "corte": false
+  },
+  {
+   "texto": "rápido.",
+   "inicio": 24.98,
+   "fin": 25.3,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 25.59,
+   "fin": 25.89,
+   "corte": false
+  },
+  {
+   "texto": "cosas",
+   "inicio": 25.89,
+   "fin": 26.25,
+   "corte": false
+  },
+  {
+   "texto": "pequeñas,",
+   "inicio": 26.25,
+   "fin": 26.88,
+   "corte": false
+  },
+  {
+   "texto": "puedes",
+   "inicio": 26.88,
+   "fin": 27.28,
+   "corte": false
+  },
+  {
+   "texto": "usar",
+   "inicio": 27.28,
+   "fin": 27.58,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 27.59,
+   "fin": 27.84,
+   "corte": false
+  },
+  {
+   "texto": "versión",
+   "inicio": 27.84,
+   "fin": 28.58,
+   "corte": false
+  },
+  {
+   "texto": "corta:",
+   "inicio": 28.58,
+   "fin": 28.93,
+   "corte": false
+  },
+  {
+   "texto": "espera",
+   "inicio": 28.94,
+   "fin": 29.34,
+   "corte": false
+  },
+  {
+   "texto": "48",
+   "inicio": 29.34,
+   "fin": 29.84,
+   "corte": false
+  },
+  {
+   "texto": "horas.",
+   "inicio": 29.84,
+   "fin": 30.2,
+   "corte": true
+  },
+  {
+   "texto": "Así,",
+   "inicio": 30.45,
+   "fin": 30.7,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 30.7,
+   "fin": 31.24,
+   "corte": false
+  },
+  {
+   "texto": "compra",
+   "inicio": 31.24,
+   "fin": 31.64,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 31.64,
+   "fin": 31.89,
+   "corte": false
+  },
+  {
+   "texto": "hagas",
+   "inicio": 31.89,
+   "fin": 32.24,
+   "corte": false
+  },
+  {
+   "texto": "será",
+   "inicio": 32.24,
+   "fin": 32.54,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 32.54,
+   "fin": 32.78,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 32.79,
+   "fin": 33.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.03,
+   "fin": 33.23,
+   "corte": false
+  },
+  {
+   "texto": "verdad",
+   "inicio": 33.23,
+   "fin": 33.63,
+   "corte": false
+  },
+  {
+   "texto": "quieres.",
+   "inicio": 33.63,
+   "fin": 34.08,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuál",
+   "inicio": 34.35,
+   "fin": 34.75,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 34.76,
+   "fin": 34.97,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 34.97,
+   "fin": 35.14,
+   "corte": false
+  },
+  {
+   "texto": "última",
+   "inicio": 35.14,
+   "fin": 35.48,
+   "corte": false
+  },
+  {
+   "texto": "compra",
+   "inicio": 35.48,
+   "fin": 35.82,
+   "corte": false
+  },
+  {
+   "texto": "impulsiva?",
+   "inicio": 35.82,
+   "fin": 36.28,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Hay un truco muy simple para dejar de hacer compras impulsivas.",
+   "inicio": 0.0,
+   "fin": 3.1
+  },
+  {
+   "texto": "Se llama la regla de los 30 días.",
+   "inicio": 3.31,
+   "fin": 5.73
+  },
+  {
+   "texto": "Cuando quieras comprar algo que no necesitas, no lo compres en ese momento.",
+   "inicio": 6.08,
+   "fin": 9.86
+  },
+  {
+   "texto": "Apúntalo en una lista, con la fecha y el precio.",
+   "inicio": 10.19,
+   "fin": 13.01
+  },
+  {
+   "texto": "Y espera 30 días.",
+   "inicio": 13.2,
+   "fin": 14.85
+  },
+  {
+   "texto": "Si después de un mes todavía lo quieres, y tienes el dinero, cómpralo.",
+   "inicio": 15.26,
+   "fin": 18.86
+  },
+  {
+   "texto": "Lo curioso es que la mayoría de las veces ya no te apetece.",
+   "inicio": 19.18,
+   "fin": 22.14
+  },
+  {
+   "texto": "Las ganas de comprar suelen ser un impulso que pasa rápido.",
+   "inicio": 22.53,
+   "fin": 25.3
+  },
+  {
+   "texto": "Para cosas pequeñas, puedes usar una versión corta: espera 48 horas.",
+   "inicio": 25.59,
+   "fin": 30.2
+  },
+  {
+   "texto": "Así, cada compra que hagas será una que de verdad quieres.",
+   "inicio": 30.45,
+   "fin": 34.08
+  },
+  {
+   "texto": "¿Cuál fue tu última compra impulsiva?",
+   "inicio": 34.35,
+   "fin": 36.28
+  }
+ ],
+ "duracion": 36.28,
+ "voz": "narraciones/regla-30-dias.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Adiós a las",
+    "compras IMPULSIVAS"
+   ],
+   "resaltar": "IMPULSIVAS",
+   "img": {
+    "src": "ia/fd/carrito-lleno.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "La regla de los",
+   "valor": 30,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "días",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/calendario-enero.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/carrito-lleno.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No lo compres",
+   "sub": "en ese momento"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/lista-propositos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Apúntalo",
+   "sub": "fecha y precio"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Espera",
+   "valor": 30,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " días",
+   "etiqueta": "días",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/calendario-enero.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/k-pulgar-arriba.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Aún lo quieres?",
+   "sub": "cómpralo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-hombre-alivio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Casi siempre",
+   "sub": "ya no apetece"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-reloj-rapido.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las ganas",
+   "sub": "pasan rápido"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Cosas pequeñas: espera",
+   "valor": 48,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " h",
+   "etiqueta": "horas",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/reloj-arena.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Solo compras",
+   "sub": "que de verdad quieres"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tu última compra impulsiva?"
+  }
+ ]
+}

@@ -1,0 +1,899 @@
+{
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.24,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.25,
+   "fin": 0.49,
+   "corte": false
+  },
+  {
+   "texto": "guardamos",
+   "inicio": 0.49,
+   "fin": 1.03,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 1.03,
+   "fin": 1.27,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 1.27,
+   "fin": 1.71,
+   "corte": false
+  },
+  {
+   "texto": "bonitas",
+   "inicio": 1.71,
+   "fin": 2.29,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 2.29,
+   "fin": 2.44,
+   "corte": false
+  },
+  {
+   "texto": "gastamos",
+   "inicio": 2.44,
+   "fin": 2.92,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 2.93,
+   "fin": 3.17,
+   "corte": false
+  },
+  {
+   "texto": "feas?",
+   "inicio": 3.17,
+   "fin": 3.46,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 3.97,
+   "fin": 4.15,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 4.16,
+   "fin": 4.48,
+   "corte": false
+  },
+  {
+   "texto": "ley",
+   "inicio": 4.48,
+   "fin": 4.72,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.72,
+   "fin": 4.9,
+   "corte": false
+  },
+  {
+   "texto": "Gresham,",
+   "inicio": 4.9,
+   "fin": 5.33,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 5.33,
+   "fin": 5.56,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 5.56,
+   "fin": 5.99,
+   "corte": false
+  },
+  {
+   "texto": "financiero",
+   "inicio": 5.99,
+   "fin": 6.56,
+   "corte": false
+  },
+  {
+   "texto": "inglés",
+   "inicio": 6.56,
+   "fin": 6.93,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 6.93,
+   "fin": 7.16,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 7.17,
+   "fin": 7.49,
+   "corte": false
+  },
+  {
+   "texto": "dieciséis.",
+   "inicio": 7.49,
+   "fin": 8.01,
+   "corte": true
+  },
+  {
+   "texto": "Dice",
+   "inicio": 8.44,
+   "fin": 8.73,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 8.73,
+   "fin": 8.97,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 8.97,
+   "fin": 9.16,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 9.16,
+   "fin": 9.55,
+   "corte": false
+  },
+  {
+   "texto": "malo",
+   "inicio": 9.55,
+   "fin": 9.97,
+   "corte": false
+  },
+  {
+   "texto": "expulsa",
+   "inicio": 9.97,
+   "fin": 10.4,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 10.4,
+   "fin": 10.6,
+   "corte": false
+  },
+  {
+   "texto": "bueno.",
+   "inicio": 10.6,
+   "fin": 10.93,
+   "corte": true
+  },
+  {
+   "texto": "Imagina",
+   "inicio": 11.51,
+   "fin": 11.91,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.91,
+   "fin": 12.14,
+   "corte": false
+  },
+  {
+   "texto": "circulan",
+   "inicio": 12.14,
+   "fin": 12.59,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 12.59,
+   "fin": 12.82,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 12.82,
+   "fin": 13.23,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 13.23,
+   "fin": 13.45,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.46,
+   "fin": 13.64,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 13.64,
+   "fin": 13.95,
+   "corte": false
+  },
+  {
+   "texto": "valor",
+   "inicio": 13.95,
+   "fin": 14.27,
+   "corte": false
+  },
+  {
+   "texto": "oficial.",
+   "inicio": 14.27,
+   "fin": 14.68,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 15.12,
+   "fin": 15.35,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 15.35,
+   "fin": 15.52,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.52,
+   "fin": 15.7,
+   "corte": false
+  },
+  {
+   "texto": "plata",
+   "inicio": 15.7,
+   "fin": 16.01,
+   "corte": false
+  },
+  {
+   "texto": "pura,",
+   "inicio": 16.01,
+   "fin": 16.28,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 16.28,
+   "fin": 16.76,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 16.76,
+   "fin": 16.94,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 16.94,
+   "fin": 17.2,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 17.2,
+   "fin": 17.47,
+   "corte": false
+  },
+  {
+   "texto": "mezclada",
+   "inicio": 17.47,
+   "fin": 17.92,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 17.92,
+   "fin": 18.14,
+   "corte": false
+  },
+  {
+   "texto": "metal",
+   "inicio": 18.14,
+   "fin": 18.45,
+   "corte": false
+  },
+  {
+   "texto": "barato.",
+   "inicio": 18.45,
+   "fin": 18.81,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuál",
+   "inicio": 19.29,
+   "fin": 19.52,
+   "corte": false
+  },
+  {
+   "texto": "gastarías",
+   "inicio": 19.52,
+   "fin": 19.96,
+   "corte": false
+  },
+  {
+   "texto": "tú?",
+   "inicio": 19.96,
+   "fin": 20.11,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 20.64,
+   "fin": 20.84,
+   "corte": false
+  },
+  {
+   "texto": "mala,",
+   "inicio": 20.84,
+   "fin": 21.14,
+   "corte": false
+  },
+  {
+   "texto": "claro.",
+   "inicio": 21.14,
+   "fin": 21.48,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 21.84,
+   "fin": 22.03,
+   "corte": false
+  },
+  {
+   "texto": "buena",
+   "inicio": 22.04,
+   "fin": 22.37,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.37,
+   "fin": 22.56,
+   "corte": false
+  },
+  {
+   "texto": "guardas,",
+   "inicio": 22.56,
+   "fin": 22.99,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.0,
+   "fin": 23.32,
+   "corte": false
+  },
+  {
+   "texto": "fundes",
+   "inicio": 23.32,
+   "fin": 23.7,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 23.7,
+   "fin": 23.84,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.85,
+   "fin": 24.18,
+   "corte": false
+  },
+  {
+   "texto": "vendes",
+   "inicio": 24.18,
+   "fin": 24.57,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 24.57,
+   "fin": 24.81,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 24.81,
+   "fin": 25.0,
+   "corte": false
+  },
+  {
+   "texto": "metal.",
+   "inicio": 25.0,
+   "fin": 25.33,
+   "corte": true
+  },
+  {
+   "texto": "Así,",
+   "inicio": 25.82,
+   "fin": 26.09,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 26.09,
+   "fin": 26.45,
+   "corte": false
+  },
+  {
+   "texto": "final,",
+   "inicio": 26.45,
+   "fin": 26.83,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 26.83,
+   "fin": 27.34,
+   "corte": false
+  },
+  {
+   "texto": "circula",
+   "inicio": 27.35,
+   "fin": 27.83,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.83,
+   "fin": 28.05,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 28.05,
+   "fin": 28.48,
+   "corte": false
+  },
+  {
+   "texto": "mala.",
+   "inicio": 28.48,
+   "fin": 28.8,
+   "corte": true
+  },
+  {
+   "texto": "Pasó",
+   "inicio": 29.25,
+   "fin": 29.52,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.52,
+   "fin": 29.69,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 29.69,
+   "fin": 30.04,
+   "corte": false
+  },
+  {
+   "texto": "países:",
+   "inicio": 30.04,
+   "fin": 30.4,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 30.4,
+   "fin": 31.07,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 31.07,
+   "fin": 31.29,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 31.29,
+   "fin": 31.69,
+   "corte": false
+  },
+  {
+   "texto": "dejaron",
+   "inicio": 31.69,
+   "fin": 32.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.09,
+   "fin": 32.26,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 32.26,
+   "fin": 32.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 32.48,
+   "fin": 32.66,
+   "corte": false
+  },
+  {
+   "texto": "plata,",
+   "inicio": 32.66,
+   "fin": 33.14,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 33.14,
+   "fin": 33.36,
+   "corte": false
+  },
+  {
+   "texto": "antiguas",
+   "inicio": 33.36,
+   "fin": 33.8,
+   "corte": false
+  },
+  {
+   "texto": "desaparecieron",
+   "inicio": 33.8,
+   "fin": 34.5,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.5,
+   "fin": 34.68,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 34.68,
+   "fin": 34.9,
+   "corte": false
+  },
+  {
+   "texto": "bolsillos.",
+   "inicio": 34.9,
+   "fin": 35.38,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 35.75,
+   "fin": 35.87,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 35.87,
+   "fin": 36.04,
+   "corte": false
+  },
+  {
+   "texto": "seguimos",
+   "inicio": 36.04,
+   "fin": 36.47,
+   "corte": false
+  },
+  {
+   "texto": "haciendo:",
+   "inicio": 36.47,
+   "fin": 37.23,
+   "corte": false
+  },
+  {
+   "texto": "gastamos",
+   "inicio": 37.23,
+   "fin": 37.65,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 37.66,
+   "fin": 37.82,
+   "corte": false
+  },
+  {
+   "texto": "billete",
+   "inicio": 37.83,
+   "fin": 38.21,
+   "corte": false
+  },
+  {
+   "texto": "roto",
+   "inicio": 38.21,
+   "fin": 38.46,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 38.46,
+   "fin": 38.75,
+   "corte": false
+  },
+  {
+   "texto": "guardamos",
+   "inicio": 38.75,
+   "fin": 39.22,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 39.22,
+   "fin": 39.39,
+   "corte": false
+  },
+  {
+   "texto": "nuevo.",
+   "inicio": 39.39,
+   "fin": 39.68,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 40.15,
+   "fin": 40.33,
+   "corte": false
+  },
+  {
+   "texto": "guardas",
+   "inicio": 40.33,
+   "fin": 40.74,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 40.74,
+   "fin": 40.96,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 40.96,
+   "fin": 41.37,
+   "corte": false
+  },
+  {
+   "texto": "raras?",
+   "inicio": 41.37,
+   "fin": 41.69,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "¿Por qué guardamos las monedas bonitas y gastamos las feas?",
+   "inicio": 0.0,
+   "fin": 3.46
+  },
+  {
+   "texto": "Se llama ley de Gresham, por un financiero inglés del siglo dieciséis.",
+   "inicio": 3.97,
+   "fin": 8.01
+  },
+  {
+   "texto": "Dice que el dinero malo expulsa al bueno.",
+   "inicio": 8.44,
+   "fin": 10.93
+  },
+  {
+   "texto": "Imagina que circulan dos monedas con el mismo valor oficial.",
+   "inicio": 11.51,
+   "fin": 14.68
+  },
+  {
+   "texto": "Una es de plata pura, y la otra está mezclada con metal barato.",
+   "inicio": 15.12,
+   "fin": 18.81
+  },
+  {
+   "texto": "¿Cuál gastarías tú?",
+   "inicio": 19.29,
+   "fin": 20.11
+  },
+  {
+   "texto": "La mala, claro.",
+   "inicio": 20.64,
+   "fin": 21.48
+  },
+  {
+   "texto": "La buena la guardas, la fundes o la vendes por su metal.",
+   "inicio": 21.84,
+   "fin": 25.33
+  },
+  {
+   "texto": "Así, al final, solo circula la moneda mala.",
+   "inicio": 25.82,
+   "fin": 28.8
+  },
+  {
+   "texto": "Pasó en muchos países: cuando las monedas dejaron de ser de plata, las antiguas desaparecieron de los bolsillos.",
+   "inicio": 29.25,
+   "fin": 35.38
+  },
+  {
+   "texto": "Y lo seguimos haciendo: gastamos el billete roto y guardamos el nuevo.",
+   "inicio": 35.75,
+   "fin": 39.68
+  },
+  {
+   "texto": "¿Tú guardas las monedas raras?",
+   "inicio": 40.15,
+   "fin": 41.69
+  }
+ ],
+ "duracion": 41.87,
+ "voz": "narraciones/ley-gresham.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "¿Gastas las",
+    "monedas FEAS?"
+   ],
+   "resaltar": "FEAS",
+   "img": {
+    "src": "ia/fd/moneda-gastada.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/m-banquero.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ley de Gresham",
+   "sub": "siglo XVI"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/moneda-gastada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El dinero malo",
+   "sub": "expulsa al bueno"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 3,
+   "titulo": "Mismo valor oficial",
+   "a": {
+    "etiqueta": "Moneda A",
+    "valor": "1",
+    "altura": 0.6,
+    "color": "#2ee59d",
+    "img": "ia/fd/moneda-plata-brillante.png"
+   },
+   "b": {
+    "etiqueta": "Moneda B",
+    "valor": "1",
+    "altura": 0.6,
+    "color": "#ff5d5d",
+    "img": "ia/fd/moneda-gastada.png"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 4,
+   "titulo": "Pero por dentro",
+   "a": {
+    "etiqueta": "Plata pura",
+    "valor": "buena",
+    "altura": 0.8,
+    "color": "#2ee59d",
+    "img": "ia/fd/moneda-plata-brillante.png"
+   },
+   "b": {
+    "etiqueta": "Metal barato",
+    "valor": "mala",
+    "altura": 0.3,
+    "color": "#ff5d5d",
+    "img": "ia/fd/moneda-gastada.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Cuál",
+   "sub": "gastarías?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/moneda-gastada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La mala",
+   "sub": "claro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/caja-fuerte.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La buena",
+   "sub": "la guardas o la fundes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/moneda-gastada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Solo circula",
+   "sub": "la mala"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/moneda-plata-brillante.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Las de plata",
+   "sub": "desaparecieron"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 10,
+   "img": {
+    "src": "ia/fd/billete-roto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Gastamos",
+   "sub": "el billete roto"
+  },
+  {
+   "tipo": "remate",
+   "frase": 11,
+   "pregunta": "¿Guardas monedas raras?"
+  }
+ ]
+}

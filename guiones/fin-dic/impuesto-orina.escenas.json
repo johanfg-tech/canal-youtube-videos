@@ -1,0 +1,128 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Un impuesto",
+   "a la ORINA"
+  ],
+  "resaltar": "ORINA",
+  "img": {
+   "src": "ia/fd/anfora-romana.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/anfora-romana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Se recogía",
+  "sub": "porque era útil"
+ },
+ {
+  "tipo": "lista",
+  "frase": 2,
+  "titulo": "La usaban…",
+  "items": [
+   {
+    "texto": "Curtidores",
+    "img": "ia/fd/cuero-curtido.png",
+    "enFrase": 2,
+    "mas": 0.3
+   },
+   {
+    "texto": "Lavanderos",
+    "img": "ia/s16/lavadora.png",
+    "enFrase": 2,
+    "mas": 2.0
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/emperador-romano.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Vespasiano",
+  "sub": "le pone un impuesto"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/g-hombre-enfadado.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Su hijo Tito:",
+  "sub": "«¡Qué asco!»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/moneda-romana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«¿Huele",
+  "sub": "mal?»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/moneda-romana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«El dinero",
+  "sub": "no huele»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/urinario-paris.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En París:",
+  "sub": "«vespasiennes»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/sello-impuestos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Casi todo",
+  "sub": "se puede gravar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/moneda-romana.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El dinero no pregunta",
+  "sub": "de dónde viene"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿El impuesto más raro?"
+ }
+]

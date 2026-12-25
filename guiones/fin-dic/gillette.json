@@ -1,0 +1,922 @@
+{
+ "palabras": [
+  {
+   "texto": "Gillette",
+   "inicio": 0.0,
+   "fin": 0.6,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 0.6,
+   "fin": 0.88,
+   "corte": false
+  },
+  {
+   "texto": "regala",
+   "inicio": 0.88,
+   "fin": 1.26,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.26,
+   "fin": 1.45,
+   "corte": false
+  },
+  {
+   "texto": "maquinilla…",
+   "inicio": 1.45,
+   "fin": 2.01,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 2.01,
+   "fin": 2.64,
+   "corte": false
+  },
+  {
+   "texto": "ganar",
+   "inicio": 2.64,
+   "fin": 2.96,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 2.97,
+   "fin": 3.2,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 3.2,
+   "fin": 3.43,
+   "corte": false
+  },
+  {
+   "texto": "cuchillas.",
+   "inicio": 3.44,
+   "fin": 3.95,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 4.24,
+   "fin": 4.37,
+   "corte": false
+  },
+  {
+   "texto": "principios",
+   "inicio": 4.37,
+   "fin": 4.87,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 4.87,
+   "fin": 5.08,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 5.08,
+   "fin": 5.37,
+   "corte": false
+  },
+  {
+   "texto": "veinte,",
+   "inicio": 5.37,
+   "fin": 5.71,
+   "corte": false
+  },
+  {
+   "texto": "King",
+   "inicio": 5.71,
+   "fin": 6.24,
+   "corte": false
+  },
+  {
+   "texto": "Gillette",
+   "inicio": 6.24,
+   "fin": 6.66,
+   "corte": false
+  },
+  {
+   "texto": "inventó",
+   "inicio": 6.66,
+   "fin": 7.03,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 7.03,
+   "fin": 7.24,
+   "corte": false
+  },
+  {
+   "texto": "maquinilla",
+   "inicio": 7.24,
+   "fin": 7.74,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.75,
+   "fin": 7.91,
+   "corte": false
+  },
+  {
+   "texto": "afeitar",
+   "inicio": 7.91,
+   "fin": 8.29,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 8.29,
+   "fin": 8.5,
+   "corte": false
+  },
+  {
+   "texto": "cuchillas",
+   "inicio": 8.5,
+   "fin": 8.96,
+   "corte": false
+  },
+  {
+   "texto": "desechables.",
+   "inicio": 8.96,
+   "fin": 9.5,
+   "corte": true
+  },
+  {
+   "texto": "Antes,",
+   "inicio": 9.74,
+   "fin": 10.03,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 10.03,
+   "fin": 10.2,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 10.2,
+   "fin": 10.49,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 10.49,
+   "fin": 10.66,
+   "corte": false
+  },
+  {
+   "texto": "afeitaba",
+   "inicio": 10.66,
+   "fin": 11.08,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 11.08,
+   "fin": 11.29,
+   "corte": false
+  },
+  {
+   "texto": "navajas",
+   "inicio": 11.29,
+   "fin": 11.67,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.67,
+   "fin": 11.88,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 11.88,
+   "fin": 12.17,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 12.18,
+   "fin": 12.38,
+   "corte": false
+  },
+  {
+   "texto": "afilar.",
+   "inicio": 12.39,
+   "fin": 12.72,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 13.05,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 13.37,
+   "fin": 13.57,
+   "corte": false
+  },
+  {
+   "texto": "cuchillas",
+   "inicio": 13.57,
+   "fin": 14.01,
+   "corte": false
+  },
+  {
+   "texto": "desechables,",
+   "inicio": 14.01,
+   "fin": 14.75,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 14.76,
+   "fin": 15.07,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 15.08,
+   "fin": 15.23,
+   "corte": false
+  },
+  {
+   "texto": "gastaban,",
+   "inicio": 15.24,
+   "fin": 15.63,
+   "corte": false
+  },
+  {
+   "texto": "comprabas",
+   "inicio": 15.64,
+   "fin": 16.07,
+   "corte": false
+  },
+  {
+   "texto": "otras.",
+   "inicio": 16.08,
+   "fin": 16.35,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 16.68,
+   "fin": 16.82,
+   "corte": false
+  },
+  {
+   "texto": "ahí",
+   "inicio": 16.82,
+   "fin": 17.06,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 17.06,
+   "fin": 17.44,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.44,
+   "fin": 17.63,
+   "corte": false
+  },
+  {
+   "texto": "negocio.",
+   "inicio": 17.64,
+   "fin": 18.07,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 18.32,
+   "fin": 18.49,
+   "corte": false
+  },
+  {
+   "texto": "maquinilla",
+   "inicio": 18.49,
+   "fin": 19.0,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 19.0,
+   "fin": 19.3,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 19.3,
+   "fin": 19.51,
+   "corte": false
+  },
+  {
+   "texto": "barata,",
+   "inicio": 19.52,
+   "fin": 19.85,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 19.86,
+   "fin": 20.4,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 20.4,
+   "fin": 20.57,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 20.57,
+   "fin": 20.79,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.79,
+   "fin": 20.96,
+   "corte": false
+  },
+  {
+   "texto": "verdad",
+   "inicio": 20.96,
+   "fin": 21.3,
+   "corte": false
+  },
+  {
+   "texto": "daba",
+   "inicio": 21.3,
+   "fin": 21.55,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 21.55,
+   "fin": 22.03,
+   "corte": false
+  },
+  {
+   "texto": "eran",
+   "inicio": 22.04,
+   "fin": 22.29,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 22.29,
+   "fin": 22.5,
+   "corte": false
+  },
+  {
+   "texto": "recambios.",
+   "inicio": 22.5,
+   "fin": 22.97,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 23.22,
+   "fin": 23.45,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 23.45,
+   "fin": 23.63,
+   "corte": false
+  },
+  {
+   "texto": "llama",
+   "inicio": 23.63,
+   "fin": 23.95,
+   "corte": false
+  },
+  {
+   "texto": "modelo",
+   "inicio": 23.95,
+   "fin": 24.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.32,
+   "fin": 24.51,
+   "corte": false
+  },
+  {
+   "texto": "cebo",
+   "inicio": 24.51,
+   "fin": 24.79,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 24.79,
+   "fin": 24.92,
+   "corte": false
+  },
+  {
+   "texto": "anzuelo.",
+   "inicio": 24.92,
+   "fin": 25.34,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 25.65,
+   "fin": 25.82,
+   "corte": false
+  },
+  {
+   "texto": "ves",
+   "inicio": 25.82,
+   "fin": 26.03,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 26.03,
+   "fin": 26.2,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 26.2,
+   "fin": 26.41,
+   "corte": false
+  },
+  {
+   "texto": "impresoras",
+   "inicio": 26.41,
+   "fin": 26.92,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 26.92,
+   "fin": 27.05,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.05,
+   "fin": 27.22,
+   "corte": false
+  },
+  {
+   "texto": "tinta,",
+   "inicio": 27.22,
+   "fin": 27.51,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 27.51,
+   "fin": 27.68,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 27.68,
+   "fin": 27.89,
+   "corte": false
+  },
+  {
+   "texto": "cafeteras",
+   "inicio": 27.89,
+   "fin": 28.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.36,
+   "fin": 28.53,
+   "corte": false
+  },
+  {
+   "texto": "cápsulas",
+   "inicio": 28.53,
+   "fin": 28.95,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 28.95,
+   "fin": 29.08,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 29.08,
+   "fin": 29.24,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 29.25,
+   "fin": 29.46,
+   "corte": false
+  },
+  {
+   "texto": "consolas",
+   "inicio": 29.46,
+   "fin": 29.88,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.88,
+   "fin": 30.01,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 30.01,
+   "fin": 30.22,
+   "corte": false
+  },
+  {
+   "texto": "juegos.",
+   "inicio": 30.22,
+   "fin": 30.77,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 30.9,
+   "fin": 31.13,
+   "corte": false
+  },
+  {
+   "texto": "eso,",
+   "inicio": 31.13,
+   "fin": 31.35,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 31.35,
+   "fin": 31.67,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.67,
+   "fin": 31.85,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 31.85,
+   "fin": 32.25,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 32.25,
+   "fin": 32.52,
+   "corte": false
+  },
+  {
+   "texto": "barato,",
+   "inicio": 32.53,
+   "fin": 32.89,
+   "corte": false
+  },
+  {
+   "texto": "mira",
+   "inicio": 32.89,
+   "fin": 33.45,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 33.45,
+   "fin": 33.81,
+   "corte": false
+  },
+  {
+   "texto": "cuestan",
+   "inicio": 33.81,
+   "fin": 34.21,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 34.21,
+   "fin": 34.44,
+   "corte": false
+  },
+  {
+   "texto": "recambios.",
+   "inicio": 34.44,
+   "fin": 34.93,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 35.33,
+   "fin": 35.49,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 35.49,
+   "fin": 35.85,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 35.85,
+   "fin": 36.06,
+   "corte": false
+  },
+  {
+   "texto": "barato",
+   "inicio": 36.06,
+   "fin": 36.48,
+   "corte": false
+  },
+  {
+   "texto": "sale",
+   "inicio": 36.48,
+   "fin": 36.8,
+   "corte": false
+  },
+  {
+   "texto": "caro.",
+   "inicio": 36.8,
+   "fin": 37.11,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 37.4,
+   "fin": 37.62,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 37.62,
+   "fin": 38.06,
+   "corte": false
+  },
+  {
+   "texto": "conoces",
+   "inicio": 38.06,
+   "fin": 38.46,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 38.46,
+   "fin": 38.68,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 38.68,
+   "fin": 38.85,
+   "corte": false
+  },
+  {
+   "texto": "atrape",
+   "inicio": 38.85,
+   "fin": 39.2,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 39.2,
+   "fin": 39.42,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 39.42,
+   "fin": 39.64,
+   "corte": false
+  },
+  {
+   "texto": "recambios?",
+   "inicio": 39.64,
+   "fin": 40.12,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Gillette casi regala la maquinilla… para ganar con las cuchillas.",
+   "inicio": 0.0,
+   "fin": 3.95
+  },
+  {
+   "texto": "A principios del siglo veinte, King Gillette inventó una maquinilla de afeitar con cuchillas desechables.",
+   "inicio": 4.24,
+   "fin": 9.5
+  },
+  {
+   "texto": "Antes, la gente se afeitaba con navajas que había que afilar.",
+   "inicio": 9.74,
+   "fin": 12.72
+  },
+  {
+   "texto": "Con las cuchillas desechables, cuando se gastaban, comprabas otras.",
+   "inicio": 13.05,
+   "fin": 16.35
+  },
+  {
+   "texto": "Y ahí estaba el negocio.",
+   "inicio": 16.68,
+   "fin": 18.07
+  },
+  {
+   "texto": "La maquinilla podía ser barata, porque lo que de verdad daba dinero eran los recambios.",
+   "inicio": 18.32,
+   "fin": 22.97
+  },
+  {
+   "texto": "Hoy se llama modelo de cebo y anzuelo.",
+   "inicio": 23.22,
+   "fin": 25.34
+  },
+  {
+   "texto": "Lo ves en las impresoras y la tinta, en las cafeteras de cápsulas o en las consolas y sus juegos.",
+   "inicio": 25.65,
+   "fin": 30.77
+  },
+  {
+   "texto": "Por eso, antes de comprar algo barato, mira cuánto cuestan sus recambios.",
+   "inicio": 30.9,
+   "fin": 34.93
+  },
+  {
+   "texto": "A veces lo barato sale caro.",
+   "inicio": 35.33,
+   "fin": 37.11
+  },
+  {
+   "texto": "¿Qué producto conoces que te atrape con los recambios?",
+   "inicio": 37.4,
+   "fin": 40.12
+  }
+ ],
+ "duracion": 40.12,
+ "voz": "narraciones/gillette.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Regala la máquina,",
+    "gana con CUCHILLAS"
+   ],
+   "resaltar": "CUCHILLAS",
+   "img": {
+    "src": "ia/fd/maquinilla.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/maquinilla.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "King Gillette",
+   "sub": "cuchillas desechables"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/navaja-afeitar.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Antes:",
+   "sub": "navajas para afilar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/cuchillas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Se gastan",
+   "sub": "compras otras"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/cuchillas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ahí",
+   "sub": "estaba el negocio"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "Dónde está el dinero",
+   "a": {
+    "etiqueta": "Maquinilla",
+    "valor": "barata",
+    "altura": 0.25,
+    "color": "#ff5d5d",
+    "img": "ia/fd/maquinilla.png"
+   },
+   "b": {
+    "etiqueta": "Recambios",
+    "valor": "caros",
+    "altura": 0.8,
+    "color": "#2ee59d",
+    "img": "ia/fd/cuchillas.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/anzuelo-cebo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cebo",
+   "sub": "y anzuelo"
+  },
+  {
+   "tipo": "lista",
+   "frase": 7,
+   "titulo": "Lo ves en…",
+   "items": [
+    {
+     "texto": "Impresoras y tinta",
+     "img": "ia/fd/impresora.png",
+     "en": 0.4
+    },
+    {
+     "texto": "Cafeteras de cápsulas",
+     "img": "ia/fd/cafetera-capsulas.png",
+     "en": 1.6
+    },
+    {
+     "texto": "Consolas y juegos",
+     "img": "ia/s24/consola-retro.png",
+     "en": 3.0
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Mira el precio",
+   "sub": "de los recambios"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo barato",
+   "sub": "sale caro"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Qué te atrapa con recambios?"
+  }
+ ]
+}

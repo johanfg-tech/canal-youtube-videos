@@ -1,0 +1,143 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Un café al día",
+   "CUESTA más"
+  ],
+  "resaltar": "CUESTA",
+  "img": {
+   "src": "ia/fd/vaso-cafe.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/a-escribiendo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "David Bach",
+  "sub": "el factor latte"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/frasco-monedas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Gastos pequeños",
+  "sub": "suman mucho"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Un café cada día laborable",
+  "valor": 4,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/vaso-cafe.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Al año",
+  "valor": 1000,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/fajo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "En 10 años",
+  "valor": 10000,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/billetes-montana.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Invertido",
+  "sub": "sería más"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/vaso-cafe.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ojo:",
+  "sub": "no es dejar el café"
+ },
+ {
+  "tipo": "lista",
+  "frase": 8,
+  "titulo": "Importa más ahorrar en…",
+  "items": [
+   {
+    "texto": "La vivienda",
+    "img": "ia/s16/casa.png",
+    "enFrase": 8,
+    "mas": 0.6
+   },
+   {
+    "texto": "El coche",
+    "img": "ia/s16/coche.png",
+    "enFrase": 8,
+    "mas": 1.6
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sabe cuánto",
+  "sub": "suman tus gastos"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuál es tu gasto diario?"
+ }
+]

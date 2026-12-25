@@ -1,0 +1,939 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 0.18,
+   "fin": 0.36,
+   "corte": false
+  },
+  {
+   "texto": "antigua",
+   "inicio": 0.36,
+   "fin": 0.75,
+   "corte": false
+  },
+  {
+   "texto": "Roma",
+   "inicio": 0.76,
+   "fin": 1.02,
+   "corte": false
+  },
+  {
+   "texto": "hubo",
+   "inicio": 1.02,
+   "fin": 1.29,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.29,
+   "fin": 1.46,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 1.47,
+   "fin": 1.91,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 1.91,
+   "fin": 2.04,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 2.04,
+   "fin": 2.22,
+   "corte": false
+  },
+  {
+   "texto": "orina.",
+   "inicio": 2.22,
+   "fin": 2.53,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 2.82,
+   "fin": 2.99,
+   "corte": false
+  },
+  {
+   "texto": "orina",
+   "inicio": 2.99,
+   "fin": 3.28,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 3.29,
+   "fin": 3.45,
+   "corte": false
+  },
+  {
+   "texto": "recogía",
+   "inicio": 3.45,
+   "fin": 3.84,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.84,
+   "fin": 4.01,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 4.01,
+   "fin": 4.22,
+   "corte": false
+  },
+  {
+   "texto": "letrinas",
+   "inicio": 4.22,
+   "fin": 4.64,
+   "corte": false
+  },
+  {
+   "texto": "públicas,",
+   "inicio": 4.64,
+   "fin": 5.07,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 5.07,
+   "fin": 5.65,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 5.65,
+   "fin": 5.86,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 5.86,
+   "fin": 6.07,
+   "corte": false
+  },
+  {
+   "texto": "útil.",
+   "inicio": 6.07,
+   "fin": 6.33,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 6.74,
+   "fin": 6.95,
+   "corte": false
+  },
+  {
+   "texto": "curtidores",
+   "inicio": 6.95,
+   "fin": 7.45,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 7.45,
+   "fin": 7.61,
+   "corte": false
+  },
+  {
+   "texto": "usaban",
+   "inicio": 7.61,
+   "fin": 7.95,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 7.95,
+   "fin": 8.2,
+   "corte": false
+  },
+  {
+   "texto": "tratar",
+   "inicio": 8.2,
+   "fin": 8.53,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 8.53,
+   "fin": 8.7,
+   "corte": false
+  },
+  {
+   "texto": "cuero,",
+   "inicio": 8.7,
+   "fin": 9.19,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 9.19,
+   "fin": 9.32,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 9.32,
+   "fin": 9.52,
+   "corte": false
+  },
+  {
+   "texto": "lavanderos",
+   "inicio": 9.52,
+   "fin": 10.02,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 10.02,
+   "fin": 10.27,
+   "corte": false
+  },
+  {
+   "texto": "limpiar",
+   "inicio": 10.27,
+   "fin": 10.65,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 10.65,
+   "fin": 10.81,
+   "corte": false
+  },
+  {
+   "texto": "ropa.",
+   "inicio": 10.81,
+   "fin": 11.06,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 11.5,
+   "fin": 11.71,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 11.71,
+   "fin": 11.92,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 11.93,
+   "fin": 12.09,
+   "corte": false
+  },
+  {
+   "texto": "emperador",
+   "inicio": 12.09,
+   "fin": 12.56,
+   "corte": false
+  },
+  {
+   "texto": "Vespasiano",
+   "inicio": 12.56,
+   "fin": 13.06,
+   "corte": false
+  },
+  {
+   "texto": "decidió",
+   "inicio": 13.06,
+   "fin": 13.44,
+   "corte": false
+  },
+  {
+   "texto": "cobrar",
+   "inicio": 13.44,
+   "fin": 13.78,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.78,
+   "fin": 13.95,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 13.95,
+   "fin": 14.37,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 14.37,
+   "fin": 14.5,
+   "corte": false
+  },
+  {
+   "texto": "quienes",
+   "inicio": 14.5,
+   "fin": 14.87,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 14.88,
+   "fin": 15.04,
+   "corte": false
+  },
+  {
+   "texto": "compraban.",
+   "inicio": 15.04,
+   "fin": 15.51,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 16.01,
+   "fin": 16.17,
+   "corte": false
+  },
+  {
+   "texto": "hijo",
+   "inicio": 16.17,
+   "fin": 16.41,
+   "corte": false
+  },
+  {
+   "texto": "Tito",
+   "inicio": 16.41,
+   "fin": 16.65,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 16.65,
+   "fin": 16.81,
+   "corte": false
+  },
+  {
+   "texto": "dijo",
+   "inicio": 16.81,
+   "fin": 17.05,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 17.05,
+   "fin": 17.25,
+   "corte": false
+  },
+  {
+   "texto": "aquello",
+   "inicio": 17.25,
+   "fin": 17.61,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 17.61,
+   "fin": 17.81,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 17.81,
+   "fin": 17.97,
+   "corte": false
+  },
+  {
+   "texto": "asco.",
+   "inicio": 17.97,
+   "fin": 18.21,
+   "corte": true
+  },
+  {
+   "texto": "Según",
+   "inicio": 18.69,
+   "fin": 18.97,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 18.97,
+   "fin": 19.28,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 19.28,
+   "fin": 19.44,
+   "corte": false
+  },
+  {
+   "texto": "historiador",
+   "inicio": 19.44,
+   "fin": 19.95,
+   "corte": false
+  },
+  {
+   "texto": "Suetonio,",
+   "inicio": 19.95,
+   "fin": 20.65,
+   "corte": false
+  },
+  {
+   "texto": "Vespasiano",
+   "inicio": 20.65,
+   "fin": 21.12,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 21.12,
+   "fin": 21.28,
+   "corte": false
+  },
+  {
+   "texto": "acercó",
+   "inicio": 21.28,
+   "fin": 21.59,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 21.59,
+   "fin": 21.79,
+   "corte": false
+  },
+  {
+   "texto": "moneda",
+   "inicio": 21.79,
+   "fin": 22.1,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.1,
+   "fin": 22.22,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 22.22,
+   "fin": 22.38,
+   "corte": false
+  },
+  {
+   "texto": "nariz",
+   "inicio": 22.38,
+   "fin": 22.65,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.66,
+   "fin": 22.93,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 22.93,
+   "fin": 23.08,
+   "corte": false
+  },
+  {
+   "texto": "preguntó",
+   "inicio": 23.09,
+   "fin": 23.48,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 23.48,
+   "fin": 23.64,
+   "corte": false
+  },
+  {
+   "texto": "olía",
+   "inicio": 23.64,
+   "fin": 23.87,
+   "corte": false
+  },
+  {
+   "texto": "mal.",
+   "inicio": 23.87,
+   "fin": 24.07,
+   "corte": true
+  },
+  {
+   "texto": "De",
+   "inicio": 24.54,
+   "fin": 24.74,
+   "corte": false
+  },
+  {
+   "texto": "ahí",
+   "inicio": 24.74,
+   "fin": 24.98,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 24.98,
+   "fin": 25.32,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 25.32,
+   "fin": 25.52,
+   "corte": false
+  },
+  {
+   "texto": "frase:",
+   "inicio": 25.52,
+   "fin": 26.05,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 26.05,
+   "fin": 26.25,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 26.25,
+   "fin": 26.64,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 26.64,
+   "fin": 26.83,
+   "corte": false
+  },
+  {
+   "texto": "huele.",
+   "inicio": 26.83,
+   "fin": 27.17,
+   "corte": true
+  },
+  {
+   "texto": "Siglos",
+   "inicio": 27.76,
+   "fin": 28.12,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 28.12,
+   "fin": 28.52,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 28.52,
+   "fin": 28.7,
+   "corte": false
+  },
+  {
+   "texto": "Francia,",
+   "inicio": 28.7,
+   "fin": 29.1,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 29.1,
+   "fin": 29.23,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 29.23,
+   "fin": 29.64,
+   "corte": false
+  },
+  {
+   "texto": "urinarios",
+   "inicio": 29.65,
+   "fin": 30.13,
+   "corte": false
+  },
+  {
+   "texto": "públicos",
+   "inicio": 30.14,
+   "fin": 30.58,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 30.58,
+   "fin": 30.8,
+   "corte": false
+  },
+  {
+   "texto": "llamaron",
+   "inicio": 30.8,
+   "fin": 31.25,
+   "corte": false
+  },
+  {
+   "texto": "vespasiennes",
+   "inicio": 31.25,
+   "fin": 31.87,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.87,
+   "fin": 32.05,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 32.05,
+   "fin": 32.23,
+   "corte": false
+  },
+  {
+   "texto": "honor.",
+   "inicio": 32.23,
+   "fin": 32.54,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 33.07,
+   "fin": 33.24,
+   "corte": false
+  },
+  {
+   "texto": "lección:",
+   "inicio": 33.24,
+   "fin": 34.03,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 34.03,
+   "fin": 34.29,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 34.29,
+   "fin": 34.75,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 34.75,
+   "fin": 34.92,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 34.92,
+   "fin": 35.23,
+   "corte": false
+  },
+  {
+   "texto": "gravar.",
+   "inicio": 35.23,
+   "fin": 35.58,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 35.97,
+   "fin": 36.1,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 36.1,
+   "fin": 36.28,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 36.28,
+   "fin": 36.63,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 36.63,
+   "fin": 36.8,
+   "corte": false
+  },
+  {
+   "texto": "pregunta",
+   "inicio": 36.8,
+   "fin": 37.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.24,
+   "fin": 37.42,
+   "corte": false
+  },
+  {
+   "texto": "dónde",
+   "inicio": 37.42,
+   "fin": 37.73,
+   "corte": false
+  },
+  {
+   "texto": "viene.",
+   "inicio": 37.73,
+   "fin": 38.03,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuál",
+   "inicio": 38.31,
+   "fin": 38.71,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 38.71,
+   "fin": 38.89,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 38.89,
+   "fin": 39.08,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 39.08,
+   "fin": 39.54,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 39.54,
+   "fin": 39.77,
+   "corte": false
+  },
+  {
+   "texto": "raro",
+   "inicio": 39.77,
+   "fin": 40.04,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.04,
+   "fin": 40.27,
+   "corte": false
+  },
+  {
+   "texto": "conoces?",
+   "inicio": 40.27,
+   "fin": 40.69,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En la antigua Roma hubo un impuesto a la orina.",
+   "inicio": 0.0,
+   "fin": 2.53
+  },
+  {
+   "texto": "La orina se recogía en las letrinas públicas, porque era muy útil.",
+   "inicio": 2.82,
+   "fin": 6.33
+  },
+  {
+   "texto": "Los curtidores la usaban para tratar el cuero, y los lavanderos para limpiar la ropa.",
+   "inicio": 6.74,
+   "fin": 11.06
+  },
+  {
+   "texto": "Así que el emperador Vespasiano decidió cobrar un impuesto a quienes la compraban.",
+   "inicio": 11.5,
+   "fin": 15.51
+  },
+  {
+   "texto": "Su hijo Tito le dijo que aquello era un asco.",
+   "inicio": 16.01,
+   "fin": 18.21
+  },
+  {
+   "texto": "Según cuenta el historiador Suetonio, Vespasiano le acercó una moneda a la nariz y le preguntó si olía mal.",
+   "inicio": 18.69,
+   "fin": 24.07
+  },
+  {
+   "texto": "De ahí viene la frase: el dinero no huele.",
+   "inicio": 24.54,
+   "fin": 27.17
+  },
+  {
+   "texto": "Siglos después, en Francia, a los urinarios públicos los llamaron vespasiennes en su honor.",
+   "inicio": 27.76,
+   "fin": 32.54
+  },
+  {
+   "texto": "La lección: casi todo se puede gravar.",
+   "inicio": 33.07,
+   "fin": 35.58
+  },
+  {
+   "texto": "Y el dinero no pregunta de dónde viene.",
+   "inicio": 35.97,
+   "fin": 38.03
+  },
+  {
+   "texto": "¿Cuál es el impuesto más raro que conoces?",
+   "inicio": 38.31,
+   "fin": 40.69
+  }
+ ],
+ "duracion": 40.83,
+ "voz": "narraciones/impuesto-orina.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Un impuesto",
+    "a la ORINA"
+   ],
+   "resaltar": "ORINA",
+   "img": {
+    "src": "ia/fd/anfora-romana.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/anfora-romana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Se recogía",
+   "sub": "porque era útil"
+  },
+  {
+   "tipo": "lista",
+   "frase": 2,
+   "titulo": "La usaban…",
+   "items": [
+    {
+     "texto": "Curtidores",
+     "img": "ia/fd/cuero-curtido.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Lavanderos",
+     "img": "ia/s16/lavadora.png",
+     "en": 2.0
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/emperador-romano.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Vespasiano",
+   "sub": "le pone un impuesto"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/g-hombre-enfadado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Su hijo Tito:",
+   "sub": "«¡Qué asco!»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/moneda-romana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«¿Huele",
+   "sub": "mal?»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/moneda-romana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«El dinero",
+   "sub": "no huele»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/urinario-paris.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En París:",
+   "sub": "«vespasiennes»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/sello-impuestos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Casi todo",
+   "sub": "se puede gravar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/moneda-romana.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El dinero no pregunta",
+   "sub": "de dónde viene"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿El impuesto más raro?"
+  }
+ ]
+}

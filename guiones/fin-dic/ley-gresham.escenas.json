@@ -1,0 +1,147 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "¿Gastas las",
+   "monedas FEAS?"
+  ],
+  "resaltar": "FEAS",
+  "img": {
+   "src": "ia/fd/moneda-gastada.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/m-banquero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ley de Gresham",
+  "sub": "siglo XVI"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/moneda-gastada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El dinero malo",
+  "sub": "expulsa al bueno"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 3,
+  "titulo": "Mismo valor oficial",
+  "a": {
+   "etiqueta": "Moneda A",
+   "valor": "1",
+   "altura": 0.6,
+   "color": "#2ee59d",
+   "img": "ia/fd/moneda-plata-brillante.png"
+  },
+  "b": {
+   "etiqueta": "Moneda B",
+   "valor": "1",
+   "altura": 0.6,
+   "color": "#ff5d5d",
+   "img": "ia/fd/moneda-gastada.png"
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 4,
+  "titulo": "Pero por dentro",
+  "a": {
+   "etiqueta": "Plata pura",
+   "valor": "buena",
+   "altura": 0.8,
+   "color": "#2ee59d",
+   "img": "ia/fd/moneda-plata-brillante.png"
+  },
+  "b": {
+   "etiqueta": "Metal barato",
+   "valor": "mala",
+   "altura": 0.3,
+   "color": "#ff5d5d",
+   "img": "ia/fd/moneda-gastada.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Cuál",
+  "sub": "gastarías?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/moneda-gastada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La mala",
+  "sub": "claro"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/caja-fuerte.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La buena",
+  "sub": "la guardas o la fundes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/moneda-gastada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Solo circula",
+  "sub": "la mala"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/moneda-plata-brillante.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Las de plata",
+  "sub": "desaparecieron"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 10,
+  "img": {
+   "src": "ia/fd/billete-roto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Gastamos",
+  "sub": "el billete roto"
+ },
+ {
+  "tipo": "remate",
+  "frase": 11,
+  "pregunta": "¿Guardas monedas raras?"
+ }
+]

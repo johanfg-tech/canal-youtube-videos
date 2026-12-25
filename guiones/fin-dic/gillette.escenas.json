@@ -1,0 +1,142 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Regala la máquina,",
+   "gana con CUCHILLAS"
+  ],
+  "resaltar": "CUCHILLAS",
+  "img": {
+   "src": "ia/fd/maquinilla.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/maquinilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "King Gillette",
+  "sub": "cuchillas desechables"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/navaja-afeitar.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Antes:",
+  "sub": "navajas para afilar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/cuchillas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Se gastan",
+  "sub": "compras otras"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/cuchillas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ahí",
+  "sub": "estaba el negocio"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "Dónde está el dinero",
+  "a": {
+   "etiqueta": "Maquinilla",
+   "valor": "barata",
+   "altura": 0.25,
+   "color": "#ff5d5d",
+   "img": "ia/fd/maquinilla.png"
+  },
+  "b": {
+   "etiqueta": "Recambios",
+   "valor": "caros",
+   "altura": 0.8,
+   "color": "#2ee59d",
+   "img": "ia/fd/cuchillas.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/anzuelo-cebo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cebo",
+  "sub": "y anzuelo"
+ },
+ {
+  "tipo": "lista",
+  "frase": 7,
+  "titulo": "Lo ves en…",
+  "items": [
+   {
+    "texto": "Impresoras y tinta",
+    "img": "ia/fd/impresora.png",
+    "enFrase": 7,
+    "mas": 0.4
+   },
+   {
+    "texto": "Cafeteras de cápsulas",
+    "img": "ia/fd/cafetera-capsulas.png",
+    "enFrase": 7,
+    "mas": 1.6
+   },
+   {
+    "texto": "Consolas y juegos",
+    "img": "ia/s24/consola-retro.png",
+    "enFrase": 7,
+    "mas": 3.0
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Mira el precio",
+  "sub": "de los recambios"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-cartera-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lo barato",
+  "sub": "sale caro"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué te atrapa con recambios?"
+ }
+]

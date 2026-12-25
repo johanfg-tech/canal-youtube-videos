@@ -1,0 +1,957 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "tinta",
+   "inicio": 0.19,
+   "fin": 0.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.52,
+   "fin": 0.7,
+   "corte": false
+  },
+  {
+   "texto": "impresora",
+   "inicio": 0.7,
+   "fin": 1.22,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 1.22,
+   "fin": 1.53,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 1.53,
+   "fin": 1.76,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 1.76,
+   "fin": 1.95,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 1.95,
+   "fin": 2.18,
+   "corte": false
+  },
+  {
+   "texto": "líquidos",
+   "inicio": 2.18,
+   "fin": 2.65,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 2.65,
+   "fin": 2.88,
+   "corte": false
+  },
+  {
+   "texto": "caros",
+   "inicio": 2.88,
+   "fin": 3.21,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 3.21,
+   "fin": 3.44,
+   "corte": false
+  },
+  {
+   "texto": "puedes",
+   "inicio": 3.44,
+   "fin": 3.82,
+   "corte": false
+  },
+  {
+   "texto": "comprar.",
+   "inicio": 3.82,
+   "fin": 4.24,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 4.69,
+   "fin": 4.93,
+   "corte": false
+  },
+  {
+   "texto": "litro,",
+   "inicio": 4.93,
+   "fin": 5.26,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 5.27,
+   "fin": 5.6,
+   "corte": false
+  },
+  {
+   "texto": "costar",
+   "inicio": 5.6,
+   "fin": 5.98,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 5.98,
+   "fin": 6.22,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 6.22,
+   "fin": 6.46,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 6.46,
+   "fin": 6.65,
+   "corte": false
+  },
+  {
+   "texto": "buen",
+   "inicio": 6.65,
+   "fin": 6.93,
+   "corte": false
+  },
+  {
+   "texto": "perfume",
+   "inicio": 6.94,
+   "fin": 7.36,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 7.37,
+   "fin": 7.51,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 7.51,
+   "fin": 7.7,
+   "corte": false
+  },
+  {
+   "texto": "champán",
+   "inicio": 7.7,
+   "fin": 8.13,
+   "corte": false
+  },
+  {
+   "texto": "caro.",
+   "inicio": 8.13,
+   "fin": 8.41,
+   "corte": true
+  },
+  {
+   "texto": "¿Por",
+   "inicio": 8.88,
+   "fin": 9.06,
+   "corte": false
+  },
+  {
+   "texto": "qué?",
+   "inicio": 9.06,
+   "fin": 9.24,
+   "corte": true
+  },
+  {
+   "texto": "Porque",
+   "inicio": 9.69,
+   "fin": 10.04,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 10.05,
+   "fin": 10.4,
+   "corte": false
+  },
+  {
+   "texto": "marcas",
+   "inicio": 10.41,
+   "fin": 10.76,
+   "corte": false
+  },
+  {
+   "texto": "venden",
+   "inicio": 10.77,
+   "fin": 11.12,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.12,
+   "fin": 11.3,
+   "corte": false
+  },
+  {
+   "texto": "impresora",
+   "inicio": 11.3,
+   "fin": 11.8,
+   "corte": false
+  },
+  {
+   "texto": "barata,",
+   "inicio": 11.8,
+   "fin": 12.39,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 12.4,
+   "fin": 12.53,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 12.53,
+   "fin": 13.0,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 13.0,
+   "fin": 13.27,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 13.27,
+   "fin": 13.5,
+   "corte": false
+  },
+  {
+   "texto": "ganar",
+   "inicio": 13.5,
+   "fin": 13.81,
+   "corte": false
+  },
+  {
+   "texto": "nada.",
+   "inicio": 13.81,
+   "fin": 14.08,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 14.54,
+   "fin": 14.73,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 14.73,
+   "fin": 15.16,
+   "corte": false
+  },
+  {
+   "texto": "está",
+   "inicio": 15.16,
+   "fin": 15.45,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 15.45,
+   "fin": 15.64,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 15.64,
+   "fin": 15.99,
+   "corte": false
+  },
+  {
+   "texto": "cartuchos,",
+   "inicio": 16.0,
+   "fin": 16.72,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.72,
+   "fin": 16.96,
+   "corte": false
+  },
+  {
+   "texto": "vas",
+   "inicio": 16.96,
+   "fin": 17.2,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.2,
+   "fin": 17.34,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 17.5,
+   "fin": 17.93,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 17.93,
+   "fin": 18.17,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 18.17,
+   "fin": 18.31,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 18.31,
+   "fin": 18.6,
+   "corte": false
+  },
+  {
+   "texto": "vez.",
+   "inicio": 18.6,
+   "fin": 18.83,
+   "corte": true
+  },
+  {
+   "texto": "Algunos",
+   "inicio": 19.2,
+   "fin": 19.6,
+   "corte": false
+  },
+  {
+   "texto": "cartuchos",
+   "inicio": 19.6,
+   "fin": 20.1,
+   "corte": false
+  },
+  {
+   "texto": "incluso",
+   "inicio": 20.1,
+   "fin": 20.51,
+   "corte": false
+  },
+  {
+   "texto": "llevan",
+   "inicio": 20.51,
+   "fin": 20.87,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 20.87,
+   "fin": 21.05,
+   "corte": false
+  },
+  {
+   "texto": "chip",
+   "inicio": 21.06,
+   "fin": 21.33,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.33,
+   "fin": 21.55,
+   "corte": false
+  },
+  {
+   "texto": "rechaza",
+   "inicio": 21.55,
+   "fin": 21.96,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 21.96,
+   "fin": 22.14,
+   "corte": false
+  },
+  {
+   "texto": "tinta",
+   "inicio": 22.14,
+   "fin": 22.46,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.46,
+   "fin": 22.64,
+   "corte": false
+  },
+  {
+   "texto": "otras",
+   "inicio": 22.64,
+   "fin": 22.96,
+   "corte": false
+  },
+  {
+   "texto": "marcas.",
+   "inicio": 22.96,
+   "fin": 23.32,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 23.63,
+   "fin": 23.8,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.8,
+   "fin": 23.97,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 23.97,
+   "fin": 24.27,
+   "corte": false
+  },
+  {
+   "texto": "modelo",
+   "inicio": 24.27,
+   "fin": 24.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.62,
+   "fin": 24.79,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.79,
+   "fin": 24.96,
+   "corte": false
+  },
+  {
+   "texto": "maquinilla",
+   "inicio": 24.96,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "barata",
+   "inicio": 25.48,
+   "fin": 25.95,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.96,
+   "fin": 26.08,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 26.08,
+   "fin": 26.3,
+   "corte": false
+  },
+  {
+   "texto": "cuchillas",
+   "inicio": 26.3,
+   "fin": 26.77,
+   "corte": false
+  },
+  {
+   "texto": "caras.",
+   "inicio": 26.77,
+   "fin": 27.07,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 27.49,
+   "fin": 27.71,
+   "corte": false
+  },
+  {
+   "texto": "eso,",
+   "inicio": 27.71,
+   "fin": 27.94,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 27.94,
+   "fin": 28.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 28.44,
+   "fin": 28.62,
+   "corte": false
+  },
+  {
+   "texto": "comprar",
+   "inicio": 28.62,
+   "fin": 29.02,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 29.02,
+   "fin": 29.24,
+   "corte": false
+  },
+  {
+   "texto": "impresora,",
+   "inicio": 29.25,
+   "fin": 29.97,
+   "corte": false
+  },
+  {
+   "texto": "mira",
+   "inicio": 29.97,
+   "fin": 30.37,
+   "corte": false
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 30.37,
+   "fin": 30.73,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 30.73,
+   "fin": 31.09,
+   "corte": false
+  },
+  {
+   "texto": "imprimir",
+   "inicio": 31.09,
+   "fin": 31.68,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 31.68,
+   "fin": 31.95,
+   "corte": false
+  },
+  {
+   "texto": "página.",
+   "inicio": 31.95,
+   "fin": 32.31,
+   "corte": true
+  },
+  {
+   "texto": "Hay",
+   "inicio": 32.69,
+   "fin": 32.91,
+   "corte": false
+  },
+  {
+   "texto": "impresoras",
+   "inicio": 32.91,
+   "fin": 33.44,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 33.44,
+   "fin": 33.66,
+   "corte": false
+  },
+  {
+   "texto": "depósito",
+   "inicio": 33.67,
+   "fin": 34.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.11,
+   "fin": 34.29,
+   "corte": false
+  },
+  {
+   "texto": "tinta",
+   "inicio": 34.29,
+   "fin": 34.6,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.6,
+   "fin": 34.82,
+   "corte": false
+  },
+  {
+   "texto": "salen",
+   "inicio": 34.82,
+   "fin": 35.13,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 35.13,
+   "fin": 35.35,
+   "corte": false
+  },
+  {
+   "texto": "caras",
+   "inicio": 35.35,
+   "fin": 35.66,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 35.66,
+   "fin": 35.84,
+   "corte": false
+  },
+  {
+   "texto": "principio,",
+   "inicio": 35.84,
+   "fin": 36.53,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 36.53,
+   "fin": 36.79,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 36.79,
+   "fin": 37.1,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 37.1,
+   "fin": 37.32,
+   "corte": false
+  },
+  {
+   "texto": "baratas",
+   "inicio": 37.32,
+   "fin": 37.72,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 37.72,
+   "fin": 37.86,
+   "corte": false
+  },
+  {
+   "texto": "largo",
+   "inicio": 37.86,
+   "fin": 38.17,
+   "corte": false
+  },
+  {
+   "texto": "plazo.",
+   "inicio": 38.17,
+   "fin": 38.48,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 38.9,
+   "fin": 39.11,
+   "corte": false
+  },
+  {
+   "texto": "barato,",
+   "inicio": 39.11,
+   "fin": 39.53,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 39.53,
+   "fin": 40.04,
+   "corte": false
+  },
+  {
+   "texto": "vez,",
+   "inicio": 40.04,
+   "fin": 40.3,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 40.3,
+   "fin": 40.91,
+   "corte": false
+  },
+  {
+   "texto": "salir",
+   "inicio": 40.91,
+   "fin": 41.28,
+   "corte": false
+  },
+  {
+   "texto": "caro.",
+   "inicio": 41.28,
+   "fin": 41.59,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuánto",
+   "inicio": 42.08,
+   "fin": 42.47,
+   "corte": false
+  },
+  {
+   "texto": "gastas",
+   "inicio": 42.47,
+   "fin": 42.85,
+   "corte": false
+  },
+  {
+   "texto": "tú",
+   "inicio": 42.85,
+   "fin": 43.04,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 43.04,
+   "fin": 43.23,
+   "corte": false
+  },
+  {
+   "texto": "tinta?",
+   "inicio": 43.23,
+   "fin": 43.81,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La tinta de impresora es uno de los líquidos más caros que puedes comprar.",
+   "inicio": 0.0,
+   "fin": 4.24
+  },
+  {
+   "texto": "Por litro, puede costar más que un buen perfume o un champán caro.",
+   "inicio": 4.69,
+   "fin": 8.41
+  },
+  {
+   "texto": "¿Por qué?",
+   "inicio": 8.88,
+   "fin": 9.24
+  },
+  {
+   "texto": "Porque muchas marcas venden la impresora barata, a veces casi sin ganar nada.",
+   "inicio": 9.69,
+   "fin": 14.08
+  },
+  {
+   "texto": "El negocio está en los cartuchos, que vas a comprar una y otra vez.",
+   "inicio": 14.54,
+   "fin": 18.83
+  },
+  {
+   "texto": "Algunos cartuchos incluso llevan un chip que rechaza la tinta de otras marcas.",
+   "inicio": 19.2,
+   "fin": 23.32
+  },
+  {
+   "texto": "Es el mismo modelo de la maquinilla barata y las cuchillas caras.",
+   "inicio": 23.63,
+   "fin": 27.07
+  },
+  {
+   "texto": "Por eso, antes de comprar una impresora, mira cuánto cuesta imprimir cada página.",
+   "inicio": 27.49,
+   "fin": 32.31
+  },
+  {
+   "texto": "Hay impresoras con depósito de tinta que salen más caras al principio, pero mucho más baratas a largo plazo.",
+   "inicio": 32.69,
+   "fin": 38.48
+  },
+  {
+   "texto": "Lo barato, otra vez, puede salir caro.",
+   "inicio": 38.9,
+   "fin": 41.59
+  },
+  {
+   "texto": "¿Cuánto gastas tú en tinta?",
+   "inicio": 42.08,
+   "fin": 43.81
+  }
+ ],
+ "duracion": 43.81,
+ "voz": "narraciones/tinta-impresora.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Más cara",
+    "que el PERFUME"
+   ],
+   "resaltar": "PERFUME",
+   "img": {
+    "src": "ia/fd/cartucho-tinta.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "comparar",
+   "frase": 1,
+   "titulo": "Por litro",
+   "a": {
+    "etiqueta": "Perfume",
+    "valor": "caro",
+    "altura": 0.55,
+    "color": "#ffd23f",
+    "img": "ia/fd/frasco-perfume.png"
+   },
+   "b": {
+    "etiqueta": "Tinta",
+    "valor": "aún más",
+    "altura": 0.85,
+    "color": "#ff5d5d",
+    "img": "ia/fd/cartucho-tinta.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Por",
+   "sub": "qué?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/impresora.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Impresora barata",
+   "sub": "casi sin ganar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/cartucho-tinta.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El negocio:",
+   "sub": "los cartuchos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/chip.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un chip",
+   "sub": "rechaza otras marcas"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 6,
+   "titulo": "El mismo modelo",
+   "a": {
+    "etiqueta": "Maquinilla",
+    "valor": "barata",
+    "altura": 0.3,
+    "color": "#2ee59d",
+    "img": "ia/fd/maquinilla.png"
+   },
+   "b": {
+    "etiqueta": "Cuchillas",
+    "valor": "caras",
+    "altura": 0.8,
+    "color": "#ff5d5d",
+    "img": "ia/fd/cuchillas.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Mira el coste",
+   "sub": "por página"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 8,
+   "titulo": "A largo plazo",
+   "a": {
+    "etiqueta": "Cartuchos",
+    "valor": "más caro",
+    "altura": 0.8,
+    "color": "#ff5d5d",
+    "img": "ia/fd/cartucho-tinta.png"
+   },
+   "b": {
+    "etiqueta": "Depósito",
+    "valor": "más barato",
+    "altura": 0.35,
+    "color": "#2ee59d",
+    "img": "ia/fd/impresora.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Lo barato",
+   "sub": "sale caro"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuánto gastas en tinta?"
+  }
+ ]
+}

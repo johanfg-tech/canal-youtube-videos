@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Una herencia",
+   "a 200 AÑOS"
+  ],
+  "resaltar": "AÑOS",
+  "img": {
+   "src": "ia/fd/anciano-franklin.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "comparar",
+  "frase": 1,
+  "titulo": "Al morir en 1790",
+  "a": {
+   "etiqueta": "Boston",
+   "valor": "1.000 £",
+   "altura": 0.5,
+   "color": "#4da3ff",
+   "img": "ia/s16/m-boston-antiguo.png"
+  },
+  "b": {
+   "etiqueta": "Filadelfia",
+   "valor": "1.000 £",
+   "altura": 0.5,
+   "color": "#4da3ff",
+   "img": "ia/s16/casitas.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/pergamino.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Condición:",
+  "sub": "no gastarlo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/artesano-joven.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Préstamos",
+  "sub": "a jóvenes artesanos"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "A los",
+  "valor": 100,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " años",
+  "etiqueta": "años, usar una parte",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/reloj-arena.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/reloj-arena.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El resto",
+  "sub": "otros 100 años"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-hucha-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Interés",
+  "sub": "compuesto"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "En 1990 los fondos sumaban",
+  "valor": 6.5,
+  "decimales": 1,
+  "prefijo": "~",
+  "sufijo": " M$",
+  "etiqueta": "millones de dólares",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/billetes-montana.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/anciano-franklin.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Menos de lo esperado…",
+  "sub": "pero funcionó"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-planta-crece.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El tiempo",
+  "sub": "mejor amigo del dinero"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Dejarías dinero a 200 años?"
+ }
+]

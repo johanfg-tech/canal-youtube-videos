@@ -1,0 +1,1082 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.22,
+   "corte": false
+  },
+  {
+   "texto": "fundador",
+   "inicio": 0.22,
+   "fin": 0.76,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.76,
+   "fin": 0.97,
+   "corte": false
+  },
+  {
+   "texto": "KFC",
+   "inicio": 0.97,
+   "fin": 1.24,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 1.24,
+   "fin": 1.82,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 1.82,
+   "fin": 2.03,
+   "corte": false
+  },
+  {
+   "texto": "gran",
+   "inicio": 2.03,
+   "fin": 2.36,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 2.36,
+   "fin": 2.84,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 2.84,
+   "fin": 3.11,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 3.11,
+   "fin": 3.38,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.38,
+   "fin": 3.6,
+   "corte": false
+  },
+  {
+   "texto": "60",
+   "inicio": 3.6,
+   "fin": 4.14,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 4.14,
+   "fin": 4.47,
+   "corte": true
+  },
+  {
+   "texto": "Harland",
+   "inicio": 4.67,
+   "fin": 5.1,
+   "corte": false
+  },
+  {
+   "texto": "Sanders",
+   "inicio": 5.1,
+   "fin": 5.52,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 5.52,
+   "fin": 5.8,
+   "corte": false
+  },
+  {
+   "texto": "mil",
+   "inicio": 5.8,
+   "fin": 6.04,
+   "corte": false
+  },
+  {
+   "texto": "trabajos:",
+   "inicio": 6.04,
+   "fin": 6.51,
+   "corte": false
+  },
+  {
+   "texto": "bombero",
+   "inicio": 6.51,
+   "fin": 6.94,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.94,
+   "fin": 7.34,
+   "corte": false
+  },
+  {
+   "texto": "tren,",
+   "inicio": 7.34,
+   "fin": 7.63,
+   "corte": false
+  },
+  {
+   "texto": "vendedor",
+   "inicio": 7.63,
+   "fin": 8.1,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.1,
+   "fin": 8.29,
+   "corte": false
+  },
+  {
+   "texto": "seguros,",
+   "inicio": 8.29,
+   "fin": 8.71,
+   "corte": false
+  },
+  {
+   "texto": "abogado…",
+   "inicio": 8.71,
+   "fin": 9.14,
+   "corte": false
+  },
+  {
+   "texto": "Al",
+   "inicio": 9.14,
+   "fin": 9.33,
+   "corte": false
+  },
+  {
+   "texto": "final",
+   "inicio": 9.33,
+   "fin": 9.66,
+   "corte": false
+  },
+  {
+   "texto": "montó",
+   "inicio": 9.66,
+   "fin": 9.99,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 9.99,
+   "fin": 10.18,
+   "corte": false
+  },
+  {
+   "texto": "restaurante",
+   "inicio": 10.18,
+   "fin": 11.14,
+   "corte": false
+  },
+  {
+   "texto": "junto",
+   "inicio": 11.14,
+   "fin": 11.47,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 11.47,
+   "fin": 11.61,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 11.61,
+   "fin": 11.85,
+   "corte": false
+  },
+  {
+   "texto": "carretera,",
+   "inicio": 11.85,
+   "fin": 12.37,
+   "corte": false
+  },
+  {
+   "texto": "donde",
+   "inicio": 12.37,
+   "fin": 12.7,
+   "corte": false
+  },
+  {
+   "texto": "servía",
+   "inicio": 12.7,
+   "fin": 13.24,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 13.24,
+   "fin": 13.43,
+   "corte": false
+  },
+  {
+   "texto": "pollo",
+   "inicio": 13.43,
+   "fin": 13.76,
+   "corte": false
+  },
+  {
+   "texto": "frito.",
+   "inicio": 13.76,
+   "fin": 14.09,
+   "corte": true
+  },
+  {
+   "texto": "Era",
+   "inicio": 14.22,
+   "fin": 14.47,
+   "corte": false
+  },
+  {
+   "texto": "tan",
+   "inicio": 14.47,
+   "fin": 14.73,
+   "corte": false
+  },
+  {
+   "texto": "bueno",
+   "inicio": 14.73,
+   "fin": 15.32,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 15.33,
+   "fin": 15.76,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 15.76,
+   "fin": 15.96,
+   "corte": false
+  },
+  {
+   "texto": "gobierno",
+   "inicio": 15.96,
+   "fin": 16.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.47,
+   "fin": 16.67,
+   "corte": false
+  },
+  {
+   "texto": "Kentucky",
+   "inicio": 16.67,
+   "fin": 17.18,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 17.18,
+   "fin": 17.39,
+   "corte": false
+  },
+  {
+   "texto": "dio",
+   "inicio": 17.39,
+   "fin": 17.64,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.64,
+   "fin": 17.84,
+   "corte": false
+  },
+  {
+   "texto": "título",
+   "inicio": 17.84,
+   "fin": 18.25,
+   "corte": false
+  },
+  {
+   "texto": "honorífico",
+   "inicio": 18.25,
+   "fin": 18.86,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.86,
+   "fin": 19.06,
+   "corte": false
+  },
+  {
+   "texto": "coronel.",
+   "inicio": 19.07,
+   "fin": 19.52,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 19.81,
+   "fin": 20.05,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 20.05,
+   "fin": 20.21,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 20.21,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 20.42,
+   "fin": 20.66,
+   "corte": false
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 20.66,
+   "fin": 21.11,
+   "corte": false
+  },
+  {
+   "texto": "construyeron",
+   "inicio": 21.11,
+   "fin": 21.67,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 21.67,
+   "fin": 21.88,
+   "corte": false
+  },
+  {
+   "texto": "autopista",
+   "inicio": 21.88,
+   "fin": 22.32,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 22.32,
+   "fin": 22.53,
+   "corte": false
+  },
+  {
+   "texto": "desvió",
+   "inicio": 22.53,
+   "fin": 22.85,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.85,
+   "fin": 22.97,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 22.97,
+   "fin": 23.17,
+   "corte": false
+  },
+  {
+   "texto": "clientes.",
+   "inicio": 23.17,
+   "fin": 23.58,
+   "corte": true
+  },
+  {
+   "texto": "Tuvo",
+   "inicio": 23.81,
+   "fin": 24.21,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.21,
+   "fin": 24.42,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 24.43,
+   "fin": 24.76,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 24.77,
+   "fin": 24.93,
+   "corte": false
+  },
+  {
+   "texto": "restaurante,",
+   "inicio": 24.94,
+   "fin": 25.62,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.63,
+   "fin": 25.75,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 25.75,
+   "fin": 25.92,
+   "corte": false
+  },
+  {
+   "texto": "quedó",
+   "inicio": 25.92,
+   "fin": 26.22,
+   "corte": false
+  },
+  {
+   "texto": "viviendo",
+   "inicio": 26.22,
+   "fin": 26.64,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.65,
+   "fin": 26.81,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 26.82,
+   "fin": 27.03,
+   "corte": false
+  },
+  {
+   "texto": "pensión",
+   "inicio": 27.03,
+   "fin": 27.41,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.41,
+   "fin": 27.58,
+   "corte": false
+  },
+  {
+   "texto": "105",
+   "inicio": 27.58,
+   "fin": 28.05,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 28.05,
+   "fin": 28.43,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 28.43,
+   "fin": 28.6,
+   "corte": false
+  },
+  {
+   "texto": "mes.",
+   "inicio": 28.6,
+   "fin": 28.81,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 29.15,
+   "fin": 29.36,
+   "corte": false
+  },
+  {
+   "texto": "62",
+   "inicio": 29.36,
+   "fin": 29.79,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 29.79,
+   "fin": 30.04,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 30.04,
+   "fin": 30.21,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 30.21,
+   "fin": 30.51,
+   "corte": false
+  },
+  {
+   "texto": "empezado",
+   "inicio": 30.51,
+   "fin": 30.93,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 30.93,
+   "fin": 31.06,
+   "corte": false
+  },
+  {
+   "texto": "enseñar",
+   "inicio": 31.06,
+   "fin": 31.44,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 31.44,
+   "fin": 31.61,
+   "corte": false
+  },
+  {
+   "texto": "receta",
+   "inicio": 31.61,
+   "fin": 31.95,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 31.95,
+   "fin": 32.08,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 32.08,
+   "fin": 32.38,
+   "corte": false
+  },
+  {
+   "texto": "restaurantes",
+   "inicio": 32.38,
+   "fin": 32.97,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 32.97,
+   "fin": 33.1,
+   "corte": false
+  },
+  {
+   "texto": "cambio",
+   "inicio": 33.1,
+   "fin": 33.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 33.44,
+   "fin": 33.61,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 33.61,
+   "fin": 33.82,
+   "corte": false
+  },
+  {
+   "texto": "comisión.",
+   "inicio": 33.82,
+   "fin": 34.25,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 34.51,
+   "fin": 34.73,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 34.73,
+   "fin": 34.95,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 34.96,
+   "fin": 35.13,
+   "corte": false
+  },
+  {
+   "texto": "lanzó",
+   "inicio": 35.13,
+   "fin": 35.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.45,
+   "fin": 35.62,
+   "corte": false
+  },
+  {
+   "texto": "lleno:",
+   "inicio": 35.62,
+   "fin": 35.94,
+   "corte": false
+  },
+  {
+   "texto": "viajaba",
+   "inicio": 35.94,
+   "fin": 36.55,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 36.55,
+   "fin": 36.73,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 36.73,
+   "fin": 36.91,
+   "corte": false
+  },
+  {
+   "texto": "coche",
+   "inicio": 36.91,
+   "fin": 37.22,
+   "corte": false
+  },
+  {
+   "texto": "ofreciendo",
+   "inicio": 37.22,
+   "fin": 37.76,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 37.76,
+   "fin": 37.94,
+   "corte": false
+  },
+  {
+   "texto": "pollo",
+   "inicio": 37.94,
+   "fin": 38.25,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.25,
+   "fin": 38.43,
+   "corte": false
+  },
+  {
+   "texto": "restaurante",
+   "inicio": 38.43,
+   "fin": 39.01,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 39.01,
+   "fin": 39.19,
+   "corte": false
+  },
+  {
+   "texto": "restaurante.",
+   "inicio": 39.19,
+   "fin": 39.77,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 40.03,
+   "fin": 40.25,
+   "corte": false
+  },
+  {
+   "texto": "1964",
+   "inicio": 40.25,
+   "fin": 40.91,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 40.91,
+   "fin": 41.12,
+   "corte": false
+  },
+  {
+   "texto": "tenía",
+   "inicio": 41.13,
+   "fin": 41.51,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 41.51,
+   "fin": 41.78,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.78,
+   "fin": 42.0,
+   "corte": false
+  },
+  {
+   "texto": "600",
+   "inicio": 42.0,
+   "fin": 42.6,
+   "corte": false
+  },
+  {
+   "texto": "locales,",
+   "inicio": 42.6,
+   "fin": 43.1,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 43.1,
+   "fin": 43.26,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 43.26,
+   "fin": 43.7,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 43.7,
+   "fin": 43.92,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 43.92,
+   "fin": 44.41,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 44.41,
+   "fin": 44.68,
+   "corte": false
+  },
+  {
+   "texto": "2",
+   "inicio": 44.68,
+   "fin": 45.18,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 45.18,
+   "fin": 45.72,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 45.72,
+   "fin": 45.94,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 45.94,
+   "fin": 46.43,
+   "corte": true
+  },
+  {
+   "texto": "Nunca",
+   "inicio": 46.9,
+   "fin": 47.2,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 47.2,
+   "fin": 47.38,
+   "corte": false
+  },
+  {
+   "texto": "tarde",
+   "inicio": 47.38,
+   "fin": 47.68,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 47.68,
+   "fin": 47.94,
+   "corte": false
+  },
+  {
+   "texto": "empezar.",
+   "inicio": 47.94,
+   "fin": 48.33,
+   "corte": true
+  },
+  {
+   "texto": "¿A",
+   "inicio": 48.67,
+   "fin": 48.78,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 48.78,
+   "fin": 48.97,
+   "corte": false
+  },
+  {
+   "texto": "edad",
+   "inicio": 48.97,
+   "fin": 49.19,
+   "corte": false
+  },
+  {
+   "texto": "crees",
+   "inicio": 49.19,
+   "fin": 49.45,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 49.45,
+   "fin": 49.64,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 49.64,
+   "fin": 49.79,
+   "corte": false
+  },
+  {
+   "texto": "tarde",
+   "inicio": 49.79,
+   "fin": 50.05,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 50.05,
+   "fin": 50.27,
+   "corte": false
+  },
+  {
+   "texto": "emprender?",
+   "inicio": 50.27,
+   "fin": 50.68,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El fundador de KFC empezó su gran negocio con más de 60 años.",
+   "inicio": 0.0,
+   "fin": 4.47
+  },
+  {
+   "texto": "Harland Sanders tuvo mil trabajos: bombero de tren, vendedor de seguros, abogado… Al final montó un restaurante junto a una carretera, donde servía su pollo frito.",
+   "inicio": 4.67,
+   "fin": 14.09
+  },
+  {
+   "texto": "Era tan bueno que el gobierno de Kentucky le dio el título honorífico de coronel.",
+   "inicio": 14.22,
+   "fin": 19.52
+  },
+  {
+   "texto": "Pero en los años cincuenta construyeron una autopista que desvió a los clientes.",
+   "inicio": 19.81,
+   "fin": 23.58
+  },
+  {
+   "texto": "Tuvo que vender el restaurante, y se quedó viviendo de una pensión de 105 dólares al mes.",
+   "inicio": 23.81,
+   "fin": 28.81
+  },
+  {
+   "texto": "Con 62 años ya había empezado a enseñar su receta a otros restaurantes a cambio de una comisión.",
+   "inicio": 29.15,
+   "fin": 34.25
+  },
+  {
+   "texto": "Así que se lanzó de lleno: viajaba en su coche ofreciendo su pollo de restaurante en restaurante.",
+   "inicio": 34.51,
+   "fin": 39.77
+  },
+  {
+   "texto": "En 1964 ya tenía más de 600 locales, y vendió la empresa por 2 millones de dólares.",
+   "inicio": 40.03,
+   "fin": 46.43
+  },
+  {
+   "texto": "Nunca es tarde para empezar.",
+   "inicio": 46.9,
+   "fin": 48.33
+  },
+  {
+   "texto": "¿A qué edad crees que es tarde para emprender?",
+   "inicio": 48.67,
+   "fin": 50.68
+  }
+ ],
+ "duracion": 50.68,
+ "voz": "narraciones/kfc-sanders.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Empezó con",
+    "más de 60 AÑOS"
+   ],
+   "resaltar": "AÑOS",
+   "img": {
+    "src": "ia/fd/cesta-pollo.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/restaurante-carretera.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Mil trabajos…",
+   "sub": "y un restaurante en la carretera"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/anciano-traje-blanco.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Coronel»",
+   "sub": "título honorífico de Kentucky"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/autopista.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una autopista",
+   "sub": "desvía a los clientes"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Su pensión",
+   "valor": 105,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares al mes",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/c-cartera-vacia.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Empieza a franquiciar con",
+   "valor": 62,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "años",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/anciano-traje-blanco.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/coche-50.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "De restaurante",
+   "sub": "en restaurante"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Locales en 1964",
+   "valor": 600,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": "",
+   "etiqueta": "vendió por 2 millones",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/cesta-pollo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-planta-crece.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nunca es tarde",
+   "sub": "para empezar"
+  },
+  {
+   "tipo": "remate",
+   "frase": 9,
+   "pregunta": "¿Cuándo es tarde para emprender?"
+  }
+ ]
+}

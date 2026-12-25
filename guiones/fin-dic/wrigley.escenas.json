@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Empezó como",
+   "un REGALO"
+  ],
+  "resaltar": "REGALO",
+  "img": {
+   "src": "ia/fd/chicles.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Wrigley llega a Chicago,",
+  "valor": 1891,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "a vender jabón",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/pastilla-jabon.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/lata-levadura.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "De regalo:",
+  "sub": "levadura en polvo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/lata-levadura.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Gustó más",
+  "sub": "que el jabón"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Regala chicles en",
+  "valor": 1892,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "con cada paquete",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/chicles.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/chicles.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Otra vez",
+  "sub": "querían el regalo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/chicles.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Solo",
+  "sub": "chicle"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/c-megafono.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sabores nuevos",
+  "sub": "y mucha publicidad"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-medalla-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El mayor fabricante",
+  "sub": "de chicles del mundo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s24/sobre-regalo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Tu mejor negocio",
+  "sub": "puede ser el regalo"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Un regalo mejor que el producto?"
+ }
+]

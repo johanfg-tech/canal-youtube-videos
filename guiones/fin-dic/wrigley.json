@@ -1,0 +1,931 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "chicle",
+   "inicio": 0.2,
+   "fin": 0.61,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 0.61,
+   "fin": 0.86,
+   "corte": false
+  },
+  {
+   "texto": "famoso",
+   "inicio": 0.86,
+   "fin": 1.27,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 1.27,
+   "fin": 1.52,
+   "corte": false
+  },
+  {
+   "texto": "mundo",
+   "inicio": 1.52,
+   "fin": 1.88,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 1.88,
+   "fin": 2.28,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 2.28,
+   "fin": 2.59,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 2.59,
+   "fin": 2.79,
+   "corte": false
+  },
+  {
+   "texto": "regalo.",
+   "inicio": 2.79,
+   "fin": 3.2,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.52,
+   "fin": 3.75,
+   "corte": false
+  },
+  {
+   "texto": "1891,",
+   "inicio": 3.75,
+   "fin": 4.42,
+   "corte": false
+  },
+  {
+   "texto": "William",
+   "inicio": 4.42,
+   "fin": 4.93,
+   "corte": false
+  },
+  {
+   "texto": "Wrigley",
+   "inicio": 4.93,
+   "fin": 5.56,
+   "corte": false
+  },
+  {
+   "texto": "llegó",
+   "inicio": 5.56,
+   "fin": 5.95,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 5.95,
+   "fin": 6.12,
+   "corte": false
+  },
+  {
+   "texto": "Chicago",
+   "inicio": 6.12,
+   "fin": 6.63,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 6.63,
+   "fin": 6.8,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 6.8,
+   "fin": 7.25,
+   "corte": false
+  },
+  {
+   "texto": "jabón.",
+   "inicio": 7.25,
+   "fin": 7.93,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 8.08,
+   "fin": 8.33,
+   "corte": false
+  },
+  {
+   "texto": "animar",
+   "inicio": 8.33,
+   "fin": 8.68,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 8.68,
+   "fin": 8.8,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 8.8,
+   "fin": 9.02,
+   "corte": false
+  },
+  {
+   "texto": "clientes,",
+   "inicio": 9.02,
+   "fin": 9.44,
+   "corte": false
+  },
+  {
+   "texto": "regalaba",
+   "inicio": 9.45,
+   "fin": 9.87,
+   "corte": false
+  },
+  {
+   "texto": "levadura",
+   "inicio": 9.87,
+   "fin": 10.3,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 10.3,
+   "fin": 10.47,
+   "corte": false
+  },
+  {
+   "texto": "polvo",
+   "inicio": 10.47,
+   "fin": 10.77,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 10.77,
+   "fin": 10.98,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 10.98,
+   "fin": 11.24,
+   "corte": false
+  },
+  {
+   "texto": "compra.",
+   "inicio": 11.24,
+   "fin": 11.58,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 11.81,
+   "fin": 12.19,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.19,
+   "fin": 12.36,
+   "corte": false
+  },
+  {
+   "texto": "levadura",
+   "inicio": 12.36,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "gustó",
+   "inicio": 12.78,
+   "fin": 13.08,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 13.08,
+   "fin": 13.29,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 13.29,
+   "fin": 13.5,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 13.5,
+   "fin": 13.67,
+   "corte": false
+  },
+  {
+   "texto": "jabón,",
+   "inicio": 13.67,
+   "fin": 14.18,
+   "corte": false
+  },
+  {
+   "texto": "así",
+   "inicio": 14.18,
+   "fin": 14.39,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.39,
+   "fin": 14.6,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 14.6,
+   "fin": 14.94,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 14.94,
+   "fin": 15.07,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 15.07,
+   "fin": 15.41,
+   "corte": false
+  },
+  {
+   "texto": "levadura.",
+   "inicio": 15.41,
+   "fin": 15.83,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 16.08,
+   "fin": 16.26,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 16.26,
+   "fin": 16.62,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 16.62,
+   "fin": 17.1,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 17.1,
+   "fin": 17.4,
+   "corte": false
+  },
+  {
+   "texto": "levadura,",
+   "inicio": 17.4,
+   "fin": 18.16,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 18.16,
+   "fin": 18.4,
+   "corte": false
+  },
+  {
+   "texto": "1892",
+   "inicio": 18.4,
+   "fin": 19.12,
+   "corte": false
+  },
+  {
+   "texto": "regaló",
+   "inicio": 19.12,
+   "fin": 19.6,
+   "corte": false
+  },
+  {
+   "texto": "chicles",
+   "inicio": 19.6,
+   "fin": 20.13,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 20.13,
+   "fin": 20.43,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 20.43,
+   "fin": 20.79,
+   "corte": false
+  },
+  {
+   "texto": "paquete.",
+   "inicio": 20.79,
+   "fin": 21.33,
+   "corte": true
+  },
+  {
+   "texto": "Otra",
+   "inicio": 21.85,
+   "fin": 22.1,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 22.1,
+   "fin": 22.31,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 22.31,
+   "fin": 22.57,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 22.57,
+   "fin": 22.74,
+   "corte": false
+  },
+  {
+   "texto": "mismo:",
+   "inicio": 22.74,
+   "fin": 23.03,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.03,
+   "fin": 23.37,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 23.37,
+   "fin": 23.67,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 23.67,
+   "fin": 24.01,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 24.01,
+   "fin": 24.22,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 24.22,
+   "fin": 24.39,
+   "corte": false
+  },
+  {
+   "texto": "regalo",
+   "inicio": 24.39,
+   "fin": 24.73,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.73,
+   "fin": 24.94,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 24.94,
+   "fin": 25.11,
+   "corte": false
+  },
+  {
+   "texto": "producto.",
+   "inicio": 25.11,
+   "fin": 25.53,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 25.8,
+   "fin": 26.03,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 26.03,
+   "fin": 26.26,
+   "corte": false
+  },
+  {
+   "texto": "Wrigley",
+   "inicio": 26.26,
+   "fin": 26.67,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 26.67,
+   "fin": 26.85,
+   "corte": false
+  },
+  {
+   "texto": "dedicó",
+   "inicio": 26.85,
+   "fin": 27.22,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 27.22,
+   "fin": 27.49,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 27.5,
+   "fin": 27.68,
+   "corte": false
+  },
+  {
+   "texto": "chicle.",
+   "inicio": 27.68,
+   "fin": 28.05,
+   "corte": true
+  },
+  {
+   "texto": "Lanzó",
+   "inicio": 28.29,
+   "fin": 28.65,
+   "corte": false
+  },
+  {
+   "texto": "sabores",
+   "inicio": 28.65,
+   "fin": 29.12,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 29.12,
+   "fin": 29.43,
+   "corte": false
+  },
+  {
+   "texto": "menta",
+   "inicio": 29.43,
+   "fin": 29.8,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 29.8,
+   "fin": 29.95,
+   "corte": false
+  },
+  {
+   "texto": "frutas,",
+   "inicio": 29.96,
+   "fin": 30.37,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.37,
+   "fin": 30.53,
+   "corte": false
+  },
+  {
+   "texto": "gastó",
+   "inicio": 30.53,
+   "fin": 30.89,
+   "corte": false
+  },
+  {
+   "texto": "fortunas",
+   "inicio": 30.89,
+   "fin": 31.55,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.55,
+   "fin": 31.76,
+   "corte": false
+  },
+  {
+   "texto": "publicidad.",
+   "inicio": 31.76,
+   "fin": 32.39,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 32.67,
+   "fin": 32.84,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 32.84,
+   "fin": 33.22,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 33.22,
+   "fin": 33.39,
+   "corte": false
+  },
+  {
+   "texto": "convirtió",
+   "inicio": 33.39,
+   "fin": 33.86,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.86,
+   "fin": 34.03,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.03,
+   "fin": 34.19,
+   "corte": false
+  },
+  {
+   "texto": "mayor",
+   "inicio": 34.2,
+   "fin": 34.49,
+   "corte": false
+  },
+  {
+   "texto": "fabricante",
+   "inicio": 34.49,
+   "fin": 35.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.0,
+   "fin": 35.17,
+   "corte": false
+  },
+  {
+   "texto": "chicles",
+   "inicio": 35.17,
+   "fin": 35.55,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 35.55,
+   "fin": 35.76,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 35.76,
+   "fin": 36.06,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 36.36,
+   "fin": 36.51,
+   "corte": false
+  },
+  {
+   "texto": "veces,",
+   "inicio": 36.52,
+   "fin": 36.87,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 36.87,
+   "fin": 37.27,
+   "corte": false
+  },
+  {
+   "texto": "mejor",
+   "inicio": 37.27,
+   "fin": 37.62,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 37.62,
+   "fin": 38.08,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 38.08,
+   "fin": 38.44,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 38.44,
+   "fin": 38.65,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 38.65,
+   "fin": 38.9,
+   "corte": false
+  },
+  {
+   "texto": "regalas.",
+   "inicio": 38.9,
+   "fin": 39.35,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 39.58,
+   "fin": 39.78,
+   "corte": false
+  },
+  {
+   "texto": "regalo",
+   "inicio": 39.78,
+   "fin": 40.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.11,
+   "fin": 40.27,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 40.27,
+   "fin": 40.47,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 40.47,
+   "fin": 40.8,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 40.8,
+   "fin": 40.96,
+   "corte": false
+  },
+  {
+   "texto": "gustó",
+   "inicio": 40.96,
+   "fin": 41.24,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 41.25,
+   "fin": 41.45,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 41.45,
+   "fin": 41.65,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 41.65,
+   "fin": 41.81,
+   "corte": false
+  },
+  {
+   "texto": "producto?",
+   "inicio": 41.81,
+   "fin": 42.22,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El chicle más famoso del mundo empezó como un regalo.",
+   "inicio": 0.0,
+   "fin": 3.2
+  },
+  {
+   "texto": "En 1891, William Wrigley llegó a Chicago a vender jabón.",
+   "inicio": 3.52,
+   "fin": 7.93
+  },
+  {
+   "texto": "Para animar a los clientes, regalaba levadura en polvo con cada compra.",
+   "inicio": 8.08,
+   "fin": 11.58
+  },
+  {
+   "texto": "Pero la levadura gustó más que el jabón, así que empezó a vender levadura.",
+   "inicio": 11.81,
+   "fin": 15.83
+  },
+  {
+   "texto": "Y para vender más levadura, en 1892 regaló chicles con cada paquete.",
+   "inicio": 16.08,
+   "fin": 21.33
+  },
+  {
+   "texto": "Otra vez pasó lo mismo: la gente quería más el regalo que el producto.",
+   "inicio": 21.85,
+   "fin": 25.53
+  },
+  {
+   "texto": "Así que Wrigley se dedicó solo al chicle.",
+   "inicio": 25.8,
+   "fin": 28.05
+  },
+  {
+   "texto": "Lanzó sabores como menta y frutas, y gastó fortunas en publicidad.",
+   "inicio": 28.29,
+   "fin": 32.39
+  },
+  {
+   "texto": "Su empresa se convirtió en el mayor fabricante de chicles del mundo.",
+   "inicio": 32.67,
+   "fin": 36.06
+  },
+  {
+   "texto": "A veces, tu mejor negocio es el que regalas.",
+   "inicio": 36.36,
+   "fin": 39.35
+  },
+  {
+   "texto": "¿Qué regalo de una tienda te gustó más que el producto?",
+   "inicio": 39.58,
+   "fin": 42.22
+  }
+ ],
+ "duracion": 42.37,
+ "voz": "narraciones/wrigley.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Empezó como",
+    "un REGALO"
+   ],
+   "resaltar": "REGALO",
+   "img": {
+    "src": "ia/fd/chicles.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Wrigley llega a Chicago,",
+   "valor": 1891,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "a vender jabón",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/pastilla-jabon.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/lata-levadura.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "De regalo:",
+   "sub": "levadura en polvo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/lata-levadura.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Gustó más",
+   "sub": "que el jabón"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Regala chicles en",
+   "valor": 1892,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "con cada paquete",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/chicles.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/chicles.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Otra vez",
+   "sub": "querían el regalo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/chicles.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Solo",
+   "sub": "chicle"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/c-megafono.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sabores nuevos",
+   "sub": "y mucha publicidad"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-medalla-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El mayor fabricante",
+   "sub": "de chicles del mundo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s24/sobre-regalo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Tu mejor negocio",
+   "sub": "puede ser el regalo"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Un regalo mejor que el producto?"
+  }
+ ]
+}

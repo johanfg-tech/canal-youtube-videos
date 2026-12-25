@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Lo inventó quien",
+   "lo PERDIÓ todo"
+  ],
+  "resaltar": "PERDIÓ",
+  "img": {
+   "src": "ia/fd/vaso-ramen.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/k-aldea-pobre.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Momofuku Ando",
+  "sub": "Japón, posguerra"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/c-fila-empleo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Colas de hambre",
+  "sub": "por un plato de fideos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/cobertizo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un cobertizo",
+  "sub": "detrás de su casa"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/reloj-arena.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un año",
+  "sub": "probando y fallando"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/tempura-sarten.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¡Freír",
+  "sub": "los fideos!"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/bloque-fideos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Duran meses",
+  "sub": "solo agua caliente"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Primer ramen instantáneo",
+  "valor": 1958,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "con 48 años",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/vaso-ramen.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-reloj-rapido.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más caro…",
+  "sub": "pero ahorraba tiempo"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 9,
+  "antes": "Raciones al año",
+  "valor": 100000,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": " M",
+  "etiqueta": "millones en el mundo",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/vaso-ramen.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuántos te has comido?"
+ }
+]

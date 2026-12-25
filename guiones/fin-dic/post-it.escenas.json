@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Nació de un",
+   "ERROR"
+  ],
+  "resaltar": "ERROR",
+  "img": {
+   "src": "ia/fd/notas-adhesivas.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Spencer Silver, 3M,",
+  "valor": 1968,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "busca un pegamento fuerte",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/tubo-pegamento.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/tubo-pegamento.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Le sale débil",
+  "sub": "pega y se despega"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/k-hombre-pensativo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Para qué",
+  "sub": "sirve?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s24/notas-musicales.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Art Fry",
+  "sub": "canta en un coro"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/libro-canciones.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los papelitos",
+  "sub": "se caían"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/tubo-pegamento.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¡El pegamento",
+  "sub": "débil!"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/notas-adhesivas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Notas que pegan",
+  "sub": "y se despegan"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "A la venta en",
+  "valor": 1980,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "hoy miles de millones",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/notas-adhesivas.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/m-bombilla.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un error",
+  "sub": "con la idea correcta"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Usas pósits?"
+ }
+]

@@ -1,0 +1,1027 @@
+{
+ "palabras": [
+  {
+   "texto": "Los",
+   "inicio": 0.0,
+   "fin": 0.21,
+   "corte": false
+  },
+  {
+   "texto": "fideos",
+   "inicio": 0.21,
+   "fin": 0.55,
+   "corte": false
+  },
+  {
+   "texto": "instantáneos",
+   "inicio": 0.55,
+   "fin": 1.15,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 1.15,
+   "fin": 1.36,
+   "corte": false
+  },
+  {
+   "texto": "inventó",
+   "inicio": 1.36,
+   "fin": 1.74,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 1.75,
+   "fin": 1.91,
+   "corte": false
+  },
+  {
+   "texto": "hombre",
+   "inicio": 1.92,
+   "fin": 2.25,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 2.26,
+   "fin": 2.47,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 2.47,
+   "fin": 2.64,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 2.64,
+   "fin": 2.94,
+   "corte": false
+  },
+  {
+   "texto": "perdido",
+   "inicio": 2.94,
+   "fin": 3.46,
+   "corte": false
+  },
+  {
+   "texto": "todo.",
+   "inicio": 3.46,
+   "fin": 3.72,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 4.03,
+   "fin": 4.22,
+   "corte": false
+  },
+  {
+   "texto": "llamaba",
+   "inicio": 4.22,
+   "fin": 4.66,
+   "corte": false
+  },
+  {
+   "texto": "Momofuku",
+   "inicio": 4.66,
+   "fin": 5.15,
+   "corte": false
+  },
+  {
+   "texto": "Ando,",
+   "inicio": 5.15,
+   "fin": 5.44,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 5.44,
+   "fin": 5.58,
+   "corte": false
+  },
+  {
+   "texto": "vivía",
+   "inicio": 5.59,
+   "fin": 6.06,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 6.06,
+   "fin": 6.26,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 6.26,
+   "fin": 6.45,
+   "corte": false
+  },
+  {
+   "texto": "Japón",
+   "inicio": 6.45,
+   "fin": 6.79,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.79,
+   "fin": 6.99,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 6.99,
+   "fin": 7.18,
+   "corte": false
+  },
+  {
+   "texto": "posguerra.",
+   "inicio": 7.18,
+   "fin": 7.72,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 8.21,
+   "fin": 8.39,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 8.39,
+   "fin": 8.82,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 8.82,
+   "fin": 9.15,
+   "corte": false
+  },
+  {
+   "texto": "quebrado,",
+   "inicio": 9.15,
+   "fin": 9.62,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 9.62,
+   "fin": 9.76,
+   "corte": false
+  },
+  {
+   "texto": "veía",
+   "inicio": 9.76,
+   "fin": 10.04,
+   "corte": false
+  },
+  {
+   "texto": "largas",
+   "inicio": 10.04,
+   "fin": 10.42,
+   "corte": false
+  },
+  {
+   "texto": "colas",
+   "inicio": 10.42,
+   "fin": 10.75,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.75,
+   "fin": 10.94,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 10.94,
+   "fin": 11.27,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 11.27,
+   "fin": 11.51,
+   "corte": false
+  },
+  {
+   "texto": "hambre",
+   "inicio": 11.51,
+   "fin": 11.88,
+   "corte": false
+  },
+  {
+   "texto": "esperando",
+   "inicio": 11.88,
+   "fin": 12.4,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 12.4,
+   "fin": 12.59,
+   "corte": false
+  },
+  {
+   "texto": "plato",
+   "inicio": 12.59,
+   "fin": 12.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.92,
+   "fin": 13.11,
+   "corte": false
+  },
+  {
+   "texto": "fideos.",
+   "inicio": 13.11,
+   "fin": 13.49,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 13.75,
+   "fin": 13.97,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 13.97,
+   "fin": 14.19,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 14.19,
+   "fin": 14.37,
+   "corte": false
+  },
+  {
+   "texto": "encerró",
+   "inicio": 14.37,
+   "fin": 14.76,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 14.76,
+   "fin": 14.94,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 14.94,
+   "fin": 15.11,
+   "corte": false
+  },
+  {
+   "texto": "cobertizo",
+   "inicio": 15.11,
+   "fin": 15.6,
+   "corte": false
+  },
+  {
+   "texto": "detrás",
+   "inicio": 15.6,
+   "fin": 15.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.95,
+   "fin": 16.12,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 16.12,
+   "fin": 16.3,
+   "corte": false
+  },
+  {
+   "texto": "casa",
+   "inicio": 16.3,
+   "fin": 16.56,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 16.56,
+   "fin": 16.69,
+   "corte": false
+  },
+  {
+   "texto": "experimentar.",
+   "inicio": 16.69,
+   "fin": 17.31,
+   "corte": true
+  },
+  {
+   "texto": "Durante",
+   "inicio": 17.6,
+   "fin": 18.15,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.15,
+   "fin": 18.39,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 18.4,
+   "fin": 18.7,
+   "corte": false
+  },
+  {
+   "texto": "probó",
+   "inicio": 18.7,
+   "fin": 19.12,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.13,
+   "fin": 19.31,
+   "corte": false
+  },
+  {
+   "texto": "falló,",
+   "inicio": 19.31,
+   "fin": 19.73,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 19.73,
+   "fin": 20.29,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.29,
+   "fin": 20.47,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 20.47,
+   "fin": 20.84,
+   "corte": false
+  },
+  {
+   "texto": "vez.",
+   "inicio": 20.84,
+   "fin": 21.14,
+   "corte": true
+  },
+  {
+   "texto": "Hasta",
+   "inicio": 21.37,
+   "fin": 21.7,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.71,
+   "fin": 21.94,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 21.94,
+   "fin": 22.13,
+   "corte": false
+  },
+  {
+   "texto": "día",
+   "inicio": 22.13,
+   "fin": 22.37,
+   "corte": false
+  },
+  {
+   "texto": "vio",
+   "inicio": 22.37,
+   "fin": 22.61,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.61,
+   "fin": 22.75,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 22.75,
+   "fin": 22.94,
+   "corte": false
+  },
+  {
+   "texto": "mujer",
+   "inicio": 22.94,
+   "fin": 23.27,
+   "corte": false
+  },
+  {
+   "texto": "freír",
+   "inicio": 23.27,
+   "fin": 23.6,
+   "corte": false
+  },
+  {
+   "texto": "tempura,",
+   "inicio": 23.6,
+   "fin": 24.36,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 24.36,
+   "fin": 24.5,
+   "corte": false
+  },
+  {
+   "texto": "tuvo",
+   "inicio": 24.5,
+   "fin": 24.79,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.79,
+   "fin": 24.98,
+   "corte": false
+  },
+  {
+   "texto": "idea:",
+   "inicio": 24.98,
+   "fin": 25.48,
+   "corte": false
+  },
+  {
+   "texto": "freír",
+   "inicio": 25.48,
+   "fin": 25.81,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 25.81,
+   "fin": 26.04,
+   "corte": false
+  },
+  {
+   "texto": "fideos",
+   "inicio": 26.05,
+   "fin": 26.42,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 26.42,
+   "fin": 26.71,
+   "corte": false
+  },
+  {
+   "texto": "secarlos.",
+   "inicio": 26.71,
+   "fin": 27.18,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 27.39,
+   "fin": 27.61,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 27.61,
+   "fin": 27.79,
+   "corte": false
+  },
+  {
+   "texto": "conservaban",
+   "inicio": 27.79,
+   "fin": 28.36,
+   "corte": false
+  },
+  {
+   "texto": "meses,",
+   "inicio": 28.36,
+   "fin": 28.67,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 28.67,
+   "fin": 28.8,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 28.8,
+   "fin": 29.07,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 29.07,
+   "fin": 29.5,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 29.5,
+   "fin": 29.72,
+   "corte": false
+  },
+  {
+   "texto": "añadir",
+   "inicio": 29.72,
+   "fin": 30.07,
+   "corte": false
+  },
+  {
+   "texto": "agua",
+   "inicio": 30.07,
+   "fin": 30.34,
+   "corte": false
+  },
+  {
+   "texto": "caliente.",
+   "inicio": 30.34,
+   "fin": 30.78,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 31.12,
+   "fin": 31.4,
+   "corte": false
+  },
+  {
+   "texto": "1958,",
+   "inicio": 31.4,
+   "fin": 32.23,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 32.24,
+   "fin": 32.58,
+   "corte": false
+  },
+  {
+   "texto": "48",
+   "inicio": 32.58,
+   "fin": 33.28,
+   "corte": false
+  },
+  {
+   "texto": "años,",
+   "inicio": 33.28,
+   "fin": 33.69,
+   "corte": false
+  },
+  {
+   "texto": "lanzó",
+   "inicio": 33.69,
+   "fin": 34.18,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 34.18,
+   "fin": 34.46,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 34.46,
+   "fin": 35.01,
+   "corte": false
+  },
+  {
+   "texto": "ramen",
+   "inicio": 35.01,
+   "fin": 35.5,
+   "corte": false
+  },
+  {
+   "texto": "instantáneo.",
+   "inicio": 35.5,
+   "fin": 36.4,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 36.75,
+   "fin": 36.91,
+   "corte": false
+  },
+  {
+   "texto": "principio",
+   "inicio": 36.91,
+   "fin": 37.35,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 37.35,
+   "fin": 37.55,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 37.56,
+   "fin": 37.76,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 37.76,
+   "fin": 38.0,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 38.0,
+   "fin": 38.2,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 38.2,
+   "fin": 38.4,
+   "corte": false
+  },
+  {
+   "texto": "fideos",
+   "inicio": 38.4,
+   "fin": 38.73,
+   "corte": false
+  },
+  {
+   "texto": "frescos,",
+   "inicio": 38.73,
+   "fin": 39.09,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 39.09,
+   "fin": 39.49,
+   "corte": false
+  },
+  {
+   "texto": "ahorraba",
+   "inicio": 39.49,
+   "fin": 39.9,
+   "corte": false
+  },
+  {
+   "texto": "tiempo.",
+   "inicio": 39.9,
+   "fin": 40.22,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 40.51,
+   "fin": 40.73,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 40.73,
+   "fin": 40.9,
+   "corte": false
+  },
+  {
+   "texto": "comen",
+   "inicio": 40.9,
+   "fin": 41.21,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 41.21,
+   "fin": 41.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.43,
+   "fin": 41.6,
+   "corte": false
+  },
+  {
+   "texto": "100.000",
+   "inicio": 41.6,
+   "fin": 42.21,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 42.21,
+   "fin": 42.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.65,
+   "fin": 42.82,
+   "corte": false
+  },
+  {
+   "texto": "raciones",
+   "inicio": 42.82,
+   "fin": 43.26,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 43.26,
+   "fin": 43.43,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 43.43,
+   "fin": 43.65,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 43.65,
+   "fin": 43.83,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 43.83,
+   "fin": 44.23,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 44.23,
+   "fin": 44.4,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 44.4,
+   "fin": 44.71,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuántos",
+   "inicio": 44.99,
+   "fin": 45.47,
+   "corte": false
+  },
+  {
+   "texto": "sobres",
+   "inicio": 45.47,
+   "fin": 45.76,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 45.76,
+   "fin": 45.9,
+   "corte": false
+  },
+  {
+   "texto": "ramen",
+   "inicio": 45.91,
+   "fin": 46.16,
+   "corte": false
+  },
+  {
+   "texto": "te",
+   "inicio": 46.16,
+   "fin": 46.31,
+   "corte": false
+  },
+  {
+   "texto": "has",
+   "inicio": 46.31,
+   "fin": 46.49,
+   "corte": false
+  },
+  {
+   "texto": "comido",
+   "inicio": 46.49,
+   "fin": 46.78,
+   "corte": false
+  },
+  {
+   "texto": "tú?",
+   "inicio": 46.78,
+   "fin": 46.93,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Los fideos instantáneos los inventó un hombre que lo había perdido todo.",
+   "inicio": 0.0,
+   "fin": 3.72
+  },
+  {
+   "texto": "Se llamaba Momofuku Ando, y vivía en el Japón de la posguerra.",
+   "inicio": 4.03,
+   "fin": 7.72
+  },
+  {
+   "texto": "Su empresa había quebrado, y veía largas colas de gente con hambre esperando un plato de fideos.",
+   "inicio": 8.21,
+   "fin": 13.49
+  },
+  {
+   "texto": "Así que se encerró en un cobertizo detrás de su casa a experimentar.",
+   "inicio": 13.75,
+   "fin": 17.31
+  },
+  {
+   "texto": "Durante un año probó y falló, una y otra vez.",
+   "inicio": 17.6,
+   "fin": 21.14
+  },
+  {
+   "texto": "Hasta que un día vio a su mujer freír tempura, y tuvo la idea: freír los fideos para secarlos.",
+   "inicio": 21.37,
+   "fin": 27.18
+  },
+  {
+   "texto": "Así se conservaban meses, y solo había que añadir agua caliente.",
+   "inicio": 27.39,
+   "fin": 30.78
+  },
+  {
+   "texto": "En 1958, con 48 años, lanzó el primer ramen instantáneo.",
+   "inicio": 31.12,
+   "fin": 36.4
+  },
+  {
+   "texto": "Al principio era más caro que los fideos frescos, pero ahorraba tiempo.",
+   "inicio": 36.75,
+   "fin": 40.22
+  },
+  {
+   "texto": "Hoy se comen más de 100.000 millones de raciones al año en todo el mundo.",
+   "inicio": 40.51,
+   "fin": 44.71
+  },
+  {
+   "texto": "¿Cuántos sobres de ramen te has comido tú?",
+   "inicio": 44.99,
+   "fin": 46.93
+  }
+ ],
+ "duracion": 47.07,
+ "voz": "narraciones/ramen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Lo inventó quien",
+    "lo PERDIÓ todo"
+   ],
+   "resaltar": "PERDIÓ",
+   "img": {
+    "src": "ia/fd/vaso-ramen.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/k-aldea-pobre.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Momofuku Ando",
+   "sub": "Japón, posguerra"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/c-fila-empleo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Colas de hambre",
+   "sub": "por un plato de fideos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/cobertizo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un cobertizo",
+   "sub": "detrás de su casa"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/reloj-arena.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un año",
+   "sub": "probando y fallando"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/tempura-sarten.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¡Freír",
+   "sub": "los fideos!"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/bloque-fideos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Duran meses",
+   "sub": "solo agua caliente"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Primer ramen instantáneo",
+   "valor": 1958,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "con 48 años",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/vaso-ramen.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-reloj-rapido.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Más caro…",
+   "sub": "pero ahorraba tiempo"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 9,
+   "antes": "Raciones al año",
+   "valor": 100000,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": " M",
+   "etiqueta": "millones en el mundo",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/vaso-ramen.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuántos te has comido?"
+  }
+ ]
+}

@@ -1,0 +1,1045 @@
+{
+ "palabras": [
+  {
+   "texto": "Una",
+   "inicio": 0.0,
+   "fin": 0.25,
+   "corte": false
+  },
+  {
+   "texto": "hamburguesa",
+   "inicio": 0.26,
+   "fin": 0.92,
+   "corte": false
+  },
+  {
+   "texto": "fracasó",
+   "inicio": 0.92,
+   "fin": 1.38,
+   "corte": false
+  },
+  {
+   "texto": "porque",
+   "inicio": 1.38,
+   "fin": 1.78,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.78,
+   "fin": 1.99,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 1.99,
+   "fin": 2.34,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 2.34,
+   "fin": 2.55,
+   "corte": false
+  },
+  {
+   "texto": "sabía",
+   "inicio": 2.55,
+   "fin": 2.9,
+   "corte": false
+  },
+  {
+   "texto": "matemáticas.",
+   "inicio": 2.91,
+   "fin": 3.86,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.98,
+   "fin": 4.18,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 4.19,
+   "fin": 4.44,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 4.44,
+   "fin": 4.74,
+   "corte": false
+  },
+  {
+   "texto": "ochenta,",
+   "inicio": 4.74,
+   "fin": 5.2,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 5.2,
+   "fin": 5.4,
+   "corte": false
+  },
+  {
+   "texto": "cadena",
+   "inicio": 5.41,
+   "fin": 5.81,
+   "corte": false
+  },
+  {
+   "texto": "A&W",
+   "inicio": 5.81,
+   "fin": 6.01,
+   "corte": false
+  },
+  {
+   "texto": "quiso",
+   "inicio": 6.02,
+   "fin": 6.37,
+   "corte": false
+  },
+  {
+   "texto": "competir",
+   "inicio": 6.37,
+   "fin": 6.88,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 6.88,
+   "fin": 7.13,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 7.13,
+   "fin": 7.34,
+   "corte": false
+  },
+  {
+   "texto": "famoso",
+   "inicio": 7.34,
+   "fin": 7.74,
+   "corte": false
+  },
+  {
+   "texto": "cuarto",
+   "inicio": 7.74,
+   "fin": 8.15,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.15,
+   "fin": 8.35,
+   "corte": false
+  },
+  {
+   "texto": "libra",
+   "inicio": 8.35,
+   "fin": 8.71,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.71,
+   "fin": 8.91,
+   "corte": false
+  },
+  {
+   "texto": "McDonald's.",
+   "inicio": 8.91,
+   "fin": 9.47,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 9.69,
+   "fin": 9.93,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 9.93,
+   "fin": 10.17,
+   "corte": false
+  },
+  {
+   "texto": "lanzó",
+   "inicio": 10.17,
+   "fin": 10.5,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 10.51,
+   "fin": 10.75,
+   "corte": false
+  },
+  {
+   "texto": "hamburguesa",
+   "inicio": 10.75,
+   "fin": 11.37,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 11.37,
+   "fin": 11.61,
+   "corte": false
+  },
+  {
+   "texto": "grande:",
+   "inicio": 11.61,
+   "fin": 12.18,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.18,
+   "fin": 12.37,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 12.38,
+   "fin": 12.57,
+   "corte": false
+  },
+  {
+   "texto": "tercio",
+   "inicio": 12.57,
+   "fin": 12.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 12.95,
+   "fin": 13.15,
+   "corte": false
+  },
+  {
+   "texto": "libra,",
+   "inicio": 13.15,
+   "fin": 13.63,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 13.63,
+   "fin": 13.82,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 13.82,
+   "fin": 14.16,
+   "corte": false
+  },
+  {
+   "texto": "precio.",
+   "inicio": 14.16,
+   "fin": 14.54,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 14.91,
+   "fin": 15.09,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 15.09,
+   "fin": 15.31,
+   "corte": false
+  },
+  {
+   "texto": "catas,",
+   "inicio": 15.31,
+   "fin": 15.62,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 15.62,
+   "fin": 15.76,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.76,
+   "fin": 15.93,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 15.94,
+   "fin": 16.25,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 16.25,
+   "fin": 16.42,
+   "corte": false
+  },
+  {
+   "texto": "gustaba",
+   "inicio": 16.43,
+   "fin": 16.82,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 16.83,
+   "fin": 17.05,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 17.42,
+   "fin": 17.71,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 17.71,
+   "fin": 17.99,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 18.0,
+   "fin": 18.33,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 18.33,
+   "fin": 18.52,
+   "corte": false
+  },
+  {
+   "texto": "compraba.",
+   "inicio": 18.52,
+   "fin": 19.0,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 19.35,
+   "fin": 19.53,
+   "corte": false
+  },
+  {
+   "texto": "dueño",
+   "inicio": 19.53,
+   "fin": 19.84,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.84,
+   "fin": 20.02,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.02,
+   "fin": 20.2,
+   "corte": false
+  },
+  {
+   "texto": "cadena,",
+   "inicio": 20.2,
+   "fin": 20.55,
+   "corte": false
+  },
+  {
+   "texto": "Alfred",
+   "inicio": 20.55,
+   "fin": 20.91,
+   "corte": false
+  },
+  {
+   "texto": "Taubman,",
+   "inicio": 20.91,
+   "fin": 21.31,
+   "corte": false
+  },
+  {
+   "texto": "contrató",
+   "inicio": 21.31,
+   "fin": 21.75,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 21.75,
+   "fin": 21.93,
+   "corte": false
+  },
+  {
+   "texto": "estudio",
+   "inicio": 21.93,
+   "fin": 22.33,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 22.33,
+   "fin": 22.6,
+   "corte": false
+  },
+  {
+   "texto": "entender",
+   "inicio": 22.6,
+   "fin": 23.04,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 23.04,
+   "fin": 23.27,
+   "corte": false
+  },
+  {
+   "texto": "qué.",
+   "inicio": 23.27,
+   "fin": 23.49,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 24.0,
+   "fin": 24.18,
+   "corte": false
+  },
+  {
+   "texto": "respuesta",
+   "inicio": 24.18,
+   "fin": 24.67,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 24.67,
+   "fin": 24.85,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 24.85,
+   "fin": 25.12,
+   "corte": false
+  },
+  {
+   "texto": "helado:",
+   "inicio": 25.12,
+   "fin": 25.47,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 25.48,
+   "fin": 26.33,
+   "corte": false
+  },
+  {
+   "texto": "clientes",
+   "inicio": 26.33,
+   "fin": 26.78,
+   "corte": false
+  },
+  {
+   "texto": "creían",
+   "inicio": 26.78,
+   "fin": 27.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.13,
+   "fin": 27.36,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 27.36,
+   "fin": 27.54,
+   "corte": false
+  },
+  {
+   "texto": "tercio",
+   "inicio": 27.54,
+   "fin": 27.89,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 27.89,
+   "fin": 28.12,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 28.12,
+   "fin": 28.43,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 28.43,
+   "fin": 28.65,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 28.65,
+   "fin": 28.83,
+   "corte": false
+  },
+  {
+   "texto": "cuarto.",
+   "inicio": 28.83,
+   "fin": 29.19,
+   "corte": true
+  },
+  {
+   "texto": "Veían",
+   "inicio": 29.45,
+   "fin": 29.76,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 29.76,
+   "fin": 29.93,
+   "corte": false
+  },
+  {
+   "texto": "3",
+   "inicio": 29.93,
+   "fin": 30.33,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.33,
+   "fin": 30.46,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.46,
+   "fin": 30.64,
+   "corte": false
+  },
+  {
+   "texto": "4,",
+   "inicio": 30.64,
+   "fin": 31.04,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.04,
+   "fin": 31.17,
+   "corte": false
+  },
+  {
+   "texto": "pensaban",
+   "inicio": 31.17,
+   "fin": 31.61,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 31.61,
+   "fin": 31.83,
+   "corte": false
+  },
+  {
+   "texto": "4",
+   "inicio": 31.83,
+   "fin": 32.23,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 32.23,
+   "fin": 32.45,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 32.45,
+   "fin": 32.67,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 32.93,
+   "fin": 33.14,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 33.14,
+   "fin": 33.35,
+   "corte": false
+  },
+  {
+   "texto": "sentían",
+   "inicio": 33.35,
+   "fin": 33.72,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 33.72,
+   "fin": 33.93,
+   "corte": false
+  },
+  {
+   "texto": "les",
+   "inicio": 33.93,
+   "fin": 34.13,
+   "corte": false
+  },
+  {
+   "texto": "estaban",
+   "inicio": 34.14,
+   "fin": 34.51,
+   "corte": false
+  },
+  {
+   "texto": "cobrando",
+   "inicio": 34.51,
+   "fin": 34.92,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 34.92,
+   "fin": 35.09,
+   "corte": false
+  },
+  {
+   "texto": "mismo",
+   "inicio": 35.09,
+   "fin": 35.52,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 35.52,
+   "fin": 35.73,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 35.73,
+   "fin": 36.02,
+   "corte": false
+  },
+  {
+   "texto": "carne.",
+   "inicio": 36.02,
+   "fin": 36.31,
+   "corte": true
+  },
+  {
+   "texto": "Algunos",
+   "inicio": 36.7,
+   "fin": 37.06,
+   "corte": false
+  },
+  {
+   "texto": "dudan",
+   "inicio": 37.06,
+   "fin": 37.34,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.34,
+   "fin": 37.51,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 37.51,
+   "fin": 37.71,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.71,
+   "fin": 37.87,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 37.87,
+   "fin": 38.28,
+   "corte": false
+  },
+  {
+   "texto": "sea",
+   "inicio": 38.28,
+   "fin": 38.48,
+   "corte": false
+  },
+  {
+   "texto": "exacta,",
+   "inicio": 38.48,
+   "fin": 39.13,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 39.13,
+   "fin": 39.37,
+   "corte": false
+  },
+  {
+   "texto": "sigue",
+   "inicio": 39.37,
+   "fin": 39.66,
+   "corte": false
+  },
+  {
+   "texto": "siendo",
+   "inicio": 39.66,
+   "fin": 39.98,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 39.98,
+   "fin": 40.18,
+   "corte": false
+  },
+  {
+   "texto": "lección:",
+   "inicio": 40.18,
+   "fin": 40.92,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 40.92,
+   "fin": 41.08,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 41.08,
+   "fin": 41.25,
+   "corte": false
+  },
+  {
+   "texto": "cliente",
+   "inicio": 41.25,
+   "fin": 41.61,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 41.61,
+   "fin": 41.77,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 41.77,
+   "fin": 41.93,
+   "corte": false
+  },
+  {
+   "texto": "entiende,",
+   "inicio": 41.94,
+   "fin": 42.53,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 42.53,
+   "fin": 42.69,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 42.69,
+   "fin": 42.85,
+   "corte": false
+  },
+  {
+   "texto": "compra.",
+   "inicio": 42.85,
+   "fin": 43.18,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 43.73,
+   "fin": 43.89,
+   "corte": false
+  },
+  {
+   "texto": "qué",
+   "inicio": 43.89,
+   "fin": 44.09,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 44.09,
+   "fin": 44.25,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 44.25,
+   "fin": 44.45,
+   "corte": false
+  },
+  {
+   "texto": "grande,",
+   "inicio": 44.45,
+   "fin": 45.01,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 45.01,
+   "fin": 45.16,
+   "corte": false
+  },
+  {
+   "texto": "tercio",
+   "inicio": 45.17,
+   "fin": 45.48,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 45.49,
+   "fin": 45.6,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 45.61,
+   "fin": 45.76,
+   "corte": false
+  },
+  {
+   "texto": "cuarto?",
+   "inicio": 45.77,
+   "fin": 46.08,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Una hamburguesa fracasó porque la gente no sabía matemáticas.",
+   "inicio": 0.0,
+   "fin": 3.86
+  },
+  {
+   "texto": "En los años ochenta, la cadena A&W quiso competir con el famoso cuarto de libra de McDonald's.",
+   "inicio": 3.98,
+   "fin": 9.47
+  },
+  {
+   "texto": "Así que lanzó una hamburguesa más grande: de un tercio de libra, al mismo precio.",
+   "inicio": 9.69,
+   "fin": 14.54
+  },
+  {
+   "texto": "En las catas, a la gente le gustaba más.",
+   "inicio": 14.91,
+   "fin": 17.05
+  },
+  {
+   "texto": "Pero casi nadie la compraba.",
+   "inicio": 17.42,
+   "fin": 19.0
+  },
+  {
+   "texto": "El dueño de la cadena, Alfred Taubman, contrató un estudio para entender por qué.",
+   "inicio": 19.35,
+   "fin": 23.49
+  },
+  {
+   "texto": "La respuesta lo dejó helado: muchos clientes creían que un tercio era menos que un cuarto.",
+   "inicio": 24.0,
+   "fin": 29.19
+  },
+  {
+   "texto": "Veían el 3 y el 4, y pensaban que 4 era más.",
+   "inicio": 29.45,
+   "fin": 32.67
+  },
+  {
+   "texto": "Así que sentían que les estaban cobrando lo mismo por menos carne.",
+   "inicio": 32.93,
+   "fin": 36.31
+  },
+  {
+   "texto": "Algunos dudan de que la historia sea exacta, pero sigue siendo una lección: si el cliente no lo entiende, no lo compra.",
+   "inicio": 36.7,
+   "fin": 43.18
+  },
+  {
+   "texto": "¿Tú qué es más grande, un tercio o un cuarto?",
+   "inicio": 43.73,
+   "fin": 46.08
+  }
+ ],
+ "duracion": 46.29,
+ "voz": "narraciones/tercio-libra.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Fracasó por",
+    "las MATEMÁTICAS"
+   ],
+   "resaltar": "MATEMÁTICAS",
+   "img": {
+    "src": "ia/fd/hamburguesa-grande.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/hamburguesa-pequena.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "A&W contra",
+   "sub": "el cuarto de libra"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 2,
+   "titulo": "Mismo precio",
+   "a": {
+    "etiqueta": "Cuarto",
+    "valor": "1/4 lb",
+    "altura": 0.45,
+    "color": "#ff5d5d",
+    "img": "ia/fd/hamburguesa-pequena.png"
+   },
+   "b": {
+    "etiqueta": "Tercio",
+    "valor": "1/3 lb",
+    "altura": 0.6,
+    "color": "#2ee59d",
+    "img": "ia/fd/hamburguesa-grande.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/k-pulgar-arriba.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En las catas",
+   "sub": "gustaba más"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/g-tienda-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pero casi nadie",
+   "sub": "la compraba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/m-lupa-letra.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Alfred Taubman",
+   "sub": "encarga un estudio"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/k-hombre-sorpresa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Un tercio",
+   "sub": "es menos que un cuarto»"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 7,
+   "titulo": "Lo que veían",
+   "a": {
+    "etiqueta": "1/3",
+    "valor": "3",
+    "altura": 0.4,
+    "color": "#ff5d5d",
+    "img": "ia/fd/hamburguesa-pequena.png"
+   },
+   "b": {
+    "etiqueta": "1/4",
+    "valor": "4",
+    "altura": 0.6,
+    "color": "#2ee59d",
+    "img": "ia/fd/hamburguesa-grande.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-hombre-enfadado.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Me cobran igual",
+   "sub": "por menos carne»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Si no lo entienden",
+   "sub": "no lo compran"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Un tercio o un cuarto?"
+  }
+ ]
+}

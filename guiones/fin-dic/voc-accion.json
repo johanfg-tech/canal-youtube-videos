@@ -1,0 +1,932 @@
+{
+ "palabras": [
+  {
+   "texto": "La",
+   "inicio": 0.0,
+   "fin": 0.19,
+   "corte": false
+  },
+  {
+   "texto": "primera",
+   "inicio": 0.19,
+   "fin": 0.61,
+   "corte": false
+  },
+  {
+   "texto": "acción",
+   "inicio": 0.61,
+   "fin": 0.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 0.99,
+   "fin": 1.18,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 1.18,
+   "fin": 1.37,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 1.37,
+   "fin": 1.84,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 1.84,
+   "fin": 2.02,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 2.03,
+   "fin": 2.4,
+   "corte": false
+  },
+  {
+   "texto": "hace",
+   "inicio": 2.4,
+   "fin": 2.68,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 2.69,
+   "fin": 2.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.92,
+   "fin": 3.11,
+   "corte": false
+  },
+  {
+   "texto": "400",
+   "inicio": 3.11,
+   "fin": 3.63,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 3.63,
+   "fin": 3.91,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 4.12,
+   "fin": 4.34,
+   "corte": false
+  },
+  {
+   "texto": "1602",
+   "inicio": 4.34,
+   "fin": 4.98,
+   "corte": false
+  },
+  {
+   "texto": "nació",
+   "inicio": 4.98,
+   "fin": 5.36,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 5.36,
+   "fin": 5.57,
+   "corte": false
+  },
+  {
+   "texto": "Holanda",
+   "inicio": 5.57,
+   "fin": 6.06,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 6.06,
+   "fin": 6.27,
+   "corte": false
+  },
+  {
+   "texto": "Compañía",
+   "inicio": 6.27,
+   "fin": 6.81,
+   "corte": false
+  },
+  {
+   "texto": "Neerlandesa",
+   "inicio": 6.81,
+   "fin": 7.51,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.51,
+   "fin": 7.72,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 7.72,
+   "fin": 7.99,
+   "corte": false
+  },
+  {
+   "texto": "Indias",
+   "inicio": 7.99,
+   "fin": 8.42,
+   "corte": false
+  },
+  {
+   "texto": "Orientales.",
+   "inicio": 8.42,
+   "fin": 9.06,
+   "corte": true
+  },
+  {
+   "texto": "Enviaba",
+   "inicio": 9.31,
+   "fin": 9.8,
+   "corte": false
+  },
+  {
+   "texto": "barcos",
+   "inicio": 9.8,
+   "fin": 10.24,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 10.24,
+   "fin": 10.4,
+   "corte": false
+  },
+  {
+   "texto": "Asia",
+   "inicio": 10.4,
+   "fin": 10.73,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 10.73,
+   "fin": 10.89,
+   "corte": false
+  },
+  {
+   "texto": "buscar",
+   "inicio": 10.9,
+   "fin": 11.33,
+   "corte": false
+  },
+  {
+   "texto": "especias,",
+   "inicio": 11.33,
+   "fin": 12.03,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 12.03,
+   "fin": 12.25,
+   "corte": false
+  },
+  {
+   "texto": "viaje",
+   "inicio": 12.25,
+   "fin": 12.63,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 12.63,
+   "fin": 12.91,
+   "corte": false
+  },
+  {
+   "texto": "caro",
+   "inicio": 12.91,
+   "fin": 13.23,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 13.24,
+   "fin": 13.4,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 13.4,
+   "fin": 13.67,
+   "corte": false
+  },
+  {
+   "texto": "peligroso.",
+   "inicio": 13.67,
+   "fin": 14.27,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 14.6,
+   "fin": 14.88,
+   "corte": false
+  },
+  {
+   "texto": "financiarlo,",
+   "inicio": 14.88,
+   "fin": 15.47,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 15.47,
+   "fin": 15.82,
+   "corte": false
+  },
+  {
+   "texto": "compañía",
+   "inicio": 15.82,
+   "fin": 16.28,
+   "corte": false
+  },
+  {
+   "texto": "dejó",
+   "inicio": 16.28,
+   "fin": 16.55,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.55,
+   "fin": 16.78,
+   "corte": false
+  },
+  {
+   "texto": "cualquier",
+   "inicio": 16.78,
+   "fin": 17.28,
+   "corte": false
+  },
+  {
+   "texto": "persona",
+   "inicio": 17.28,
+   "fin": 17.69,
+   "corte": false
+  },
+  {
+   "texto": "comprara",
+   "inicio": 17.69,
+   "fin": 18.15,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 18.15,
+   "fin": 18.38,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 18.38,
+   "fin": 18.7,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 18.7,
+   "fin": 18.93,
+   "corte": false
+  },
+  {
+   "texto": "negocio.",
+   "inicio": 18.93,
+   "fin": 19.34,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 19.69,
+   "fin": 19.93,
+   "corte": false
+  },
+  {
+   "texto": "nacieron",
+   "inicio": 19.93,
+   "fin": 20.42,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 20.42,
+   "fin": 20.67,
+   "corte": false
+  },
+  {
+   "texto": "acciones:",
+   "inicio": 20.67,
+   "fin": 21.16,
+   "corte": false
+  },
+  {
+   "texto": "pequeños",
+   "inicio": 21.16,
+   "fin": 21.99,
+   "corte": false
+  },
+  {
+   "texto": "trozos",
+   "inicio": 22.0,
+   "fin": 22.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.39,
+   "fin": 22.58,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 22.58,
+   "fin": 22.83,
+   "corte": false
+  },
+  {
+   "texto": "empresa.",
+   "inicio": 22.83,
+   "fin": 23.27,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 23.56,
+   "fin": 23.73,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 23.74,
+   "fin": 23.95,
+   "corte": false
+  },
+  {
+   "texto": "barcos",
+   "inicio": 23.95,
+   "fin": 24.3,
+   "corte": false
+  },
+  {
+   "texto": "volvían",
+   "inicio": 24.3,
+   "fin": 24.68,
+   "corte": false
+  },
+  {
+   "texto": "cargados,",
+   "inicio": 24.68,
+   "fin": 25.11,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 25.12,
+   "fin": 25.49,
+   "corte": false
+  },
+  {
+   "texto": "dueños",
+   "inicio": 25.49,
+   "fin": 25.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.83,
+   "fin": 26.01,
+   "corte": false
+  },
+  {
+   "texto": "acciones",
+   "inicio": 26.01,
+   "fin": 26.44,
+   "corte": false
+  },
+  {
+   "texto": "cobraban",
+   "inicio": 26.44,
+   "fin": 26.87,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 26.87,
+   "fin": 27.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.17,
+   "fin": 27.34,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 27.34,
+   "fin": 27.56,
+   "corte": false
+  },
+  {
+   "texto": "ganancias.",
+   "inicio": 27.56,
+   "fin": 28.03,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 28.23,
+   "fin": 28.36,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 28.36,
+   "fin": 28.53,
+   "corte": false
+  },
+  {
+   "texto": "alguien",
+   "inicio": 28.53,
+   "fin": 28.91,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 28.91,
+   "fin": 29.25,
+   "corte": false
+  },
+  {
+   "texto": "salir,",
+   "inicio": 29.25,
+   "fin": 29.55,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 29.55,
+   "fin": 29.97,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 29.97,
+   "fin": 30.31,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 30.31,
+   "fin": 30.48,
+   "corte": false
+  },
+  {
+   "texto": "acción",
+   "inicio": 30.48,
+   "fin": 30.82,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 30.82,
+   "fin": 30.95,
+   "corte": false
+  },
+  {
+   "texto": "otra",
+   "inicio": 30.95,
+   "fin": 31.21,
+   "corte": false
+  },
+  {
+   "texto": "persona.",
+   "inicio": 31.21,
+   "fin": 31.59,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 31.88,
+   "fin": 32.17,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 32.17,
+   "fin": 32.42,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 32.42,
+   "fin": 32.61,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 32.61,
+   "fin": 32.9,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.9,
+   "fin": 33.1,
+   "corte": false
+  },
+  {
+   "texto": "Ámsterdam",
+   "inicio": 33.1,
+   "fin": 33.63,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.63,
+   "fin": 33.82,
+   "corte": false
+  },
+  {
+   "texto": "primera",
+   "inicio": 33.82,
+   "fin": 34.26,
+   "corte": false
+  },
+  {
+   "texto": "bolsa",
+   "inicio": 34.26,
+   "fin": 34.6,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.6,
+   "fin": 34.79,
+   "corte": false
+  },
+  {
+   "texto": "valores",
+   "inicio": 34.79,
+   "fin": 35.23,
+   "corte": false
+  },
+  {
+   "texto": "moderna.",
+   "inicio": 35.23,
+   "fin": 35.67,
+   "corte": true
+  },
+  {
+   "texto": "Durante",
+   "inicio": 35.97,
+   "fin": 36.42,
+   "corte": false
+  },
+  {
+   "texto": "décadas,",
+   "inicio": 36.42,
+   "fin": 36.88,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.88,
+   "fin": 37.08,
+   "corte": false
+  },
+  {
+   "texto": "compañía",
+   "inicio": 37.08,
+   "fin": 37.59,
+   "corte": false
+  },
+  {
+   "texto": "pagó",
+   "inicio": 37.59,
+   "fin": 37.89,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 37.9,
+   "fin": 38.35,
+   "corte": false
+  },
+  {
+   "texto": "dividendos",
+   "inicio": 38.35,
+   "fin": 38.96,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 38.96,
+   "fin": 39.11,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 39.11,
+   "fin": 39.37,
+   "corte": false
+  },
+  {
+   "texto": "accionistas.",
+   "inicio": 39.37,
+   "fin": 40.03,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 40.33,
+   "fin": 40.56,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 40.56,
+   "fin": 40.93,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 40.93,
+   "fin": 41.12,
+   "corte": false
+  },
+  {
+   "texto": "mercado",
+   "inicio": 41.12,
+   "fin": 41.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.53,
+   "fin": 41.72,
+   "corte": false
+  },
+  {
+   "texto": "valores",
+   "inicio": 41.72,
+   "fin": 42.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 42.13,
+   "fin": 42.36,
+   "corte": false
+  },
+  {
+   "texto": "existe",
+   "inicio": 42.37,
+   "fin": 42.73,
+   "corte": false
+  },
+  {
+   "texto": "hoy.",
+   "inicio": 42.74,
+   "fin": 42.97,
+   "corte": true
+  },
+  {
+   "texto": "¿Tienes",
+   "inicio": 43.52,
+   "fin": 43.79,
+   "corte": false
+  },
+  {
+   "texto": "alguna",
+   "inicio": 43.79,
+   "fin": 44.05,
+   "corte": false
+  },
+  {
+   "texto": "acción",
+   "inicio": 44.05,
+   "fin": 44.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 44.32,
+   "fin": 44.45,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 44.45,
+   "fin": 44.62,
+   "corte": false
+  },
+  {
+   "texto": "empresa?",
+   "inicio": 44.62,
+   "fin": 45.09,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "La primera acción de la historia se vendió hace más de 400 años.",
+   "inicio": 0.0,
+   "fin": 3.91
+  },
+  {
+   "texto": "En 1602 nació en Holanda la Compañía Neerlandesa de las Indias Orientales.",
+   "inicio": 4.12,
+   "fin": 9.06
+  },
+  {
+   "texto": "Enviaba barcos a Asia a buscar especias, un viaje muy caro y muy peligroso.",
+   "inicio": 9.31,
+   "fin": 14.27
+  },
+  {
+   "texto": "Para financiarlo, la compañía dejó que cualquier persona comprara una parte del negocio.",
+   "inicio": 14.6,
+   "fin": 19.34
+  },
+  {
+   "texto": "Así nacieron las acciones: pequeños trozos de una empresa.",
+   "inicio": 19.69,
+   "fin": 23.27
+  },
+  {
+   "texto": "Si los barcos volvían cargados, los dueños de acciones cobraban parte de las ganancias.",
+   "inicio": 23.56,
+   "fin": 28.03
+  },
+  {
+   "texto": "Y si alguien quería salir, podía vender su acción a otra persona.",
+   "inicio": 28.23,
+   "fin": 31.59
+  },
+  {
+   "texto": "Para eso se creó en Ámsterdam la primera bolsa de valores moderna.",
+   "inicio": 31.88,
+   "fin": 35.67
+  },
+  {
+   "texto": "Durante décadas, la compañía pagó grandes dividendos a sus accionistas.",
+   "inicio": 35.97,
+   "fin": 40.03
+  },
+  {
+   "texto": "Así empezó el mercado de valores que existe hoy.",
+   "inicio": 40.33,
+   "fin": 42.97
+  },
+  {
+   "texto": "¿Tienes alguna acción de una empresa?",
+   "inicio": 43.52,
+   "fin": 45.09
+  }
+ ],
+ "duracion": 45.09,
+ "voz": "narraciones/voc-accion.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La PRIMERA",
+    "acción"
+   ],
+   "resaltar": "PRIMERA",
+   "img": {
+    "src": "ia/s24/certificado-acciones.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Nace en Holanda en",
+   "valor": 1602,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Compañía de las Indias Orientales",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/barco-holandes.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/sacos-especias.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Barcos a Asia",
+   "sub": "caro y peligroso"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/n-gente-paga.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cualquiera",
+   "sub": "podía comprar una parte"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s24/certificado-acciones.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Acciones:",
+   "sub": "trozos de una empresa"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/barco-holandes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Si el barco volvía",
+   "sub": "cobrabas ganancias"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/n-intercambio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Quieres salir?",
+   "sub": "vende tu acción"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/casa-holanda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ámsterdam:",
+   "sub": "la primera bolsa"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-montana-dolares.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Grandes",
+   "sub": "dividendos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/m-bolsa-pantallas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Así empezó",
+   "sub": "la bolsa de hoy"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tienes alguna acción?"
+  }
+ ]
+}

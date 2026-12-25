@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "El dinero crecía",
+   "en los ÁRBOLES"
+  ],
+  "resaltar": "ÁRBOLES",
+  "img": {
+   "src": "ia/fd/mazorca-cacao.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/granos-cacao.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Aztecas y mayas",
+  "sub": "pagaban con cacao"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Un tomate",
+  "valor": 1,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "grano de cacao",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/tomate.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Un conejo",
+  "valor": 30,
+  "decimales": 0,
+  "prefijo": "~",
+  "sufijo": "",
+  "etiqueta": "granos",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/conejo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Un pavo",
+  "valor": 100,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": "",
+  "etiqueta": "granos o más",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/pavo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/mazorca-cacao.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No crecía",
+  "sub": "en todas partes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/taza-chocolate.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Se bebían",
+  "sub": "su dinero"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/m-detective.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "También había",
+  "sub": "falsificadores"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/grano-arena.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Vacíos",
+  "sub": "y rellenos de arena"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/n-galeon-espanol.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Con los españoles",
+  "sub": "siguió siendo moneda"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Pagarías con chocolate?"
+ }
+]

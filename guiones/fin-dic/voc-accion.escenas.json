@@ -1,0 +1,125 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "La PRIMERA",
+   "acción"
+  ],
+  "resaltar": "PRIMERA",
+  "img": {
+   "src": "ia/s24/certificado-acciones.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Nace en Holanda en",
+  "valor": 1602,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Compañía de las Indias Orientales",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/barco-holandes.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/sacos-especias.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Barcos a Asia",
+  "sub": "caro y peligroso"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/n-gente-paga.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cualquiera",
+  "sub": "podía comprar una parte"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s24/certificado-acciones.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Acciones:",
+  "sub": "trozos de una empresa"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/barco-holandes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Si el barco volvía",
+  "sub": "cobrabas ganancias"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/n-intercambio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Quieres salir?",
+  "sub": "vende tu acción"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/casa-holanda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ámsterdam:",
+  "sub": "la primera bolsa"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-montana-dolares.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Grandes",
+  "sub": "dividendos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/m-bolsa-pantallas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Así empezó",
+  "sub": "la bolsa de hoy"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tienes alguna acción?"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Lo primero en eBay:",
+   "algo ROTO"
+  ],
+  "resaltar": "ROTO",
+  "img": {
+   "src": "ia/fd/puntero-laser.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Pierre Omidyar,",
+  "valor": 1995,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "una web en un fin de semana",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/portatil-codigo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/puntero-laser.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Un puntero láser",
+  "sub": "que no funcionaba"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Quién pujaría",
+  "sub": "por algo roto?"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Se vendió por",
+  "valor": 14.83,
+  "decimales": 2,
+  "prefijo": "",
+  "sufijo": " $",
+  "etiqueta": "dólares",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/subasta-mazo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/c-hombre-dudando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Sabes",
+  "sub": "que está roto?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/puntero-laser.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Colecciono",
+  "sub": "punteros rotos»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/subasta-mazo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todo tiene",
+  "sub": "un comprador"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Pasa a llamarse eBay en",
+  "valor": 1997,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/subasta-mazo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-montana-dolares.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Miles de millones",
+  "sub": "de segunda mano"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Lo más raro que vendiste?"
+ }
+]

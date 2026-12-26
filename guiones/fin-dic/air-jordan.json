@@ -1,0 +1,882 @@
+{
+ "palabras": [
+  {
+   "texto": "Michael",
+   "inicio": 0.0,
+   "fin": 0.48,
+   "corte": false
+  },
+  {
+   "texto": "Jordan",
+   "inicio": 0.48,
+   "fin": 0.91,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 0.91,
+   "fin": 1.13,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 1.13,
+   "fin": 1.56,
+   "corte": false
+  },
+  {
+   "texto": "firmar",
+   "inicio": 1.56,
+   "fin": 1.99,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 1.99,
+   "fin": 2.25,
+   "corte": false
+  },
+  {
+   "texto": "Nike.",
+   "inicio": 2.25,
+   "fin": 2.58,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.01,
+   "fin": 3.26,
+   "corte": false
+  },
+  {
+   "texto": "1984",
+   "inicio": 3.26,
+   "fin": 4.01,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 4.01,
+   "fin": 4.32,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 4.32,
+   "fin": 4.57,
+   "corte": false
+  },
+  {
+   "texto": "novato,",
+   "inicio": 4.57,
+   "fin": 5.06,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 5.07,
+   "fin": 5.25,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 5.25,
+   "fin": 5.5,
+   "corte": false
+  },
+  {
+   "texto": "marca",
+   "inicio": 5.5,
+   "fin": 6.22,
+   "corte": false
+  },
+  {
+   "texto": "favorita",
+   "inicio": 6.22,
+   "fin": 6.84,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 6.84,
+   "fin": 7.28,
+   "corte": false
+  },
+  {
+   "texto": "Adidas.",
+   "inicio": 7.28,
+   "fin": 7.78,
+   "corte": true
+  },
+  {
+   "texto": "Nike",
+   "inicio": 8.17,
+   "fin": 8.45,
+   "corte": false
+  },
+  {
+   "texto": "iba",
+   "inicio": 8.45,
+   "fin": 8.68,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 8.68,
+   "fin": 8.91,
+   "corte": false
+  },
+  {
+   "texto": "detrás",
+   "inicio": 8.91,
+   "fin": 9.28,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.28,
+   "fin": 9.47,
+   "corte": false
+  },
+  {
+   "texto": "baloncesto",
+   "inicio": 9.47,
+   "fin": 10.02,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.03,
+   "fin": 10.16,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 10.16,
+   "fin": 10.52,
+   "corte": false
+  },
+  {
+   "texto": "jugó",
+   "inicio": 10.52,
+   "fin": 10.8,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 10.8,
+   "fin": 10.98,
+   "corte": false
+  },
+  {
+   "texto": "presupuesto",
+   "inicio": 10.98,
+   "fin": 11.59,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 11.59,
+   "fin": 11.77,
+   "corte": false
+  },
+  {
+   "texto": "él.",
+   "inicio": 11.77,
+   "fin": 11.96,
+   "corte": true
+  },
+  {
+   "texto": "Le",
+   "inicio": 12.39,
+   "fin": 12.59,
+   "corte": false
+  },
+  {
+   "texto": "ofreció",
+   "inicio": 12.59,
+   "fin": 13.03,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 13.04,
+   "fin": 13.33,
+   "corte": false
+  },
+  {
+   "texto": "raro",
+   "inicio": 13.33,
+   "fin": 13.63,
+   "corte": false
+  },
+  {
+   "texto": "entonces:",
+   "inicio": 13.63,
+   "fin": 14.13,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 14.13,
+   "fin": 14.75,
+   "corte": false
+  },
+  {
+   "texto": "zapatillas",
+   "inicio": 14.75,
+   "fin": 15.35,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 15.35,
+   "fin": 15.6,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 15.6,
+   "fin": 15.8,
+   "corte": false
+  },
+  {
+   "texto": "nombre.",
+   "inicio": 15.8,
+   "fin": 16.19,
+   "corte": true
+  },
+  {
+   "texto": "Y,",
+   "inicio": 16.59,
+   "fin": 16.73,
+   "corte": false
+  },
+  {
+   "texto": "además,",
+   "inicio": 16.74,
+   "fin": 17.44,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 17.45,
+   "fin": 17.69,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 17.69,
+   "fin": 18.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.03,
+   "fin": 18.23,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 18.23,
+   "fin": 18.52,
+   "corte": false
+  },
+  {
+   "texto": "par",
+   "inicio": 18.52,
+   "fin": 18.76,
+   "corte": false
+  },
+  {
+   "texto": "vendido.",
+   "inicio": 18.76,
+   "fin": 19.2,
+   "corte": true
+  },
+  {
+   "texto": "Nike",
+   "inicio": 19.7,
+   "fin": 19.98,
+   "corte": false
+  },
+  {
+   "texto": "esperaba",
+   "inicio": 19.98,
+   "fin": 20.45,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 20.45,
+   "fin": 20.82,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 20.82,
+   "fin": 21.1,
+   "corte": false
+  },
+  {
+   "texto": "3",
+   "inicio": 21.1,
+   "fin": 21.53,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 21.53,
+   "fin": 21.99,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 22.0,
+   "fin": 22.18,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 22.18,
+   "fin": 22.6,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 22.6,
+   "fin": 22.79,
+   "corte": false
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 22.79,
+   "fin": 23.17,
+   "corte": false
+  },
+  {
+   "texto": "años.",
+   "inicio": 23.17,
+   "fin": 23.45,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 23.86,
+   "fin": 24.04,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 24.04,
+   "fin": 24.41,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 24.41,
+   "fin": 24.79,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 24.79,
+   "fin": 25.16,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 25.16,
+   "fin": 25.39,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.39,
+   "fin": 25.57,
+   "corte": false
+  },
+  {
+   "texto": "100",
+   "inicio": 25.57,
+   "fin": 26.07,
+   "corte": false
+  },
+  {
+   "texto": "millones.",
+   "inicio": 26.08,
+   "fin": 26.53,
+   "corte": true
+  },
+  {
+   "texto": "Además,",
+   "inicio": 26.95,
+   "fin": 27.33,
+   "corte": false
+  },
+  {
+   "texto": "contó",
+   "inicio": 27.33,
+   "fin": 27.95,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 27.96,
+   "fin": 28.14,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 28.14,
+   "fin": 28.38,
+   "corte": false
+  },
+  {
+   "texto": "anuncios",
+   "inicio": 28.38,
+   "fin": 28.85,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 28.85,
+   "fin": 29.09,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 29.09,
+   "fin": 29.28,
+   "corte": false
+  },
+  {
+   "texto": "liga",
+   "inicio": 29.28,
+   "fin": 29.56,
+   "corte": false
+  },
+  {
+   "texto": "prohibía",
+   "inicio": 29.56,
+   "fin": 30.04,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 30.04,
+   "fin": 30.27,
+   "corte": false
+  },
+  {
+   "texto": "colores,",
+   "inicio": 30.27,
+   "fin": 30.92,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.92,
+   "fin": 31.06,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 31.06,
+   "fin": 31.3,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 31.3,
+   "fin": 31.54,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 31.54,
+   "fin": 31.82,
+   "corte": false
+  },
+  {
+   "texto": "aún",
+   "inicio": 31.82,
+   "fin": 32.06,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 32.06,
+   "fin": 32.29,
+   "corte": false
+  },
+  {
+   "texto": "deseadas.",
+   "inicio": 32.29,
+   "fin": 32.77,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 33.17,
+   "fin": 33.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 33.41,
+   "fin": 33.6,
+   "corte": false
+  },
+  {
+   "texto": "marca",
+   "inicio": 33.6,
+   "fin": 33.94,
+   "corte": false
+  },
+  {
+   "texto": "Jordan",
+   "inicio": 33.94,
+   "fin": 34.32,
+   "corte": false
+  },
+  {
+   "texto": "factura",
+   "inicio": 34.32,
+   "fin": 34.76,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 34.76,
+   "fin": 35.09,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.09,
+   "fin": 35.29,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 35.29,
+   "fin": 35.77,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 35.77,
+   "fin": 35.96,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 35.96,
+   "fin": 36.2,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 36.54,
+   "fin": 36.66,
+   "corte": false
+  },
+  {
+   "texto": "Jordan",
+   "inicio": 36.66,
+   "fin": 37.0,
+   "corte": false
+  },
+  {
+   "texto": "gana",
+   "inicio": 37.0,
+   "fin": 37.26,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 37.26,
+   "fin": 37.47,
+   "corte": false
+  },
+  {
+   "texto": "ella",
+   "inicio": 37.47,
+   "fin": 37.73,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 37.73,
+   "fin": 38.02,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 38.03,
+   "fin": 38.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.24,
+   "fin": 38.41,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 38.41,
+   "fin": 38.58,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 38.58,
+   "fin": 38.79,
+   "corte": false
+  },
+  {
+   "texto": "ganó",
+   "inicio": 38.79,
+   "fin": 39.05,
+   "corte": false
+  },
+  {
+   "texto": "jugando.",
+   "inicio": 39.05,
+   "fin": 39.43,
+   "corte": true
+  },
+  {
+   "texto": "¿Tienes",
+   "inicio": 39.94,
+   "fin": 40.33,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 40.33,
+   "fin": 40.48,
+   "corte": false
+  },
+  {
+   "texto": "has",
+   "inicio": 40.48,
+   "fin": 40.73,
+   "corte": false
+  },
+  {
+   "texto": "tenido",
+   "inicio": 40.73,
+   "fin": 41.13,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 41.13,
+   "fin": 41.43,
+   "corte": false
+  },
+  {
+   "texto": "Jordan?",
+   "inicio": 41.43,
+   "fin": 41.83,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Michael Jordan no quería firmar con Nike.",
+   "inicio": 0.0,
+   "fin": 2.58
+  },
+  {
+   "texto": "En 1984 era un novato, y su marca favorita era Adidas.",
+   "inicio": 3.01,
+   "fin": 7.78
+  },
+  {
+   "texto": "Nike iba por detrás en baloncesto y se jugó el presupuesto en él.",
+   "inicio": 8.17,
+   "fin": 11.96
+  },
+  {
+   "texto": "Le ofreció algo raro entonces: unas zapatillas con su nombre.",
+   "inicio": 12.39,
+   "fin": 16.19
+  },
+  {
+   "texto": "Y, además, una parte de cada par vendido.",
+   "inicio": 16.59,
+   "fin": 19.2
+  },
+  {
+   "texto": "Nike esperaba vender unos 3 millones de dólares en cuatro años.",
+   "inicio": 19.7,
+   "fin": 23.45
+  },
+  {
+   "texto": "El primer año vendió más de 100 millones.",
+   "inicio": 23.86,
+   "fin": 26.53
+  },
+  {
+   "texto": "Además, contó en sus anuncios que la liga prohibía sus colores, y eso las hizo aún más deseadas.",
+   "inicio": 26.95,
+   "fin": 32.77
+  },
+  {
+   "texto": "Hoy la marca Jordan factura miles de millones al año.",
+   "inicio": 33.17,
+   "fin": 36.2
+  },
+  {
+   "texto": "Y Jordan gana con ella mucho más de lo que ganó jugando.",
+   "inicio": 36.54,
+   "fin": 39.43
+  },
+  {
+   "texto": "¿Tienes o has tenido unas Jordan?",
+   "inicio": 39.94,
+   "fin": 41.83
+  }
+ ],
+ "duracion": 42.03,
+ "voz": "narraciones/air-jordan.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Jordan NO quería",
+    "a Nike"
+   ],
+   "resaltar": "NO",
+   "img": {
+    "src": "ia/fd/zapatilla-baloncesto.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Era novato en",
+   "valor": 1984,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "prefería Adidas",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/zapatilla-baloncesto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/g-david-goliat.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Nike",
+   "sub": "iba por detrás"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/zapatilla-baloncesto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Zapatillas",
+   "sub": "con su nombre"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-gente-monedas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Y una parte",
+   "sub": "de cada par"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Nike esperaba",
+   "valor": 3,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " M$",
+   "etiqueta": "millones en cuatro años",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Vendió el primer año",
+   "valor": 100,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": " M$",
+   "etiqueta": "millones, más de",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/c-montana-dolares.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/g-arbitro-trampa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Prohibidas»",
+   "sub": "aún más deseadas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-montana-dolares.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Miles de millones",
+   "sub": "al año"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/zapatilla-baloncesto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Más que",
+   "sub": "jugando"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Has tenido unas?"
+  }
+ ]
+}

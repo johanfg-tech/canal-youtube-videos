@@ -1,0 +1,139 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Si es objetivo,",
+   "deja de MEDIR"
+  ],
+  "resaltar": "MEDIR",
+  "img": {
+   "src": "ia/fd/clavos.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ley de",
+  "sub": "Goodhart"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Charles Goodhart,",
+  "valor": 1975,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "bancos centrales",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/c-banco-gigante.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Una historia",
+  "sub": "muy contada"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/fabrica.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Objetivo:",
+  "sub": "toneladas de clavos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/clavos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Pocos clavos",
+  "sub": "enormes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/fabrica.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Objetivo:",
+  "sub": "número de clavos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/clavos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Millones",
+  "sub": "diminutos"
+ },
+ {
+  "tipo": "lista",
+  "frase": 8,
+  "titulo": "Pasa con",
+  "items": [
+   {
+    "texto": "Notas",
+    "img": "ia/fd/estudiante-examen.png",
+    "enFrase": 8,
+    "mas": 0.3
+   },
+   {
+    "texto": "Visitas",
+    "img": "ia/fd/portatil-codigo.png",
+    "enFrase": 8,
+    "mas": 1.1
+   },
+   {
+    "texto": "Ventas",
+    "img": "ia/s16/etiqueta-precio.png",
+    "enFrase": 8,
+    "mas": 2.2
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/cohete.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Premias la cifra",
+  "sub": "y la inflan"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Conoces una cifra trucada?"
+ }
+]

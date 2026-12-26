@@ -1,0 +1,891 @@
+{
+ "palabras": [
+  {
+   "texto": "Red",
+   "inicio": 0.0,
+   "fin": 0.24,
+   "corte": false
+  },
+  {
+   "texto": "Bull",
+   "inicio": 0.25,
+   "fin": 0.54,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 0.54,
+   "fin": 0.73,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 0.73,
+   "fin": 0.98,
+   "corte": false
+  },
+  {
+   "texto": "bebida",
+   "inicio": 0.98,
+   "fin": 1.37,
+   "corte": false
+  },
+  {
+   "texto": "tailandesa",
+   "inicio": 1.37,
+   "fin": 1.95,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 1.96,
+   "fin": 2.2,
+   "corte": false
+  },
+  {
+   "texto": "otro",
+   "inicio": 2.2,
+   "fin": 2.49,
+   "corte": false
+  },
+  {
+   "texto": "nombre.",
+   "inicio": 2.49,
+   "fin": 2.88,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.25,
+   "fin": 3.45,
+   "corte": false
+  },
+  {
+   "texto": "Tailandia",
+   "inicio": 3.45,
+   "fin": 4.0,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 4.0,
+   "fin": 4.2,
+   "corte": false
+  },
+  {
+   "texto": "llamaba",
+   "inicio": 4.2,
+   "fin": 4.79,
+   "corte": false
+  },
+  {
+   "texto": "Krating",
+   "inicio": 4.79,
+   "fin": 5.24,
+   "corte": false
+  },
+  {
+   "texto": "Daeng,",
+   "inicio": 5.24,
+   "fin": 5.87,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 5.87,
+   "fin": 6.12,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 6.12,
+   "fin": 6.91,
+   "corte": false
+  },
+  {
+   "texto": "«toro",
+   "inicio": 6.91,
+   "fin": 7.21,
+   "corte": false
+  },
+  {
+   "texto": "rojo».",
+   "inicio": 7.21,
+   "fin": 7.5,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 7.91,
+   "fin": 8.13,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 8.13,
+   "fin": 8.45,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 8.45,
+   "fin": 8.66,
+   "corte": false
+  },
+  {
+   "texto": "1976",
+   "inicio": 8.67,
+   "fin": 9.31,
+   "corte": false
+  },
+  {
+   "texto": "Chaleo",
+   "inicio": 9.31,
+   "fin": 9.74,
+   "corte": false
+  },
+  {
+   "texto": "Yoovidhya",
+   "inicio": 9.74,
+   "fin": 10.46,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 10.46,
+   "fin": 10.79,
+   "corte": false
+  },
+  {
+   "texto": "camioneros",
+   "inicio": 10.79,
+   "fin": 11.59,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.59,
+   "fin": 11.76,
+   "corte": false
+  },
+  {
+   "texto": "trabajadores",
+   "inicio": 11.76,
+   "fin": 12.51,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 12.51,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "turno",
+   "inicio": 12.78,
+   "fin": 13.16,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.16,
+   "fin": 13.37,
+   "corte": false
+  },
+  {
+   "texto": "noche.",
+   "inicio": 13.37,
+   "fin": 13.75,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 14.15,
+   "fin": 14.32,
+   "corte": false
+  },
+  {
+   "texto": "vendedor",
+   "inicio": 14.32,
+   "fin": 14.75,
+   "corte": false
+  },
+  {
+   "texto": "austriaco,",
+   "inicio": 14.76,
+   "fin": 15.23,
+   "corte": false
+  },
+  {
+   "texto": "Dietrich",
+   "inicio": 15.23,
+   "fin": 15.83,
+   "corte": false
+  },
+  {
+   "texto": "Mateschitz,",
+   "inicio": 15.83,
+   "fin": 16.34,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 16.35,
+   "fin": 16.52,
+   "corte": false
+  },
+  {
+   "texto": "probó",
+   "inicio": 16.52,
+   "fin": 16.96,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 16.96,
+   "fin": 17.13,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 17.13,
+   "fin": 17.3,
+   "corte": false
+  },
+  {
+   "texto": "viaje",
+   "inicio": 17.31,
+   "fin": 17.61,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 17.61,
+   "fin": 17.87,
+   "corte": false
+  },
+  {
+   "texto": "quitarse",
+   "inicio": 17.87,
+   "fin": 18.3,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 18.3,
+   "fin": 18.47,
+   "corte": false
+  },
+  {
+   "texto": "cansancio",
+   "inicio": 18.47,
+   "fin": 18.95,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 18.95,
+   "fin": 19.16,
+   "corte": false
+  },
+  {
+   "texto": "vuelo.",
+   "inicio": 19.16,
+   "fin": 19.46,
+   "corte": true
+  },
+  {
+   "texto": "Le",
+   "inicio": 19.86,
+   "fin": 20.03,
+   "corte": false
+  },
+  {
+   "texto": "propuso",
+   "inicio": 20.04,
+   "fin": 20.43,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 20.43,
+   "fin": 20.56,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 20.56,
+   "fin": 20.73,
+   "corte": false
+  },
+  {
+   "texto": "creador",
+   "inicio": 20.73,
+   "fin": 21.12,
+   "corte": false
+  },
+  {
+   "texto": "llevarla",
+   "inicio": 21.12,
+   "fin": 21.56,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 21.56,
+   "fin": 21.69,
+   "corte": false
+  },
+  {
+   "texto": "Europa.",
+   "inicio": 21.69,
+   "fin": 22.04,
+   "corte": true
+  },
+  {
+   "texto": "Cada",
+   "inicio": 22.47,
+   "fin": 22.75,
+   "corte": false
+  },
+  {
+   "texto": "uno",
+   "inicio": 22.75,
+   "fin": 22.99,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 22.99,
+   "fin": 23.17,
+   "corte": false
+  },
+  {
+   "texto": "quedó",
+   "inicio": 23.17,
+   "fin": 23.5,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 23.5,
+   "fin": 23.73,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.73,
+   "fin": 23.92,
+   "corte": false
+  },
+  {
+   "texto": "49",
+   "inicio": 23.92,
+   "fin": 24.38,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 24.38,
+   "fin": 24.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.48,
+   "fin": 24.66,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.66,
+   "fin": 24.85,
+   "corte": false
+  },
+  {
+   "texto": "empresa,",
+   "inicio": 24.85,
+   "fin": 25.27,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.27,
+   "fin": 25.41,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 25.41,
+   "fin": 25.85,
+   "corte": false
+  },
+  {
+   "texto": "hijo",
+   "inicio": 25.85,
+   "fin": 26.12,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.13,
+   "fin": 26.31,
+   "corte": false
+  },
+  {
+   "texto": "Chaleo",
+   "inicio": 26.31,
+   "fin": 26.68,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 26.68,
+   "fin": 26.92,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 26.92,
+   "fin": 27.1,
+   "corte": false
+  },
+  {
+   "texto": "resto.",
+   "inicio": 27.1,
+   "fin": 27.43,
+   "corte": true
+  },
+  {
+   "texto": "Cambiaron",
+   "inicio": 27.85,
+   "fin": 28.4,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.4,
+   "fin": 28.6,
+   "corte": false
+  },
+  {
+   "texto": "receta:",
+   "inicio": 28.6,
+   "fin": 29.36,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 29.36,
+   "fin": 29.61,
+   "corte": false
+  },
+  {
+   "texto": "suave,",
+   "inicio": 29.61,
+   "fin": 30.15,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 30.15,
+   "fin": 30.4,
+   "corte": false
+  },
+  {
+   "texto": "gas",
+   "inicio": 30.4,
+   "fin": 30.65,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.65,
+   "fin": 30.8,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.8,
+   "fin": 31.0,
+   "corte": false
+  },
+  {
+   "texto": "lata",
+   "inicio": 31.0,
+   "fin": 31.31,
+   "corte": false
+  },
+  {
+   "texto": "pequeña.",
+   "inicio": 31.31,
+   "fin": 31.76,
+   "corte": true
+  },
+  {
+   "texto": "Salió",
+   "inicio": 32.08,
+   "fin": 32.59,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.59,
+   "fin": 32.88,
+   "corte": false
+  },
+  {
+   "texto": "Austria",
+   "inicio": 32.88,
+   "fin": 33.53,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.53,
+   "fin": 33.82,
+   "corte": false
+  },
+  {
+   "texto": "1987.",
+   "inicio": 33.82,
+   "fin": 34.69,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 35.02,
+   "fin": 35.15,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 35.15,
+   "fin": 35.33,
+   "corte": false
+  },
+  {
+   "texto": "vez",
+   "inicio": 35.33,
+   "fin": 35.56,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 35.56,
+   "fin": 35.74,
+   "corte": false
+  },
+  {
+   "texto": "anuncios",
+   "inicio": 35.74,
+   "fin": 36.19,
+   "corte": false
+  },
+  {
+   "texto": "normales,",
+   "inicio": 36.19,
+   "fin": 36.79,
+   "corte": false
+  },
+  {
+   "texto": "patrocinó",
+   "inicio": 36.79,
+   "fin": 37.29,
+   "corte": false
+  },
+  {
+   "texto": "deportes",
+   "inicio": 37.29,
+   "fin": 37.74,
+   "corte": false
+  },
+  {
+   "texto": "extremos.",
+   "inicio": 37.74,
+   "fin": 38.2,
+   "corte": true
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 38.53,
+   "fin": 38.77,
+   "corte": false
+  },
+  {
+   "texto": "vende",
+   "inicio": 38.77,
+   "fin": 39.1,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 39.1,
+   "fin": 39.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.43,
+   "fin": 39.62,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 39.62,
+   "fin": 40.09,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 40.09,
+   "fin": 40.28,
+   "corte": false
+  },
+  {
+   "texto": "latas",
+   "inicio": 40.28,
+   "fin": 40.61,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 40.62,
+   "fin": 40.8,
+   "corte": false
+  },
+  {
+   "texto": "año.",
+   "inicio": 40.81,
+   "fin": 41.04,
+   "corte": true
+  },
+  {
+   "texto": "¿Sabías",
+   "inicio": 41.5,
+   "fin": 41.84,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 41.85,
+   "fin": 42.06,
+   "corte": false
+  },
+  {
+   "texto": "venía",
+   "inicio": 42.06,
+   "fin": 42.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.36,
+   "fin": 42.53,
+   "corte": false
+  },
+  {
+   "texto": "Tailandia?",
+   "inicio": 42.53,
+   "fin": 43.01,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Red Bull es una bebida tailandesa con otro nombre.",
+   "inicio": 0.0,
+   "fin": 2.88
+  },
+  {
+   "texto": "En Tailandia se llamaba Krating Daeng, que significa «toro rojo».",
+   "inicio": 3.25,
+   "fin": 7.5
+  },
+  {
+   "texto": "La creó en 1976 Chaleo Yoovidhya para camioneros y trabajadores del turno de noche.",
+   "inicio": 7.91,
+   "fin": 13.75
+  },
+  {
+   "texto": "Un vendedor austriaco, Dietrich Mateschitz, la probó en un viaje para quitarse el cansancio del vuelo.",
+   "inicio": 14.15,
+   "fin": 19.46
+  },
+  {
+   "texto": "Le propuso a su creador llevarla a Europa.",
+   "inicio": 19.86,
+   "fin": 22.04
+  },
+  {
+   "texto": "Cada uno se quedó con el 49 % de la empresa, y el hijo de Chaleo con el resto.",
+   "inicio": 22.47,
+   "fin": 27.43
+  },
+  {
+   "texto": "Cambiaron la receta: más suave, con gas y en lata pequeña.",
+   "inicio": 27.85,
+   "fin": 31.76
+  },
+  {
+   "texto": "Salió en Austria en 1987.",
+   "inicio": 32.08,
+   "fin": 34.69
+  },
+  {
+   "texto": "Y en vez de anuncios normales, patrocinó deportes extremos.",
+   "inicio": 35.02,
+   "fin": 38.2
+  },
+  {
+   "texto": "Hoy vende miles de millones de latas al año.",
+   "inicio": 38.53,
+   "fin": 41.04
+  },
+  {
+   "texto": "¿Sabías que venía de Tailandia?",
+   "inicio": 41.5,
+   "fin": 43.01
+  }
+ ],
+ "duracion": 43.15,
+ "voz": "narraciones/red-bull-origen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Red Bull",
+    "es TAILANDÉS"
+   ],
+   "resaltar": "TAILANDÉS",
+   "img": {
+    "src": "ia/fd/lata-energetica.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/lata-energetica.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Krating Daeng",
+   "sub": "«toro rojo»"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Chaleo Yoovidhya,",
+   "valor": 1976,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "para camioneros",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/k-carretera-nueva.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Dietrich Mateschitz",
+   "sub": "cansado del vuelo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/a-apreton-billetes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Llevarla",
+   "sub": "a Europa"
+  },
+  {
+   "tipo": "comparar",
+   "frase": 5,
+   "titulo": "Reparto",
+   "a": {
+    "etiqueta": "Cada socio",
+    "valor": "49 %",
+    "altura": 0.5,
+    "color": "#2ee59d",
+    "img": "ia/fd/lata-energetica.png"
+   },
+   "b": {
+    "etiqueta": "El hijo",
+    "valor": "2 %",
+    "altura": 0.1,
+    "color": "#ffd23f",
+    "img": "ia/fd/lata-energetica.png"
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/lata-energetica.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Con gas",
+   "sub": "y en lata pequeña"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Sale en Austria en",
+   "valor": 1987,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/lata-energetica.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/g-escalador-cima.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Deportes",
+   "sub": "extremos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-montana-dolares.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Miles de millones",
+   "sub": "de latas al año"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Sabías que era de Tailandia?"
+  }
+ ]
+}

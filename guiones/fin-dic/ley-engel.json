@@ -1,0 +1,1024 @@
+{
+ "palabras": [
+  {
+   "texto": "Cuanto",
+   "inicio": 0.0,
+   "fin": 0.34,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 0.34,
+   "fin": 0.55,
+   "corte": false
+  },
+  {
+   "texto": "pobre",
+   "inicio": 0.55,
+   "fin": 0.85,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 0.85,
+   "fin": 1.01,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 1.02,
+   "fin": 1.23,
+   "corte": false
+  },
+  {
+   "texto": "familia,",
+   "inicio": 1.23,
+   "fin": 1.61,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 1.61,
+   "fin": 1.94,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 1.94,
+   "fin": 2.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.24,
+   "fin": 2.41,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 2.41,
+   "fin": 2.57,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 2.58,
+   "fin": 2.91,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 2.91,
+   "fin": 3.08,
+   "corte": false
+  },
+  {
+   "texto": "va",
+   "inicio": 3.08,
+   "fin": 3.25,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.25,
+   "fin": 3.42,
+   "corte": false
+  },
+  {
+   "texto": "comida.",
+   "inicio": 3.42,
+   "fin": 3.76,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 4.07,
+   "fin": 4.31,
+   "corte": false
+  },
+  {
+   "texto": "descubrió",
+   "inicio": 4.31,
+   "fin": 4.96,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 4.97,
+   "fin": 5.2,
+   "corte": false
+  },
+  {
+   "texto": "1857",
+   "inicio": 5.2,
+   "fin": 5.92,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 5.92,
+   "fin": 6.16,
+   "corte": false
+  },
+  {
+   "texto": "estadístico",
+   "inicio": 6.16,
+   "fin": 6.93,
+   "corte": false
+  },
+  {
+   "texto": "alemán",
+   "inicio": 6.93,
+   "fin": 7.41,
+   "corte": false
+  },
+  {
+   "texto": "Ernst",
+   "inicio": 7.41,
+   "fin": 7.82,
+   "corte": false
+  },
+  {
+   "texto": "Engel.",
+   "inicio": 7.82,
+   "fin": 8.24,
+   "corte": true
+  },
+  {
+   "texto": "Estudió",
+   "inicio": 8.51,
+   "fin": 8.9,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 8.9,
+   "fin": 9.11,
+   "corte": false
+  },
+  {
+   "texto": "gastos",
+   "inicio": 9.11,
+   "fin": 9.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.45,
+   "fin": 9.62,
+   "corte": false
+  },
+  {
+   "texto": "familias",
+   "inicio": 9.62,
+   "fin": 10.05,
+   "corte": false
+  },
+  {
+   "texto": "obreras",
+   "inicio": 10.05,
+   "fin": 10.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.44,
+   "fin": 10.61,
+   "corte": false
+  },
+  {
+   "texto": "Bélgica.",
+   "inicio": 10.61,
+   "fin": 10.99,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 11.24,
+   "fin": 11.47,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 11.47,
+   "fin": 11.69,
+   "corte": false
+  },
+  {
+   "texto": "pobres",
+   "inicio": 11.69,
+   "fin": 12.04,
+   "corte": false
+  },
+  {
+   "texto": "gastaban",
+   "inicio": 12.05,
+   "fin": 12.49,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 12.49,
+   "fin": 12.67,
+   "corte": false
+  },
+  {
+   "texto": "comer",
+   "inicio": 12.67,
+   "fin": 12.98,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 12.98,
+   "fin": 13.2,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.21,
+   "fin": 13.38,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 13.38,
+   "fin": 13.56,
+   "corte": false
+  },
+  {
+   "texto": "mitad",
+   "inicio": 13.56,
+   "fin": 13.87,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.87,
+   "fin": 14.05,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 14.05,
+   "fin": 14.23,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.23,
+   "fin": 14.45,
+   "corte": false
+  },
+  {
+   "texto": "ganaban.",
+   "inicio": 14.45,
+   "fin": 14.85,
+   "corte": true
+  },
+  {
+   "texto": "Cuando",
+   "inicio": 15.19,
+   "fin": 15.55,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 15.55,
+   "fin": 15.78,
+   "corte": false
+  },
+  {
+   "texto": "ingresos",
+   "inicio": 15.78,
+   "fin": 16.23,
+   "corte": false
+  },
+  {
+   "texto": "subían,",
+   "inicio": 16.23,
+   "fin": 16.59,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 16.59,
+   "fin": 16.77,
+   "corte": false
+  },
+  {
+   "texto": "gastaba",
+   "inicio": 16.77,
+   "fin": 17.17,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 17.17,
+   "fin": 17.44,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 17.45,
+   "fin": 17.67,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 17.67,
+   "fin": 17.85,
+   "corte": false
+  },
+  {
+   "texto": "comida,",
+   "inicio": 17.85,
+   "fin": 18.21,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 18.21,
+   "fin": 18.76,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 18.76,
+   "fin": 19.07,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 19.07,
+   "fin": 19.39,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 19.39,
+   "fin": 19.57,
+   "corte": false
+  },
+  {
+   "texto": "proporción.",
+   "inicio": 19.57,
+   "fin": 20.11,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 20.39,
+   "fin": 20.67,
+   "corte": false
+  },
+  {
+   "texto": "resto",
+   "inicio": 20.67,
+   "fin": 21.15,
+   "corte": false
+  },
+  {
+   "texto": "iba",
+   "inicio": 21.15,
+   "fin": 21.5,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 21.5,
+   "fin": 21.71,
+   "corte": false
+  },
+  {
+   "texto": "casa,",
+   "inicio": 21.71,
+   "fin": 22.12,
+   "corte": false
+  },
+  {
+   "texto": "ropa,",
+   "inicio": 22.12,
+   "fin": 22.54,
+   "corte": false
+  },
+  {
+   "texto": "educación",
+   "inicio": 22.54,
+   "fin": 23.3,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 23.3,
+   "fin": 23.51,
+   "corte": false
+  },
+  {
+   "texto": "ocio.",
+   "inicio": 23.51,
+   "fin": 23.93,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 24.16,
+   "fin": 24.31,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.31,
+   "fin": 24.46,
+   "corte": false
+  },
+  {
+   "texto": "ley",
+   "inicio": 24.46,
+   "fin": 24.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.65,
+   "fin": 24.8,
+   "corte": false
+  },
+  {
+   "texto": "Engel,",
+   "inicio": 24.8,
+   "fin": 25.06,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 25.06,
+   "fin": 25.17,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 25.17,
+   "fin": 25.32,
+   "corte": false
+  },
+  {
+   "texto": "cumple",
+   "inicio": 25.32,
+   "fin": 25.74,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 25.74,
+   "fin": 25.89,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 25.89,
+   "fin": 26.11,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 26.12,
+   "fin": 26.34,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 26.34,
+   "fin": 26.49,
+   "corte": false
+  },
+  {
+   "texto": "mundo.",
+   "inicio": 26.49,
+   "fin": 26.75,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 26.9,
+   "fin": 27.09,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 27.09,
+   "fin": 27.33,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 27.33,
+   "fin": 28.17,
+   "corte": false
+  },
+  {
+   "texto": "ricos,",
+   "inicio": 28.17,
+   "fin": 28.51,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.51,
+   "fin": 28.7,
+   "corte": false
+  },
+  {
+   "texto": "comida",
+   "inicio": 28.7,
+   "fin": 29.09,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 29.09,
+   "fin": 29.28,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 29.28,
+   "fin": 29.52,
+   "corte": false
+  },
+  {
+   "texto": "cerca",
+   "inicio": 29.52,
+   "fin": 29.86,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 29.86,
+   "fin": 30.11,
+   "corte": false
+  },
+  {
+   "texto": "10",
+   "inicio": 30.11,
+   "fin": 30.59,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 30.59,
+   "fin": 30.69,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 30.69,
+   "fin": 30.93,
+   "corte": false
+  },
+  {
+   "texto": "gasto",
+   "inicio": 30.93,
+   "fin": 31.27,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.27,
+   "fin": 31.46,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 31.46,
+   "fin": 31.7,
+   "corte": false
+  },
+  {
+   "texto": "familia.",
+   "inicio": 31.7,
+   "fin": 32.14,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 32.45,
+   "fin": 32.67,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 32.67,
+   "fin": 32.95,
+   "corte": false
+  },
+  {
+   "texto": "países",
+   "inicio": 32.95,
+   "fin": 33.39,
+   "corte": false
+  },
+  {
+   "texto": "pobres",
+   "inicio": 33.39,
+   "fin": 33.83,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 33.83,
+   "fin": 34.21,
+   "corte": false
+  },
+  {
+   "texto": "pasar",
+   "inicio": 34.21,
+   "fin": 34.59,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 34.6,
+   "fin": 34.87,
+   "corte": false
+  },
+  {
+   "texto": "40",
+   "inicio": 34.87,
+   "fin": 35.42,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 35.42,
+   "fin": 35.53,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 35.83,
+   "fin": 36.18,
+   "corte": false
+  },
+  {
+   "texto": "eso,",
+   "inicio": 36.18,
+   "fin": 36.41,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 36.41,
+   "fin": 36.77,
+   "corte": false
+  },
+  {
+   "texto": "sube",
+   "inicio": 36.77,
+   "fin": 37.05,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 37.05,
+   "fin": 37.23,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 37.23,
+   "fin": 37.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.59,
+   "fin": 37.77,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.77,
+   "fin": 37.96,
+   "corte": false
+  },
+  {
+   "texto": "comida,",
+   "inicio": 37.96,
+   "fin": 38.32,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 38.32,
+   "fin": 38.55,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 38.55,
+   "fin": 38.77,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 38.77,
+   "fin": 39.09,
+   "corte": false
+  },
+  {
+   "texto": "tienen",
+   "inicio": 39.09,
+   "fin": 39.46,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 39.46,
+   "fin": 39.64,
+   "corte": false
+  },
+  {
+   "texto": "notan",
+   "inicio": 39.64,
+   "fin": 39.96,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 39.96,
+   "fin": 40.27,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 40.28,
+   "fin": 40.5,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 40.85,
+   "fin": 41.16,
+   "corte": false
+  },
+  {
+   "texto": "parte",
+   "inicio": 41.16,
+   "fin": 41.41,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.41,
+   "fin": 41.55,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 41.55,
+   "fin": 41.7,
+   "corte": false
+  },
+  {
+   "texto": "sueldo",
+   "inicio": 41.7,
+   "fin": 41.98,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 41.99,
+   "fin": 42.13,
+   "corte": false
+  },
+  {
+   "texto": "va",
+   "inicio": 42.13,
+   "fin": 42.27,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 42.27,
+   "fin": 42.42,
+   "corte": false
+  },
+  {
+   "texto": "comida?",
+   "inicio": 42.42,
+   "fin": 42.84,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Cuanto más pobre es una familia, más parte de su dinero se va en comida.",
+   "inicio": 0.0,
+   "fin": 3.76
+  },
+  {
+   "texto": "Lo descubrió en 1857 el estadístico alemán Ernst Engel.",
+   "inicio": 4.07,
+   "fin": 8.24
+  },
+  {
+   "texto": "Estudió los gastos de familias obreras de Bélgica.",
+   "inicio": 8.51,
+   "fin": 10.99
+  },
+  {
+   "texto": "Las más pobres gastaban en comer más de la mitad de lo que ganaban.",
+   "inicio": 11.24,
+   "fin": 14.85
+  },
+  {
+   "texto": "Cuando los ingresos subían, se gastaba algo más en comida, pero mucho menos en proporción.",
+   "inicio": 15.19,
+   "fin": 20.11
+  },
+  {
+   "texto": "El resto iba a casa, ropa, educación y ocio.",
+   "inicio": 20.39,
+   "fin": 23.93
+  },
+  {
+   "texto": "Es la ley de Engel, y se cumple en casi todo el mundo.",
+   "inicio": 24.16,
+   "fin": 26.75
+  },
+  {
+   "texto": "En los países ricos, la comida es hoy cerca del 10 % del gasto de una familia.",
+   "inicio": 26.9,
+   "fin": 32.14
+  },
+  {
+   "texto": "En los países pobres puede pasar del 40 %.",
+   "inicio": 32.45,
+   "fin": 35.53
+  },
+  {
+   "texto": "Por eso, cuando sube el precio de la comida, los que menos tienen lo notan mucho más.",
+   "inicio": 35.83,
+   "fin": 40.5
+  },
+  {
+   "texto": "¿Qué parte de tu sueldo se va en comida?",
+   "inicio": 40.85,
+   "fin": 42.84
+  }
+ ],
+ "duracion": 42.84,
+ "voz": "narraciones/ley-engel.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Más pobre,",
+    "más en COMIDA"
+   ],
+   "resaltar": "COMIDA",
+   "img": {
+    "src": "ia/fd/cesta-comida.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Ernst Engel,",
+   "valor": 1857,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "estadístico alemán",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-familia-1900.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Familias obreras",
+   "sub": "de Bélgica"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Los más pobres, en comida",
+   "valor": 50,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": " %",
+   "etiqueta": "más de la mitad",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/cesta-comida.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-flecha-verde.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Más ingresos",
+   "sub": "menos proporción"
+  },
+  {
+   "tipo": "lista",
+   "frase": 5,
+   "titulo": "El resto",
+   "items": [
+    {
+     "texto": "Casa",
+     "img": "ia/s16/casa.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Ropa",
+     "img": "ia/fd/tienda-ropa.png",
+     "en": 0.9
+    },
+    {
+     "texto": "Educación",
+     "img": "ia/s16/birrete.png",
+     "en": 1.6
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "La ley",
+   "sub": "de Engel"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Países ricos",
+   "valor": 10,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "por ciento del gasto",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/carrito-lleno.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Países pobres",
+   "valor": 40,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": " %",
+   "etiqueta": "por ciento, más de",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/fd/cesta-comida.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/a-precios-suben.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Sube la comida",
+   "sub": "lo nota el que menos tiene"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuánto va a comida?"
+  }
+ ]
+}

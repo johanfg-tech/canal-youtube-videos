@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Jordan NO quería",
+   "a Nike"
+  ],
+  "resaltar": "NO",
+  "img": {
+   "src": "ia/fd/zapatilla-baloncesto.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Era novato en",
+  "valor": 1984,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "prefería Adidas",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/zapatilla-baloncesto.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/g-david-goliat.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Nike",
+  "sub": "iba por detrás"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/zapatilla-baloncesto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Zapatillas",
+  "sub": "con su nombre"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-gente-monedas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Y una parte",
+  "sub": "de cada par"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Nike esperaba",
+  "valor": 3,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " M$",
+  "etiqueta": "millones en cuatro años",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/s16/fajo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Vendió el primer año",
+  "valor": 100,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": " M$",
+  "etiqueta": "millones, más de",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/c-montana-dolares.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/g-arbitro-trampa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Prohibidas»",
+  "sub": "aún más deseadas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-montana-dolares.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Miles de millones",
+  "sub": "al año"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/zapatilla-baloncesto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más que",
+  "sub": "jugando"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Has tenido unas?"
+ }
+]

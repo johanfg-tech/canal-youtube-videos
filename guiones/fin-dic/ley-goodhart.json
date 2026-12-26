@@ -1,0 +1,859 @@
+{
+ "palabras": [
+  {
+   "texto": "Cuando",
+   "inicio": 0.0,
+   "fin": 0.38,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 0.38,
+   "fin": 0.62,
+   "corte": false
+  },
+  {
+   "texto": "cifra",
+   "inicio": 0.62,
+   "fin": 0.95,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 0.95,
+   "fin": 1.14,
+   "corte": false
+  },
+  {
+   "texto": "convierte",
+   "inicio": 1.14,
+   "fin": 1.66,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.66,
+   "fin": 1.85,
+   "corte": false
+  },
+  {
+   "texto": "objetivo,",
+   "inicio": 1.85,
+   "fin": 2.54,
+   "corte": false
+  },
+  {
+   "texto": "deja",
+   "inicio": 2.54,
+   "fin": 2.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.82,
+   "fin": 3.01,
+   "corte": false
+  },
+  {
+   "texto": "ser",
+   "inicio": 3.01,
+   "fin": 3.25,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 3.25,
+   "fin": 3.48,
+   "corte": false
+  },
+  {
+   "texto": "buena",
+   "inicio": 3.49,
+   "fin": 3.82,
+   "corte": false
+  },
+  {
+   "texto": "cifra.",
+   "inicio": 3.82,
+   "fin": 4.15,
+   "corte": true
+  },
+  {
+   "texto": "Es",
+   "inicio": 4.62,
+   "fin": 4.82,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 4.82,
+   "fin": 5.01,
+   "corte": false
+  },
+  {
+   "texto": "ley",
+   "inicio": 5.01,
+   "fin": 5.25,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.25,
+   "fin": 5.45,
+   "corte": false
+  },
+  {
+   "texto": "Goodhart,",
+   "inicio": 5.45,
+   "fin": 5.93,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 5.93,
+   "fin": 6.43,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 6.43,
+   "fin": 6.63,
+   "corte": false
+  },
+  {
+   "texto": "economista",
+   "inicio": 6.63,
+   "fin": 7.21,
+   "corte": false
+  },
+  {
+   "texto": "británico",
+   "inicio": 7.21,
+   "fin": 7.74,
+   "corte": false
+  },
+  {
+   "texto": "Charles",
+   "inicio": 7.74,
+   "fin": 8.17,
+   "corte": false
+  },
+  {
+   "texto": "Goodhart.",
+   "inicio": 8.17,
+   "fin": 8.66,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 9.02,
+   "fin": 9.27,
+   "corte": false
+  },
+  {
+   "texto": "planteó",
+   "inicio": 9.27,
+   "fin": 9.82,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 9.83,
+   "fin": 10.07,
+   "corte": false
+  },
+  {
+   "texto": "1975,",
+   "inicio": 10.07,
+   "fin": 10.81,
+   "corte": false
+  },
+  {
+   "texto": "hablando",
+   "inicio": 10.81,
+   "fin": 11.43,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.43,
+   "fin": 11.68,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 11.68,
+   "fin": 11.99,
+   "corte": false
+  },
+  {
+   "texto": "bancos",
+   "inicio": 11.99,
+   "fin": 12.48,
+   "corte": false
+  },
+  {
+   "texto": "centrales.",
+   "inicio": 12.48,
+   "fin": 13.16,
+   "corte": true
+  },
+  {
+   "texto": "Hay",
+   "inicio": 13.57,
+   "fin": 13.78,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 13.78,
+   "fin": 13.99,
+   "corte": false
+  },
+  {
+   "texto": "historia",
+   "inicio": 13.99,
+   "fin": 14.41,
+   "corte": false
+  },
+  {
+   "texto": "muy",
+   "inicio": 14.41,
+   "fin": 14.62,
+   "corte": false
+  },
+  {
+   "texto": "contada",
+   "inicio": 14.62,
+   "fin": 15.0,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 15.0,
+   "fin": 15.26,
+   "corte": false
+  },
+  {
+   "texto": "entenderla.",
+   "inicio": 15.26,
+   "fin": 15.76,
+   "corte": true
+  },
+  {
+   "texto": "A",
+   "inicio": 16.24,
+   "fin": 16.37,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 16.37,
+   "fin": 16.61,
+   "corte": false
+  },
+  {
+   "texto": "fábrica",
+   "inicio": 16.61,
+   "fin": 17.02,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 17.02,
+   "fin": 17.21,
+   "corte": false
+  },
+  {
+   "texto": "exigían",
+   "inicio": 17.21,
+   "fin": 17.62,
+   "corte": false
+  },
+  {
+   "texto": "producir",
+   "inicio": 17.63,
+   "fin": 18.09,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 18.09,
+   "fin": 18.27,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 18.28,
+   "fin": 18.64,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 18.65,
+   "fin": 18.83,
+   "corte": false
+  },
+  {
+   "texto": "toneladas",
+   "inicio": 18.83,
+   "fin": 19.34,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.34,
+   "fin": 19.53,
+   "corte": false
+  },
+  {
+   "texto": "clavos.",
+   "inicio": 19.53,
+   "fin": 19.9,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 20.3,
+   "fin": 20.47,
+   "corte": false
+  },
+  {
+   "texto": "fabricó",
+   "inicio": 20.47,
+   "fin": 21.15,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 21.15,
+   "fin": 21.56,
+   "corte": false
+  },
+  {
+   "texto": "clavos,",
+   "inicio": 21.56,
+   "fin": 22.23,
+   "corte": false
+  },
+  {
+   "texto": "enormes",
+   "inicio": 22.23,
+   "fin": 22.75,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.75,
+   "fin": 22.92,
+   "corte": false
+  },
+  {
+   "texto": "pesados.",
+   "inicio": 22.93,
+   "fin": 23.45,
+   "corte": true
+  },
+  {
+   "texto": "Entonces",
+   "inicio": 23.81,
+   "fin": 24.3,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 24.3,
+   "fin": 24.49,
+   "corte": false
+  },
+  {
+   "texto": "exigieron",
+   "inicio": 24.49,
+   "fin": 25.15,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 25.15,
+   "fin": 25.34,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 25.34,
+   "fin": 25.73,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 25.73,
+   "fin": 25.92,
+   "corte": false
+  },
+  {
+   "texto": "clavos.",
+   "inicio": 25.92,
+   "fin": 26.31,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 26.64,
+   "fin": 26.8,
+   "corte": false
+  },
+  {
+   "texto": "fabricó",
+   "inicio": 26.8,
+   "fin": 27.29,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 27.3,
+   "fin": 27.84,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.84,
+   "fin": 28.06,
+   "corte": false
+  },
+  {
+   "texto": "clavos",
+   "inicio": 28.06,
+   "fin": 28.5,
+   "corte": false
+  },
+  {
+   "texto": "diminutos",
+   "inicio": 28.5,
+   "fin": 29.1,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 29.1,
+   "fin": 29.37,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 29.37,
+   "fin": 29.59,
+   "corte": false
+  },
+  {
+   "texto": "servían.",
+   "inicio": 29.59,
+   "fin": 30.08,
+   "corte": true
+  },
+  {
+   "texto": "Pasa",
+   "inicio": 30.62,
+   "fin": 30.9,
+   "corte": false
+  },
+  {
+   "texto": "igual",
+   "inicio": 30.91,
+   "fin": 31.24,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 31.24,
+   "fin": 31.47,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 31.48,
+   "fin": 31.71,
+   "corte": false
+  },
+  {
+   "texto": "notas,",
+   "inicio": 31.71,
+   "fin": 32.04,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.04,
+   "fin": 32.28,
+   "corte": false
+  },
+  {
+   "texto": "visitas",
+   "inicio": 32.28,
+   "fin": 32.71,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 32.71,
+   "fin": 32.85,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 32.85,
+   "fin": 33.09,
+   "corte": false
+  },
+  {
+   "texto": "web",
+   "inicio": 33.09,
+   "fin": 33.32,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 33.33,
+   "fin": 33.47,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.47,
+   "fin": 33.7,
+   "corte": false
+  },
+  {
+   "texto": "objetivos",
+   "inicio": 33.71,
+   "fin": 34.23,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.23,
+   "fin": 34.42,
+   "corte": false
+  },
+  {
+   "texto": "ventas.",
+   "inicio": 34.42,
+   "fin": 34.8,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 35.12,
+   "fin": 35.31,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 35.31,
+   "fin": 35.61,
+   "corte": false
+  },
+  {
+   "texto": "premias",
+   "inicio": 35.61,
+   "fin": 36.05,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.05,
+   "fin": 36.24,
+   "corte": false
+  },
+  {
+   "texto": "cifra,",
+   "inicio": 36.24,
+   "fin": 36.59,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 36.59,
+   "fin": 36.97,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 36.97,
+   "fin": 37.32,
+   "corte": false
+  },
+  {
+   "texto": "busca",
+   "inicio": 37.32,
+   "fin": 37.66,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.66,
+   "fin": 37.85,
+   "corte": false
+  },
+  {
+   "texto": "forma",
+   "inicio": 37.86,
+   "fin": 38.2,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.2,
+   "fin": 38.39,
+   "corte": false
+  },
+  {
+   "texto": "inflarla.",
+   "inicio": 38.39,
+   "fin": 38.88,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 39.35,
+   "fin": 39.56,
+   "corte": false
+  },
+  {
+   "texto": "cifra",
+   "inicio": 39.57,
+   "fin": 39.86,
+   "corte": false
+  },
+  {
+   "texto": "conoces",
+   "inicio": 39.86,
+   "fin": 40.24,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.24,
+   "fin": 40.46,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 40.46,
+   "fin": 40.62,
+   "corte": false
+  },
+  {
+   "texto": "haya",
+   "inicio": 40.63,
+   "fin": 40.88,
+   "corte": false
+  },
+  {
+   "texto": "trucado",
+   "inicio": 40.88,
+   "fin": 41.26,
+   "corte": false
+  },
+  {
+   "texto": "así?",
+   "inicio": 41.26,
+   "fin": 41.47,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Cuando una cifra se convierte en objetivo, deja de ser una buena cifra.",
+   "inicio": 0.0,
+   "fin": 4.15
+  },
+  {
+   "texto": "Es la ley de Goodhart, por el economista británico Charles Goodhart.",
+   "inicio": 4.62,
+   "fin": 8.66
+  },
+  {
+   "texto": "La planteó en 1975, hablando de los bancos centrales.",
+   "inicio": 9.02,
+   "fin": 13.16
+  },
+  {
+   "texto": "Hay una historia muy contada para entenderla.",
+   "inicio": 13.57,
+   "fin": 15.76
+  },
+  {
+   "texto": "A una fábrica le exigían producir un número de toneladas de clavos.",
+   "inicio": 16.24,
+   "fin": 19.9
+  },
+  {
+   "texto": "Y fabricó pocos clavos, enormes y pesados.",
+   "inicio": 20.3,
+   "fin": 23.45
+  },
+  {
+   "texto": "Entonces le exigieron un número de clavos.",
+   "inicio": 23.81,
+   "fin": 26.31
+  },
+  {
+   "texto": "Y fabricó millones de clavos diminutos que no servían.",
+   "inicio": 26.64,
+   "fin": 30.08
+  },
+  {
+   "texto": "Pasa igual con las notas, las visitas a una web o los objetivos de ventas.",
+   "inicio": 30.62,
+   "fin": 34.8
+  },
+  {
+   "texto": "Si solo premias la cifra, la gente busca la forma de inflarla.",
+   "inicio": 35.12,
+   "fin": 38.88
+  },
+  {
+   "texto": "¿Qué cifra conoces que se haya trucado así?",
+   "inicio": 39.35,
+   "fin": 41.47
+  }
+ ],
+ "duracion": 41.72,
+ "voz": "narraciones/ley-goodhart.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Si es objetivo,",
+    "deja de MEDIR"
+   ],
+   "resaltar": "MEDIR",
+   "img": {
+    "src": "ia/fd/clavos.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ley de",
+   "sub": "Goodhart"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 2,
+   "antes": "Charles Goodhart,",
+   "valor": 1975,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "bancos centrales",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/s16/c-banco-gigante.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Una historia",
+   "sub": "muy contada"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/fabrica.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Objetivo:",
+   "sub": "toneladas de clavos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/clavos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Pocos clavos",
+   "sub": "enormes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/fabrica.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Objetivo:",
+   "sub": "número de clavos"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/clavos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Millones",
+   "sub": "diminutos"
+  },
+  {
+   "tipo": "lista",
+   "frase": 8,
+   "titulo": "Pasa con",
+   "items": [
+    {
+     "texto": "Notas",
+     "img": "ia/fd/estudiante-examen.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Visitas",
+     "img": "ia/fd/portatil-codigo.png",
+     "en": 1.1
+    },
+    {
+     "texto": "Ventas",
+     "img": "ia/s16/etiqueta-precio.png",
+     "en": 2.2
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/cohete.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Premias la cifra",
+   "sub": "y la inflan"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Conoces una cifra trucada?"
+  }
+ ]
+}

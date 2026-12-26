@@ -1,0 +1,125 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "La propina,",
+   "cosa de RICOS"
+  ],
+  "resaltar": "RICOS",
+  "img": {
+   "src": "ia/fd/propina-mesa.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/s16/a-familia-1900.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Casas nobles",
+  "sub": "monedas a sirvientes"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-barco-emigrantes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Viajeros",
+  "sub": "la copiaron"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/c-gente-indignada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Injusta",
+  "sub": "y poco democrática»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-mazo-juez.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Estados",
+  "sub": "que la prohibieron"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/contrato.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Leyes",
+  "sub": "anuladas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/propina-mesa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El cliente paga",
+  "sub": "parte del sueldo"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Propina en EE. UU.",
+  "valor": 20,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "por ciento, entre 15 y",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/cuenta-restaurante.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/fd/cerezo.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En Japón",
+  "sub": "puede ofender"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«Tips»:",
+  "sub": "un mito"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuánta propina dejas?"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Casas",
+   "por CORREO"
+  ],
+  "resaltar": "CORREO",
+  "img": {
+   "src": "ia/fd/casa-kit.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Empezó en",
+  "valor": 1886,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "con relojes rechazados",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/reloj-pulsera-antiguo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-tren-vapor.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Richard Sears",
+  "sub": "empleado del tren"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/catalogo-grueso.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Venta",
+  "sub": "por catálogo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/k-campesino-tierra.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Llegaba",
+  "sub": "a cada granja"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 5,
+  "antes": "Páginas del catálogo",
+  "valor": 500,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": "",
+  "etiqueta": "más de",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/catalogo-grueso.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Casas en kit desde",
+  "valor": 1908,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "piezas numeradas",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/casa-kit.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/a-tren-vapor.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "En tren",
+  "sub": "y con manual"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Casas vendidas",
+  "valor": 70000,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "unas",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/casa-kit.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/g-tienda-hunde.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "No llegó",
+  "sub": "a internet"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Comprarías una casa así?"
+ }
+]

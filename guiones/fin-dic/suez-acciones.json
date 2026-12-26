@@ -1,0 +1,900 @@
+{
+ "palabras": [
+  {
+   "texto": "Un",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "país",
+   "inicio": 0.2,
+   "fin": 0.49,
+   "corte": false
+  },
+  {
+   "texto": "compró",
+   "inicio": 0.49,
+   "fin": 0.88,
+   "corte": false
+  },
+  {
+   "texto": "media",
+   "inicio": 0.88,
+   "fin": 1.23,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 1.23,
+   "fin": 1.67,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 1.67,
+   "fin": 1.91,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 1.91,
+   "fin": 2.31,
+   "corte": false
+  },
+  {
+   "texto": "prestado",
+   "inicio": 2.31,
+   "fin": 2.8,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 2.8,
+   "fin": 2.99,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 2.99,
+   "fin": 3.19,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 3.19,
+   "fin": 3.48,
+   "corte": false
+  },
+  {
+   "texto": "fin",
+   "inicio": 3.49,
+   "fin": 3.73,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 3.73,
+   "fin": 3.93,
+   "corte": false
+  },
+  {
+   "texto": "semana.",
+   "inicio": 3.93,
+   "fin": 4.32,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 4.55,
+   "fin": 4.85,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 4.85,
+   "fin": 5.1,
+   "corte": false
+  },
+  {
+   "texto": "1875,",
+   "inicio": 5.1,
+   "fin": 5.83,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 5.83,
+   "fin": 6.13,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 6.13,
+   "fin": 6.37,
+   "corte": false
+  },
+  {
+   "texto": "canal",
+   "inicio": 6.37,
+   "fin": 6.98,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.98,
+   "fin": 7.23,
+   "corte": false
+  },
+  {
+   "texto": "Suez.",
+   "inicio": 7.23,
+   "fin": 7.59,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 7.89,
+   "fin": 8.07,
+   "corte": false
+  },
+  {
+   "texto": "gobernante",
+   "inicio": 8.07,
+   "fin": 8.61,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 8.61,
+   "fin": 8.79,
+   "corte": false
+  },
+  {
+   "texto": "Egipto",
+   "inicio": 8.79,
+   "fin": 9.15,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 9.15,
+   "fin": 9.51,
+   "corte": false
+  },
+  {
+   "texto": "lleno",
+   "inicio": 9.51,
+   "fin": 9.82,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.83,
+   "fin": 10.0,
+   "corte": false
+  },
+  {
+   "texto": "deudas",
+   "inicio": 10.01,
+   "fin": 10.36,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.36,
+   "fin": 10.5,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 10.5,
+   "fin": 10.86,
+   "corte": false
+  },
+  {
+   "texto": "vender",
+   "inicio": 10.86,
+   "fin": 11.22,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 11.22,
+   "fin": 11.44,
+   "corte": false
+  },
+  {
+   "texto": "acciones.",
+   "inicio": 11.44,
+   "fin": 11.89,
+   "corte": true
+  },
+  {
+   "texto": "Eran",
+   "inicio": 12.1,
+   "fin": 12.44,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 12.44,
+   "fin": 12.78,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 12.78,
+   "fin": 13.01,
+   "corte": false
+  },
+  {
+   "texto": "44",
+   "inicio": 13.01,
+   "fin": 13.58,
+   "corte": false
+  },
+  {
+   "texto": "%",
+   "inicio": 13.59,
+   "fin": 13.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.7,
+   "fin": 13.93,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 13.93,
+   "fin": 14.16,
+   "corte": false
+  },
+  {
+   "texto": "compañía",
+   "inicio": 14.16,
+   "fin": 14.73,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 14.73,
+   "fin": 15.02,
+   "corte": false
+  },
+  {
+   "texto": "canal.",
+   "inicio": 15.02,
+   "fin": 15.42,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 15.8,
+   "fin": 16.0,
+   "corte": false
+  },
+  {
+   "texto": "primer",
+   "inicio": 16.0,
+   "fin": 16.4,
+   "corte": false
+  },
+  {
+   "texto": "ministro",
+   "inicio": 16.4,
+   "fin": 16.89,
+   "corte": false
+  },
+  {
+   "texto": "británico,",
+   "inicio": 16.89,
+   "fin": 17.44,
+   "corte": false
+  },
+  {
+   "texto": "Benjamin",
+   "inicio": 17.44,
+   "fin": 17.93,
+   "corte": false
+  },
+  {
+   "texto": "Disraeli,",
+   "inicio": 17.93,
+   "fin": 18.43,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 18.43,
+   "fin": 18.63,
+   "corte": false
+  },
+  {
+   "texto": "quería",
+   "inicio": 18.63,
+   "fin": 19.02,
+   "corte": false
+  },
+  {
+   "texto": "perder",
+   "inicio": 19.02,
+   "fin": 19.42,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 19.42,
+   "fin": 19.62,
+   "corte": false
+  },
+  {
+   "texto": "ocasión.",
+   "inicio": 19.62,
+   "fin": 20.06,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 20.31,
+   "fin": 20.56,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.56,
+   "fin": 20.73,
+   "corte": false
+  },
+  {
+   "texto": "Parlamento",
+   "inicio": 20.74,
+   "fin": 21.25,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 21.25,
+   "fin": 21.42,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 21.42,
+   "fin": 21.77,
+   "corte": false
+  },
+  {
+   "texto": "reunido",
+   "inicio": 21.77,
+   "fin": 22.15,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.16,
+   "fin": 22.28,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 22.28,
+   "fin": 22.46,
+   "corte": false
+  },
+  {
+   "texto": "podía",
+   "inicio": 22.46,
+   "fin": 22.76,
+   "corte": false
+  },
+  {
+   "texto": "aprobar",
+   "inicio": 22.76,
+   "fin": 23.14,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.14,
+   "fin": 23.32,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 23.32,
+   "fin": 23.66,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 23.66,
+   "fin": 23.79,
+   "corte": false
+  },
+  {
+   "texto": "tiempo.",
+   "inicio": 23.79,
+   "fin": 24.13,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 24.38,
+   "fin": 24.6,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.6,
+   "fin": 24.82,
+   "corte": false
+  },
+  {
+   "texto": "pidió",
+   "inicio": 24.82,
+   "fin": 25.13,
+   "corte": false
+  },
+  {
+   "texto": "4",
+   "inicio": 25.13,
+   "fin": 25.65,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 25.65,
+   "fin": 26.09,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 26.09,
+   "fin": 26.27,
+   "corte": false
+  },
+  {
+   "texto": "libras",
+   "inicio": 26.27,
+   "fin": 26.62,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 26.62,
+   "fin": 26.79,
+   "corte": false
+  },
+  {
+   "texto": "banquero",
+   "inicio": 26.8,
+   "fin": 27.24,
+   "corte": false
+  },
+  {
+   "texto": "Lionel",
+   "inicio": 27.24,
+   "fin": 27.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.59,
+   "fin": 27.76,
+   "corte": false
+  },
+  {
+   "texto": "Rothschild.",
+   "inicio": 27.76,
+   "fin": 28.29,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 28.61,
+   "fin": 28.77,
+   "corte": false
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 28.77,
+   "fin": 29.08,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 29.08,
+   "fin": 29.28,
+   "corte": false
+  },
+  {
+   "texto": "Rothschild",
+   "inicio": 29.28,
+   "fin": 29.75,
+   "corte": false
+  },
+  {
+   "texto": "preguntó",
+   "inicio": 29.75,
+   "fin": 30.14,
+   "corte": false
+  },
+  {
+   "texto": "cuál",
+   "inicio": 30.14,
+   "fin": 30.52,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 30.52,
+   "fin": 30.72,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 30.72,
+   "fin": 30.88,
+   "corte": false
+  },
+  {
+   "texto": "garantía.",
+   "inicio": 30.88,
+   "fin": 31.27,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 31.63,
+   "fin": 31.77,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 31.77,
+   "fin": 31.95,
+   "corte": false
+  },
+  {
+   "texto": "respuesta",
+   "inicio": 31.96,
+   "fin": 32.46,
+   "corte": false
+  },
+  {
+   "texto": "fue:",
+   "inicio": 32.47,
+   "fin": 32.98,
+   "corte": false
+  },
+  {
+   "texto": "«El",
+   "inicio": 32.98,
+   "fin": 33.17,
+   "corte": false
+  },
+  {
+   "texto": "Gobierno",
+   "inicio": 33.17,
+   "fin": 33.63,
+   "corte": false
+  },
+  {
+   "texto": "británico».",
+   "inicio": 33.63,
+   "fin": 34.14,
+   "corte": true
+  },
+  {
+   "texto": "Con",
+   "inicio": 34.43,
+   "fin": 34.66,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 34.66,
+   "fin": 34.89,
+   "corte": false
+  },
+  {
+   "texto": "compra,",
+   "inicio": 34.89,
+   "fin": 35.26,
+   "corte": false
+  },
+  {
+   "texto": "Reino",
+   "inicio": 35.26,
+   "fin": 35.58,
+   "corte": false
+  },
+  {
+   "texto": "Unido",
+   "inicio": 35.58,
+   "fin": 35.9,
+   "corte": false
+  },
+  {
+   "texto": "controló",
+   "inicio": 35.9,
+   "fin": 36.36,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 36.36,
+   "fin": 36.59,
+   "corte": false
+  },
+  {
+   "texto": "ruta",
+   "inicio": 36.59,
+   "fin": 36.86,
+   "corte": false
+  },
+  {
+   "texto": "clave",
+   "inicio": 36.86,
+   "fin": 37.32,
+   "corte": false
+  },
+  {
+   "texto": "hacia",
+   "inicio": 37.32,
+   "fin": 37.64,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 37.64,
+   "fin": 37.82,
+   "corte": false
+  },
+  {
+   "texto": "India.",
+   "inicio": 37.82,
+   "fin": 38.14,
+   "corte": true
+  },
+  {
+   "texto": "¿Le",
+   "inicio": 38.57,
+   "fin": 38.75,
+   "corte": false
+  },
+  {
+   "texto": "prestarías",
+   "inicio": 38.75,
+   "fin": 39.3,
+   "corte": false
+  },
+  {
+   "texto": "tú",
+   "inicio": 39.3,
+   "fin": 39.48,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 39.48,
+   "fin": 39.62,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 39.62,
+   "fin": 39.8,
+   "corte": false
+  },
+  {
+   "texto": "país",
+   "inicio": 39.8,
+   "fin": 40.07,
+   "corte": false
+  },
+  {
+   "texto": "entero?",
+   "inicio": 40.07,
+   "fin": 40.44,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Un país compró media empresa con dinero prestado en un solo fin de semana.",
+   "inicio": 0.0,
+   "fin": 4.32
+  },
+  {
+   "texto": "Fue en 1875, con el canal de Suez.",
+   "inicio": 4.55,
+   "fin": 7.59
+  },
+  {
+   "texto": "El gobernante de Egipto estaba lleno de deudas y quería vender sus acciones.",
+   "inicio": 7.89,
+   "fin": 11.89
+  },
+  {
+   "texto": "Eran casi el 44 % de la compañía del canal.",
+   "inicio": 12.1,
+   "fin": 15.42
+  },
+  {
+   "texto": "El primer ministro británico, Benjamin Disraeli, no quería perder la ocasión.",
+   "inicio": 15.8,
+   "fin": 20.06
+  },
+  {
+   "texto": "Pero el Parlamento no estaba reunido y no podía aprobar el dinero a tiempo.",
+   "inicio": 20.31,
+   "fin": 24.13
+  },
+  {
+   "texto": "Así que pidió 4 millones de libras al banquero Lionel de Rothschild.",
+   "inicio": 24.38,
+   "fin": 28.29
+  },
+  {
+   "texto": "Se cuenta que Rothschild preguntó cuál era la garantía.",
+   "inicio": 28.61,
+   "fin": 31.27
+  },
+  {
+   "texto": "Y la respuesta fue: «El Gobierno británico».",
+   "inicio": 31.63,
+   "fin": 34.14
+  },
+  {
+   "texto": "Con esa compra, Reino Unido controló una ruta clave hacia la India.",
+   "inicio": 34.43,
+   "fin": 38.14
+  },
+  {
+   "texto": "¿Le prestarías tú a un país entero?",
+   "inicio": 38.57,
+   "fin": 40.44
+  }
+ ],
+ "duracion": 40.44,
+ "voz": "narraciones/suez-acciones.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Comprar media empresa",
+    "en un FIN DE SEMANA"
+   ],
+   "resaltar": "FIN DE SEMANA",
+   "img": {
+    "src": "ia/fd/barco-canal.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Canal de Suez,",
+   "valor": 1875,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/barco-canal.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/n-rey-deudas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Egipto",
+   "sub": "lleno de deudas"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 3,
+   "antes": "Sus acciones",
+   "valor": 44,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "por ciento del canal",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/barco-canal.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-capitolio.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Benjamin Disraeli",
+   "sub": "primer ministro"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/k-puerta-cerrada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Parlamento",
+   "sub": "sin reunir"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Préstamo de Rothschild",
+   "valor": 4,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "millones de libras",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/s16/fajo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/banquero-florentino.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«¿Cuál es",
+   "sub": "la garantía?»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/a-banda-presidencial.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«El Gobierno",
+   "sub": "británico»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/fd/barco-canal.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ruta clave",
+   "sub": "hacia la India"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Le prestarías a un país?"
+  }
+ ]
+}

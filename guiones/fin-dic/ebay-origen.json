@@ -1,0 +1,906 @@
+{
+ "palabras": [
+  {
+   "texto": "Lo",
+   "inicio": 0.0,
+   "fin": 0.2,
+   "corte": false
+  },
+  {
+   "texto": "primero",
+   "inicio": 0.2,
+   "fin": 0.64,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.64,
+   "fin": 0.88,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 0.88,
+   "fin": 1.08,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 1.08,
+   "fin": 1.47,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.47,
+   "fin": 1.66,
+   "corte": false
+  },
+  {
+   "texto": "eBay",
+   "inicio": 1.66,
+   "fin": 1.95,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 1.96,
+   "fin": 2.2,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 2.2,
+   "fin": 2.39,
+   "corte": false
+  },
+  {
+   "texto": "puntero",
+   "inicio": 2.4,
+   "fin": 2.83,
+   "corte": false
+  },
+  {
+   "texto": "láser",
+   "inicio": 2.84,
+   "fin": 3.18,
+   "corte": false
+  },
+  {
+   "texto": "roto.",
+   "inicio": 3.18,
+   "fin": 3.47,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 3.93,
+   "fin": 4.15,
+   "corte": false
+  },
+  {
+   "texto": "1995,",
+   "inicio": 4.15,
+   "fin": 4.81,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 4.81,
+   "fin": 5.03,
+   "corte": false
+  },
+  {
+   "texto": "programador",
+   "inicio": 5.03,
+   "fin": 5.75,
+   "corte": false
+  },
+  {
+   "texto": "Pierre",
+   "inicio": 5.75,
+   "fin": 6.19,
+   "corte": false
+  },
+  {
+   "texto": "Omidyar",
+   "inicio": 6.19,
+   "fin": 6.8,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 6.8,
+   "fin": 7.13,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 7.13,
+   "fin": 7.41,
+   "corte": false
+  },
+  {
+   "texto": "web",
+   "inicio": 7.41,
+   "fin": 7.83,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.83,
+   "fin": 8.05,
+   "corte": false
+  },
+  {
+   "texto": "subastas",
+   "inicio": 8.05,
+   "fin": 8.6,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 8.6,
+   "fin": 8.82,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 8.82,
+   "fin": 9.04,
+   "corte": false
+  },
+  {
+   "texto": "fin",
+   "inicio": 9.04,
+   "fin": 9.32,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.32,
+   "fin": 9.54,
+   "corte": false
+  },
+  {
+   "texto": "semana.",
+   "inicio": 9.54,
+   "fin": 9.98,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 10.47,
+   "fin": 10.66,
+   "corte": false
+  },
+  {
+   "texto": "llamó",
+   "inicio": 10.66,
+   "fin": 11.15,
+   "corte": false
+  },
+  {
+   "texto": "AuctionWeb,",
+   "inicio": 11.15,
+   "fin": 11.71,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.71,
+   "fin": 12.21,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 12.22,
+   "fin": 12.49,
+   "corte": false
+  },
+  {
+   "texto": "probarla",
+   "inicio": 12.5,
+   "fin": 12.96,
+   "corte": false
+  },
+  {
+   "texto": "subió",
+   "inicio": 12.96,
+   "fin": 13.29,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 13.29,
+   "fin": 13.47,
+   "corte": false
+  },
+  {
+   "texto": "puntero",
+   "inicio": 13.47,
+   "fin": 13.89,
+   "corte": false
+  },
+  {
+   "texto": "láser",
+   "inicio": 13.89,
+   "fin": 14.22,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.22,
+   "fin": 14.45,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 14.45,
+   "fin": 14.64,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 14.64,
+   "fin": 14.82,
+   "corte": false
+  },
+  {
+   "texto": "funcionaba.",
+   "inicio": 14.83,
+   "fin": 15.38,
+   "corte": true
+  },
+  {
+   "texto": "Pensó",
+   "inicio": 15.81,
+   "fin": 16.13,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 16.13,
+   "fin": 16.35,
+   "corte": false
+  },
+  {
+   "texto": "nadie",
+   "inicio": 16.35,
+   "fin": 16.66,
+   "corte": false
+  },
+  {
+   "texto": "pujaría",
+   "inicio": 16.66,
+   "fin": 17.06,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 17.06,
+   "fin": 17.29,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 17.29,
+   "fin": 17.55,
+   "corte": false
+  },
+  {
+   "texto": "roto.",
+   "inicio": 17.55,
+   "fin": 17.82,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 18.31,
+   "fin": 18.57,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 18.58,
+   "fin": 19.11,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 19.11,
+   "fin": 19.57,
+   "corte": false
+  },
+  {
+   "texto": "14,83",
+   "inicio": 19.57,
+   "fin": 20.37,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 20.37,
+   "fin": 20.97,
+   "corte": true
+  },
+  {
+   "texto": "Sorprendido,",
+   "inicio": 21.38,
+   "fin": 22.0,
+   "corte": false
+  },
+  {
+   "texto": "escribió",
+   "inicio": 22.0,
+   "fin": 22.47,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 22.47,
+   "fin": 22.66,
+   "corte": false
+  },
+  {
+   "texto": "comprador",
+   "inicio": 22.66,
+   "fin": 23.18,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 23.18,
+   "fin": 23.46,
+   "corte": false
+  },
+  {
+   "texto": "asegurarse",
+   "inicio": 23.46,
+   "fin": 24.03,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 24.03,
+   "fin": 24.22,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.22,
+   "fin": 24.45,
+   "corte": false
+  },
+  {
+   "texto": "sabía",
+   "inicio": 24.45,
+   "fin": 24.78,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 24.79,
+   "fin": 25.02,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 25.02,
+   "fin": 25.4,
+   "corte": false
+  },
+  {
+   "texto": "roto.",
+   "inicio": 25.4,
+   "fin": 25.68,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 26.16,
+   "fin": 26.36,
+   "corte": false
+  },
+  {
+   "texto": "respuesta:",
+   "inicio": 26.36,
+   "fin": 27.32,
+   "corte": false
+  },
+  {
+   "texto": "«Colecciono",
+   "inicio": 27.32,
+   "fin": 27.94,
+   "corte": false
+  },
+  {
+   "texto": "punteros",
+   "inicio": 27.94,
+   "fin": 28.46,
+   "corte": false
+  },
+  {
+   "texto": "láser",
+   "inicio": 28.46,
+   "fin": 28.82,
+   "corte": false
+  },
+  {
+   "texto": "rotos».",
+   "inicio": 28.82,
+   "fin": 29.18,
+   "corte": true
+  },
+  {
+   "texto": "Ahí",
+   "inicio": 29.6,
+   "fin": 29.82,
+   "corte": false
+  },
+  {
+   "texto": "entendió",
+   "inicio": 29.82,
+   "fin": 30.27,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 30.27,
+   "fin": 30.54,
+   "corte": false
+  },
+  {
+   "texto": "clave:",
+   "inicio": 30.54,
+   "fin": 30.86,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 30.86,
+   "fin": 31.6,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 31.6,
+   "fin": 32.02,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 32.03,
+   "fin": 32.34,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 32.34,
+   "fin": 32.52,
+   "corte": false
+  },
+  {
+   "texto": "comprador",
+   "inicio": 32.52,
+   "fin": 33.01,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 33.01,
+   "fin": 33.19,
+   "corte": false
+  },
+  {
+   "texto": "algún",
+   "inicio": 33.19,
+   "fin": 33.51,
+   "corte": false
+  },
+  {
+   "texto": "lugar.",
+   "inicio": 33.51,
+   "fin": 33.82,
+   "corte": true
+  },
+  {
+   "texto": "Dos",
+   "inicio": 34.29,
+   "fin": 34.54,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 34.54,
+   "fin": 34.83,
+   "corte": false
+  },
+  {
+   "texto": "después,",
+   "inicio": 34.83,
+   "fin": 35.28,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 35.28,
+   "fin": 35.6,
+   "corte": false
+  },
+  {
+   "texto": "web",
+   "inicio": 35.6,
+   "fin": 35.85,
+   "corte": false
+  },
+  {
+   "texto": "pasó",
+   "inicio": 35.85,
+   "fin": 36.14,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 36.14,
+   "fin": 36.29,
+   "corte": false
+  },
+  {
+   "texto": "llamarse",
+   "inicio": 36.29,
+   "fin": 36.98,
+   "corte": false
+  },
+  {
+   "texto": "eBay.",
+   "inicio": 36.98,
+   "fin": 37.28,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 37.61,
+   "fin": 37.76,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 37.76,
+   "fin": 38.01,
+   "corte": false
+  },
+  {
+   "texto": "mueve",
+   "inicio": 38.01,
+   "fin": 38.35,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 38.35,
+   "fin": 38.69,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 38.69,
+   "fin": 38.89,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 38.89,
+   "fin": 39.38,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 39.38,
+   "fin": 39.58,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 39.58,
+   "fin": 40.02,
+   "corte": false
+  },
+  {
+   "texto": "al",
+   "inicio": 40.02,
+   "fin": 40.21,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 40.21,
+   "fin": 40.46,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.46,
+   "fin": 40.65,
+   "corte": false
+  },
+  {
+   "texto": "cosas",
+   "inicio": 40.66,
+   "fin": 41.0,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 41.0,
+   "fin": 41.19,
+   "corte": false
+  },
+  {
+   "texto": "segunda",
+   "inicio": 41.2,
+   "fin": 41.64,
+   "corte": false
+  },
+  {
+   "texto": "mano.",
+   "inicio": 41.64,
+   "fin": 41.93,
+   "corte": true
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 42.36,
+   "fin": 42.58,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 42.59,
+   "fin": 42.77,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 42.77,
+   "fin": 42.95,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 42.95,
+   "fin": 43.18,
+   "corte": false
+  },
+  {
+   "texto": "raro",
+   "inicio": 43.18,
+   "fin": 43.45,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 43.46,
+   "fin": 43.68,
+   "corte": false
+  },
+  {
+   "texto": "has",
+   "inicio": 43.68,
+   "fin": 43.91,
+   "corte": false
+  },
+  {
+   "texto": "vendido",
+   "inicio": 43.91,
+   "fin": 44.32,
+   "corte": false
+  },
+  {
+   "texto": "o",
+   "inicio": 44.33,
+   "fin": 44.46,
+   "corte": false
+  },
+  {
+   "texto": "comprado?",
+   "inicio": 44.46,
+   "fin": 44.92,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Lo primero que se vendió en eBay fue un puntero láser roto.",
+   "inicio": 0.0,
+   "fin": 3.47
+  },
+  {
+   "texto": "En 1995, el programador Pierre Omidyar creó una web de subastas en un fin de semana.",
+   "inicio": 3.93,
+   "fin": 9.98
+  },
+  {
+   "texto": "La llamó AuctionWeb, y para probarla subió un puntero láser que ya no funcionaba.",
+   "inicio": 10.47,
+   "fin": 15.38
+  },
+  {
+   "texto": "Pensó que nadie pujaría por algo roto.",
+   "inicio": 15.81,
+   "fin": 17.82
+  },
+  {
+   "texto": "Se vendió por 14,83 dólares.",
+   "inicio": 18.31,
+   "fin": 20.97
+  },
+  {
+   "texto": "Sorprendido, escribió al comprador para asegurarse de que sabía que estaba roto.",
+   "inicio": 21.38,
+   "fin": 25.68
+  },
+  {
+   "texto": "La respuesta: «Colecciono punteros láser rotos».",
+   "inicio": 26.16,
+   "fin": 29.18
+  },
+  {
+   "texto": "Ahí entendió algo clave: casi todo tiene un comprador en algún lugar.",
+   "inicio": 29.6,
+   "fin": 33.82
+  },
+  {
+   "texto": "Dos años después, la web pasó a llamarse eBay.",
+   "inicio": 34.29,
+   "fin": 37.28
+  },
+  {
+   "texto": "Y hoy mueve miles de millones de dólares al año en cosas de segunda mano.",
+   "inicio": 37.61,
+   "fin": 41.93
+  },
+  {
+   "texto": "¿Qué es lo más raro que has vendido o comprado?",
+   "inicio": 42.36,
+   "fin": 44.92
+  }
+ ],
+ "duracion": 45.17,
+ "voz": "narraciones/ebay-origen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Lo primero en eBay:",
+    "algo ROTO"
+   ],
+   "resaltar": "ROTO",
+   "img": {
+    "src": "ia/fd/puntero-laser.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Pierre Omidyar,",
+   "valor": 1995,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "una web en un fin de semana",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/portatil-codigo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/puntero-laser.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Un puntero láser",
+   "sub": "que no funcionaba"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/a-hombre-pensando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Quién pujaría",
+   "sub": "por algo roto?"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Se vendió por",
+   "valor": 14.83,
+   "decimales": 2,
+   "prefijo": "",
+   "sufijo": " $",
+   "etiqueta": "dólares",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/subasta-mazo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/c-hombre-dudando.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Sabes",
+   "sub": "que está roto?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/puntero-laser.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Colecciono",
+   "sub": "punteros rotos»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/subasta-mazo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Todo tiene",
+   "sub": "un comprador"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Pasa a llamarse eBay en",
+   "valor": 1997,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/subasta-mazo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/c-montana-dolares.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Miles de millones",
+   "sub": "de segunda mano"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Lo más raro que vendiste?"
+  }
+ ]
+}

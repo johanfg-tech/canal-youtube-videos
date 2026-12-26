@@ -1,0 +1,926 @@
+{
+ "palabras": [
+  {
+   "texto": "Las",
+   "inicio": 0.0,
+   "fin": 0.24,
+   "corte": false
+  },
+  {
+   "texto": "propinas",
+   "inicio": 0.24,
+   "fin": 0.72,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 0.72,
+   "fin": 1.24,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 1.24,
+   "fin": 1.53,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 1.53,
+   "fin": 1.77,
+   "corte": false
+  },
+  {
+   "texto": "costumbre",
+   "inicio": 1.77,
+   "fin": 2.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.29,
+   "fin": 2.48,
+   "corte": false
+  },
+  {
+   "texto": "ricos.",
+   "inicio": 2.49,
+   "fin": 2.82,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 2.98,
+   "fin": 3.16,
+   "corte": false
+  },
+  {
+   "texto": "Inglaterra,",
+   "inicio": 3.16,
+   "fin": 3.7,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 3.7,
+   "fin": 4.05,
+   "corte": false
+  },
+  {
+   "texto": "invitados",
+   "inicio": 4.06,
+   "fin": 4.55,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.55,
+   "fin": 4.73,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 4.73,
+   "fin": 4.96,
+   "corte": false
+  },
+  {
+   "texto": "casas",
+   "inicio": 4.96,
+   "fin": 5.27,
+   "corte": false
+  },
+  {
+   "texto": "nobles",
+   "inicio": 5.27,
+   "fin": 5.63,
+   "corte": false
+  },
+  {
+   "texto": "dejaban",
+   "inicio": 5.63,
+   "fin": 6.04,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 6.04,
+   "fin": 6.45,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 6.45,
+   "fin": 6.58,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 6.58,
+   "fin": 6.81,
+   "corte": false
+  },
+  {
+   "texto": "sirvientes.",
+   "inicio": 6.81,
+   "fin": 7.35,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 7.58,
+   "fin": 7.76,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 7.76,
+   "fin": 7.94,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 7.94,
+   "fin": 8.26,
+   "corte": false
+  },
+  {
+   "texto": "diecinueve,",
+   "inicio": 8.26,
+   "fin": 8.8,
+   "corte": false
+  },
+  {
+   "texto": "viajeros",
+   "inicio": 8.8,
+   "fin": 9.38,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 9.38,
+   "fin": 9.56,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 9.56,
+   "fin": 9.96,
+   "corte": false
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 9.96,
+   "fin": 10.32,
+   "corte": false
+  },
+  {
+   "texto": "copiaron",
+   "inicio": 10.32,
+   "fin": 10.77,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 10.77,
+   "fin": 10.95,
+   "corte": false
+  },
+  {
+   "texto": "costumbre",
+   "inicio": 10.95,
+   "fin": 11.45,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 11.45,
+   "fin": 11.63,
+   "corte": false
+  },
+  {
+   "texto": "Europa.",
+   "inicio": 11.63,
+   "fin": 11.99,
+   "corte": true
+  },
+  {
+   "texto": "Al",
+   "inicio": 12.24,
+   "fin": 12.43,
+   "corte": false
+  },
+  {
+   "texto": "principio,",
+   "inicio": 12.43,
+   "fin": 12.96,
+   "corte": false
+  },
+  {
+   "texto": "allí",
+   "inicio": 12.96,
+   "fin": 13.25,
+   "corte": false
+  },
+  {
+   "texto": "muchos",
+   "inicio": 13.25,
+   "fin": 13.63,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 13.64,
+   "fin": 13.83,
+   "corte": false
+  },
+  {
+   "texto": "vieron",
+   "inicio": 13.83,
+   "fin": 14.21,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 14.21,
+   "fin": 14.5,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 14.5,
+   "fin": 14.79,
+   "corte": false
+  },
+  {
+   "texto": "injusto",
+   "inicio": 14.79,
+   "fin": 15.22,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 15.22,
+   "fin": 15.37,
+   "corte": false
+  },
+  {
+   "texto": "poco",
+   "inicio": 15.37,
+   "fin": 15.78,
+   "corte": false
+  },
+  {
+   "texto": "democrático.",
+   "inicio": 15.78,
+   "fin": 16.41,
+   "corte": true
+  },
+  {
+   "texto": "Varios",
+   "inicio": 16.7,
+   "fin": 17.04,
+   "corte": false
+  },
+  {
+   "texto": "estados",
+   "inicio": 17.04,
+   "fin": 17.41,
+   "corte": false
+  },
+  {
+   "texto": "llegaron",
+   "inicio": 17.42,
+   "fin": 17.84,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 17.84,
+   "fin": 17.96,
+   "corte": false
+  },
+  {
+   "texto": "prohibir",
+   "inicio": 17.96,
+   "fin": 18.38,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 18.38,
+   "fin": 18.59,
+   "corte": false
+  },
+  {
+   "texto": "propinas",
+   "inicio": 18.59,
+   "fin": 19.01,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 19.01,
+   "fin": 19.14,
+   "corte": false
+  },
+  {
+   "texto": "principios",
+   "inicio": 19.14,
+   "fin": 19.64,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 19.64,
+   "fin": 19.85,
+   "corte": false
+  },
+  {
+   "texto": "siglo",
+   "inicio": 19.85,
+   "fin": 20.15,
+   "corte": false
+  },
+  {
+   "texto": "veinte.",
+   "inicio": 20.15,
+   "fin": 20.48,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 20.71,
+   "fin": 20.99,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 20.99,
+   "fin": 21.22,
+   "corte": false
+  },
+  {
+   "texto": "leyes",
+   "inicio": 21.22,
+   "fin": 21.53,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 21.54,
+   "fin": 21.72,
+   "corte": false
+  },
+  {
+   "texto": "anularon,",
+   "inicio": 21.72,
+   "fin": 22.17,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.17,
+   "fin": 22.53,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 22.53,
+   "fin": 22.76,
+   "corte": false
+  },
+  {
+   "texto": "negocios",
+   "inicio": 22.76,
+   "fin": 23.21,
+   "corte": false
+  },
+  {
+   "texto": "vieron",
+   "inicio": 23.21,
+   "fin": 23.58,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 23.58,
+   "fin": 23.76,
+   "corte": false
+  },
+  {
+   "texto": "truco.",
+   "inicio": 23.76,
+   "fin": 24.08,
+   "corte": true
+  },
+  {
+   "texto": "Si",
+   "inicio": 24.32,
+   "fin": 24.5,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 24.5,
+   "fin": 24.68,
+   "corte": false
+  },
+  {
+   "texto": "cliente",
+   "inicio": 24.68,
+   "fin": 25.09,
+   "corte": false
+  },
+  {
+   "texto": "deja",
+   "inicio": 25.09,
+   "fin": 25.36,
+   "corte": false
+  },
+  {
+   "texto": "propina,",
+   "inicio": 25.36,
+   "fin": 25.76,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 25.76,
+   "fin": 26.18,
+   "corte": false
+  },
+  {
+   "texto": "dueño",
+   "inicio": 26.18,
+   "fin": 26.49,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 26.49,
+   "fin": 26.81,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 26.81,
+   "fin": 27.12,
+   "corte": false
+  },
+  {
+   "texto": "menos",
+   "inicio": 27.12,
+   "fin": 27.44,
+   "corte": false
+  },
+  {
+   "texto": "sueldo.",
+   "inicio": 27.44,
+   "fin": 27.8,
+   "corte": true
+  },
+  {
+   "texto": "Por",
+   "inicio": 28.09,
+   "fin": 28.33,
+   "corte": false
+  },
+  {
+   "texto": "eso",
+   "inicio": 28.33,
+   "fin": 28.57,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 28.58,
+   "fin": 28.77,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 28.77,
+   "fin": 29.21,
+   "corte": false
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 29.21,
+   "fin": 29.6,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 29.6,
+   "fin": 29.84,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 29.84,
+   "fin": 30.04,
+   "corte": false
+  },
+  {
+   "texto": "espera",
+   "inicio": 30.04,
+   "fin": 30.43,
+   "corte": false
+  },
+  {
+   "texto": "entre",
+   "inicio": 30.43,
+   "fin": 30.77,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 30.77,
+   "fin": 30.97,
+   "corte": false
+  },
+  {
+   "texto": "15",
+   "inicio": 30.97,
+   "fin": 31.45,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 31.45,
+   "fin": 31.6,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 31.6,
+   "fin": 31.79,
+   "corte": false
+  },
+  {
+   "texto": "20",
+   "inicio": 31.8,
+   "fin": 32.28,
+   "corte": false
+  },
+  {
+   "texto": "%.",
+   "inicio": 32.28,
+   "fin": 32.38,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 32.61,
+   "fin": 32.81,
+   "corte": false
+  },
+  {
+   "texto": "Japón",
+   "inicio": 32.81,
+   "fin": 33.17,
+   "corte": false
+  },
+  {
+   "texto": "pasa",
+   "inicio": 33.17,
+   "fin": 33.48,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 33.48,
+   "fin": 33.68,
+   "corte": false
+  },
+  {
+   "texto": "contrario:",
+   "inicio": 33.68,
+   "fin": 34.25,
+   "corte": false
+  },
+  {
+   "texto": "dejar",
+   "inicio": 34.25,
+   "fin": 34.77,
+   "corte": false
+  },
+  {
+   "texto": "propina",
+   "inicio": 34.77,
+   "fin": 35.23,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 35.24,
+   "fin": 35.59,
+   "corte": false
+  },
+  {
+   "texto": "parecer",
+   "inicio": 35.59,
+   "fin": 36.05,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.05,
+   "fin": 36.26,
+   "corte": false
+  },
+  {
+   "texto": "mala",
+   "inicio": 36.26,
+   "fin": 36.57,
+   "corte": false
+  },
+  {
+   "texto": "educación.",
+   "inicio": 36.57,
+   "fin": 37.13,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 37.38,
+   "fin": 37.53,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 37.53,
+   "fin": 37.72,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.72,
+   "fin": 37.92,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 37.92,
+   "fin": 38.16,
+   "corte": false
+  },
+  {
+   "texto": "«tips»",
+   "inicio": 38.16,
+   "fin": 38.45,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 38.45,
+   "fin": 38.99,
+   "corte": false
+  },
+  {
+   "texto": "«para",
+   "inicio": 38.99,
+   "fin": 39.28,
+   "corte": false
+  },
+  {
+   "texto": "asegurar",
+   "inicio": 39.28,
+   "fin": 39.76,
+   "corte": false
+  },
+  {
+   "texto": "rapidez»",
+   "inicio": 39.76,
+   "fin": 40.2,
+   "corte": false
+  },
+  {
+   "texto": "es",
+   "inicio": 40.2,
+   "fin": 40.63,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 40.63,
+   "fin": 40.82,
+   "corte": false
+  },
+  {
+   "texto": "mito.",
+   "inicio": 40.82,
+   "fin": 41.11,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuánta",
+   "inicio": 41.69,
+   "fin": 42.02,
+   "corte": false
+  },
+  {
+   "texto": "propina",
+   "inicio": 42.02,
+   "fin": 42.39,
+   "corte": false
+  },
+  {
+   "texto": "dejas",
+   "inicio": 42.39,
+   "fin": 42.68,
+   "corte": false
+  },
+  {
+   "texto": "tú?",
+   "inicio": 42.68,
+   "fin": 42.84,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Las propinas empezaron como una costumbre de ricos.",
+   "inicio": 0.0,
+   "fin": 2.82
+  },
+  {
+   "texto": "En Inglaterra, los invitados de las casas nobles dejaban monedas a los sirvientes.",
+   "inicio": 2.98,
+   "fin": 7.35
+  },
+  {
+   "texto": "En el siglo diecinueve, viajeros de Estados Unidos copiaron la costumbre en Europa.",
+   "inicio": 7.58,
+   "fin": 11.99
+  },
+  {
+   "texto": "Al principio, allí muchos la vieron como algo injusto y poco democrático.",
+   "inicio": 12.24,
+   "fin": 16.41
+  },
+  {
+   "texto": "Varios estados llegaron a prohibir las propinas a principios del siglo veinte.",
+   "inicio": 16.7,
+   "fin": 20.48
+  },
+  {
+   "texto": "Pero las leyes se anularon, y los negocios vieron un truco.",
+   "inicio": 20.71,
+   "fin": 24.08
+  },
+  {
+   "texto": "Si el cliente deja propina, el dueño puede pagar menos sueldo.",
+   "inicio": 24.32,
+   "fin": 27.8
+  },
+  {
+   "texto": "Por eso en Estados Unidos hoy se espera entre un 15 y un 20 %.",
+   "inicio": 28.09,
+   "fin": 32.38
+  },
+  {
+   "texto": "En Japón pasa lo contrario: dejar propina puede parecer de mala educación.",
+   "inicio": 32.61,
+   "fin": 37.13
+  },
+  {
+   "texto": "Y lo de que «tips» significa «para asegurar rapidez» es un mito.",
+   "inicio": 37.38,
+   "fin": 41.11
+  },
+  {
+   "texto": "¿Cuánta propina dejas tú?",
+   "inicio": 41.69,
+   "fin": 42.84
+  }
+ ],
+ "duracion": 42.84,
+ "voz": "narraciones/propinas-origen.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "La propina,",
+    "cosa de RICOS"
+   ],
+   "resaltar": "RICOS",
+   "img": {
+    "src": "ia/fd/propina-mesa.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/s16/a-familia-1900.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Casas nobles",
+   "sub": "monedas a sirvientes"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-barco-emigrantes.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Viajeros",
+   "sub": "la copiaron"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/c-gente-indignada.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Injusta",
+   "sub": "y poco democrática»"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/c-mazo-juez.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Estados",
+   "sub": "que la prohibieron"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/s16/contrato.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Leyes",
+   "sub": "anuladas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/fd/propina-mesa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El cliente paga",
+   "sub": "parte del sueldo"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 7,
+   "antes": "Propina en EE. UU.",
+   "valor": 20,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": " %",
+   "etiqueta": "por ciento, entre 15 y",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/cuenta-restaurante.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/fd/cerezo.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En Japón",
+   "sub": "puede ofender"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/lupa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«Tips»:",
+   "sub": "un mito"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Cuánta propina dejas?"
+  }
+ ]
+}

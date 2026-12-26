@@ -1,0 +1,125 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Peluches de 5 $",
+   "a precio de ORO"
+  ],
+  "resaltar": "ORO",
+  "img": {
+   "src": "ia/fd/peluche-oso.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/peluche-oso.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Beanie Babies",
+  "sub": "de Ty"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/peluche-oso.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Retirar modelos",
+  "sub": "sin avisar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-cohete-precios.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Escasos",
+  "sub": "y más caros"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/g-cohete-sube.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "¿Una",
+  "sub": "inversión?"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/garaje-cajas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Cajas guardadas",
+  "sub": "para la universidad"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Fin anunciado en",
+  "valor": 1999,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "la locura va a más",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/peluche-oso.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/g-tienda-vacia.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Todos venden",
+  "sub": "nadie compra"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/c-flecha-roja-cae.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Hoy valen",
+  "sub": "unos pocos dólares"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/burbuja-oro.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Escasez fabricada",
+  "sub": "burbuja"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Guardas algo así?"
+ }
+]

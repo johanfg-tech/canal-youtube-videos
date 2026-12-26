@@ -1,0 +1,149 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "WD-40:",
+   "el intento número 40"
+  ],
+  "resaltar": "40",
+  "img": {
+   "src": "ia/fd/lata-spray.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "San Diego,",
+  "valor": 1953,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "contra la humedad",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/lata-spray.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/cohete.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Proteger",
+  "sub": "cohetes del óxido"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/fd/lata-spray.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Water",
+  "sub": "Displacement"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 4,
+  "antes": "Fórmulas fallidas",
+  "valor": 39,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "y la 40 funcionó",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/lata-spray.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Latas",
+  "sub": "a escondidas"
+ },
+ {
+  "tipo": "lista",
+  "frase": 6,
+  "titulo": "Para todo",
+  "items": [
+   {
+    "texto": "Puertas",
+    "img": "ia/s16/a-puerta-luz.png",
+    "enFrase": 6,
+    "mas": 0.4
+   },
+   {
+    "texto": "Bicis",
+    "img": "ia/fd/lata-spray.png",
+    "enFrase": 6,
+    "mas": 1.2
+   },
+   {
+    "texto": "Herramientas",
+    "img": "ia/fd/lata-spray.png",
+    "enFrase": 6,
+    "mas": 2.0
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/s16/casa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "El negocio:",
+  "sub": "las casas"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Llega a las tiendas en",
+  "valor": 1958,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/lata-spray.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/caja-fuerte.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Fórmula",
+  "sub": "secreta"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Tienes una lata?"
+ }
+]

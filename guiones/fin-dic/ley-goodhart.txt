@@ -1,0 +1,11 @@
+Cuando una cifra se convierte en objetivo, deja de ser una buena cifra.
+Es la ley de Goodhart, por el economista británico Charles Goodhart.
+La planteó en 1975, hablando de los bancos centrales.
+Hay una historia muy contada para entenderla.
+A una fábrica le exigían producir un número de toneladas de clavos.
+Y fabricó pocos clavos, enormes y pesados.
+Entonces le exigieron un número de clavos.
+Y fabricó millones de clavos diminutos que no servían.
+Pasa igual con las notas, las visitas a una web o los objetivos de ventas.
+Si solo premias la cifra, la gente busca la forma de inflarla.
+¿Qué cifra conoces que se haya trucado así?

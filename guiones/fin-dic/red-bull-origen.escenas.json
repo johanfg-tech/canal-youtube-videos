@@ -1,0 +1,138 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Red Bull",
+   "es TAILANDÉS"
+  ],
+  "resaltar": "TAILANDÉS",
+  "img": {
+   "src": "ia/fd/lata-energetica.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/lata-energetica.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Krating Daeng",
+  "sub": "«toro rojo»"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 2,
+  "antes": "Chaleo Yoovidhya,",
+  "valor": 1976,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "para camioneros",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/k-carretera-nueva.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Dietrich Mateschitz",
+  "sub": "cansado del vuelo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/a-apreton-billetes.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Llevarla",
+  "sub": "a Europa"
+ },
+ {
+  "tipo": "comparar",
+  "frase": 5,
+  "titulo": "Reparto",
+  "a": {
+   "etiqueta": "Cada socio",
+   "valor": "49 %",
+   "altura": 0.5,
+   "color": "#2ee59d",
+   "img": "ia/fd/lata-energetica.png"
+  },
+  "b": {
+   "etiqueta": "El hijo",
+   "valor": "2 %",
+   "altura": 0.1,
+   "color": "#ffd23f",
+   "img": "ia/fd/lata-energetica.png"
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/fd/lata-energetica.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Con gas",
+  "sub": "y en lata pequeña"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Sale en Austria en",
+  "valor": 1987,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/lata-energetica.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/g-escalador-cima.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Deportes",
+  "sub": "extremos"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/c-montana-dolares.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Miles de millones",
+  "sub": "de latas al año"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Sabías que era de Tailandia?"
+ }
+]

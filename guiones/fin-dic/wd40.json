@@ -1,0 +1,845 @@
+{
+ "palabras": [
+  {
+   "texto": "El",
+   "inicio": 0.0,
+   "fin": 0.18,
+   "corte": false
+  },
+  {
+   "texto": "nombre",
+   "inicio": 0.18,
+   "fin": 0.53,
+   "corte": false
+  },
+  {
+   "texto": "WD-40",
+   "inicio": 0.53,
+   "fin": 1.06,
+   "corte": false
+  },
+  {
+   "texto": "significa",
+   "inicio": 1.06,
+   "fin": 1.55,
+   "corte": false
+  },
+  {
+   "texto": "«intento",
+   "inicio": 1.55,
+   "fin": 1.95,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 1.95,
+   "fin": 2.31,
+   "corte": false
+  },
+  {
+   "texto": "40».",
+   "inicio": 2.31,
+   "fin": 2.75,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 2.91,
+   "fin": 3.18,
+   "corte": false
+  },
+  {
+   "texto": "1953,",
+   "inicio": 3.18,
+   "fin": 4.01,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 4.01,
+   "fin": 4.35,
+   "corte": false
+  },
+  {
+   "texto": "pequeña",
+   "inicio": 4.35,
+   "fin": 5.46,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 5.46,
+   "fin": 6.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.08,
+   "fin": 6.35,
+   "corte": false
+  },
+  {
+   "texto": "San",
+   "inicio": 6.35,
+   "fin": 6.85,
+   "corte": false
+  },
+  {
+   "texto": "Diego",
+   "inicio": 6.85,
+   "fin": 7.33,
+   "corte": false
+  },
+  {
+   "texto": "buscaba",
+   "inicio": 7.33,
+   "fin": 7.95,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 7.95,
+   "fin": 8.22,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 8.23,
+   "fin": 8.91,
+   "corte": false
+  },
+  {
+   "texto": "contra",
+   "inicio": 8.91,
+   "fin": 9.46,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 9.46,
+   "fin": 9.74,
+   "corte": false
+  },
+  {
+   "texto": "humedad.",
+   "inicio": 9.74,
+   "fin": 10.35,
+   "corte": true
+  },
+  {
+   "texto": "Querían",
+   "inicio": 10.74,
+   "fin": 11.15,
+   "corte": false
+  },
+  {
+   "texto": "proteger",
+   "inicio": 11.15,
+   "fin": 11.61,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 11.61,
+   "fin": 11.84,
+   "corte": false
+  },
+  {
+   "texto": "óxido",
+   "inicio": 11.84,
+   "fin": 12.16,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.16,
+   "fin": 12.34,
+   "corte": false
+  },
+  {
+   "texto": "piel",
+   "inicio": 12.34,
+   "fin": 12.62,
+   "corte": false
+  },
+  {
+   "texto": "metálica",
+   "inicio": 12.62,
+   "fin": 13.08,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 13.08,
+   "fin": 13.26,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 13.26,
+   "fin": 13.54,
+   "corte": false
+  },
+  {
+   "texto": "cohetes.",
+   "inicio": 13.54,
+   "fin": 13.95,
+   "corte": true
+  },
+  {
+   "texto": "WD",
+   "inicio": 14.31,
+   "fin": 14.54,
+   "corte": false
+  },
+  {
+   "texto": "viene",
+   "inicio": 14.54,
+   "fin": 14.95,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 14.96,
+   "fin": 15.19,
+   "corte": false
+  },
+  {
+   "texto": "«Water",
+   "inicio": 15.19,
+   "fin": 15.6,
+   "corte": false
+  },
+  {
+   "texto": "Displacement»:",
+   "inicio": 15.6,
+   "fin": 16.43,
+   "corte": false
+  },
+  {
+   "texto": "quitar",
+   "inicio": 16.43,
+   "fin": 17.2,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 17.2,
+   "fin": 17.44,
+   "corte": false
+  },
+  {
+   "texto": "agua.",
+   "inicio": 17.44,
+   "fin": 17.79,
+   "corte": true
+  },
+  {
+   "texto": "Fallaron",
+   "inicio": 18.17,
+   "fin": 18.75,
+   "corte": false
+  },
+  {
+   "texto": "39",
+   "inicio": 18.75,
+   "fin": 19.32,
+   "corte": false
+  },
+  {
+   "texto": "fórmulas,",
+   "inicio": 19.32,
+   "fin": 19.89,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.89,
+   "fin": 20.06,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 20.06,
+   "fin": 20.55,
+   "corte": false
+  },
+  {
+   "texto": "número",
+   "inicio": 20.55,
+   "fin": 21.0,
+   "corte": false
+  },
+  {
+   "texto": "40",
+   "inicio": 21.01,
+   "fin": 21.58,
+   "corte": false
+  },
+  {
+   "texto": "funcionó.",
+   "inicio": 21.58,
+   "fin": 22.29,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 22.71,
+   "fin": 22.93,
+   "corte": false
+  },
+  {
+   "texto": "empleados",
+   "inicio": 22.93,
+   "fin": 23.42,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 23.42,
+   "fin": 23.92,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 23.92,
+   "fin": 24.05,
+   "corte": false
+  },
+  {
+   "texto": "llevarse",
+   "inicio": 24.05,
+   "fin": 24.5,
+   "corte": false
+  },
+  {
+   "texto": "latas",
+   "inicio": 24.5,
+   "fin": 24.82,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 24.82,
+   "fin": 24.95,
+   "corte": false
+  },
+  {
+   "texto": "casa",
+   "inicio": 24.95,
+   "fin": 25.22,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 25.22,
+   "fin": 25.36,
+   "corte": false
+  },
+  {
+   "texto": "escondidas.",
+   "inicio": 25.36,
+   "fin": 25.9,
+   "corte": true
+  },
+  {
+   "texto": "Lo",
+   "inicio": 26.2,
+   "fin": 26.41,
+   "corte": false
+  },
+  {
+   "texto": "usaban",
+   "inicio": 26.41,
+   "fin": 26.82,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 26.82,
+   "fin": 27.12,
+   "corte": false
+  },
+  {
+   "texto": "puertas",
+   "inicio": 27.12,
+   "fin": 27.58,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 27.58,
+   "fin": 27.84,
+   "corte": false
+  },
+  {
+   "texto": "chirrían,",
+   "inicio": 27.84,
+   "fin": 28.35,
+   "corte": false
+  },
+  {
+   "texto": "bicicletas",
+   "inicio": 28.35,
+   "fin": 28.96,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 28.96,
+   "fin": 29.11,
+   "corte": false
+  },
+  {
+   "texto": "herramientas.",
+   "inicio": 29.11,
+   "fin": 29.83,
+   "corte": true
+  },
+  {
+   "texto": "Así",
+   "inicio": 30.17,
+   "fin": 30.4,
+   "corte": false
+  },
+  {
+   "texto": "vieron",
+   "inicio": 30.4,
+   "fin": 30.75,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 30.76,
+   "fin": 30.98,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 30.98,
+   "fin": 31.16,
+   "corte": false
+  },
+  {
+   "texto": "negocio",
+   "inicio": 31.16,
+   "fin": 31.56,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 31.56,
+   "fin": 31.92,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 31.92,
+   "fin": 32.09,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.1,
+   "fin": 32.32,
+   "corte": false
+  },
+  {
+   "texto": "casas,",
+   "inicio": 32.32,
+   "fin": 32.77,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 32.77,
+   "fin": 32.95,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.95,
+   "fin": 33.13,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 33.13,
+   "fin": 33.35,
+   "corte": false
+  },
+  {
+   "texto": "cohetes.",
+   "inicio": 33.35,
+   "fin": 33.76,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 34.13,
+   "fin": 34.35,
+   "corte": false
+  },
+  {
+   "texto": "1958",
+   "inicio": 34.35,
+   "fin": 35.02,
+   "corte": false
+  },
+  {
+   "texto": "llegó",
+   "inicio": 35.02,
+   "fin": 35.41,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 35.41,
+   "fin": 35.58,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 35.58,
+   "fin": 35.86,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 35.86,
+   "fin": 36.36,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 36.36,
+   "fin": 36.58,
+   "corte": false
+  },
+  {
+   "texto": "lata",
+   "inicio": 36.59,
+   "fin": 36.92,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.92,
+   "fin": 37.14,
+   "corte": false
+  },
+  {
+   "texto": "espray.",
+   "inicio": 37.14,
+   "fin": 37.59,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 37.98,
+   "fin": 38.11,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 38.12,
+   "fin": 38.3,
+   "corte": false
+  },
+  {
+   "texto": "fórmula",
+   "inicio": 38.3,
+   "fin": 38.72,
+   "corte": false
+  },
+  {
+   "texto": "nunca",
+   "inicio": 38.72,
+   "fin": 39.04,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 39.04,
+   "fin": 39.23,
+   "corte": false
+  },
+  {
+   "texto": "patentó,",
+   "inicio": 39.23,
+   "fin": 39.65,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 39.65,
+   "fin": 40.23,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 40.23,
+   "fin": 40.41,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 40.41,
+   "fin": 40.74,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 40.74,
+   "fin": 40.97,
+   "corte": false
+  },
+  {
+   "texto": "hacerla",
+   "inicio": 40.97,
+   "fin": 41.39,
+   "corte": false
+  },
+  {
+   "texto": "pública.",
+   "inicio": 41.39,
+   "fin": 41.8,
+   "corte": true
+  },
+  {
+   "texto": "¿Tienes",
+   "inicio": 42.24,
+   "fin": 42.55,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 42.55,
+   "fin": 42.73,
+   "corte": false
+  },
+  {
+   "texto": "lata",
+   "inicio": 42.74,
+   "fin": 42.96,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 42.96,
+   "fin": 43.11,
+   "corte": false
+  },
+  {
+   "texto": "casa?",
+   "inicio": 43.11,
+   "fin": 43.34,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "El nombre WD-40 significa «intento número 40».",
+   "inicio": 0.0,
+   "fin": 2.75
+  },
+  {
+   "texto": "En 1953, una pequeña empresa de San Diego buscaba un producto contra la humedad.",
+   "inicio": 2.91,
+   "fin": 10.35
+  },
+  {
+   "texto": "Querían proteger del óxido la piel metálica de unos cohetes.",
+   "inicio": 10.74,
+   "fin": 13.95
+  },
+  {
+   "texto": "WD viene de «Water Displacement»: quitar el agua.",
+   "inicio": 14.31,
+   "fin": 17.79
+  },
+  {
+   "texto": "Fallaron 39 fórmulas, y la número 40 funcionó.",
+   "inicio": 18.17,
+   "fin": 22.29
+  },
+  {
+   "texto": "Los empleados empezaron a llevarse latas a casa a escondidas.",
+   "inicio": 22.71,
+   "fin": 25.9
+  },
+  {
+   "texto": "Lo usaban para puertas que chirrían, bicicletas y herramientas.",
+   "inicio": 26.2,
+   "fin": 29.83
+  },
+  {
+   "texto": "Así vieron que el negocio estaba en las casas, no en los cohetes.",
+   "inicio": 30.17,
+   "fin": 33.76
+  },
+  {
+   "texto": "En 1958 llegó a las tiendas en lata de espray.",
+   "inicio": 34.13,
+   "fin": 37.59
+  },
+  {
+   "texto": "Y la fórmula nunca se patentó, para no tener que hacerla pública.",
+   "inicio": 37.98,
+   "fin": 41.8
+  },
+  {
+   "texto": "¿Tienes una lata en casa?",
+   "inicio": 42.24,
+   "fin": 43.34
+  }
+ ],
+ "duracion": 43.55,
+ "voz": "narraciones/wd40.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "WD-40:",
+    "el intento número 40"
+   ],
+   "resaltar": "40",
+   "img": {
+    "src": "ia/fd/lata-spray.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "San Diego,",
+   "valor": 1953,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "contra la humedad",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/lata-spray.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/cohete.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Proteger",
+   "sub": "cohetes del óxido"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/lata-spray.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Water",
+   "sub": "Displacement"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 4,
+   "antes": "Fórmulas fallidas",
+   "valor": 39,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "y la 40 funcionó",
+   "color": "#ff5d5d",
+   "img": {
+    "src": "ia/s16/c-libro-abierto.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/lata-spray.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Latas",
+   "sub": "a escondidas"
+  },
+  {
+   "tipo": "lista",
+   "frase": 6,
+   "titulo": "Para todo",
+   "items": [
+    {
+     "texto": "Puertas",
+     "img": "ia/s16/a-puerta-luz.png",
+     "en": 0.4
+    },
+    {
+     "texto": "Bicis",
+     "img": "ia/fd/lata-spray.png",
+     "en": 1.2
+    },
+    {
+     "texto": "Herramientas",
+     "img": "ia/fd/lata-spray.png",
+     "en": 2.0
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/casa.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "El negocio:",
+   "sub": "las casas"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Llega a las tiendas en",
+   "valor": 1958,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/lata-spray.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/caja-fuerte.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Fórmula",
+   "sub": "secreta"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Tienes una lata?"
+  }
+ ]
+}

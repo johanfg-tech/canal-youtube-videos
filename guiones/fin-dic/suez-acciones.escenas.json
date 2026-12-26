@@ -1,0 +1,135 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Comprar media empresa",
+   "en un FIN DE SEMANA"
+  ],
+  "resaltar": "FIN DE SEMANA",
+  "img": {
+   "src": "ia/fd/barco-canal.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Canal de Suez,",
+  "valor": 1875,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/barco-canal.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/n-rey-deudas.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Egipto",
+  "sub": "lleno de deudas"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Sus acciones",
+  "valor": 44,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "por ciento del canal",
+  "color": "#ffd23f",
+  "img": {
+   "src": "ia/fd/barco-canal.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-capitolio.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Benjamin Disraeli",
+  "sub": "primer ministro"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/s16/k-puerta-cerrada.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Parlamento",
+  "sub": "sin reunir"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 6,
+  "antes": "Préstamo de Rothschild",
+  "valor": 4,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "millones de libras",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/s16/fajo.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/banquero-florentino.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«¿Cuál es",
+  "sub": "la garantía?»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/a-banda-presidencial.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«El Gobierno",
+  "sub": "británico»"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/fd/barco-canal.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ruta clave",
+  "sub": "hacia la India"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Le prestarías a un país?"
+ }
+]

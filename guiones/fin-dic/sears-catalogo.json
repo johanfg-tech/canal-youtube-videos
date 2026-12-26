@@ -1,0 +1,953 @@
+{
+ "palabras": [
+  {
+   "texto": "Hubo",
+   "inicio": 0.12,
+   "fin": 0.39,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 0.39,
+   "fin": 0.61,
+   "corte": false
+  },
+  {
+   "texto": "tienda",
+   "inicio": 0.61,
+   "fin": 0.97,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 0.97,
+   "fin": 1.19,
+   "corte": false
+  },
+  {
+   "texto": "vendía",
+   "inicio": 1.19,
+   "fin": 1.55,
+   "corte": false
+  },
+  {
+   "texto": "casas",
+   "inicio": 1.55,
+   "fin": 1.86,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 1.86,
+   "fin": 2.09,
+   "corte": false
+  },
+  {
+   "texto": "correo.",
+   "inicio": 2.09,
+   "fin": 2.44,
+   "corte": true
+  },
+  {
+   "texto": "Todo",
+   "inicio": 2.93,
+   "fin": 3.26,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 3.27,
+   "fin": 3.72,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 3.72,
+   "fin": 3.95,
+   "corte": false
+  },
+  {
+   "texto": "1886",
+   "inicio": 3.95,
+   "fin": 4.63,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 4.63,
+   "fin": 4.91,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 4.91,
+   "fin": 5.14,
+   "corte": false
+  },
+  {
+   "texto": "lote",
+   "inicio": 5.14,
+   "fin": 5.48,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.48,
+   "fin": 5.7,
+   "corte": false
+  },
+  {
+   "texto": "relojes",
+   "inicio": 5.7,
+   "fin": 6.21,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 6.21,
+   "fin": 6.5,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 6.5,
+   "fin": 6.72,
+   "corte": false
+  },
+  {
+   "texto": "joyero",
+   "inicio": 6.73,
+   "fin": 7.18,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 7.18,
+   "fin": 7.4,
+   "corte": false
+  },
+  {
+   "texto": "quiso.",
+   "inicio": 7.41,
+   "fin": 7.8,
+   "corte": true
+  },
+  {
+   "texto": "Richard",
+   "inicio": 8.32,
+   "fin": 8.75,
+   "corte": false
+  },
+  {
+   "texto": "Sears,",
+   "inicio": 8.75,
+   "fin": 9.09,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 9.09,
+   "fin": 9.28,
+   "corte": false
+  },
+  {
+   "texto": "empleado",
+   "inicio": 9.28,
+   "fin": 9.75,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 9.76,
+   "fin": 9.99,
+   "corte": false
+  },
+  {
+   "texto": "tren,",
+   "inicio": 9.99,
+   "fin": 10.28,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 10.28,
+   "fin": 10.65,
+   "corte": false
+  },
+  {
+   "texto": "compró",
+   "inicio": 10.65,
+   "fin": 11.03,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 11.03,
+   "fin": 11.3,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 11.3,
+   "fin": 11.54,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 11.54,
+   "fin": 11.92,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 11.92,
+   "fin": 12.06,
+   "corte": false
+  },
+  {
+   "texto": "otros",
+   "inicio": 12.06,
+   "fin": 12.4,
+   "corte": false
+  },
+  {
+   "texto": "empleados.",
+   "inicio": 12.4,
+   "fin": 12.92,
+   "corte": true
+  },
+  {
+   "texto": "Ganó",
+   "inicio": 13.26,
+   "fin": 13.53,
+   "corte": false
+  },
+  {
+   "texto": "tanto",
+   "inicio": 13.53,
+   "fin": 14.0,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 14.01,
+   "fin": 14.23,
+   "corte": false
+  },
+  {
+   "texto": "montó",
+   "inicio": 14.23,
+   "fin": 14.54,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 14.54,
+   "fin": 14.77,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 14.77,
+   "fin": 15.17,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.17,
+   "fin": 15.35,
+   "corte": false
+  },
+  {
+   "texto": "venta",
+   "inicio": 15.35,
+   "fin": 15.67,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 15.67,
+   "fin": 15.89,
+   "corte": false
+  },
+  {
+   "texto": "catálogo.",
+   "inicio": 15.89,
+   "fin": 16.34,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 16.77,
+   "fin": 16.95,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 16.95,
+   "fin": 17.13,
+   "corte": false
+  },
+  {
+   "texto": "campo",
+   "inicio": 17.13,
+   "fin": 17.44,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 17.44,
+   "fin": 17.62,
+   "corte": false
+  },
+  {
+   "texto": "Estados",
+   "inicio": 17.62,
+   "fin": 18.02,
+   "corte": false
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 18.02,
+   "fin": 18.38,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 18.38,
+   "fin": 18.56,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 18.56,
+   "fin": 18.87,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 18.87,
+   "fin": 19.27,
+   "corte": false
+  },
+  {
+   "texto": "grandes,",
+   "inicio": 19.27,
+   "fin": 19.88,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.88,
+   "fin": 20.01,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 20.02,
+   "fin": 20.19,
+   "corte": false
+  },
+  {
+   "texto": "catálogo",
+   "inicio": 20.19,
+   "fin": 20.64,
+   "corte": false
+  },
+  {
+   "texto": "llegaba",
+   "inicio": 20.64,
+   "fin": 21.04,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 21.04,
+   "fin": 21.31,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 21.31,
+   "fin": 21.58,
+   "corte": false
+  },
+  {
+   "texto": "granja.",
+   "inicio": 21.58,
+   "fin": 21.94,
+   "corte": true
+  },
+  {
+   "texto": "Llegó",
+   "inicio": 22.34,
+   "fin": 22.77,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 22.77,
+   "fin": 22.96,
+   "corte": false
+  },
+  {
+   "texto": "tener",
+   "inicio": 22.96,
+   "fin": 23.39,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 23.39,
+   "fin": 23.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 23.7,
+   "fin": 23.95,
+   "corte": false
+  },
+  {
+   "texto": "500",
+   "inicio": 23.95,
+   "fin": 24.63,
+   "corte": false
+  },
+  {
+   "texto": "páginas:",
+   "inicio": 24.63,
+   "fin": 25.57,
+   "corte": false
+  },
+  {
+   "texto": "ropa,",
+   "inicio": 25.57,
+   "fin": 25.94,
+   "corte": false
+  },
+  {
+   "texto": "herramientas,",
+   "inicio": 25.94,
+   "fin": 26.81,
+   "corte": false
+  },
+  {
+   "texto": "muebles",
+   "inicio": 26.81,
+   "fin": 27.37,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 27.37,
+   "fin": 27.55,
+   "corte": false
+  },
+  {
+   "texto": "medicinas.",
+   "inicio": 27.55,
+   "fin": 28.24,
+   "corte": true
+  },
+  {
+   "texto": "Desde",
+   "inicio": 28.66,
+   "fin": 29.03,
+   "corte": false
+  },
+  {
+   "texto": "1908",
+   "inicio": 29.03,
+   "fin": 29.65,
+   "corte": false
+  },
+  {
+   "texto": "vendió",
+   "inicio": 29.65,
+   "fin": 30.07,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 30.07,
+   "fin": 30.54,
+   "corte": false
+  },
+  {
+   "texto": "casas",
+   "inicio": 30.54,
+   "fin": 30.91,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.91,
+   "fin": 31.12,
+   "corte": false
+  },
+  {
+   "texto": "kit,",
+   "inicio": 31.12,
+   "fin": 31.38,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 31.38,
+   "fin": 31.91,
+   "corte": false
+  },
+  {
+   "texto": "todas",
+   "inicio": 31.91,
+   "fin": 32.41,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.42,
+   "fin": 32.68,
+   "corte": false
+  },
+  {
+   "texto": "piezas",
+   "inicio": 32.68,
+   "fin": 33.09,
+   "corte": false
+  },
+  {
+   "texto": "numeradas.",
+   "inicio": 33.1,
+   "fin": 33.67,
+   "corte": true
+  },
+  {
+   "texto": "Llegaban",
+   "inicio": 34.06,
+   "fin": 34.46,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 34.46,
+   "fin": 34.62,
+   "corte": false
+  },
+  {
+   "texto": "tren,",
+   "inicio": 34.62,
+   "fin": 35.11,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 35.11,
+   "fin": 35.23,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 35.23,
+   "fin": 35.39,
+   "corte": false
+  },
+  {
+   "texto": "familia",
+   "inicio": 35.39,
+   "fin": 35.76,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 35.76,
+   "fin": 35.96,
+   "corte": false
+  },
+  {
+   "texto": "montaba",
+   "inicio": 35.96,
+   "fin": 36.32,
+   "corte": false
+  },
+  {
+   "texto": "siguiendo",
+   "inicio": 36.32,
+   "fin": 36.77,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 36.77,
+   "fin": 36.93,
+   "corte": false
+  },
+  {
+   "texto": "manual.",
+   "inicio": 36.93,
+   "fin": 37.25,
+   "corte": true
+  },
+  {
+   "texto": "Se",
+   "inicio": 37.71,
+   "fin": 37.9,
+   "corte": false
+  },
+  {
+   "texto": "vendieron",
+   "inicio": 37.9,
+   "fin": 38.45,
+   "corte": false
+  },
+  {
+   "texto": "unas",
+   "inicio": 38.45,
+   "fin": 38.74,
+   "corte": false
+  },
+  {
+   "texto": "70.000",
+   "inicio": 38.74,
+   "fin": 39.38,
+   "corte": false
+  },
+  {
+   "texto": "casas,",
+   "inicio": 39.39,
+   "fin": 39.73,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 39.73,
+   "fin": 39.88,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 39.88,
+   "fin": 40.5,
+   "corte": false
+  },
+  {
+   "texto": "siguen",
+   "inicio": 40.5,
+   "fin": 40.89,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 40.89,
+   "fin": 41.09,
+   "corte": false
+  },
+  {
+   "texto": "pie.",
+   "inicio": 41.09,
+   "fin": 41.34,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 41.76,
+   "fin": 42.0,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 42.01,
+   "fin": 42.2,
+   "corte": false
+  },
+  {
+   "texto": "Amazon",
+   "inicio": 42.2,
+   "fin": 42.59,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.59,
+   "fin": 42.79,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 42.79,
+   "fin": 42.99,
+   "corte": false
+  },
+  {
+   "texto": "época,",
+   "inicio": 42.99,
+   "fin": 43.33,
+   "corte": false
+  },
+  {
+   "texto": "pero",
+   "inicio": 43.33,
+   "fin": 43.9,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 43.9,
+   "fin": 44.1,
+   "corte": false
+  },
+  {
+   "texto": "supo",
+   "inicio": 44.1,
+   "fin": 44.39,
+   "corte": false
+  },
+  {
+   "texto": "adaptarse",
+   "inicio": 44.39,
+   "fin": 44.93,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 44.93,
+   "fin": 45.08,
+   "corte": false
+  },
+  {
+   "texto": "internet.",
+   "inicio": 45.08,
+   "fin": 45.57,
+   "corte": true
+  },
+  {
+   "texto": "¿Comprarías",
+   "inicio": 46.08,
+   "fin": 46.62,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 46.62,
+   "fin": 46.85,
+   "corte": false
+  },
+  {
+   "texto": "casa",
+   "inicio": 46.85,
+   "fin": 47.12,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 47.12,
+   "fin": 47.34,
+   "corte": false
+  },
+  {
+   "texto": "catálogo?",
+   "inicio": 47.34,
+   "fin": 47.79,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Hubo una tienda que vendía casas por correo.",
+   "inicio": 0.12,
+   "fin": 2.44
+  },
+  {
+   "texto": "Todo empezó en 1886 con un lote de relojes que un joyero no quiso.",
+   "inicio": 2.93,
+   "fin": 7.8
+  },
+  {
+   "texto": "Richard Sears, un empleado del tren, los compró y los vendió a otros empleados.",
+   "inicio": 8.32,
+   "fin": 12.92
+  },
+  {
+   "texto": "Ganó tanto que montó una empresa de venta por catálogo.",
+   "inicio": 13.26,
+   "fin": 16.34
+  },
+  {
+   "texto": "En el campo de Estados Unidos no había tiendas grandes, y el catálogo llegaba a cada granja.",
+   "inicio": 16.77,
+   "fin": 21.94
+  },
+  {
+   "texto": "Llegó a tener más de 500 páginas: ropa, herramientas, muebles y medicinas.",
+   "inicio": 22.34,
+   "fin": 28.24
+  },
+  {
+   "texto": "Desde 1908 vendió también casas en kit, con todas las piezas numeradas.",
+   "inicio": 28.66,
+   "fin": 33.67
+  },
+  {
+   "texto": "Llegaban en tren, y la familia las montaba siguiendo un manual.",
+   "inicio": 34.06,
+   "fin": 37.25
+  },
+  {
+   "texto": "Se vendieron unas 70.000 casas, y muchas siguen en pie.",
+   "inicio": 37.71,
+   "fin": 41.34
+  },
+  {
+   "texto": "Fue el Amazon de su época, pero no supo adaptarse a internet.",
+   "inicio": 41.76,
+   "fin": 45.57
+  },
+  {
+   "texto": "¿Comprarías una casa por catálogo?",
+   "inicio": 46.08,
+   "fin": 47.79
+  }
+ ],
+ "duracion": 48.04,
+ "voz": "narraciones/sears-catalogo.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Casas",
+    "por CORREO"
+   ],
+   "resaltar": "CORREO",
+   "img": {
+    "src": "ia/fd/casa-kit.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Empezó en",
+   "valor": 1886,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "con relojes rechazados",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/reloj-pulsera-antiguo.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/a-tren-vapor.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Richard Sears",
+   "sub": "empleado del tren"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/fd/catalogo-grueso.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Venta",
+   "sub": "por catálogo"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/k-campesino-tierra.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Llegaba",
+   "sub": "a cada granja"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 5,
+   "antes": "Páginas del catálogo",
+   "valor": 500,
+   "decimales": 0,
+   "prefijo": "+",
+   "sufijo": "",
+   "etiqueta": "más de",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/catalogo-grueso.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Casas en kit desde",
+   "valor": 1908,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "piezas numeradas",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/casa-kit.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/a-tren-vapor.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "En tren",
+   "sub": "y con manual"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Casas vendidas",
+   "valor": 70000,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "unas",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/casa-kit.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/g-tienda-hunde.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "No llegó",
+   "sub": "a internet"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Comprarías una casa así?"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Más pobre,",
+   "más en COMIDA"
+  ],
+  "resaltar": "COMIDA",
+  "img": {
+   "src": "ia/fd/cesta-comida.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Ernst Engel,",
+  "valor": 1857,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "estadístico alemán",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/a-familia-1900.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Familias obreras",
+  "sub": "de Bélgica"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 3,
+  "antes": "Los más pobres, en comida",
+  "valor": 50,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": " %",
+  "etiqueta": "más de la mitad",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/cesta-comida.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-flecha-verde.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Más ingresos",
+  "sub": "menos proporción"
+ },
+ {
+  "tipo": "lista",
+  "frase": 5,
+  "titulo": "El resto",
+  "items": [
+   {
+    "texto": "Casa",
+    "img": "ia/s16/casa.png",
+    "enFrase": 5,
+    "mas": 0.3
+   },
+   {
+    "texto": "Ropa",
+    "img": "ia/fd/tienda-ropa.png",
+    "enFrase": 5,
+    "mas": 0.9
+   },
+   {
+    "texto": "Educación",
+    "img": "ia/s16/birrete.png",
+    "enFrase": 5,
+    "mas": 1.6
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "La ley",
+  "sub": "de Engel"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 7,
+  "antes": "Países ricos",
+  "valor": 10,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": " %",
+  "etiqueta": "por ciento del gasto",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/carrito-lleno.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Países pobres",
+  "valor": 40,
+  "decimales": 0,
+  "prefijo": "+",
+  "sufijo": " %",
+  "etiqueta": "por ciento, más de",
+  "color": "#ff5d5d",
+  "img": {
+   "src": "ia/fd/cesta-comida.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/a-precios-suben.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sube la comida",
+  "sub": "lo nota el que menos tiene"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Cuánto va a comida?"
+ }
+]

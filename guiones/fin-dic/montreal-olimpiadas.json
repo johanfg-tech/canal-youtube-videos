@@ -1,0 +1,840 @@
+{
+ "palabras": [
+  {
+   "texto": "Montreal",
+   "inicio": 0.0,
+   "fin": 0.46,
+   "corte": false
+  },
+  {
+   "texto": "tardó",
+   "inicio": 0.46,
+   "fin": 0.78,
+   "corte": false
+  },
+  {
+   "texto": "30",
+   "inicio": 0.78,
+   "fin": 1.38,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 1.38,
+   "fin": 1.66,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 1.66,
+   "fin": 1.84,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 1.84,
+   "fin": 2.17,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 2.17,
+   "fin": 2.4,
+   "corte": false
+  },
+  {
+   "texto": "Juegos",
+   "inicio": 2.4,
+   "fin": 2.76,
+   "corte": false
+  },
+  {
+   "texto": "Olímpicos.",
+   "inicio": 2.76,
+   "fin": 3.27,
+   "corte": true
+  },
+  {
+   "texto": "Fueron",
+   "inicio": 3.44,
+   "fin": 4.06,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 4.06,
+   "fin": 4.45,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 4.45,
+   "fin": 4.76,
+   "corte": false
+  },
+  {
+   "texto": "1976.",
+   "inicio": 4.76,
+   "fin": 5.69,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 5.95,
+   "fin": 6.14,
+   "corte": false
+  },
+  {
+   "texto": "alcalde",
+   "inicio": 6.14,
+   "fin": 6.59,
+   "corte": false
+  },
+  {
+   "texto": "prometió",
+   "inicio": 6.59,
+   "fin": 7.08,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 7.08,
+   "fin": 7.33,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 7.33,
+   "fin": 7.53,
+   "corte": false
+  },
+  {
+   "texto": "costarían",
+   "inicio": 7.53,
+   "fin": 8.07,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 8.07,
+   "fin": 8.37,
+   "corte": false
+  },
+  {
+   "texto": "nada.",
+   "inicio": 8.37,
+   "fin": 8.67,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 8.87,
+   "fin": 9.26,
+   "corte": false
+  },
+  {
+   "texto": "llegaron",
+   "inicio": 9.26,
+   "fin": 9.7,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 9.7,
+   "fin": 9.92,
+   "corte": false
+  },
+  {
+   "texto": "huelgas,",
+   "inicio": 9.92,
+   "fin": 10.32,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 10.32,
+   "fin": 10.54,
+   "corte": false
+  },
+  {
+   "texto": "retrasos",
+   "inicio": 10.54,
+   "fin": 10.99,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 10.99,
+   "fin": 11.12,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 11.12,
+   "fin": 11.3,
+   "corte": false
+  },
+  {
+   "texto": "subida",
+   "inicio": 11.3,
+   "fin": 11.65,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 11.65,
+   "fin": 11.83,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 11.83,
+   "fin": 12.22,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 12.23,
+   "fin": 12.45,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 12.45,
+   "fin": 12.62,
+   "corte": false
+  },
+  {
+   "texto": "crisis",
+   "inicio": 12.62,
+   "fin": 12.98,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 12.98,
+   "fin": 13.2,
+   "corte": false
+  },
+  {
+   "texto": "petróleo.",
+   "inicio": 13.2,
+   "fin": 13.64,
+   "corte": true
+  },
+  {
+   "texto": "El",
+   "inicio": 13.97,
+   "fin": 14.14,
+   "corte": false
+  },
+  {
+   "texto": "estadio",
+   "inicio": 14.14,
+   "fin": 14.52,
+   "corte": false
+  },
+  {
+   "texto": "olímpico",
+   "inicio": 14.52,
+   "fin": 14.94,
+   "corte": false
+  },
+  {
+   "texto": "ni",
+   "inicio": 14.94,
+   "fin": 15.11,
+   "corte": false
+  },
+  {
+   "texto": "siquiera",
+   "inicio": 15.11,
+   "fin": 15.53,
+   "corte": false
+  },
+  {
+   "texto": "estaba",
+   "inicio": 15.53,
+   "fin": 15.87,
+   "corte": false
+  },
+  {
+   "texto": "terminado",
+   "inicio": 15.87,
+   "fin": 16.33,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 16.33,
+   "fin": 16.67,
+   "corte": false
+  },
+  {
+   "texto": "empezaron",
+   "inicio": 16.67,
+   "fin": 17.13,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 17.13,
+   "fin": 17.34,
+   "corte": false
+  },
+  {
+   "texto": "Juegos.",
+   "inicio": 17.34,
+   "fin": 17.68,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 18.06,
+   "fin": 18.25,
+   "corte": false
+  },
+  {
+   "texto": "techo",
+   "inicio": 18.25,
+   "fin": 18.59,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 18.59,
+   "fin": 18.78,
+   "corte": false
+  },
+  {
+   "texto": "acabó",
+   "inicio": 18.78,
+   "fin": 19.24,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 19.24,
+   "fin": 19.53,
+   "corte": false
+  },
+  {
+   "texto": "después",
+   "inicio": 19.53,
+   "fin": 19.96,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 19.96,
+   "fin": 20.11,
+   "corte": false
+  },
+  {
+   "texto": "dio",
+   "inicio": 20.11,
+   "fin": 20.35,
+   "corte": false
+  },
+  {
+   "texto": "problemas",
+   "inicio": 20.35,
+   "fin": 20.88,
+   "corte": false
+  },
+  {
+   "texto": "durante",
+   "inicio": 20.88,
+   "fin": 21.32,
+   "corte": false
+  },
+  {
+   "texto": "décadas.",
+   "inicio": 21.32,
+   "fin": 21.75,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 22.08,
+   "fin": 22.29,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 22.29,
+   "fin": 22.66,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 22.66,
+   "fin": 22.87,
+   "corte": false
+  },
+  {
+   "texto": "apodó",
+   "inicio": 22.87,
+   "fin": 23.23,
+   "corte": false
+  },
+  {
+   "texto": "«The",
+   "inicio": 23.23,
+   "fin": 23.49,
+   "corte": false
+  },
+  {
+   "texto": "Big",
+   "inicio": 23.49,
+   "fin": 23.75,
+   "corte": false
+  },
+  {
+   "texto": "Owe»:",
+   "inicio": 23.75,
+   "fin": 24.25,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 24.25,
+   "fin": 24.46,
+   "corte": false
+  },
+  {
+   "texto": "gran",
+   "inicio": 24.46,
+   "fin": 24.77,
+   "corte": false
+  },
+  {
+   "texto": "deuda.",
+   "inicio": 24.77,
+   "fin": 25.14,
+   "corte": true
+  },
+  {
+   "texto": "Para",
+   "inicio": 25.45,
+   "fin": 25.69,
+   "corte": false
+  },
+  {
+   "texto": "pagarlo",
+   "inicio": 25.69,
+   "fin": 26.05,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 26.05,
+   "fin": 26.2,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 26.21,
+   "fin": 26.44,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 26.44,
+   "fin": 26.6,
+   "corte": false
+  },
+  {
+   "texto": "impuesto",
+   "inicio": 26.6,
+   "fin": 27.0,
+   "corte": false
+  },
+  {
+   "texto": "especial",
+   "inicio": 27.0,
+   "fin": 27.39,
+   "corte": false
+  },
+  {
+   "texto": "sobre",
+   "inicio": 27.39,
+   "fin": 27.67,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 27.67,
+   "fin": 27.83,
+   "corte": false
+  },
+  {
+   "texto": "tabaco.",
+   "inicio": 27.83,
+   "fin": 28.14,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 28.45,
+   "fin": 28.64,
+   "corte": false
+  },
+  {
+   "texto": "deuda",
+   "inicio": 28.64,
+   "fin": 28.96,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 28.96,
+   "fin": 29.14,
+   "corte": false
+  },
+  {
+   "texto": "terminó",
+   "inicio": 29.14,
+   "fin": 29.55,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 29.55,
+   "fin": 29.73,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 29.73,
+   "fin": 30.05,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.05,
+   "fin": 30.24,
+   "corte": false
+  },
+  {
+   "texto": "2006.",
+   "inicio": 30.24,
+   "fin": 30.79,
+   "corte": true
+  },
+  {
+   "texto": "Desde",
+   "inicio": 31.18,
+   "fin": 31.49,
+   "corte": false
+  },
+  {
+   "texto": "entonces,",
+   "inicio": 31.49,
+   "fin": 32.18,
+   "corte": false
+  },
+  {
+   "texto": "muchas",
+   "inicio": 32.18,
+   "fin": 32.53,
+   "corte": false
+  },
+  {
+   "texto": "ciudades",
+   "inicio": 32.53,
+   "fin": 32.97,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 32.97,
+   "fin": 33.14,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 33.14,
+   "fin": 33.31,
+   "corte": false
+  },
+  {
+   "texto": "piensan",
+   "inicio": 33.32,
+   "fin": 33.71,
+   "corte": false
+  },
+  {
+   "texto": "dos",
+   "inicio": 33.71,
+   "fin": 33.92,
+   "corte": false
+  },
+  {
+   "texto": "veces",
+   "inicio": 33.92,
+   "fin": 34.23,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 34.23,
+   "fin": 34.53,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.53,
+   "fin": 34.71,
+   "corte": false
+  },
+  {
+   "texto": "organizarlos.",
+   "inicio": 34.71,
+   "fin": 35.32,
+   "corte": true
+  },
+  {
+   "texto": "¿Querrías",
+   "inicio": 35.6,
+   "fin": 36.1,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 36.1,
+   "fin": 36.32,
+   "corte": false
+  },
+  {
+   "texto": "Juegos",
+   "inicio": 36.32,
+   "fin": 36.62,
+   "corte": false
+  },
+  {
+   "texto": "Olímpicos",
+   "inicio": 36.62,
+   "fin": 37.02,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 37.02,
+   "fin": 37.17,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 37.17,
+   "fin": 37.31,
+   "corte": false
+  },
+  {
+   "texto": "ciudad?",
+   "inicio": 37.31,
+   "fin": 37.6,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Montreal tardó 30 años en pagar sus Juegos Olímpicos.",
+   "inicio": 0.0,
+   "fin": 3.27
+  },
+  {
+   "texto": "Fueron los de 1976.",
+   "inicio": 3.44,
+   "fin": 5.69
+  },
+  {
+   "texto": "El alcalde prometió que no costarían casi nada.",
+   "inicio": 5.95,
+   "fin": 8.67
+  },
+  {
+   "texto": "Pero llegaron las huelgas, los retrasos y la subida de precios por la crisis del petróleo.",
+   "inicio": 8.87,
+   "fin": 13.64
+  },
+  {
+   "texto": "El estadio olímpico ni siquiera estaba terminado cuando empezaron los Juegos.",
+   "inicio": 13.97,
+   "fin": 17.68
+  },
+  {
+   "texto": "Su techo se acabó años después y dio problemas durante décadas.",
+   "inicio": 18.06,
+   "fin": 21.75
+  },
+  {
+   "texto": "La gente lo apodó «The Big Owe»: la gran deuda.",
+   "inicio": 22.08,
+   "fin": 25.14
+  },
+  {
+   "texto": "Para pagarlo se creó un impuesto especial sobre el tabaco.",
+   "inicio": 25.45,
+   "fin": 28.14
+  },
+  {
+   "texto": "La deuda se terminó de pagar en 2006.",
+   "inicio": 28.45,
+   "fin": 30.79
+  },
+  {
+   "texto": "Desde entonces, muchas ciudades se lo piensan dos veces antes de organizarlos.",
+   "inicio": 31.18,
+   "fin": 35.32
+  },
+  {
+   "texto": "¿Querrías unos Juegos Olímpicos en tu ciudad?",
+   "inicio": 35.6,
+   "fin": 37.6
+  }
+ ],
+ "duracion": 37.8,
+ "voz": "narraciones/montreal-olimpiadas.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "30 años",
+    "para PAGAR"
+   ],
+   "resaltar": "PAGAR",
+   "img": {
+    "src": "ia/fd/estadio-olimpico.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "cifra",
+   "frase": 1,
+   "antes": "Montreal,",
+   "valor": 1976,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "Juegos Olímpicos",
+   "color": "#4da3ff",
+   "img": {
+    "src": "ia/fd/estadio-olimpico.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/s16/c-megafono.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«No costarán",
+   "sub": "casi nada»"
+  },
+  {
+   "tipo": "lista",
+   "frase": 3,
+   "titulo": "Problemas",
+   "items": [
+    {
+     "texto": "Huelgas",
+     "img": "ia/s16/c-gente-indignada.png",
+     "en": 0.3
+    },
+    {
+     "texto": "Retrasos",
+     "img": "ia/s16/c-reloj-rapido.png",
+     "en": 1.0
+    },
+    {
+     "texto": "Petróleo",
+     "img": "ia/s16/barril.png",
+     "en": 2.0
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/fd/estadio-olimpico.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Estadio",
+   "sub": "sin terminar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/estadio-olimpico.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Su techo",
+   "sub": "décadas de problemas"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 6,
+   "img": {
+    "src": "ia/s16/a-torre-deuda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "«The Big Owe»",
+   "sub": "la gran deuda"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/fd/cigarrillos.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Impuesto",
+   "sub": "al tabaco"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 8,
+   "antes": "Deuda pagada en",
+   "valor": 2006,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "",
+   "color": "#2ee59d",
+   "img": {
+    "src": "ia/fd/estadio-olimpico.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/a-balanza-duda.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Ciudades",
+   "sub": "que se lo piensan"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Unos Juegos en tu ciudad?"
+  }
+ ]
+}

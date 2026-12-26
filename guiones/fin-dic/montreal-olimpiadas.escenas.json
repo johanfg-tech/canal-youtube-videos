@@ -1,0 +1,144 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "30 años",
+   "para PAGAR"
+  ],
+  "resaltar": "PAGAR",
+  "img": {
+   "src": "ia/fd/estadio-olimpico.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "cifra",
+  "frase": 1,
+  "antes": "Montreal,",
+  "valor": 1976,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "Juegos Olímpicos",
+  "color": "#4da3ff",
+  "img": {
+   "src": "ia/fd/estadio-olimpico.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/s16/c-megafono.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«No costarán",
+  "sub": "casi nada»"
+ },
+ {
+  "tipo": "lista",
+  "frase": 3,
+  "titulo": "Problemas",
+  "items": [
+   {
+    "texto": "Huelgas",
+    "img": "ia/s16/c-gente-indignada.png",
+    "enFrase": 3,
+    "mas": 0.3
+   },
+   {
+    "texto": "Retrasos",
+    "img": "ia/s16/c-reloj-rapido.png",
+    "enFrase": 3,
+    "mas": 1.0
+   },
+   {
+    "texto": "Petróleo",
+    "img": "ia/s16/barril.png",
+    "enFrase": 3,
+    "mas": 2.0
+   }
+  ]
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/fd/estadio-olimpico.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Estadio",
+  "sub": "sin terminar"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/estadio-olimpico.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Su techo",
+  "sub": "décadas de problemas"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/a-torre-deuda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "«The Big Owe»",
+  "sub": "la gran deuda"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/cigarrillos.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Impuesto",
+  "sub": "al tabaco"
+ },
+ {
+  "tipo": "cifra",
+  "frase": 8,
+  "antes": "Deuda pagada en",
+  "valor": 2006,
+  "decimales": 0,
+  "prefijo": "",
+  "sufijo": "",
+  "etiqueta": "",
+  "color": "#2ee59d",
+  "img": {
+   "src": "ia/fd/estadio-olimpico.png",
+   "size": 520,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/a-balanza-duda.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Ciudades",
+  "sub": "que se lo piensan"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Unos Juegos en tu ciudad?"
+ }
+]

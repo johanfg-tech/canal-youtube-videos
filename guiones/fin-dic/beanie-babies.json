@@ -1,0 +1,908 @@
+{
+ "palabras": [
+  {
+   "texto": "En",
+   "inicio": 0.0,
+   "fin": 0.22,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 0.22,
+   "fin": 0.5,
+   "corte": false
+  },
+  {
+   "texto": "años",
+   "inicio": 0.5,
+   "fin": 0.83,
+   "corte": false
+  },
+  {
+   "texto": "noventa,",
+   "inicio": 0.83,
+   "fin": 1.48,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 1.48,
+   "fin": 1.81,
+   "corte": false
+  },
+  {
+   "texto": "peluches",
+   "inicio": 1.81,
+   "fin": 2.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 2.36,
+   "fin": 2.58,
+   "corte": false
+  },
+  {
+   "texto": "cinco",
+   "inicio": 2.58,
+   "fin": 2.97,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 2.97,
+   "fin": 3.47,
+   "corte": false
+  },
+  {
+   "texto": "llegaron",
+   "inicio": 3.47,
+   "fin": 4.02,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 4.02,
+   "fin": 4.18,
+   "corte": false
+  },
+  {
+   "texto": "pagarse",
+   "inicio": 4.18,
+   "fin": 4.68,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 4.68,
+   "fin": 4.84,
+   "corte": false
+  },
+  {
+   "texto": "miles.",
+   "inicio": 4.84,
+   "fin": 5.23,
+   "corte": true
+  },
+  {
+   "texto": "Eran",
+   "inicio": 5.65,
+   "fin": 5.96,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 5.96,
+   "fin": 6.22,
+   "corte": false
+  },
+  {
+   "texto": "Beanie",
+   "inicio": 6.22,
+   "fin": 6.63,
+   "corte": false
+  },
+  {
+   "texto": "Babies,",
+   "inicio": 6.63,
+   "fin": 7.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 7.04,
+   "fin": 7.41,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 7.41,
+   "fin": 7.62,
+   "corte": false
+  },
+  {
+   "texto": "empresa",
+   "inicio": 7.62,
+   "fin": 8.08,
+   "corte": false
+  },
+  {
+   "texto": "Ty.",
+   "inicio": 8.08,
+   "fin": 8.29,
+   "corte": true
+  },
+  {
+   "texto": "Su",
+   "inicio": 8.72,
+   "fin": 8.91,
+   "corte": false
+  },
+  {
+   "texto": "truco",
+   "inicio": 8.91,
+   "fin": 9.24,
+   "corte": false
+  },
+  {
+   "texto": "era",
+   "inicio": 9.24,
+   "fin": 9.48,
+   "corte": false
+  },
+  {
+   "texto": "retirar",
+   "inicio": 9.48,
+   "fin": 9.91,
+   "corte": false
+  },
+  {
+   "texto": "modelos",
+   "inicio": 9.91,
+   "fin": 10.34,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 10.34,
+   "fin": 10.53,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 10.53,
+   "fin": 10.72,
+   "corte": false
+  },
+  {
+   "texto": "venta",
+   "inicio": 10.72,
+   "fin": 11.05,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 11.06,
+   "fin": 11.29,
+   "corte": false
+  },
+  {
+   "texto": "avisar.",
+   "inicio": 11.29,
+   "fin": 11.67,
+   "corte": true
+  },
+  {
+   "texto": "Un",
+   "inicio": 12.11,
+   "fin": 12.3,
+   "corte": false
+  },
+  {
+   "texto": "modelo",
+   "inicio": 12.3,
+   "fin": 12.7,
+   "corte": false
+  },
+  {
+   "texto": "retirado",
+   "inicio": 12.7,
+   "fin": 13.19,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 13.19,
+   "fin": 13.39,
+   "corte": false
+  },
+  {
+   "texto": "volvía",
+   "inicio": 13.39,
+   "fin": 13.79,
+   "corte": false
+  },
+  {
+   "texto": "escaso,",
+   "inicio": 13.79,
+   "fin": 14.44,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 14.44,
+   "fin": 14.59,
+   "corte": false
+  },
+  {
+   "texto": "su",
+   "inicio": 14.59,
+   "fin": 14.79,
+   "corte": false
+  },
+  {
+   "texto": "precio",
+   "inicio": 14.79,
+   "fin": 15.19,
+   "corte": false
+  },
+  {
+   "texto": "subía.",
+   "inicio": 15.19,
+   "fin": 15.53,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 15.94,
+   "fin": 16.11,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 16.11,
+   "fin": 16.4,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 16.4,
+   "fin": 16.74,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 16.74,
+   "fin": 16.86,
+   "corte": false
+  },
+  {
+   "texto": "comprarlos",
+   "inicio": 16.86,
+   "fin": 17.37,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 17.37,
+   "fin": 17.62,
+   "corte": false
+  },
+  {
+   "texto": "si",
+   "inicio": 17.62,
+   "fin": 17.79,
+   "corte": false
+  },
+  {
+   "texto": "fueran",
+   "inicio": 17.79,
+   "fin": 18.12,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 18.12,
+   "fin": 18.33,
+   "corte": false
+  },
+  {
+   "texto": "inversión.",
+   "inicio": 18.33,
+   "fin": 18.79,
+   "corte": true
+  },
+  {
+   "texto": "Había",
+   "inicio": 19.25,
+   "fin": 19.59,
+   "corte": false
+  },
+  {
+   "texto": "revistas",
+   "inicio": 19.59,
+   "fin": 20.07,
+   "corte": false
+  },
+  {
+   "texto": "con",
+   "inicio": 20.07,
+   "fin": 20.32,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 20.32,
+   "fin": 20.75,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 20.75,
+   "fin": 20.9,
+   "corte": false
+  },
+  {
+   "texto": "familias",
+   "inicio": 20.9,
+   "fin": 21.38,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 21.38,
+   "fin": 21.62,
+   "corte": false
+  },
+  {
+   "texto": "guardaban",
+   "inicio": 21.62,
+   "fin": 22.15,
+   "corte": false
+  },
+  {
+   "texto": "cajas",
+   "inicio": 22.16,
+   "fin": 22.49,
+   "corte": false
+  },
+  {
+   "texto": "enteras",
+   "inicio": 22.49,
+   "fin": 22.93,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 22.93,
+   "fin": 23.22,
+   "corte": false
+  },
+  {
+   "texto": "pagar",
+   "inicio": 23.22,
+   "fin": 23.56,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 23.56,
+   "fin": 23.75,
+   "corte": false
+  },
+  {
+   "texto": "universidad.",
+   "inicio": 23.75,
+   "fin": 24.38,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 24.8,
+   "fin": 25.04,
+   "corte": false
+  },
+  {
+   "texto": "1999,",
+   "inicio": 25.04,
+   "fin": 25.77,
+   "corte": false
+  },
+  {
+   "texto": "Ty",
+   "inicio": 25.78,
+   "fin": 26.02,
+   "corte": false
+  },
+  {
+   "texto": "anunció",
+   "inicio": 26.02,
+   "fin": 26.77,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 26.77,
+   "fin": 27.07,
+   "corte": false
+  },
+  {
+   "texto": "dejaría",
+   "inicio": 27.07,
+   "fin": 27.62,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 27.62,
+   "fin": 27.87,
+   "corte": false
+  },
+  {
+   "texto": "fabricarlos,",
+   "inicio": 27.87,
+   "fin": 28.66,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 28.66,
+   "fin": 28.84,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 28.84,
+   "fin": 29.36,
+   "corte": false
+  },
+  {
+   "texto": "locura",
+   "inicio": 29.36,
+   "fin": 29.85,
+   "corte": false
+  },
+  {
+   "texto": "fue",
+   "inicio": 29.85,
+   "fin": 30.15,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 30.15,
+   "fin": 30.33,
+   "corte": false
+  },
+  {
+   "texto": "más.",
+   "inicio": 30.33,
+   "fin": 30.64,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 31.02,
+   "fin": 31.29,
+   "corte": false
+  },
+  {
+   "texto": "cuando",
+   "inicio": 31.29,
+   "fin": 31.65,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 31.65,
+   "fin": 31.97,
+   "corte": false
+  },
+  {
+   "texto": "querían",
+   "inicio": 31.97,
+   "fin": 32.38,
+   "corte": false
+  },
+  {
+   "texto": "vender,",
+   "inicio": 32.38,
+   "fin": 32.9,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 32.9,
+   "fin": 33.08,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 33.08,
+   "fin": 33.26,
+   "corte": false
+  },
+  {
+   "texto": "quedaban",
+   "inicio": 33.26,
+   "fin": 33.72,
+   "corte": false
+  },
+  {
+   "texto": "compradores.",
+   "inicio": 33.72,
+   "fin": 34.31,
+   "corte": true
+  },
+  {
+   "texto": "Los",
+   "inicio": 34.66,
+   "fin": 34.9,
+   "corte": false
+  },
+  {
+   "texto": "precios",
+   "inicio": 34.91,
+   "fin": 35.35,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 35.35,
+   "fin": 35.54,
+   "corte": false
+  },
+  {
+   "texto": "hundieron,",
+   "inicio": 35.54,
+   "fin": 36.38,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 36.38,
+   "fin": 36.53,
+   "corte": false
+  },
+  {
+   "texto": "hoy",
+   "inicio": 36.53,
+   "fin": 36.89,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 36.89,
+   "fin": 37.19,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 37.19,
+   "fin": 37.53,
+   "corte": false
+  },
+  {
+   "texto": "valen",
+   "inicio": 37.53,
+   "fin": 37.88,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 37.88,
+   "fin": 38.17,
+   "corte": false
+  },
+  {
+   "texto": "pocos",
+   "inicio": 38.17,
+   "fin": 38.51,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 38.52,
+   "fin": 38.96,
+   "corte": true
+  },
+  {
+   "texto": "Una",
+   "inicio": 39.42,
+   "fin": 39.65,
+   "corte": false
+  },
+  {
+   "texto": "escasez",
+   "inicio": 39.66,
+   "fin": 40.07,
+   "corte": false
+  },
+  {
+   "texto": "fabricada",
+   "inicio": 40.07,
+   "fin": 40.59,
+   "corte": false
+  },
+  {
+   "texto": "puede",
+   "inicio": 40.59,
+   "fin": 40.91,
+   "corte": false
+  },
+  {
+   "texto": "crear",
+   "inicio": 40.91,
+   "fin": 41.24,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 41.24,
+   "fin": 41.47,
+   "corte": false
+  },
+  {
+   "texto": "burbuja,",
+   "inicio": 41.47,
+   "fin": 41.89,
+   "corte": false
+  },
+  {
+   "texto": "aunque",
+   "inicio": 41.89,
+   "fin": 42.53,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 42.53,
+   "fin": 42.71,
+   "corte": false
+  },
+  {
+   "texto": "producto",
+   "inicio": 42.71,
+   "fin": 43.18,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 43.18,
+   "fin": 43.36,
+   "corte": false
+  },
+  {
+   "texto": "cambie.",
+   "inicio": 43.36,
+   "fin": 43.74,
+   "corte": true
+  },
+  {
+   "texto": "¿Guardas",
+   "inicio": 44.22,
+   "fin": 44.63,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 44.64,
+   "fin": 44.91,
+   "corte": false
+  },
+  {
+   "texto": "pensando",
+   "inicio": 44.91,
+   "fin": 45.38,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 45.38,
+   "fin": 45.61,
+   "corte": false
+  },
+  {
+   "texto": "valdrá",
+   "inicio": 45.61,
+   "fin": 45.98,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 45.98,
+   "fin": 46.21,
+   "corte": false
+  },
+  {
+   "texto": "fortuna?",
+   "inicio": 46.21,
+   "fin": 46.63,
+   "corte": true
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En los años noventa, unos peluches de cinco dólares llegaron a pagarse a miles.",
+   "inicio": 0.0,
+   "fin": 5.23
+  },
+  {
+   "texto": "Eran los Beanie Babies, de la empresa Ty.",
+   "inicio": 5.65,
+   "fin": 8.29
+  },
+  {
+   "texto": "Su truco era retirar modelos de la venta sin avisar.",
+   "inicio": 8.72,
+   "fin": 11.67
+  },
+  {
+   "texto": "Un modelo retirado se volvía escaso, y su precio subía.",
+   "inicio": 12.11,
+   "fin": 15.53
+  },
+  {
+   "texto": "La gente empezó a comprarlos como si fueran una inversión.",
+   "inicio": 15.94,
+   "fin": 18.79
+  },
+  {
+   "texto": "Había revistas con precios y familias que guardaban cajas enteras para pagar la universidad.",
+   "inicio": 19.25,
+   "fin": 24.38
+  },
+  {
+   "texto": "En 1999, Ty anunció que dejaría de fabricarlos, y la locura fue a más.",
+   "inicio": 24.8,
+   "fin": 30.64
+  },
+  {
+   "texto": "Pero cuando todos querían vender, ya no quedaban compradores.",
+   "inicio": 31.02,
+   "fin": 34.31
+  },
+  {
+   "texto": "Los precios se hundieron, y hoy casi todos valen unos pocos dólares.",
+   "inicio": 34.66,
+   "fin": 38.96
+  },
+  {
+   "texto": "Una escasez fabricada puede crear una burbuja, aunque el producto no cambie.",
+   "inicio": 39.42,
+   "fin": 43.74
+  },
+  {
+   "texto": "¿Guardas algo pensando que valdrá una fortuna?",
+   "inicio": 44.22,
+   "fin": 46.63
+  }
+ ],
+ "duracion": 46.84,
+ "voz": "narraciones/beanie-babies.mp3",
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "frase": 0,
+   "lineas": [
+    "Peluches de 5 $",
+    "a precio de ORO"
+   ],
+   "resaltar": "ORO",
+   "img": {
+    "src": "ia/fd/peluche-oso.png",
+    "size": 620,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 1,
+   "img": {
+    "src": "ia/fd/peluche-oso.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Beanie Babies",
+   "sub": "de Ty"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 2,
+   "img": {
+    "src": "ia/fd/peluche-oso.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Retirar modelos",
+   "sub": "sin avisar"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 3,
+   "img": {
+    "src": "ia/s16/a-cohete-precios.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Escasos",
+   "sub": "y más caros"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 4,
+   "img": {
+    "src": "ia/s16/g-cohete-sube.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "¿Una",
+   "sub": "inversión?"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 5,
+   "img": {
+    "src": "ia/fd/garaje-cajas.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Cajas guardadas",
+   "sub": "para la universidad"
+  },
+  {
+   "tipo": "cifra",
+   "frase": 6,
+   "antes": "Fin anunciado en",
+   "valor": 1999,
+   "decimales": 0,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "la locura va a más",
+   "color": "#ffd23f",
+   "img": {
+    "src": "ia/fd/peluche-oso.png",
+    "size": 520,
+    "y": 1080
+   }
+  },
+  {
+   "tipo": "imagen",
+   "frase": 7,
+   "img": {
+    "src": "ia/s16/g-tienda-vacia.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Todos venden",
+   "sub": "nadie compra"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 8,
+   "img": {
+    "src": "ia/s16/c-flecha-roja-cae.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Hoy valen",
+   "sub": "unos pocos dólares"
+  },
+  {
+   "tipo": "imagen",
+   "frase": 9,
+   "img": {
+    "src": "ia/s16/burbuja-oro.png",
+    "size": 700,
+    "y": 820
+   },
+   "texto": "Escasez fabricada",
+   "sub": "burbuja"
+  },
+  {
+   "tipo": "remate",
+   "frase": 10,
+   "pregunta": "¿Guardas algo así?"
+  }
+ ]
+}

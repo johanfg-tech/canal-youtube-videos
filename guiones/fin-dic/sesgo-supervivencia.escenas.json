@@ -1,0 +1,120 @@
+[
+ {
+  "tipo": "titulo",
+  "frase": 0,
+  "lineas": [
+   "Blindar donde",
+   "NO hay agujeros"
+  ],
+  "resaltar": "NO",
+  "img": {
+   "src": "ia/fd/bombardero.png",
+   "size": 620,
+   "y": 1080
+  }
+ },
+ {
+  "tipo": "imagen",
+  "frase": 1,
+  "img": {
+   "src": "ia/fd/bombardero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los aviones",
+  "sub": "que volvían"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 2,
+  "img": {
+   "src": "ia/fd/bombardero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Agujeros en",
+  "sub": "alas y cuerpo"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 3,
+  "img": {
+   "src": "ia/s16/a-hombre-pensando.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Lógico:",
+  "sub": "reforzar ahí"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 4,
+  "img": {
+   "src": "ia/s16/c-libro-abierto.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Abraham Wald",
+  "sub": "dijo que no"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 5,
+  "img": {
+   "src": "ia/fd/bombardero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Volvieron",
+  "sub": "con agujeros"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 6,
+  "img": {
+   "src": "ia/s16/m-interrogacion.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Los del motor",
+  "sub": "no volvían"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 7,
+  "img": {
+   "src": "ia/fd/bombardero.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Blindar",
+  "sub": "los motores"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 8,
+  "img": {
+   "src": "ia/s16/lupa.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Sesgo",
+  "sub": "de supervivencia"
+ },
+ {
+  "tipo": "imagen",
+  "frase": 9,
+  "img": {
+   "src": "ia/s16/birrete.png",
+   "size": 700,
+   "y": 820
+  },
+  "texto": "Solo vemos",
+  "sub": "a los que triunfan"
+ },
+ {
+  "tipo": "remate",
+  "frase": 10,
+  "pregunta": "¿Qué éxito te engaña?"
+ }
+]

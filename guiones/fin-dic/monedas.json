@@ -9,739 +9,739 @@
   {
    "texto": "es",
    "inicio": 0.29,
-   "fin": 0.49,
+   "fin": 0.48,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 0.49,
-   "fin": 0.69,
+   "inicio": 0.48,
+   "fin": 0.67,
    "corte": false
   },
   {
    "texto": "moneda",
-   "inicio": 0.69,
-   "fin": 1.08,
+   "inicio": 0.67,
+   "fin": 1.05,
    "corte": false
   },
   {
    "texto": "más",
-   "inicio": 1.08,
-   "fin": 1.32,
+   "inicio": 1.05,
+   "fin": 1.29,
    "corte": false
   },
   {
    "texto": "valiosa",
-   "inicio": 1.32,
-   "fin": 1.76,
+   "inicio": 1.29,
+   "fin": 1.71,
    "corte": false
   },
   {
    "texto": "del",
-   "inicio": 1.76,
-   "fin": 2.01,
+   "inicio": 1.71,
+   "fin": 1.95,
    "corte": false
   },
   {
    "texto": "mundo?",
-   "inicio": 2.01,
-   "fin": 2.35,
+   "inicio": 1.95,
+   "fin": 2.29,
    "corte": true
   },
   {
    "texto": "No",
-   "inicio": 2.79,
-   "fin": 2.91,
+   "inicio": 2.7,
+   "fin": 2.87,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 2.91,
-   "fin": 3.02,
+   "inicio": 2.87,
+   "fin": 3.05,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 3.02,
-   "fin": 3.13,
+   "inicio": 3.05,
+   "fin": 3.22,
    "corte": false
   },
   {
    "texto": "dólar,",
-   "inicio": 3.13,
-   "fin": 3.33,
+   "inicio": 3.22,
+   "fin": 3.53,
    "corte": false
   },
   {
    "texto": "ni",
-   "inicio": 3.33,
-   "fin": 3.45,
+   "inicio": 3.53,
+   "fin": 4.01,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 3.45,
-   "fin": 3.56,
+   "inicio": 4.01,
+   "fin": 4.19,
    "corte": false
   },
   {
    "texto": "euro.",
-   "inicio": 3.56,
-   "fin": 3.73,
+   "inicio": 4.19,
+   "fin": 4.45,
    "corte": true
   },
   {
    "texto": "Este",
-   "inicio": 4.16,
-   "fin": 4.4,
+   "inicio": 4.93,
+   "fin": 5.22,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 4.4,
-   "fin": 4.56,
+   "inicio": 5.22,
+   "fin": 5.41,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 4.56,
-   "fin": 4.72,
-   "corte": false
-  },
-  {
-   "texto": "ranking",
-   "inicio": 4.72,
-   "fin": 5.08,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 5.09,
-   "fin": 5.25,
-   "corte": false
-  },
-  {
-   "texto": "monedas",
-   "inicio": 5.25,
+   "inicio": 5.42,
    "fin": 5.61,
    "corte": false
   },
   {
-   "texto": "según",
+   "texto": "ranking",
    "inicio": 5.61,
-   "fin": 5.89,
+   "fin": 6.04,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 6.05,
+   "fin": 6.24,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 6.24,
+   "fin": 6.68,
+   "corte": false
+  },
+  {
+   "texto": "según",
+   "inicio": 6.68,
+   "fin": 7.01,
    "corte": false
   },
   {
    "texto": "cuánto",
-   "inicio": 5.89,
-   "fin": 6.71,
+   "inicio": 7.02,
+   "fin": 7.4,
    "corte": false
   },
   {
    "texto": "vale",
-   "inicio": 6.71,
-   "fin": 6.95,
+   "inicio": 7.4,
+   "fin": 7.69,
    "corte": false
   },
   {
    "texto": "cada",
-   "inicio": 6.95,
-   "fin": 7.19,
+   "inicio": 7.69,
+   "fin": 7.98,
    "corte": false
   },
   {
    "texto": "una",
-   "inicio": 7.19,
-   "fin": 7.39,
+   "inicio": 7.99,
+   "fin": 8.23,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 7.39,
-   "fin": 7.55,
+   "inicio": 8.23,
+   "fin": 8.42,
    "corte": false
   },
   {
    "texto": "dólares.",
-   "inicio": 7.55,
-   "fin": 7.91,
+   "inicio": 8.42,
+   "fin": 8.86,
    "corte": true
   },
   {
    "texto": "En",
-   "inicio": 8.26,
-   "fin": 8.46,
+   "inicio": 9.28,
+   "fin": 9.5,
    "corte": false
   },
   {
    "texto": "quinto",
-   "inicio": 8.47,
-   "fin": 8.88,
+   "inicio": 9.5,
+   "fin": 9.94,
    "corte": false
   },
   {
    "texto": "lugar,",
-   "inicio": 8.88,
-   "fin": 9.25,
+   "inicio": 9.94,
+   "fin": 10.46,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 9.25,
-   "fin": 9.46,
+   "inicio": 10.46,
+   "fin": 10.68,
    "corte": false
   },
   {
    "texto": "libra",
-   "inicio": 9.46,
-   "fin": 9.82,
+   "inicio": 10.68,
+   "fin": 11.06,
    "corte": false
   },
   {
    "texto": "esterlina:",
-   "inicio": 9.82,
-   "fin": 10.39,
+   "inicio": 11.06,
+   "fin": 12.0,
    "corte": false
   },
   {
    "texto": "alrededor",
-   "inicio": 10.4,
-   "fin": 11.28,
+   "inicio": 12.0,
+   "fin": 12.6,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 11.29,
-   "fin": 11.49,
+   "inicio": 12.6,
+   "fin": 12.82,
    "corte": false
   },
   {
    "texto": "1,3",
-   "inicio": 11.49,
-   "fin": 12.01,
+   "inicio": 12.82,
+   "fin": 13.37,
    "corte": false
   },
   {
    "texto": "dólares.",
-   "inicio": 12.02,
-   "fin": 12.48,
+   "inicio": 13.38,
+   "fin": 13.87,
    "corte": true
   },
   {
    "texto": "Cuarto,",
-   "inicio": 12.86,
-   "fin": 13.33,
+   "inicio": 14.2,
+   "fin": 14.91,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 13.33,
-   "fin": 13.57,
+   "inicio": 14.91,
+   "fin": 15.16,
    "corte": false
   },
   {
    "texto": "dinar",
-   "inicio": 13.57,
-   "fin": 13.98,
+   "inicio": 15.16,
+   "fin": 15.59,
    "corte": false
   },
   {
    "texto": "jordano:",
-   "inicio": 13.98,
-   "fin": 14.71,
+   "inicio": 15.6,
+   "fin": 16.48,
    "corte": false
   },
   {
    "texto": "1,41",
-   "inicio": 14.71,
-   "fin": 15.55,
+   "inicio": 16.48,
+   "fin": 17.17,
    "corte": false
   },
   {
    "texto": "dólares.",
-   "inicio": 15.55,
-   "fin": 16.08,
+   "inicio": 17.17,
+   "fin": 17.73,
    "corte": true
   },
   {
    "texto": "Tercero,",
-   "inicio": 16.42,
-   "fin": 16.82,
+   "inicio": 18.05,
+   "fin": 18.78,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 16.82,
-   "fin": 16.99,
+   "inicio": 18.78,
+   "fin": 19.02,
    "corte": false
   },
   {
    "texto": "rial",
-   "inicio": 16.99,
-   "fin": 17.26,
+   "inicio": 19.02,
+   "fin": 19.39,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 17.26,
-   "fin": 17.43,
+   "inicio": 19.39,
+   "fin": 19.63,
    "corte": false
   },
   {
    "texto": "Omán:",
-   "inicio": 17.43,
-   "fin": 17.69,
+   "inicio": 19.63,
+   "fin": 20.3,
    "corte": false
   },
   {
    "texto": "unos",
-   "inicio": 17.69,
-   "fin": 17.96,
+   "inicio": 20.3,
+   "fin": 20.66,
    "corte": false
   },
   {
    "texto": "2,60",
-   "inicio": 17.96,
-   "fin": 18.44,
+   "inicio": 20.66,
+   "fin": 21.33,
    "corte": false
   },
   {
    "texto": "dólares.",
-   "inicio": 18.44,
-   "fin": 18.83,
+   "inicio": 21.33,
+   "fin": 21.87,
    "corte": true
   },
   {
    "texto": "Segundo,",
-   "inicio": 19.18,
-   "fin": 19.92,
+   "inicio": 22.17,
+   "fin": 22.76,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 19.92,
-   "fin": 20.25,
+   "inicio": 22.76,
+   "fin": 23.2,
    "corte": false
   },
   {
    "texto": "dinar",
-   "inicio": 20.25,
-   "fin": 20.83,
+   "inicio": 23.2,
+   "fin": 23.66,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 20.83,
-   "fin": 21.16,
+   "inicio": 23.66,
+   "fin": 23.92,
    "corte": false
   },
   {
    "texto": "Baréin:",
-   "inicio": 21.16,
-   "fin": 21.82,
+   "inicio": 23.92,
+   "fin": 24.74,
    "corte": false
   },
   {
    "texto": "2,65",
-   "inicio": 21.83,
-   "fin": 22.73,
+   "inicio": 24.74,
+   "fin": 25.46,
    "corte": false
   },
   {
    "texto": "dólares.",
-   "inicio": 22.74,
-   "fin": 23.48,
+   "inicio": 25.46,
+   "fin": 26.06,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 23.78,
-   "fin": 23.99,
+   "inicio": 26.32,
+   "fin": 26.5,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 23.99,
-   "fin": 24.27,
+   "inicio": 26.5,
+   "fin": 26.73,
    "corte": false
   },
   {
    "texto": "primer",
-   "inicio": 24.27,
-   "fin": 24.83,
+   "inicio": 26.73,
+   "fin": 27.19,
    "corte": false
   },
   {
    "texto": "lugar,",
-   "inicio": 24.83,
-   "fin": 25.47,
+   "inicio": 27.19,
+   "fin": 27.81,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 25.47,
-   "fin": 25.75,
+   "inicio": 27.82,
+   "fin": 28.05,
    "corte": false
   },
   {
    "texto": "dinar",
-   "inicio": 25.75,
-   "fin": 26.24,
-   "corte": false
-  },
-  {
-   "texto": "kuwaití:",
-   "inicio": 26.24,
-   "fin": 26.87,
-   "corte": false
-  },
-  {
-   "texto": "unos",
-   "inicio": 26.87,
-   "fin": 27.3,
-   "corte": false
-  },
-  {
-   "texto": "3,25",
-   "inicio": 27.3,
+   "inicio": 28.05,
    "fin": 28.45,
    "corte": false
   },
   {
+   "texto": "kuwaití:",
+   "inicio": 28.45,
+   "fin": 29.28,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 29.28,
+   "fin": 29.63,
+   "corte": false
+  },
+  {
+   "texto": "3,25",
+   "inicio": 29.63,
+   "fin": 30.26,
+   "corte": false
+  },
+  {
    "texto": "dólares",
-   "inicio": 28.46,
-   "fin": 29.09,
-   "corte": false
-  },
-  {
-   "texto": "cada",
-   "inicio": 29.09,
-   "fin": 29.51,
-   "corte": false
-  },
-  {
-   "texto": "uno.",
-   "inicio": 29.51,
-   "fin": 29.86,
-   "corte": true
-  },
-  {
-   "texto": "Kuwait",
-   "inicio": 30.18,
-   "fin": 30.5,
-   "corte": false
-  },
-  {
-   "texto": "tiene",
-   "inicio": 30.5,
+   "inicio": 30.26,
    "fin": 30.78,
    "corte": false
   },
   {
-   "texto": "mucho",
+   "texto": "cada",
    "inicio": 30.78,
-   "fin": 31.06,
+   "fin": 31.13,
+   "corte": false
+  },
+  {
+   "texto": "uno.",
+   "inicio": 31.13,
+   "fin": 31.42,
+   "corte": true
+  },
+  {
+   "texto": "Kuwait",
+   "inicio": 31.86,
+   "fin": 32.26,
+   "corte": false
+  },
+  {
+   "texto": "tiene",
+   "inicio": 32.26,
+   "fin": 32.6,
+   "corte": false
+  },
+  {
+   "texto": "mucho",
+   "inicio": 32.61,
+   "fin": 32.95,
    "corte": false
   },
   {
    "texto": "petróleo",
-   "inicio": 31.06,
-   "fin": 31.46,
+   "inicio": 32.95,
+   "fin": 33.45,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 31.46,
-   "fin": 31.73,
+   "inicio": 33.45,
+   "fin": 33.6,
    "corte": false
   },
   {
    "texto": "poca",
-   "inicio": 31.74,
-   "fin": 31.97,
+   "inicio": 33.6,
+   "fin": 33.9,
    "corte": false
   },
   {
    "texto": "población,",
-   "inicio": 31.98,
-   "fin": 32.86,
+   "inicio": 33.9,
+   "fin": 34.44,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 32.86,
-   "fin": 32.98,
+   "inicio": 34.44,
+   "fin": 34.59,
    "corte": false
   },
   {
    "texto": "mantiene",
-   "inicio": 32.98,
-   "fin": 33.38,
+   "inicio": 34.59,
+   "fin": 35.4,
    "corte": false
   },
   {
    "texto": "su",
-   "inicio": 33.38,
-   "fin": 33.54,
+   "inicio": 35.4,
+   "fin": 35.6,
    "corte": false
   },
   {
    "texto": "moneda",
-   "inicio": 33.54,
-   "fin": 33.86,
+   "inicio": 35.6,
+   "fin": 36.0,
    "corte": false
   },
   {
    "texto": "muy",
-   "inicio": 33.86,
-   "fin": 34.06,
+   "inicio": 36.0,
+   "fin": 36.25,
    "corte": false
   },
   {
    "texto": "fuerte.",
-   "inicio": 34.06,
-   "fin": 34.38,
+   "inicio": 36.25,
+   "fin": 36.64,
    "corte": true
   },
   {
    "texto": "Pero",
-   "inicio": 34.77,
-   "fin": 35.03,
+   "inicio": 37.01,
+   "fin": 37.31,
    "corte": false
   },
   {
    "texto": "ojo:",
-   "inicio": 35.03,
-   "fin": 35.25,
+   "inicio": 37.31,
+   "fin": 37.9,
    "corte": false
   },
   {
    "texto": "una",
-   "inicio": 35.25,
-   "fin": 35.47,
+   "inicio": 37.9,
+   "fin": 38.15,
    "corte": false
   },
   {
    "texto": "moneda",
-   "inicio": 35.47,
-   "fin": 35.98,
+   "inicio": 38.15,
+   "fin": 38.55,
    "corte": false
   },
   {
    "texto": "cara",
-   "inicio": 35.98,
-   "fin": 36.24,
+   "inicio": 38.55,
+   "fin": 38.85,
    "corte": false
   },
   {
    "texto": "no",
-   "inicio": 36.24,
-   "fin": 36.41,
+   "inicio": 38.86,
+   "fin": 39.05,
    "corte": false
   },
   {
    "texto": "significa",
-   "inicio": 36.41,
-   "fin": 36.89,
+   "inicio": 39.06,
+   "fin": 39.61,
    "corte": false
   },
   {
    "texto": "una",
-   "inicio": 36.89,
-   "fin": 37.24,
+   "inicio": 39.61,
+   "fin": 39.86,
    "corte": false
   },
   {
    "texto": "economía",
-   "inicio": 37.24,
-   "fin": 37.68,
+   "inicio": 39.86,
+   "fin": 40.36,
    "corte": false
   },
   {
    "texto": "mejor.",
-   "inicio": 37.68,
-   "fin": 37.98,
+   "inicio": 40.36,
+   "fin": 40.71,
    "corte": true
   },
   {
    "texto": "Solo",
-   "inicio": 38.37,
-   "fin": 38.68,
+   "inicio": 41.06,
+   "fin": 41.35,
    "corte": false
   },
   {
    "texto": "dice",
-   "inicio": 38.68,
-   "fin": 38.99,
+   "inicio": 41.35,
+   "fin": 41.65,
    "corte": false
   },
   {
    "texto": "cuánto",
-   "inicio": 38.99,
-   "fin": 39.41,
-   "corte": false
-  },
-  {
-   "texto": "vale",
-   "inicio": 39.41,
-   "fin": 39.72,
-   "corte": false
-  },
-  {
-   "texto": "cada",
-   "inicio": 39.73,
-   "fin": 40.04,
-   "corte": false
-  },
-  {
-   "texto": "unidad:",
-   "inicio": 40.04,
-   "fin": 40.45,
-   "corte": false
-  },
-  {
-   "texto": "el",
-   "inicio": 40.46,
-   "fin": 40.66,
-   "corte": false
-  },
-  {
-   "texto": "yen",
-   "inicio": 40.66,
-   "fin": 41.25,
-   "corte": false
-  },
-  {
-   "texto": "japonés",
-   "inicio": 41.25,
-   "fin": 41.72,
-   "corte": false
-  },
-  {
-   "texto": "vale",
-   "inicio": 41.72,
+   "inicio": 41.65,
    "fin": 42.03,
    "corte": false
   },
   {
+   "texto": "vale",
+   "inicio": 42.04,
+   "fin": 42.33,
+   "corte": false
+  },
+  {
+   "texto": "cada",
+   "inicio": 42.33,
+   "fin": 42.62,
+   "corte": false
+  },
+  {
+   "texto": "unidad:",
+   "inicio": 42.62,
+   "fin": 43.01,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 43.01,
+   "fin": 43.53,
+   "corte": false
+  },
+  {
+   "texto": "yen",
+   "inicio": 43.53,
+   "fin": 43.78,
+   "corte": false
+  },
+  {
+   "texto": "japonés",
+   "inicio": 43.78,
+   "fin": 44.21,
+   "corte": false
+  },
+  {
+   "texto": "vale",
+   "inicio": 44.22,
+   "fin": 44.51,
+   "corte": false
+  },
+  {
    "texto": "menos",
-   "inicio": 42.03,
-   "fin": 42.52,
+   "inicio": 44.51,
+   "fin": 44.85,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 42.52,
-   "fin": 42.73,
+   "inicio": 44.85,
+   "fin": 45.04,
    "corte": false
   },
   {
    "texto": "un",
-   "inicio": 42.73,
-   "fin": 42.94,
+   "inicio": 45.04,
+   "fin": 45.24,
    "corte": false
   },
   {
    "texto": "centavo,",
-   "inicio": 42.94,
-   "fin": 43.41,
+   "inicio": 45.24,
+   "fin": 45.93,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 43.41,
-   "fin": 43.57,
+   "inicio": 45.93,
+   "fin": 46.07,
    "corte": false
   },
   {
    "texto": "Japón",
-   "inicio": 43.57,
-   "fin": 43.93,
+   "inicio": 46.07,
+   "fin": 46.41,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 43.93,
-   "fin": 44.14,
+   "inicio": 46.41,
+   "fin": 46.61,
    "corte": false
   },
   {
    "texto": "una",
-   "inicio": 44.14,
-   "fin": 44.4,
+   "inicio": 46.61,
+   "fin": 46.85,
    "corte": false
   },
   {
    "texto": "potencia.",
-   "inicio": 44.4,
-   "fin": 44.92,
+   "inicio": 46.85,
+   "fin": 47.34,
    "corte": true
   },
   {
    "texto": "¿Sabías",
-   "inicio": 45.35,
-   "fin": 45.61,
+   "inicio": 47.73,
+   "fin": 48.06,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 45.61,
-   "fin": 45.77,
+   "inicio": 48.06,
+   "fin": 48.28,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 45.77,
-   "fin": 45.9,
+   "inicio": 48.28,
+   "fin": 48.45,
    "corte": false
   },
   {
    "texto": "dólar",
-   "inicio": 45.9,
-   "fin": 46.12,
+   "inicio": 48.45,
+   "fin": 48.74,
    "corte": false
   },
   {
    "texto": "ni",
-   "inicio": 46.13,
-   "fin": 46.25,
+   "inicio": 48.74,
+   "fin": 48.91,
    "corte": false
   },
   {
    "texto": "siquiera",
-   "inicio": 46.25,
-   "fin": 46.58,
+   "inicio": 48.91,
+   "fin": 49.34,
    "corte": false
   },
   {
    "texto": "está",
-   "inicio": 46.58,
-   "fin": 46.77,
+   "inicio": 49.34,
+   "fin": 49.59,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 46.77,
-   "fin": 46.9,
+   "inicio": 49.59,
+   "fin": 49.76,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 46.9,
-   "fin": 47.03,
+   "inicio": 49.76,
+   "fin": 49.93,
    "corte": false
   },
   {
    "texto": "top",
-   "inicio": 47.03,
-   "fin": 47.19,
+   "inicio": 49.93,
+   "fin": 50.14,
    "corte": false
   },
   {
    "texto": "5?",
-   "inicio": 47.19,
-   "fin": 47.65,
+   "inicio": 50.14,
+   "fin": 51.75,
    "corte": true
   }
  ],
@@ -749,65 +749,65 @@
   {
    "texto": "¿Cuál es la moneda más valiosa del mundo?",
    "inicio": 0.0,
-   "fin": 2.35
+   "fin": 2.29
   },
   {
    "texto": "No es el dólar, ni el euro.",
-   "inicio": 2.79,
-   "fin": 3.73
+   "inicio": 2.7,
+   "fin": 4.45
   },
   {
    "texto": "Este es el ranking de monedas según cuánto vale cada una en dólares.",
-   "inicio": 4.16,
-   "fin": 7.91
+   "inicio": 4.93,
+   "fin": 8.86
   },
   {
    "texto": "En quinto lugar, la libra esterlina: alrededor de 1,3 dólares.",
-   "inicio": 8.26,
-   "fin": 12.48
+   "inicio": 9.28,
+   "fin": 13.87
   },
   {
    "texto": "Cuarto, el dinar jordano: 1,41 dólares.",
-   "inicio": 12.86,
-   "fin": 16.08
+   "inicio": 14.2,
+   "fin": 17.73
   },
   {
    "texto": "Tercero, el rial de Omán: unos 2,60 dólares.",
-   "inicio": 16.42,
-   "fin": 18.83
+   "inicio": 18.05,
+   "fin": 21.87
   },
   {
    "texto": "Segundo, el dinar de Baréin: 2,65 dólares.",
-   "inicio": 19.18,
-   "fin": 23.48
+   "inicio": 22.17,
+   "fin": 26.06
   },
   {
    "texto": "Y en primer lugar, el dinar kuwaití: unos 3,25 dólares cada uno.",
-   "inicio": 23.78,
-   "fin": 29.86
+   "inicio": 26.32,
+   "fin": 31.42
   },
   {
    "texto": "Kuwait tiene mucho petróleo y poca población, y mantiene su moneda muy fuerte.",
-   "inicio": 30.18,
-   "fin": 34.38
+   "inicio": 31.86,
+   "fin": 36.64
   },
   {
    "texto": "Pero ojo: una moneda cara no significa una economía mejor.",
-   "inicio": 34.77,
-   "fin": 37.98
+   "inicio": 37.01,
+   "fin": 40.71
   },
   {
    "texto": "Solo dice cuánto vale cada unidad: el yen japonés vale menos de un centavo, y Japón es una potencia.",
-   "inicio": 38.37,
-   "fin": 44.92
+   "inicio": 41.06,
+   "fin": 47.34
   },
   {
    "texto": "¿Sabías que el dólar ni siquiera está en el top 5?",
-   "inicio": 45.35,
-   "fin": 47.65
+   "inicio": 47.73,
+   "fin": 51.75
   }
  ],
- "duracion": 47.65,
+ "duracion": 51.75,
  "voz": "narraciones/monedas.mp3",
  "escenas": [
   {

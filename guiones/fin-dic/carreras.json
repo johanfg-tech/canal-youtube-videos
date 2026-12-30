@@ -3,811 +3,811 @@
   {
    "texto": "¿Cuál",
    "inicio": 0.0,
-   "fin": 0.31,
+   "fin": 0.29,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 0.31,
-   "fin": 0.51,
+   "inicio": 0.29,
+   "fin": 0.48,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 0.51,
-   "fin": 0.71,
+   "inicio": 0.48,
+   "fin": 0.67,
    "corte": false
   },
   {
    "texto": "profesión",
-   "inicio": 0.72,
-   "fin": 1.28,
+   "inicio": 0.67,
+   "fin": 1.2,
    "corte": false
   },
   {
    "texto": "mejor",
-   "inicio": 1.28,
-   "fin": 1.63,
+   "inicio": 1.2,
+   "fin": 1.54,
    "corte": false
   },
   {
    "texto": "pagada?",
-   "inicio": 1.63,
-   "fin": 2.04,
+   "inicio": 1.54,
+   "fin": 1.92,
    "corte": true
   },
   {
    "texto": "Spoiler:",
-   "inicio": 2.53,
-   "fin": 3.19,
+   "inicio": 2.22,
+   "fin": 2.72,
    "corte": false
   },
   {
    "texto": "no",
-   "inicio": 3.19,
-   "fin": 3.49,
+   "inicio": 2.72,
+   "fin": 3.23,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 3.49,
-   "fin": 3.78,
+   "inicio": 3.23,
+   "fin": 3.46,
    "corte": false
   },
   {
    "texto": "programador.",
-   "inicio": 3.78,
-   "fin": 4.74,
+   "inicio": 3.46,
+   "fin": 4.18,
    "corte": true
   },
   {
    "texto": "Este",
-   "inicio": 4.95,
-   "fin": 5.25,
+   "inicio": 4.42,
+   "fin": 4.7,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 5.25,
-   "fin": 5.45,
+   "inicio": 4.7,
+   "fin": 4.88,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 5.45,
-   "fin": 5.65,
+   "inicio": 4.88,
+   "fin": 5.06,
    "corte": false
   },
   {
    "texto": "ranking",
-   "inicio": 5.65,
-   "fin": 6.57,
+   "inicio": 5.07,
+   "fin": 5.48,
    "corte": false
   },
   {
    "texto": "oficial",
-   "inicio": 6.58,
-   "fin": 7.03,
+   "inicio": 5.48,
+   "fin": 5.9,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 7.03,
-   "fin": 7.23,
+   "inicio": 5.9,
+   "fin": 6.08,
    "corte": false
   },
   {
    "texto": "Estados",
-   "inicio": 7.23,
-   "fin": 8.05,
+   "inicio": 6.08,
+   "fin": 6.5,
    "corte": false
   },
   {
    "texto": "Unidos,",
-   "inicio": 8.05,
-   "fin": 8.45,
+   "inicio": 6.5,
+   "fin": 7.02,
    "corte": false
   },
   {
    "texto": "con",
-   "inicio": 8.45,
-   "fin": 8.7,
+   "inicio": 7.02,
+   "fin": 7.25,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 8.7,
-   "fin": 8.96,
+   "inicio": 7.25,
+   "fin": 7.48,
    "corte": false
   },
   {
    "texto": "sueldos",
-   "inicio": 8.96,
-   "fin": 9.41,
+   "inicio": 7.48,
+   "fin": 7.89,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 9.41,
-   "fin": 9.61,
+   "inicio": 7.9,
+   "fin": 8.08,
    "corte": false
   },
   {
    "texto": "2025",
-   "inicio": 9.61,
-   "fin": 10.21,
+   "inicio": 8.08,
+   "fin": 8.63,
    "corte": false
   },
   {
    "texto": "publicados",
-   "inicio": 10.21,
-   "fin": 10.82,
+   "inicio": 8.64,
+   "fin": 9.19,
    "corte": false
   },
   {
    "texto": "este",
-   "inicio": 10.82,
-   "fin": 11.12,
+   "inicio": 9.19,
+   "fin": 9.47,
    "corte": false
   },
   {
    "texto": "año.",
-   "inicio": 11.12,
-   "fin": 11.37,
+   "inicio": 9.47,
+   "fin": 9.7,
    "corte": true
   },
   {
    "texto": "En",
-   "inicio": 11.81,
-   "fin": 12.08,
+   "inicio": 10.03,
+   "fin": 10.27,
    "corte": false
   },
   {
    "texto": "quinto",
-   "inicio": 12.08,
-   "fin": 12.61,
+   "inicio": 10.27,
+   "fin": 10.75,
    "corte": false
   },
   {
    "texto": "lugar,",
-   "inicio": 12.61,
-   "fin": 13.07,
+   "inicio": 10.75,
+   "fin": 11.32,
    "corte": false
   },
   {
    "texto": "anestesiólogo:",
-   "inicio": 13.07,
-   "fin": 14.06,
+   "inicio": 11.32,
+   "fin": 12.39,
    "corte": false
   },
   {
    "texto": "unos",
-   "inicio": 14.06,
-   "fin": 14.72,
+   "inicio": 12.39,
+   "fin": 12.75,
    "corte": false
   },
   {
    "texto": "391.000",
-   "inicio": 14.72,
-   "fin": 15.65,
+   "inicio": 12.75,
+   "fin": 13.6,
    "corte": false
   },
   {
    "texto": "dólares",
-   "inicio": 15.65,
-   "fin": 16.25,
+   "inicio": 13.6,
+   "fin": 14.14,
    "corte": false
   },
   {
    "texto": "al",
-   "inicio": 16.25,
-   "fin": 16.51,
+   "inicio": 14.14,
+   "fin": 14.38,
    "corte": false
   },
   {
    "texto": "año.",
-   "inicio": 16.51,
-   "fin": 16.84,
+   "inicio": 14.38,
+   "fin": 14.68,
    "corte": true
   },
   {
    "texto": "Cuarto,",
-   "inicio": 17.26,
-   "fin": 17.76,
+   "inicio": 15.2,
+   "fin": 15.83,
    "corte": false
   },
   {
    "texto": "cirujanos",
-   "inicio": 17.76,
-   "fin": 18.45,
+   "inicio": 15.83,
+   "fin": 16.49,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 18.45,
-   "fin": 19.16,
+   "inicio": 16.49,
+   "fin": 16.73,
    "corte": false
   },
   {
    "texto": "otras",
-   "inicio": 19.16,
-   "fin": 19.6,
+   "inicio": 16.73,
+   "fin": 17.15,
    "corte": false
   },
   {
    "texto": "especialidades:",
-   "inicio": 19.6,
-   "fin": 20.72,
+   "inicio": 17.15,
+   "fin": 18.27,
    "corte": false
   },
   {
    "texto": "414.000.",
-   "inicio": 20.72,
-   "fin": 21.59,
+   "inicio": 18.27,
+   "fin": 19.11,
    "corte": true
   },
   {
    "texto": "Tercero,",
-   "inicio": 22.03,
-   "fin": 22.62,
+   "inicio": 19.6,
+   "fin": 20.24,
    "corte": false
   },
   {
    "texto": "radiólogo:",
-   "inicio": 22.62,
-   "fin": 23.61,
+   "inicio": 20.24,
+   "fin": 21.28,
    "corte": false
   },
   {
    "texto": "casi",
-   "inicio": 23.61,
-   "fin": 24.0,
+   "inicio": 21.28,
+   "fin": 21.7,
    "corte": false
   },
   {
    "texto": "421.000",
-   "inicio": 24.0,
-   "fin": 25.07,
+   "inicio": 21.7,
+   "fin": 22.7,
    "corte": false
   },
   {
    "texto": "dólares.",
-   "inicio": 25.07,
-   "fin": 25.66,
+   "inicio": 22.7,
+   "fin": 23.33,
    "corte": true
   },
   {
    "texto": "Segundo,",
-   "inicio": 26.03,
-   "fin": 26.77,
+   "inicio": 23.68,
+   "fin": 24.42,
    "corte": false
   },
   {
    "texto": "cardiólogo:",
-   "inicio": 26.77,
-   "fin": 27.76,
+   "inicio": 24.42,
+   "fin": 25.51,
    "corte": false
   },
   {
    "texto": "496.000",
-   "inicio": 27.76,
-   "fin": 29.17,
+   "inicio": 25.51,
+   "fin": 26.41,
    "corte": false
   },
   {
    "texto": "dólares",
-   "inicio": 29.17,
-   "fin": 29.91,
+   "inicio": 26.41,
+   "fin": 26.99,
    "corte": false
   },
   {
    "texto": "al",
-   "inicio": 29.91,
-   "fin": 30.24,
+   "inicio": 26.99,
+   "fin": 27.25,
    "corte": false
   },
   {
    "texto": "año.",
-   "inicio": 30.24,
-   "fin": 30.65,
+   "inicio": 27.25,
+   "fin": 27.57,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 31.04,
-   "fin": 31.19,
+   "inicio": 27.83,
+   "fin": 28.03,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 31.2,
-   "fin": 31.4,
+   "inicio": 28.03,
+   "fin": 28.29,
    "corte": false
   },
   {
    "texto": "primer",
-   "inicio": 31.4,
-   "fin": 31.81,
+   "inicio": 28.29,
+   "fin": 28.81,
    "corte": false
   },
   {
    "texto": "lugar,",
-   "inicio": 31.81,
-   "fin": 32.17,
+   "inicio": 28.81,
+   "fin": 29.49,
    "corte": false
   },
   {
    "texto": "cirujano",
-   "inicio": 32.17,
-   "fin": 32.68,
+   "inicio": 29.49,
+   "fin": 30.14,
    "corte": false
   },
   {
    "texto": "pediátrico:",
-   "inicio": 32.68,
-   "fin": 33.6,
+   "inicio": 30.14,
+   "fin": 31.23,
    "corte": false
   },
   {
    "texto": "559.000",
-   "inicio": 33.6,
-   "fin": 34.32,
+   "inicio": 31.24,
+   "fin": 32.15,
    "corte": false
   },
   {
    "texto": "dólares,",
-   "inicio": 34.32,
-   "fin": 34.78,
+   "inicio": 32.15,
+   "fin": 32.74,
    "corte": false
   },
   {
    "texto": "más",
-   "inicio": 34.78,
-   "fin": 35.04,
+   "inicio": 32.74,
+   "fin": 33.07,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 35.04,
-   "fin": 35.24,
+   "inicio": 33.07,
+   "fin": 33.33,
    "corte": false
   },
   {
    "texto": "46.000",
-   "inicio": 35.24,
-   "fin": 35.91,
+   "inicio": 33.33,
+   "fin": 34.18,
    "corte": false
   },
   {
    "texto": "al",
-   "inicio": 35.91,
-   "fin": 36.12,
+   "inicio": 34.18,
+   "fin": 34.44,
    "corte": false
   },
   {
    "texto": "mes.",
-   "inicio": 36.12,
-   "fin": 36.37,
+   "inicio": 34.44,
+   "fin": 34.77,
    "corte": true
   },
   {
    "texto": "Lo",
-   "inicio": 36.78,
-   "fin": 36.99,
+   "inicio": 35.08,
+   "fin": 35.26,
    "corte": false
   },
   {
    "texto": "más",
-   "inicio": 36.99,
-   "fin": 37.26,
+   "inicio": 35.26,
+   "fin": 35.48,
    "corte": false
   },
   {
    "texto": "curioso:",
-   "inicio": 37.26,
-   "fin": 37.73,
+   "inicio": 35.48,
+   "fin": 35.88,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 37.73,
-   "fin": 37.99,
+   "inicio": 35.89,
+   "fin": 36.32,
    "corte": false
   },
   {
    "texto": "20",
-   "inicio": 37.99,
-   "fin": 38.52,
+   "inicio": 36.32,
+   "fin": 36.76,
    "corte": false
   },
   {
    "texto": "primeros",
-   "inicio": 38.52,
-   "fin": 39.05,
+   "inicio": 36.76,
+   "fin": 37.21,
    "corte": false
   },
   {
    "texto": "puestos",
-   "inicio": 39.05,
-   "fin": 39.96,
+   "inicio": 37.21,
+   "fin": 37.61,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 39.96,
-   "fin": 40.17,
+   "inicio": 37.61,
+   "fin": 37.79,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 40.17,
-   "fin": 40.38,
+   "inicio": 37.79,
+   "fin": 37.96,
    "corte": false
   },
   {
    "texto": "lista",
-   "inicio": 40.38,
-   "fin": 41.15,
+   "inicio": 37.97,
+   "fin": 38.28,
    "corte": false
   },
   {
    "texto": "son",
-   "inicio": 41.15,
-   "fin": 41.41,
+   "inicio": 38.28,
+   "fin": 38.66,
    "corte": false
   },
   {
    "texto": "todos",
-   "inicio": 41.41,
-   "fin": 41.78,
+   "inicio": 38.66,
+   "fin": 38.97,
    "corte": false
   },
   {
    "texto": "del",
-   "inicio": 41.78,
-   "fin": 42.04,
+   "inicio": 38.97,
+   "fin": 39.19,
    "corte": false
   },
   {
    "texto": "área",
-   "inicio": 42.05,
-   "fin": 42.36,
+   "inicio": 39.19,
+   "fin": 39.46,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 42.36,
-   "fin": 42.57,
+   "inicio": 39.46,
+   "fin": 39.64,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 42.57,
-   "fin": 42.78,
+   "inicio": 39.64,
+   "fin": 40.2,
    "corte": false
   },
   {
    "texto": "salud.",
-   "inicio": 42.78,
-   "fin": 43.15,
+   "inicio": 40.2,
+   "fin": 40.51,
    "corte": true
   },
   {
    "texto": "Pero",
-   "inicio": 43.45,
-   "fin": 43.7,
+   "inicio": 40.67,
+   "fin": 40.91,
    "corte": false
   },
   {
    "texto": "ojo:",
-   "inicio": 43.71,
-   "fin": 43.92,
+   "inicio": 40.91,
+   "fin": 41.11,
    "corte": false
   },
   {
    "texto": "son",
-   "inicio": 43.92,
-   "fin": 44.14,
+   "inicio": 41.11,
+   "fin": 41.31,
    "corte": false
   },
   {
    "texto": "sueldos",
-   "inicio": 44.14,
-   "fin": 44.88,
+   "inicio": 41.31,
+   "fin": 41.67,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 44.88,
-   "fin": 45.05,
+   "inicio": 41.67,
+   "fin": 41.83,
    "corte": false
   },
   {
    "texto": "Estados",
-   "inicio": 45.05,
-   "fin": 45.44,
+   "inicio": 41.83,
+   "fin": 42.19,
    "corte": false
   },
   {
    "texto": "Unidos,",
-   "inicio": 45.44,
-   "fin": 45.78,
+   "inicio": 42.19,
+   "fin": 42.65,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 45.78,
-   "fin": 45.91,
+   "inicio": 42.66,
+   "fin": 42.77,
    "corte": false
   },
   {
    "texto": "detrás",
-   "inicio": 45.91,
-   "fin": 46.44,
+   "inicio": 42.78,
+   "fin": 43.1,
    "corte": false
   },
   {
    "texto": "hay",
-   "inicio": 46.44,
-   "fin": 46.66,
+   "inicio": 43.1,
+   "fin": 43.3,
    "corte": false
   },
   {
    "texto": "más",
-   "inicio": 46.66,
-   "fin": 46.87,
+   "inicio": 43.3,
+   "fin": 43.5,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 46.87,
-   "fin": 47.04,
+   "inicio": 43.5,
+   "fin": 43.66,
    "corte": false
   },
   {
    "texto": "12",
-   "inicio": 47.04,
-   "fin": 47.47,
+   "inicio": 43.66,
+   "fin": 44.06,
    "corte": false
   },
   {
    "texto": "años",
-   "inicio": 47.48,
-   "fin": 47.73,
+   "inicio": 44.06,
+   "fin": 44.3,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 47.73,
-   "fin": 47.9,
+   "inicio": 44.3,
+   "fin": 44.46,
    "corte": false
   },
   {
    "texto": "formación.",
-   "inicio": 47.91,
-   "fin": 48.38,
+   "inicio": 44.46,
+   "fin": 44.9,
    "corte": true
   },
   {
    "texto": "En",
-   "inicio": 48.75,
-   "fin": 48.95,
+   "inicio": 45.2,
+   "fin": 45.44,
    "corte": false
   },
   {
    "texto": "México,",
-   "inicio": 48.95,
-   "fin": 49.37,
+   "inicio": 45.44,
+   "fin": 45.91,
    "corte": false
   },
   {
    "texto": "según",
-   "inicio": 49.37,
-   "fin": 49.73,
+   "inicio": 45.91,
+   "fin": 46.32,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 49.73,
-   "fin": 49.93,
+   "inicio": 46.32,
+   "fin": 46.55,
    "corte": false
   },
   {
    "texto": "IMCO,",
-   "inicio": 49.93,
-   "fin": 50.63,
+   "inicio": 46.55,
+   "fin": 46.9,
    "corte": false
   },
   {
    "texto": "medicina",
-   "inicio": 50.63,
-   "fin": 51.15,
+   "inicio": 46.9,
+   "fin": 47.49,
    "corte": false
   },
   {
    "texto": "general",
-   "inicio": 51.15,
-   "fin": 51.82,
+   "inicio": 47.49,
+   "fin": 48.02,
    "corte": false
   },
   {
    "texto": "ronda",
-   "inicio": 51.82,
-   "fin": 52.18,
+   "inicio": 48.02,
+   "fin": 48.43,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 52.19,
-   "fin": 52.44,
+   "inicio": 48.43,
+   "fin": 48.72,
    "corte": false
   },
   {
    "texto": "25.700",
-   "inicio": 52.44,
-   "fin": 53.11,
+   "inicio": 48.72,
+   "fin": 49.48,
    "corte": false
   },
   {
    "texto": "pesos",
-   "inicio": 53.11,
-   "fin": 53.47,
+   "inicio": 49.48,
+   "fin": 49.89,
    "corte": false
   },
   {
    "texto": "al",
-   "inicio": 53.48,
-   "fin": 53.68,
+   "inicio": 49.89,
+   "fin": 50.13,
    "corte": false
   },
   {
    "texto": "mes.",
-   "inicio": 53.68,
-   "fin": 54.08,
+   "inicio": 50.13,
+   "fin": 50.42,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 54.45,
-   "fin": 54.62,
+   "inicio": 50.63,
+   "fin": 50.77,
    "corte": false
   },
   {
    "texto": "allí",
-   "inicio": 54.62,
-   "fin": 54.94,
+   "inicio": 50.78,
+   "fin": 51.06,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 54.94,
-   "fin": 55.16,
+   "inicio": 51.06,
+   "fin": 51.26,
    "corte": false
   },
   {
    "texto": "carrera",
-   "inicio": 55.16,
-   "fin": 55.65,
+   "inicio": 51.26,
+   "fin": 51.69,
    "corte": false
   },
   {
    "texto": "mejor",
-   "inicio": 55.65,
-   "fin": 56.03,
+   "inicio": 51.69,
+   "fin": 52.03,
    "corte": false
   },
   {
    "texto": "pagada",
-   "inicio": 56.03,
-   "fin": 56.46,
+   "inicio": 52.03,
+   "fin": 52.41,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 56.46,
-   "fin": 56.81,
+   "inicio": 52.41,
+   "fin": 52.6,
    "corte": false
   },
   {
    "texto": "tecnologías",
-   "inicio": 56.81,
-   "fin": 57.89,
+   "inicio": 52.6,
+   "fin": 53.23,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 57.89,
-   "fin": 58.1,
+   "inicio": 53.23,
+   "fin": 53.42,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 58.1,
-   "fin": 58.32,
+   "inicio": 53.42,
+   "fin": 53.61,
    "corte": false
   },
   {
    "texto": "información,",
-   "inicio": 58.32,
-   "fin": 59.03,
+   "inicio": 53.61,
+   "fin": 54.24,
    "corte": false
   },
   {
    "texto": "casi",
-   "inicio": 59.03,
-   "fin": 59.35,
+   "inicio": 54.24,
+   "fin": 54.88,
    "corte": false
   },
   {
    "texto": "empatada",
-   "inicio": 59.35,
-   "fin": 59.89,
+   "inicio": 54.88,
+   "fin": 55.36,
    "corte": false
   },
   {
    "texto": "con",
-   "inicio": 59.89,
-   "fin": 60.16,
+   "inicio": 55.36,
+   "fin": 55.6,
    "corte": false
   },
   {
    "texto": "medicina.",
-   "inicio": 60.17,
-   "fin": 60.71,
+   "inicio": 55.6,
+   "fin": 56.08,
    "corte": true
   },
   {
    "texto": "¿Qué",
-   "inicio": 61.15,
-   "fin": 61.31,
+   "inicio": 56.43,
+   "fin": 56.75,
    "corte": false
   },
   {
    "texto": "carrera",
-   "inicio": 61.31,
-   "fin": 61.61,
+   "inicio": 56.75,
+   "fin": 57.1,
    "corte": false
   },
   {
    "texto": "estudiaste",
-   "inicio": 61.61,
-   "fin": 62.01,
+   "inicio": 57.1,
+   "fin": 57.56,
    "corte": false
   },
   {
    "texto": "tú,",
-   "inicio": 62.01,
-   "fin": 62.14,
+   "inicio": 57.56,
+   "fin": 57.72,
    "corte": false
   },
   {
    "texto": "o",
-   "inicio": 62.14,
-   "fin": 62.24,
+   "inicio": 57.72,
+   "fin": 58.06,
    "corte": false
   },
   {
    "texto": "cuál",
-   "inicio": 62.24,
-   "fin": 62.44,
+   "inicio": 58.06,
+   "fin": 58.29,
    "corte": false
   },
   {
    "texto": "te",
-   "inicio": 62.44,
-   "fin": 62.57,
+   "inicio": 58.29,
+   "fin": 58.45,
    "corte": false
   },
   {
    "texto": "gustaría",
-   "inicio": 62.57,
-   "fin": 62.9,
+   "inicio": 58.45,
+   "fin": 58.83,
    "corte": false
   },
   {
    "texto": "estudiar?",
-   "inicio": 62.91,
-   "fin": 63.24,
+   "inicio": 58.84,
+   "fin": 59.4,
    "corte": true
   }
  ],
@@ -815,70 +815,70 @@
   {
    "texto": "¿Cuál es la profesión mejor pagada?",
    "inicio": 0.0,
-   "fin": 2.04
+   "fin": 1.92
   },
   {
    "texto": "Spoiler: no es programador.",
-   "inicio": 2.53,
-   "fin": 4.74
+   "inicio": 2.22,
+   "fin": 4.18
   },
   {
    "texto": "Este es el ranking oficial de Estados Unidos, con los sueldos de 2025 publicados este año.",
-   "inicio": 4.95,
-   "fin": 11.37
+   "inicio": 4.42,
+   "fin": 9.7
   },
   {
    "texto": "En quinto lugar, anestesiólogo: unos 391.000 dólares al año.",
-   "inicio": 11.81,
-   "fin": 16.84
+   "inicio": 10.03,
+   "fin": 14.68
   },
   {
    "texto": "Cuarto, cirujanos de otras especialidades: 414.000.",
-   "inicio": 17.26,
-   "fin": 21.59
+   "inicio": 15.2,
+   "fin": 19.11
   },
   {
    "texto": "Tercero, radiólogo: casi 421.000 dólares.",
-   "inicio": 22.03,
-   "fin": 25.66
+   "inicio": 19.6,
+   "fin": 23.33
   },
   {
    "texto": "Segundo, cardiólogo: 496.000 dólares al año.",
-   "inicio": 26.03,
-   "fin": 30.65
+   "inicio": 23.68,
+   "fin": 27.57
   },
   {
    "texto": "Y en primer lugar, cirujano pediátrico: 559.000 dólares, más de 46.000 al mes.",
-   "inicio": 31.04,
-   "fin": 36.37
+   "inicio": 27.83,
+   "fin": 34.77
   },
   {
    "texto": "Lo más curioso: los 20 primeros puestos de la lista son todos del área de la salud.",
-   "inicio": 36.78,
-   "fin": 43.15
+   "inicio": 35.08,
+   "fin": 40.51
   },
   {
    "texto": "Pero ojo: son sueldos de Estados Unidos, y detrás hay más de 12 años de formación.",
-   "inicio": 43.45,
-   "fin": 48.38
+   "inicio": 40.67,
+   "fin": 44.9
   },
   {
    "texto": "En México, según el IMCO, medicina general ronda los 25.700 pesos al mes.",
-   "inicio": 48.75,
-   "fin": 54.08
+   "inicio": 45.2,
+   "fin": 50.42
   },
   {
    "texto": "Y allí la carrera mejor pagada es tecnologías de la información, casi empatada con medicina.",
-   "inicio": 54.45,
-   "fin": 60.71
+   "inicio": 50.63,
+   "fin": 56.08
   },
   {
    "texto": "¿Qué carrera estudiaste tú, o cuál te gustaría estudiar?",
-   "inicio": 61.15,
-   "fin": 63.24
+   "inicio": 56.43,
+   "fin": 59.4
   }
  ],
- "duracion": 63.48,
+ "duracion": 59.4,
  "voz": "narraciones/carreras.mp3",
  "escenas": [
   {

@@ -3,817 +3,817 @@
   {
    "texto": "Enero",
    "inicio": 0.0,
-   "fin": 0.47,
+   "fin": 0.37,
    "corte": false
   },
   {
    "texto": "es",
-   "inicio": 0.47,
-   "fin": 0.73,
+   "inicio": 0.37,
+   "fin": 0.58,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 0.73,
-   "fin": 1.0,
+   "inicio": 0.59,
+   "fin": 0.8,
    "corte": false
   },
   {
    "texto": "mes",
-   "inicio": 1.0,
-   "fin": 1.33,
+   "inicio": 0.8,
+   "fin": 1.06,
    "corte": false
   },
   {
    "texto": "más",
-   "inicio": 1.33,
-   "fin": 1.66,
+   "inicio": 1.06,
+   "fin": 1.33,
    "corte": false
   },
   {
    "texto": "largo",
-   "inicio": 1.67,
-   "fin": 2.13,
+   "inicio": 1.33,
+   "fin": 1.7,
    "corte": false
   },
   {
    "texto": "del",
-   "inicio": 2.13,
-   "fin": 2.46,
+   "inicio": 1.7,
+   "fin": 1.97,
    "corte": false
   },
   {
    "texto": "año…",
-   "inicio": 2.46,
-   "fin": 2.8,
+   "inicio": 1.97,
+   "fin": 2.23,
    "corte": false
   },
   {
    "texto": "para",
-   "inicio": 2.8,
-   "fin": 3.2,
+   "inicio": 2.23,
+   "fin": 2.99,
    "corte": false
   },
   {
    "texto": "tu",
-   "inicio": 3.2,
-   "fin": 3.46,
+   "inicio": 2.99,
+   "fin": 3.2,
    "corte": false
   },
   {
    "texto": "bolsillo.",
-   "inicio": 3.46,
-   "fin": 4.13,
+   "inicio": 3.2,
+   "fin": 3.73,
    "corte": true
   },
   {
    "texto": "Se",
-   "inicio": 4.39,
-   "fin": 4.6,
+   "inicio": 4.16,
+   "fin": 4.37,
    "corte": false
   },
   {
    "texto": "llama",
-   "inicio": 4.6,
-   "fin": 4.96,
+   "inicio": 4.37,
+   "fin": 4.74,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 4.97,
-   "fin": 5.17,
+   "inicio": 4.74,
+   "fin": 4.95,
    "corte": false
   },
   {
    "texto": "cuesta",
-   "inicio": 5.17,
+   "inicio": 4.95,
+   "fin": 5.38,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 5.38,
    "fin": 5.59,
    "corte": false
   },
   {
-   "texto": "de",
-   "inicio": 5.59,
-   "fin": 5.79,
-   "corte": false
-  },
-  {
    "texto": "enero.",
-   "inicio": 5.8,
-   "fin": 6.16,
+   "inicio": 5.59,
+   "fin": 5.96,
    "corte": true
   },
   {
    "texto": "En",
-   "inicio": 6.5,
-   "fin": 6.71,
+   "inicio": 6.46,
+   "fin": 6.69,
    "corte": false
   },
   {
    "texto": "diciembre",
-   "inicio": 6.71,
-   "fin": 7.28,
+   "inicio": 6.69,
+   "fin": 7.32,
    "corte": false
   },
   {
    "texto": "gastamos",
-   "inicio": 7.28,
-   "fin": 7.79,
+   "inicio": 7.32,
+   "fin": 7.9,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 7.79,
-   "fin": 8.0,
+   "inicio": 7.9,
+   "fin": 8.47,
    "corte": false
   },
   {
    "texto": "más:",
-   "inicio": 8.0,
-   "fin": 8.25,
+   "inicio": 8.48,
+   "fin": 8.76,
    "corte": false
   },
   {
    "texto": "regalos,",
-   "inicio": 8.26,
-   "fin": 8.72,
+   "inicio": 8.76,
+   "fin": 9.28,
    "corte": false
   },
   {
    "texto": "cenas,",
-   "inicio": 8.72,
-   "fin": 9.08,
+   "inicio": 9.28,
+   "fin": 9.69,
    "corte": false
   },
   {
    "texto": "viajes,",
-   "inicio": 9.08,
-   "fin": 9.65,
+   "inicio": 9.69,
+   "fin": 10.15,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 9.65,
-   "fin": 9.81,
+   "inicio": 10.15,
+   "fin": 10.32,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 9.81,
-   "fin": 10.01,
+   "inicio": 10.32,
+   "fin": 10.7,
    "corte": false
   },
   {
    "texto": "aguinaldo",
-   "inicio": 10.01,
-   "fin": 10.58,
+   "inicio": 10.7,
+   "fin": 11.5,
    "corte": false
   },
   {
    "texto": "se",
-   "inicio": 10.58,
-   "fin": 10.79,
+   "inicio": 11.5,
+   "fin": 11.73,
    "corte": false
   },
   {
    "texto": "va",
-   "inicio": 10.79,
-   "fin": 10.99,
+   "inicio": 11.74,
+   "fin": 11.96,
    "corte": false
   },
   {
    "texto": "volando.",
-   "inicio": 10.99,
-   "fin": 11.46,
+   "inicio": 11.97,
+   "fin": 12.48,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 11.86,
-   "fin": 12.02,
-   "corte": false
-  },
-  {
-   "texto": "en",
-   "inicio": 12.02,
-   "fin": 12.23,
-   "corte": false
-  },
-  {
-   "texto": "enero",
-   "inicio": 12.23,
-   "fin": 12.6,
-   "corte": false
-  },
-  {
-   "texto": "llegan,",
-   "inicio": 12.6,
+   "inicio": 12.86,
    "fin": 13.03,
    "corte": false
   },
   {
-   "texto": "todos",
+   "texto": "en",
    "inicio": 13.03,
-   "fin": 13.4,
+   "fin": 13.26,
+   "corte": false
+  },
+  {
+   "texto": "enero",
+   "inicio": 13.27,
+   "fin": 13.67,
+   "corte": false
+  },
+  {
+   "texto": "llegan,",
+   "inicio": 13.67,
+   "fin": 14.33,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 14.33,
+   "fin": 14.74,
    "corte": false
   },
   {
    "texto": "juntos,",
-   "inicio": 13.4,
-   "fin": 13.82,
+   "inicio": 14.74,
+   "fin": 15.39,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 13.82,
-   "fin": 14.09,
+   "inicio": 15.39,
+   "fin": 15.68,
    "corte": false
   },
   {
    "texto": "pagos.",
-   "inicio": 14.09,
-   "fin": 14.46,
+   "inicio": 15.68,
+   "fin": 16.08,
    "corte": true
   },
   {
    "texto": "La",
-   "inicio": 14.89,
-   "fin": 14.99,
+   "inicio": 16.42,
+   "fin": 16.59,
    "corte": false
   },
   {
    "texto": "tarjeta",
-   "inicio": 14.99,
-   "fin": 15.2,
+   "inicio": 16.59,
+   "fin": 16.96,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 15.2,
-   "fin": 15.3,
+   "inicio": 16.96,
+   "fin": 17.13,
    "corte": false
   },
   {
    "texto": "crédito,",
-   "inicio": 15.3,
-   "fin": 15.51,
+   "inicio": 17.13,
+   "fin": 17.5,
    "corte": false
   },
   {
    "texto": "con",
-   "inicio": 15.51,
-   "fin": 15.63,
+   "inicio": 17.5,
+   "fin": 17.71,
    "corte": false
   },
   {
    "texto": "las",
-   "inicio": 15.63,
-   "fin": 15.75,
+   "inicio": 17.71,
+   "fin": 17.92,
    "corte": false
   },
   {
    "texto": "compras",
-   "inicio": 15.75,
-   "fin": 15.96,
+   "inicio": 17.92,
+   "fin": 18.29,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 15.96,
-   "fin": 16.06,
+   "inicio": 18.29,
+   "fin": 18.46,
    "corte": false
   },
   {
    "texto": "Navidad.",
-   "inicio": 16.06,
-   "fin": 16.27,
+   "inicio": 18.46,
+   "fin": 18.83,
    "corte": true
   },
   {
    "texto": "En",
-   "inicio": 16.56,
-   "fin": 16.78,
+   "inicio": 19.18,
+   "fin": 19.39,
    "corte": false
   },
   {
    "texto": "muchos",
-   "inicio": 16.78,
-   "fin": 17.23,
+   "inicio": 19.39,
+   "fin": 19.81,
    "corte": false
   },
   {
    "texto": "países,",
-   "inicio": 17.23,
-   "fin": 17.68,
+   "inicio": 19.81,
+   "fin": 20.24,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 17.68,
-   "fin": 17.9,
+   "inicio": 20.24,
+   "fin": 20.45,
    "corte": false
   },
   {
    "texto": "matrícula",
-   "inicio": 17.9,
-   "fin": 18.52,
+   "inicio": 20.45,
+   "fin": 21.04,
    "corte": false
   },
   {
    "texto": "del",
-   "inicio": 18.52,
-   "fin": 18.8,
+   "inicio": 21.04,
+   "fin": 21.3,
    "corte": false
   },
   {
    "texto": "colegio,",
-   "inicio": 18.8,
-   "fin": 19.3,
+   "inicio": 21.3,
+   "fin": 21.78,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 19.3,
-   "fin": 19.58,
+   "inicio": 21.78,
+   "fin": 22.04,
    "corte": false
   },
   {
    "texto": "útiles",
-   "inicio": 19.58,
-   "fin": 20.03,
+   "inicio": 22.05,
+   "fin": 22.47,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 20.03,
-   "fin": 20.19,
+   "inicio": 22.47,
+   "fin": 22.63,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 20.19,
-   "fin": 20.47,
+   "inicio": 22.63,
+   "fin": 22.89,
    "corte": false
   },
   {
    "texto": "uniformes.",
-   "inicio": 20.47,
-   "fin": 21.09,
+   "inicio": 22.9,
+   "fin": 23.48,
    "corte": true
   },
   {
    "texto": "Y",
-   "inicio": 21.37,
-   "fin": 21.53,
+   "inicio": 23.78,
+   "fin": 23.92,
    "corte": false
   },
   {
    "texto": "las",
-   "inicio": 21.53,
-   "fin": 21.79,
+   "inicio": 23.92,
+   "fin": 24.15,
    "corte": false
   },
   {
    "texto": "subidas",
-   "inicio": 21.8,
-   "fin": 22.27,
+   "inicio": 24.15,
+   "fin": 24.57,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 22.27,
-   "fin": 22.48,
+   "inicio": 24.57,
+   "fin": 24.75,
    "corte": false
   },
   {
    "texto": "precios,",
-   "inicio": 22.48,
-   "fin": 22.96,
+   "inicio": 24.75,
+   "fin": 25.31,
    "corte": false
   },
   {
    "texto": "seguros",
-   "inicio": 22.96,
-   "fin": 23.44,
+   "inicio": 25.31,
+   "fin": 25.73,
    "corte": false
   },
   {
    "texto": "e",
-   "inicio": 23.44,
-   "fin": 23.6,
+   "inicio": 25.73,
+   "fin": 25.87,
    "corte": false
   },
   {
    "texto": "impuestos",
-   "inicio": 23.6,
-   "fin": 24.18,
+   "inicio": 25.87,
+   "fin": 26.38,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 24.18,
-   "fin": 24.39,
+   "inicio": 26.38,
+   "fin": 26.56,
    "corte": false
   },
   {
    "texto": "inicio",
-   "inicio": 24.39,
-   "fin": 24.81,
+   "inicio": 26.56,
+   "fin": 26.93,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 24.81,
-   "fin": 25.03,
+   "inicio": 26.93,
+   "fin": 27.12,
    "corte": false
   },
   {
    "texto": "año.",
-   "inicio": 25.03,
-   "fin": 25.29,
+   "inicio": 27.12,
+   "fin": 27.35,
    "corte": true
   },
   {
    "texto": "El",
-   "inicio": 25.69,
-   "fin": 25.86,
+   "inicio": 27.74,
+   "fin": 27.92,
    "corte": false
   },
   {
    "texto": "sueldo",
-   "inicio": 25.86,
-   "fin": 26.19,
+   "inicio": 27.92,
+   "fin": 28.28,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 26.19,
-   "fin": 26.36,
-   "corte": false
-  },
-  {
-   "texto": "enero",
-   "inicio": 26.36,
-   "fin": 26.65,
-   "corte": false
-  },
-  {
-   "texto": "llega",
-   "inicio": 26.66,
-   "fin": 26.95,
-   "corte": false
-  },
-  {
-   "texto": "igual",
-   "inicio": 26.95,
-   "fin": 27.24,
-   "corte": false
-  },
-  {
-   "texto": "que",
-   "inicio": 27.24,
-   "fin": 27.45,
-   "corte": false
-  },
-  {
-   "texto": "siempre,",
-   "inicio": 27.45,
-   "fin": 27.83,
-   "corte": false
-  },
-  {
-   "texto": "pero",
-   "inicio": 27.83,
-   "fin": 28.08,
-   "corte": false
-  },
-  {
-   "texto": "el",
-   "inicio": 28.08,
-   "fin": 28.25,
-   "corte": false
-  },
-  {
-   "texto": "mes",
-   "inicio": 28.25,
+   "inicio": 28.28,
    "fin": 28.46,
    "corte": false
   },
   {
-   "texto": "se",
-   "inicio": 28.46,
-   "fin": 28.62,
-   "corte": false
-  },
-  {
-   "texto": "siente",
-   "inicio": 28.62,
-   "fin": 28.96,
-   "corte": false
-  },
-  {
-   "texto": "eterno.",
-   "inicio": 28.96,
-   "fin": 29.29,
-   "corte": true
-  },
-  {
-   "texto": "¿Cómo",
-   "inicio": 29.59,
-   "fin": 30.03,
-   "corte": false
-  },
-  {
-   "texto": "subir",
-   "inicio": 30.03,
-   "fin": 30.54,
-   "corte": false
-  },
-  {
-   "texto": "la",
-   "inicio": 30.54,
-   "fin": 30.83,
-   "corte": false
-  },
-  {
-   "texto": "cuesta",
-   "inicio": 30.83,
-   "fin": 31.56,
-   "corte": false
-  },
-  {
-   "texto": "sin",
-   "inicio": 31.56,
-   "fin": 31.93,
-   "corte": false
-  },
-  {
-   "texto": "ahogarte?",
-   "inicio": 31.93,
-   "fin": 32.65,
-   "corte": true
-  },
-  {
-   "texto": "Haz",
-   "inicio": 32.95,
-   "fin": 33.19,
-   "corte": false
-  },
-  {
-   "texto": "una",
-   "inicio": 33.19,
-   "fin": 33.43,
-   "corte": false
-  },
-  {
-   "texto": "lista",
-   "inicio": 33.43,
-   "fin": 33.77,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 33.77,
-   "fin": 33.97,
-   "corte": false
-  },
-  {
-   "texto": "todos",
-   "inicio": 33.97,
-   "fin": 34.31,
-   "corte": false
-  },
-  {
-   "texto": "los",
-   "inicio": 34.31,
-   "fin": 34.55,
-   "corte": false
-  },
-  {
-   "texto": "pagos",
-   "inicio": 34.55,
-   "fin": 34.89,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 34.89,
-   "fin": 35.08,
-   "corte": false
-  },
-  {
    "texto": "enero",
-   "inicio": 35.08,
-   "fin": 35.85,
+   "inicio": 28.46,
+   "fin": 28.77,
    "corte": false
   },
   {
-   "texto": "antes",
-   "inicio": 35.85,
-   "fin": 36.19,
+   "texto": "llega",
+   "inicio": 28.77,
+   "fin": 29.09,
    "corte": false
   },
   {
-   "texto": "de",
-   "inicio": 36.19,
-   "fin": 36.38,
-   "corte": false
-  },
-  {
-   "texto": "que",
-   "inicio": 36.38,
-   "fin": 36.63,
-   "corte": false
-  },
-  {
-   "texto": "lleguen.",
-   "inicio": 36.63,
-   "fin": 37.06,
-   "corte": true
-  },
-  {
-   "texto": "Paga",
-   "inicio": 37.3,
-   "fin": 37.66,
-   "corte": false
-  },
-  {
-   "texto": "primero",
-   "inicio": 37.66,
-   "fin": 38.2,
-   "corte": false
-  },
-  {
-   "texto": "lo",
-   "inicio": 38.2,
-   "fin": 38.44,
+   "texto": "igual",
+   "inicio": 29.09,
+   "fin": 29.4,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 38.45,
-   "fin": 38.75,
+   "inicio": 29.4,
+   "fin": 29.63,
    "corte": false
   },
   {
-   "texto": "cobra",
-   "inicio": 38.75,
-   "fin": 39.17,
+   "texto": "siempre,",
+   "inicio": 29.63,
+   "fin": 30.36,
    "corte": false
   },
   {
-   "texto": "intereses,",
-   "inicio": 39.17,
-   "fin": 39.83,
-   "corte": false
-  },
-  {
-   "texto": "como",
-   "inicio": 39.83,
-   "fin": 40.19,
-   "corte": false
-  },
-  {
-   "texto": "la",
-   "inicio": 40.2,
-   "fin": 40.44,
-   "corte": false
-  },
-  {
-   "texto": "tarjeta.",
-   "inicio": 40.44,
-   "fin": 40.98,
-   "corte": true
-  },
-  {
-   "texto": "Y",
-   "inicio": 41.49,
-   "fin": 41.66,
-   "corte": false
-  },
-  {
-   "texto": "aparta",
-   "inicio": 41.66,
-   "fin": 42.11,
-   "corte": false
-  },
-  {
-   "texto": "desde",
-   "inicio": 42.11,
-   "fin": 42.97,
-   "corte": false
-  },
-  {
-   "texto": "ya",
-   "inicio": 42.97,
-   "fin": 43.2,
-   "corte": false
-  },
-  {
-   "texto": "un",
-   "inicio": 43.2,
-   "fin": 43.42,
-   "corte": false
-  },
-  {
-   "texto": "poco",
-   "inicio": 43.42,
-   "fin": 43.76,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 43.76,
-   "fin": 43.99,
-   "corte": false
-  },
-  {
-   "texto": "dinero",
-   "inicio": 43.99,
-   "fin": 44.57,
-   "corte": false
-  },
-  {
-   "texto": "para",
-   "inicio": 44.57,
-   "fin": 44.91,
+   "texto": "pero",
+   "inicio": 30.36,
+   "fin": 30.63,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 44.91,
-   "fin": 45.14,
+   "inicio": 30.63,
+   "fin": 30.81,
    "corte": false
   },
   {
-   "texto": "enero",
-   "inicio": 45.14,
-   "fin": 45.69,
+   "texto": "mes",
+   "inicio": 30.81,
+   "fin": 31.03,
    "corte": false
   },
   {
-   "texto": "del",
-   "inicio": 45.7,
-   "fin": 45.98,
+   "texto": "se",
+   "inicio": 31.03,
+   "fin": 31.21,
    "corte": false
   },
   {
-   "texto": "año",
-   "inicio": 45.98,
-   "fin": 46.26,
+   "texto": "siente",
+   "inicio": 31.21,
+   "fin": 31.72,
    "corte": false
   },
   {
-   "texto": "que",
-   "inicio": 46.26,
-   "fin": 46.54,
-   "corte": false
-  },
-  {
-   "texto": "viene.",
-   "inicio": 46.54,
-   "fin": 46.94,
+   "texto": "eterno.",
+   "inicio": 31.72,
+   "fin": 32.08,
    "corte": true
   },
   {
-   "texto": "¿Tú",
-   "inicio": 47.25,
-   "fin": 47.39,
+   "texto": "¿Cómo",
+   "inicio": 32.52,
+   "fin": 32.8,
    "corte": false
   },
   {
-   "texto": "ya",
-   "inicio": 47.39,
-   "fin": 47.54,
-   "corte": false
-  },
-  {
-   "texto": "sientes",
-   "inicio": 47.54,
-   "fin": 47.86,
+   "texto": "subir",
+   "inicio": 32.8,
+   "fin": 33.13,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 47.86,
-   "fin": 48.0,
+   "inicio": 33.13,
+   "fin": 33.31,
    "corte": false
   },
   {
    "texto": "cuesta",
-   "inicio": 48.0,
-   "fin": 48.28,
+   "inicio": 33.31,
+   "fin": 33.68,
+   "corte": false
+  },
+  {
+   "texto": "sin",
+   "inicio": 33.69,
+   "fin": 33.92,
+   "corte": false
+  },
+  {
+   "texto": "ahogarte?",
+   "inicio": 33.92,
+   "fin": 34.38,
+   "corte": true
+  },
+  {
+   "texto": "Haz",
+   "inicio": 34.77,
+   "fin": 34.96,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 34.97,
+   "fin": 35.16,
+   "corte": false
+  },
+  {
+   "texto": "lista",
+   "inicio": 35.16,
+   "fin": 35.43,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 48.28,
-   "fin": 48.42,
+   "inicio": 35.43,
+   "fin": 35.74,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 35.74,
+   "fin": 36.01,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 36.01,
+   "fin": 36.2,
+   "corte": false
+  },
+  {
+   "texto": "pagos",
+   "inicio": 36.2,
+   "fin": 36.47,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 36.47,
+   "fin": 36.62,
+   "corte": false
+  },
+  {
+   "texto": "enero",
+   "inicio": 36.62,
+   "fin": 36.89,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 36.89,
+   "fin": 37.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 37.29,
+   "fin": 37.44,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 37.44,
+   "fin": 37.64,
+   "corte": false
+  },
+  {
+   "texto": "lleguen.",
+   "inicio": 37.64,
+   "fin": 37.98,
+   "corte": true
+  },
+  {
+   "texto": "Paga",
+   "inicio": 38.37,
+   "fin": 38.61,
+   "corte": false
+  },
+  {
+   "texto": "primero",
+   "inicio": 38.61,
+   "fin": 38.98,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 38.98,
+   "fin": 39.14,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 39.14,
+   "fin": 39.35,
+   "corte": false
+  },
+  {
+   "texto": "cobra",
+   "inicio": 39.35,
+   "fin": 39.63,
+   "corte": false
+  },
+  {
+   "texto": "intereses,",
+   "inicio": 39.63,
+   "fin": 40.08,
+   "corte": false
+  },
+  {
+   "texto": "como",
+   "inicio": 40.08,
+   "fin": 40.32,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 40.33,
+   "fin": 40.49,
+   "corte": false
+  },
+  {
+   "texto": "tarjeta.",
+   "inicio": 40.49,
+   "fin": 40.85,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 41.18,
+   "fin": 41.31,
+   "corte": false
+  },
+  {
+   "texto": "aparta",
+   "inicio": 41.31,
+   "fin": 41.66,
+   "corte": false
+  },
+  {
+   "texto": "desde",
+   "inicio": 41.66,
+   "fin": 41.97,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 41.97,
+   "fin": 42.14,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 42.14,
+   "fin": 42.31,
+   "corte": false
+  },
+  {
+   "texto": "poco",
+   "inicio": 42.32,
+   "fin": 42.7,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.7,
+   "fin": 42.87,
+   "corte": false
+  },
+  {
+   "texto": "dinero",
+   "inicio": 42.87,
+   "fin": 43.22,
+   "corte": false
+  },
+  {
+   "texto": "para",
+   "inicio": 43.22,
+   "fin": 43.48,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 43.48,
+   "fin": 43.66,
+   "corte": false
+  },
+  {
+   "texto": "enero",
+   "inicio": 43.66,
+   "fin": 43.96,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 43.96,
+   "fin": 44.18,
+   "corte": false
+  },
+  {
+   "texto": "año",
+   "inicio": 44.18,
+   "fin": 44.4,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 44.4,
+   "fin": 44.62,
+   "corte": false
+  },
+  {
+   "texto": "viene.",
+   "inicio": 44.62,
+   "fin": 44.92,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 45.35,
+   "fin": 45.56,
+   "corte": false
+  },
+  {
+   "texto": "ya",
+   "inicio": 45.56,
+   "fin": 45.78,
+   "corte": false
+  },
+  {
+   "texto": "sientes",
+   "inicio": 45.78,
+   "fin": 46.26,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 46.26,
+   "fin": 46.47,
+   "corte": false
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 46.47,
+   "fin": 46.89,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 46.89,
+   "fin": 47.11,
    "corte": false
   },
   {
    "texto": "enero?",
-   "inicio": 48.42,
-   "fin": 48.67,
+   "inicio": 47.11,
+   "fin": 47.65,
    "corte": true
   }
  ],
@@ -821,70 +821,70 @@
   {
    "texto": "Enero es el mes más largo del año… para tu bolsillo.",
    "inicio": 0.0,
-   "fin": 4.13
+   "fin": 3.73
   },
   {
    "texto": "Se llama la cuesta de enero.",
-   "inicio": 4.39,
-   "fin": 6.16
+   "inicio": 4.16,
+   "fin": 5.96
   },
   {
    "texto": "En diciembre gastamos de más: regalos, cenas, viajes, y el aguinaldo se va volando.",
-   "inicio": 6.5,
-   "fin": 11.46
+   "inicio": 6.46,
+   "fin": 12.48
   },
   {
    "texto": "Y en enero llegan, todos juntos, los pagos.",
-   "inicio": 11.86,
-   "fin": 14.46
+   "inicio": 12.86,
+   "fin": 16.08
   },
   {
    "texto": "La tarjeta de crédito, con las compras de Navidad.",
-   "inicio": 14.89,
-   "fin": 16.27
+   "inicio": 16.42,
+   "fin": 18.83
   },
   {
    "texto": "En muchos países, la matrícula del colegio, los útiles y los uniformes.",
-   "inicio": 16.56,
-   "fin": 21.09
+   "inicio": 19.18,
+   "fin": 23.48
   },
   {
    "texto": "Y las subidas de precios, seguros e impuestos de inicio de año.",
-   "inicio": 21.37,
-   "fin": 25.29
+   "inicio": 23.78,
+   "fin": 27.35
   },
   {
    "texto": "El sueldo de enero llega igual que siempre, pero el mes se siente eterno.",
-   "inicio": 25.69,
-   "fin": 29.29
+   "inicio": 27.74,
+   "fin": 32.08
   },
   {
    "texto": "¿Cómo subir la cuesta sin ahogarte?",
-   "inicio": 29.59,
-   "fin": 32.65
+   "inicio": 32.52,
+   "fin": 34.38
   },
   {
    "texto": "Haz una lista de todos los pagos de enero antes de que lleguen.",
-   "inicio": 32.95,
-   "fin": 37.06
+   "inicio": 34.77,
+   "fin": 37.98
   },
   {
    "texto": "Paga primero lo que cobra intereses, como la tarjeta.",
-   "inicio": 37.3,
-   "fin": 40.98
+   "inicio": 38.37,
+   "fin": 40.85
   },
   {
    "texto": "Y aparta desde ya un poco de dinero para el enero del año que viene.",
-   "inicio": 41.49,
-   "fin": 46.94
+   "inicio": 41.18,
+   "fin": 44.92
   },
   {
    "texto": "¿Tú ya sientes la cuesta de enero?",
-   "inicio": 47.25,
-   "fin": 48.67
+   "inicio": 45.35,
+   "fin": 47.65
   }
  ],
- "duracion": 48.85,
+ "duracion": 47.65,
  "voz": "narraciones/cuesta-enero.mp3",
  "escenas": [
   {
@@ -1019,12 +1019,12 @@
     {
      "texto": "Primero lo que cobra intereses",
      "img": "ia/s16/extracto.png",
-     "en": 4.75
+     "en": 4.0
     },
     {
      "texto": "Ahorra para el próximo enero",
      "img": "ia/s16/frasco-monedas.png",
-     "en": 8.94
+     "en": 6.81
     }
    ]
   },

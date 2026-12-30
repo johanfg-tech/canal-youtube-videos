@@ -3,925 +3,925 @@
   {
    "texto": "¿Cuánto",
    "inicio": 0.0,
-   "fin": 0.58,
+   "fin": 0.35,
    "corte": false
   },
   {
    "texto": "cuestan",
-   "inicio": 0.58,
-   "fin": 1.23,
+   "inicio": 0.36,
+   "fin": 0.75,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 1.23,
-   "fin": 1.59,
+   "inicio": 0.76,
+   "fin": 0.98,
    "corte": false
   },
   {
    "texto": "fuegos",
-   "inicio": 1.59,
-   "fin": 2.17,
+   "inicio": 0.98,
+   "fin": 1.33,
    "corte": false
   },
   {
    "texto": "artificiales",
-   "inicio": 2.17,
-   "fin": 3.18,
+   "inicio": 1.33,
+   "fin": 1.95,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 3.18,
-   "fin": 3.47,
+   "inicio": 1.95,
+   "fin": 2.13,
    "corte": false
   },
   {
    "texto": "Año",
-   "inicio": 3.47,
-   "fin": 3.83,
+   "inicio": 2.13,
+   "fin": 2.35,
    "corte": false
   },
   {
    "texto": "Nuevo",
-   "inicio": 3.83,
-   "fin": 4.34,
+   "inicio": 2.35,
+   "fin": 2.66,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 4.34,
-   "fin": 4.63,
+   "inicio": 2.66,
+   "fin": 2.84,
    "corte": false
   },
   {
    "texto": "Sídney?",
-   "inicio": 4.63,
-   "fin": 5.2,
+   "inicio": 2.84,
+   "fin": 3.19,
    "corte": true
   },
   {
    "texto": "Es",
-   "inicio": 5.44,
-   "fin": 5.51,
+   "inicio": 3.81,
+   "fin": 3.98,
    "corte": false
   },
   {
    "texto": "una",
-   "inicio": 5.51,
-   "fin": 5.71,
+   "inicio": 3.98,
+   "fin": 4.2,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 5.71,
-   "fin": 5.78,
+   "inicio": 4.2,
+   "fin": 4.37,
    "corte": false
   },
   {
    "texto": "las",
-   "inicio": 5.78,
-   "fin": 5.86,
+   "inicio": 4.37,
+   "fin": 4.59,
    "corte": false
   },
   {
    "texto": "primeras",
-   "inicio": 5.86,
-   "fin": 6.01,
+   "inicio": 4.59,
+   "fin": 5.02,
    "corte": false
   },
   {
    "texto": "grandes",
-   "inicio": 6.02,
-   "fin": 6.16,
+   "inicio": 5.02,
+   "fin": 5.41,
    "corte": false
   },
   {
    "texto": "ciudades",
-   "inicio": 6.16,
-   "fin": 6.32,
+   "inicio": 5.42,
+   "fin": 5.85,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 6.32,
-   "fin": 6.38,
+   "inicio": 5.85,
+   "fin": 6.02,
    "corte": false
   },
   {
    "texto": "recibir",
-   "inicio": 6.38,
-   "fin": 6.52,
+   "inicio": 6.02,
+   "fin": 6.41,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 6.52,
+   "inicio": 6.41,
    "fin": 6.59,
    "corte": false
   },
   {
    "texto": "año,",
    "inicio": 6.59,
-   "fin": 6.67,
+   "fin": 7.19,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 6.67,
-   "fin": 6.71,
+   "inicio": 7.19,
+   "fin": 7.32,
    "corte": false
   },
   {
    "texto": "millones",
-   "inicio": 6.71,
-   "fin": 6.87,
+   "inicio": 7.32,
+   "fin": 7.76,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 6.87,
-   "fin": 6.94,
+   "inicio": 7.76,
+   "fin": 7.93,
    "corte": false
   },
   {
    "texto": "personas",
-   "inicio": 6.94,
-   "fin": 7.1,
+   "inicio": 7.93,
+   "fin": 8.36,
    "corte": false
   },
   {
    "texto": "lo",
-   "inicio": 7.1,
-   "fin": 7.16,
+   "inicio": 8.37,
+   "fin": 8.54,
    "corte": false
   },
   {
    "texto": "ven",
-   "inicio": 7.16,
-   "fin": 7.24,
+   "inicio": 8.54,
+   "fin": 8.75,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 7.24,
-   "fin": 7.3,
+   "inicio": 8.76,
+   "fin": 8.93,
    "corte": false
   },
   {
    "texto": "todo",
-   "inicio": 7.3,
-   "fin": 7.4,
+   "inicio": 8.93,
+   "fin": 9.19,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 7.4,
-   "fin": 7.46,
+   "inicio": 9.19,
+   "fin": 9.36,
    "corte": false
   },
   {
    "texto": "mundo.",
-   "inicio": 7.46,
-   "fin": 7.57,
+   "inicio": 9.36,
+   "fin": 9.67,
    "corte": true
   },
   {
    "texto": "La",
-   "inicio": 7.8,
-   "fin": 7.92,
+   "inicio": 10.33,
+   "fin": 10.52,
    "corte": false
   },
   {
    "texto": "ciudad",
-   "inicio": 7.92,
-   "fin": 8.16,
-   "corte": false
-  },
-  {
-   "texto": "gasta",
-   "inicio": 8.16,
-   "fin": 8.37,
-   "corte": false
-  },
-  {
-   "texto": "unos",
-   "inicio": 8.37,
-   "fin": 8.55,
-   "corte": false
-  },
-  {
-   "texto": "7",
-   "inicio": 8.55,
-   "fin": 8.82,
-   "corte": false
-  },
-  {
-   "texto": "millones",
-   "inicio": 8.83,
-   "fin": 9.12,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 9.13,
-   "fin": 9.25,
-   "corte": false
-  },
-  {
-   "texto": "dólares",
-   "inicio": 9.25,
-   "fin": 9.52,
-   "corte": false
-  },
-  {
-   "texto": "australianos",
-   "inicio": 9.52,
-   "fin": 9.94,
-   "corte": false
-  },
-  {
-   "texto": "en",
-   "inicio": 9.94,
-   "fin": 10.06,
-   "corte": false
-  },
-  {
-   "texto": "esa",
-   "inicio": 10.06,
-   "fin": 10.21,
-   "corte": false
-  },
-  {
-   "texto": "noche:",
-   "inicio": 10.21,
-   "fin": 10.42,
-   "corte": false
-  },
-  {
-   "texto": "unos",
-   "inicio": 10.42,
-   "fin": 10.6,
-   "corte": false
-  },
-  {
-   "texto": "4,5",
-   "inicio": 10.6,
+   "inicio": 10.52,
    "fin": 10.9,
    "corte": false
   },
   {
-   "texto": "millones",
+   "texto": "gasta",
    "inicio": 10.9,
-   "fin": 11.2,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 11.2,
-   "fin": 11.32,
-   "corte": false
-  },
-  {
-   "texto": "dólares.",
-   "inicio": 11.32,
-   "fin": 11.59,
-   "corte": true
-  },
-  {
-   "texto": "Si",
-   "inicio": 11.79,
-   "fin": 11.86,
-   "corte": false
-  },
-  {
-   "texto": "lo",
-   "inicio": 11.87,
-   "fin": 11.94,
-   "corte": false
-  },
-  {
-   "texto": "repartes",
-   "inicio": 11.94,
-   "fin": 12.13,
-   "corte": false
-  },
-  {
-   "texto": "en",
-   "inicio": 12.13,
-   "fin": 12.2,
-   "corte": false
-  },
-  {
-   "texto": "los",
-   "inicio": 12.2,
-   "fin": 12.29,
-   "corte": false
-  },
-  {
-   "texto": "12",
-   "inicio": 12.3,
-   "fin": 12.48,
-   "corte": false
-  },
-  {
-   "texto": "minutos",
-   "inicio": 12.48,
-   "fin": 13.05,
-   "corte": false
-  },
-  {
-   "texto": "del",
-   "inicio": 13.05,
-   "fin": 13.14,
-   "corte": false
-  },
-  {
-   "texto": "show",
-   "inicio": 13.14,
-   "fin": 13.25,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 13.25,
-   "fin": 13.33,
-   "corte": false
-  },
-  {
-   "texto": "medianoche,",
-   "inicio": 13.33,
-   "fin": 13.55,
-   "corte": false
-  },
-  {
-   "texto": "sale",
-   "inicio": 13.55,
-   "fin": 13.66,
-   "corte": false
-  },
-  {
-   "texto": "a",
-   "inicio": 13.66,
-   "fin": 13.72,
-   "corte": false
-  },
-  {
-   "texto": "más",
-   "inicio": 13.72,
-   "fin": 13.81,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 13.81,
-   "fin": 13.89,
-   "corte": false
-  },
-  {
-   "texto": "370.000",
-   "inicio": 13.89,
-   "fin": 14.15,
-   "corte": false
-  },
-  {
-   "texto": "dólares",
-   "inicio": 14.15,
-   "fin": 14.32,
-   "corte": false
-  },
-  {
-   "texto": "por",
-   "inicio": 14.32,
-   "fin": 14.41,
-   "corte": false
-  },
-  {
-   "texto": "minuto.",
-   "inicio": 14.41,
-   "fin": 14.56,
-   "corte": true
-  },
-  {
-   "texto": "Más",
-   "inicio": 14.7,
-   "fin": 14.85,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 14.85,
-   "fin": 14.97,
-   "corte": false
-  },
-  {
-   "texto": "6.000",
-   "inicio": 14.97,
-   "fin": 15.33,
-   "corte": false
-  },
-  {
-   "texto": "dólares",
-   "inicio": 15.33,
-   "fin": 15.6,
-   "corte": false
-  },
-  {
-   "texto": "por",
-   "inicio": 15.61,
-   "fin": 15.75,
-   "corte": false
-  },
-  {
-   "texto": "segundo.",
-   "inicio": 15.76,
-   "fin": 16.03,
-   "corte": true
-  },
-  {
-   "texto": "¿Vale",
-   "inicio": 16.54,
-   "fin": 16.77,
-   "corte": false
-  },
-  {
-   "texto": "la",
-   "inicio": 16.77,
-   "fin": 16.91,
-   "corte": false
-  },
-  {
-   "texto": "pena?",
-   "inicio": 16.92,
-   "fin": 17.14,
-   "corte": true
-  },
-  {
-   "texto": "La",
-   "inicio": 17.37,
-   "fin": 17.66,
-   "corte": false
-  },
-  {
-   "texto": "alcaldía",
-   "inicio": 17.66,
-   "fin": 18.39,
-   "corte": false
-  },
-  {
-   "texto": "dice",
-   "inicio": 18.39,
-   "fin": 18.82,
-   "corte": false
-  },
-  {
-   "texto": "que",
-   "inicio": 18.82,
-   "fin": 19.18,
-   "corte": false
-  },
-  {
-   "texto": "sí.",
-   "inicio": 19.18,
-   "fin": 19.47,
-   "corte": true
-  },
-  {
-   "texto": "Alrededor",
-   "inicio": 19.79,
-   "fin": 20.28,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 20.28,
-   "fin": 20.46,
-   "corte": false
-  },
-  {
-   "texto": "un",
-   "inicio": 20.46,
-   "fin": 20.63,
-   "corte": false
-  },
-  {
-   "texto": "millón",
-   "inicio": 20.64,
-   "fin": 20.99,
-   "corte": false
-  },
-  {
-   "texto": "y",
-   "inicio": 20.99,
-   "fin": 21.13,
-   "corte": false
-  },
-  {
-   "texto": "medio",
-   "inicio": 21.13,
-   "fin": 21.44,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 21.44,
-   "fin": 21.62,
-   "corte": false
-  },
-  {
-   "texto": "personas",
-   "inicio": 21.62,
-   "fin": 22.06,
-   "corte": false
-  },
-  {
-   "texto": "van",
-   "inicio": 22.07,
-   "fin": 22.29,
-   "corte": false
-  },
-  {
-   "texto": "a",
-   "inicio": 22.29,
-   "fin": 22.42,
-   "corte": false
-  },
-  {
-   "texto": "verlo",
-   "inicio": 22.42,
-   "fin": 22.73,
-   "corte": false
-  },
-  {
-   "texto": "en",
-   "inicio": 22.74,
-   "fin": 22.91,
-   "corte": false
-  },
-  {
-   "texto": "persona.",
-   "inicio": 22.91,
-   "fin": 23.32,
-   "corte": true
-  },
-  {
-   "texto": "Hoteles,",
-   "inicio": 23.51,
-   "fin": 23.87,
-   "corte": false
-  },
-  {
-   "texto": "restaurantes,",
-   "inicio": 23.88,
-   "fin": 24.44,
-   "corte": false
-  },
-  {
-   "texto": "barcos",
-   "inicio": 24.44,
-   "fin": 24.77,
-   "corte": false
-  },
-  {
-   "texto": "y",
-   "inicio": 24.77,
-   "fin": 24.89,
-   "corte": false
-  },
-  {
-   "texto": "tiendas",
-   "inicio": 24.89,
-   "fin": 25.25,
-   "corte": false
-  },
-  {
-   "texto": "se",
-   "inicio": 25.25,
-   "fin": 25.41,
-   "corte": false
-  },
-  {
-   "texto": "llenan",
-   "inicio": 25.41,
-   "fin": 25.74,
-   "corte": false
-  },
-  {
-   "texto": "esa",
-   "inicio": 25.74,
-   "fin": 25.94,
-   "corte": false
-  },
-  {
-   "texto": "noche.",
-   "inicio": 25.94,
-   "fin": 26.22,
-   "corte": true
-  },
-  {
-   "texto": "Según",
-   "inicio": 26.49,
-   "fin": 26.88,
-   "corte": false
-  },
-  {
-   "texto": "la",
-   "inicio": 26.89,
-   "fin": 27.11,
-   "corte": false
-  },
-  {
-   "texto": "alcaldesa",
-   "inicio": 27.11,
-   "fin": 27.72,
-   "corte": false
-  },
-  {
-   "texto": "Clover",
-   "inicio": 27.73,
-   "fin": 28.17,
-   "corte": false
-  },
-  {
-   "texto": "Moore,",
-   "inicio": 28.17,
-   "fin": 28.56,
-   "corte": false
-  },
-  {
-   "texto": "la",
-   "inicio": 28.57,
-   "fin": 28.79,
-   "corte": false
-  },
-  {
-   "texto": "fiesta",
-   "inicio": 28.79,
-   "fin": 29.24,
-   "corte": false
-  },
-  {
-   "texto": "deja",
-   "inicio": 29.24,
-   "fin": 29.57,
+   "fin": 11.23,
    "corte": false
   },
   {
    "texto": "unos",
-   "inicio": 29.57,
-   "fin": 29.91,
+   "inicio": 11.23,
+   "fin": 11.52,
    "corte": false
   },
   {
-   "texto": "130",
-   "inicio": 29.91,
-   "fin": 30.52,
+   "texto": "7",
+   "inicio": 11.52,
+   "fin": 11.94,
    "corte": false
   },
   {
    "texto": "millones",
-   "inicio": 30.52,
-   "fin": 31.08,
+   "inicio": 11.94,
+   "fin": 12.42,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 31.08,
-   "fin": 31.31,
+   "inicio": 12.42,
+   "fin": 12.61,
    "corte": false
   },
   {
    "texto": "dólares",
-   "inicio": 31.31,
-   "fin": 31.81,
+   "inicio": 12.61,
+   "fin": 13.03,
    "corte": false
   },
   {
    "texto": "australianos",
-   "inicio": 31.81,
-   "fin": 32.6,
+   "inicio": 13.04,
+   "fin": 13.7,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 32.6,
-   "fin": 32.82,
+   "inicio": 13.7,
+   "fin": 13.89,
    "corte": false
   },
   {
-   "texto": "la",
-   "inicio": 32.82,
-   "fin": 33.04,
+   "texto": "esa",
+   "inicio": 13.89,
+   "fin": 14.57,
    "corte": false
   },
   {
-   "texto": "ciudad.",
-   "inicio": 33.04,
-   "fin": 33.49,
+   "texto": "noche:",
+   "inicio": 14.57,
+   "fin": 14.9,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 14.9,
+   "fin": 15.19,
+   "corte": false
+  },
+  {
+   "texto": "4,5",
+   "inicio": 15.19,
+   "fin": 15.66,
+   "corte": false
+  },
+  {
+   "texto": "millones",
+   "inicio": 15.66,
+   "fin": 16.14,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 16.14,
+   "fin": 16.33,
+   "corte": false
+  },
+  {
+   "texto": "dólares.",
+   "inicio": 16.33,
+   "fin": 16.75,
    "corte": true
   },
   {
-   "texto": "Es",
-   "inicio": 33.83,
-   "fin": 34.08,
+   "texto": "Si",
+   "inicio": 17.26,
+   "fin": 17.46,
    "corte": false
   },
   {
-   "texto": "decir,",
-   "inicio": 34.08,
-   "fin": 34.53,
+   "texto": "lo",
+   "inicio": 17.46,
+   "fin": 17.65,
+   "corte": false
+  },
+  {
+   "texto": "repartes",
+   "inicio": 17.65,
+   "fin": 18.13,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 18.14,
+   "fin": 18.33,
+   "corte": false
+  },
+  {
+   "texto": "los",
+   "inicio": 18.33,
+   "fin": 18.57,
+   "corte": false
+  },
+  {
+   "texto": "12",
+   "inicio": 18.57,
+   "fin": 19.05,
+   "corte": false
+  },
+  {
+   "texto": "minutos",
+   "inicio": 19.05,
+   "fin": 19.49,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 19.49,
+   "fin": 19.73,
+   "corte": false
+  },
+  {
+   "texto": "show",
+   "inicio": 19.73,
+   "fin": 20.02,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 20.02,
+   "fin": 20.45,
+   "corte": false
+  },
+  {
+   "texto": "medianoche,",
+   "inicio": 20.46,
+   "fin": 21.04,
+   "corte": false
+  },
+  {
+   "texto": "sale",
+   "inicio": 21.04,
+   "fin": 21.33,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 21.33,
+   "fin": 21.47,
+   "corte": false
+  },
+  {
+   "texto": "más",
+   "inicio": 21.47,
+   "fin": 21.71,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.71,
+   "fin": 21.91,
+   "corte": false
+  },
+  {
+   "texto": "370.000",
+   "inicio": 21.91,
+   "fin": 22.58,
+   "corte": false
+  },
+  {
+   "texto": "dólares",
+   "inicio": 22.59,
+   "fin": 23.02,
    "corte": false
   },
   {
    "texto": "por",
-   "inicio": 34.53,
-   "fin": 34.85,
+   "inicio": 23.02,
+   "fin": 23.26,
    "corte": false
   },
   {
-   "texto": "cada",
-   "inicio": 34.85,
-   "fin": 35.23,
-   "corte": false
-  },
-  {
-   "texto": "dólar",
-   "inicio": 35.23,
-   "fin": 35.67,
-   "corte": false
-  },
-  {
-   "texto": "en",
-   "inicio": 35.67,
-   "fin": 35.92,
-   "corte": false
-  },
-  {
-   "texto": "fuegos",
-   "inicio": 35.92,
-   "fin": 36.43,
-   "corte": false
-  },
-  {
-   "texto": "vuelven",
-   "inicio": 36.43,
-   "fin": 37.24,
-   "corte": false
-  },
-  {
-   "texto": "casi",
-   "inicio": 37.25,
-   "fin": 37.63,
-   "corte": false
-  },
-  {
-   "texto": "19.",
-   "inicio": 37.63,
-   "fin": 38.26,
+   "texto": "minuto.",
+   "inicio": 23.26,
+   "fin": 23.65,
    "corte": true
   },
   {
-   "texto": "Y",
-   "inicio": 38.48,
-   "fin": 38.62,
+   "texto": "Más",
+   "inicio": 24.08,
+   "fin": 24.32,
    "corte": false
   },
   {
-   "texto": "en",
-   "inicio": 38.62,
-   "fin": 38.81,
+   "texto": "de",
+   "inicio": 24.33,
+   "fin": 24.52,
    "corte": false
   },
   {
-   "texto": "casa",
-   "inicio": 38.81,
-   "fin": 39.1,
+   "texto": "6.000",
+   "inicio": 24.52,
+   "fin": 25.12,
    "corte": false
   },
   {
-   "texto": "también",
-   "inicio": 39.1,
-   "fin": 39.53,
+   "texto": "dólares",
+   "inicio": 25.12,
+   "fin": 25.56,
    "corte": false
   },
   {
-   "texto": "cuenta:",
-   "inicio": 39.53,
-   "fin": 39.91,
+   "texto": "por",
+   "inicio": 25.56,
+   "fin": 25.81,
    "corte": false
   },
   {
-   "texto": "ponle",
-   "inicio": 39.91,
-   "fin": 40.79,
+   "texto": "segundo.",
+   "inicio": 25.81,
+   "fin": 26.26,
+   "corte": true
+  },
+  {
+   "texto": "¿Vale",
+   "inicio": 26.81,
+   "fin": 27.07,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 27.08,
+   "fin": 27.26,
+   "corte": false
+  },
+  {
+   "texto": "pena?",
+   "inicio": 27.26,
+   "fin": 27.53,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 28.02,
+   "fin": 28.18,
+   "corte": false
+  },
+  {
+   "texto": "alcaldía",
+   "inicio": 28.18,
+   "fin": 28.58,
+   "corte": false
+  },
+  {
+   "texto": "dice",
+   "inicio": 28.58,
+   "fin": 28.82,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 28.83,
+   "fin": 29.03,
+   "corte": false
+  },
+  {
+   "texto": "sí.",
+   "inicio": 29.03,
+   "fin": 29.19,
+   "corte": true
+  },
+  {
+   "texto": "Alrededor",
+   "inicio": 29.65,
+   "fin": 30.11,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 30.12,
+   "fin": 30.28,
    "corte": false
   },
   {
    "texto": "un",
-   "inicio": 40.79,
-   "fin": 40.98,
+   "inicio": 30.28,
+   "fin": 30.45,
    "corte": false
   },
   {
-   "texto": "límite",
-   "inicio": 40.98,
+   "texto": "millón",
+   "inicio": 30.45,
+   "fin": 30.79,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 30.79,
+   "fin": 30.92,
+   "corte": false
+  },
+  {
+   "texto": "medio",
+   "inicio": 30.92,
+   "fin": 31.21,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 31.21,
+   "fin": 31.38,
+   "corte": false
+  },
+  {
+   "texto": "personas",
+   "inicio": 31.38,
+   "fin": 31.8,
+   "corte": false
+  },
+  {
+   "texto": "van",
+   "inicio": 31.8,
+   "fin": 32.01,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 32.01,
+   "fin": 32.14,
+   "corte": false
+  },
+  {
+   "texto": "verlo",
+   "inicio": 32.14,
+   "fin": 32.43,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 32.43,
+   "fin": 32.6,
+   "corte": false
+  },
+  {
+   "texto": "persona.",
+   "inicio": 32.6,
+   "fin": 32.98,
+   "corte": true
+  },
+  {
+   "texto": "Hoteles,",
+   "inicio": 33.49,
+   "fin": 34.04,
+   "corte": false
+  },
+  {
+   "texto": "restaurantes,",
+   "inicio": 34.04,
+   "fin": 34.9,
+   "corte": false
+  },
+  {
+   "texto": "barcos",
+   "inicio": 34.91,
+   "fin": 35.4,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 35.4,
+   "fin": 35.58,
+   "corte": false
+  },
+  {
+   "texto": "tiendas",
+   "inicio": 35.58,
+   "fin": 36.13,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 36.13,
+   "fin": 36.38,
+   "corte": false
+  },
+  {
+   "texto": "llenan",
+   "inicio": 36.38,
+   "fin": 36.87,
+   "corte": false
+  },
+  {
+   "texto": "esa",
+   "inicio": 36.87,
+   "fin": 37.18,
+   "corte": false
+  },
+  {
+   "texto": "noche.",
+   "inicio": 37.18,
+   "fin": 37.61,
+   "corte": true
+  },
+  {
+   "texto": "Según",
+   "inicio": 38.19,
+   "fin": 38.51,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 38.52,
+   "fin": 38.7,
+   "corte": false
+  },
+  {
+   "texto": "alcaldesa",
+   "inicio": 38.7,
+   "fin": 39.21,
+   "corte": false
+  },
+  {
+   "texto": "Clover",
+   "inicio": 39.21,
+   "fin": 39.58,
+   "corte": false
+  },
+  {
+   "texto": "Moore,",
+   "inicio": 39.58,
+   "fin": 40.14,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 40.14,
+   "fin": 40.32,
+   "corte": false
+  },
+  {
+   "texto": "fiesta",
+   "inicio": 40.32,
+   "fin": 40.69,
+   "corte": false
+  },
+  {
+   "texto": "deja",
+   "inicio": 40.69,
+   "fin": 40.97,
+   "corte": false
+  },
+  {
+   "texto": "unos",
+   "inicio": 40.97,
+   "fin": 41.25,
+   "corte": false
+  },
+  {
+   "texto": "130",
+   "inicio": 41.25,
    "fin": 41.76,
    "corte": false
   },
   {
-   "texto": "a",
+   "texto": "millones",
    "inicio": 41.76,
-   "fin": 41.9,
-   "corte": false
-  },
-  {
-   "texto": "tu",
-   "inicio": 41.9,
-   "fin": 42.09,
-   "corte": false
-  },
-  {
-   "texto": "gasto",
-   "inicio": 42.09,
-   "fin": 42.43,
+   "fin": 42.22,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 42.43,
-   "fin": 42.62,
+   "inicio": 42.22,
+   "fin": 42.41,
    "corte": false
   },
   {
-   "texto": "Año",
-   "inicio": 42.62,
-   "fin": 42.86,
+   "texto": "dólares",
+   "inicio": 42.41,
+   "fin": 42.82,
    "corte": false
   },
   {
-   "texto": "Nuevo",
-   "inicio": 42.86,
-   "fin": 43.19,
+   "texto": "australianos",
+   "inicio": 42.82,
+   "fin": 43.47,
    "corte": false
   },
   {
-   "texto": "antes",
-   "inicio": 43.19,
-   "fin": 43.53,
+   "texto": "en",
+   "inicio": 43.47,
+   "fin": 43.66,
    "corte": false
   },
   {
-   "texto": "de",
-   "inicio": 43.53,
-   "fin": 43.72,
+   "texto": "la",
+   "inicio": 43.66,
+   "fin": 43.84,
    "corte": false
   },
   {
-   "texto": "empezar.",
-   "inicio": 43.72,
-   "fin": 44.15,
+   "texto": "ciudad.",
+   "inicio": 43.84,
+   "fin": 44.21,
    "corte": true
   },
   {
-   "texto": "¿Cuánto",
-   "inicio": 44.49,
-   "fin": 45.22,
+   "texto": "Es",
+   "inicio": 44.62,
+   "fin": 44.83,
    "corte": false
   },
   {
-   "texto": "vas",
-   "inicio": 45.22,
-   "fin": 45.67,
+   "texto": "decir,",
+   "inicio": 44.83,
+   "fin": 45.54,
    "corte": false
   },
   {
-   "texto": "a",
-   "inicio": 45.67,
+   "texto": "por",
+   "inicio": 45.54,
    "fin": 45.94,
    "corte": false
   },
   {
-   "texto": "gastar",
+   "texto": "cada",
    "inicio": 45.94,
-   "fin": 46.93,
+   "fin": 46.25,
+   "corte": false
+  },
+  {
+   "texto": "dólar",
+   "inicio": 46.25,
+   "fin": 46.62,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 46.62,
+   "fin": 46.83,
+   "corte": false
+  },
+  {
+   "texto": "fuegos",
+   "inicio": 46.83,
+   "fin": 47.25,
+   "corte": false
+  },
+  {
+   "texto": "vuelven",
+   "inicio": 47.25,
+   "fin": 47.72,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 47.72,
+   "fin": 48.03,
+   "corte": false
+  },
+  {
+   "texto": "19.",
+   "inicio": 48.03,
+   "fin": 48.55,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 49.11,
+   "fin": 49.24,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 49.24,
+   "fin": 49.41,
+   "corte": false
+  },
+  {
+   "texto": "casa",
+   "inicio": 49.41,
+   "fin": 49.66,
+   "corte": false
+  },
+  {
+   "texto": "también",
+   "inicio": 49.67,
+   "fin": 50.05,
+   "corte": false
+  },
+  {
+   "texto": "cuenta:",
+   "inicio": 50.05,
+   "fin": 50.39,
+   "corte": false
+  },
+  {
+   "texto": "ponle",
+   "inicio": 50.39,
+   "fin": 51.14,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 51.14,
+   "fin": 51.31,
+   "corte": false
+  },
+  {
+   "texto": "límite",
+   "inicio": 51.31,
+   "fin": 51.65,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 51.65,
+   "fin": 51.78,
+   "corte": false
+  },
+  {
+   "texto": "tu",
+   "inicio": 51.78,
+   "fin": 51.95,
+   "corte": false
+  },
+  {
+   "texto": "gasto",
+   "inicio": 51.95,
+   "fin": 52.24,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 52.25,
+   "fin": 52.41,
+   "corte": false
+  },
+  {
+   "texto": "Año",
+   "inicio": 52.42,
+   "fin": 52.63,
+   "corte": false
+  },
+  {
+   "texto": "Nuevo",
+   "inicio": 52.63,
+   "fin": 52.93,
+   "corte": false
+  },
+  {
+   "texto": "antes",
+   "inicio": 52.93,
+   "fin": 53.22,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 53.22,
+   "fin": 53.39,
+   "corte": false
+  },
+  {
+   "texto": "empezar.",
+   "inicio": 53.39,
+   "fin": 53.78,
+   "corte": true
+  },
+  {
+   "texto": "¿Cuánto",
+   "inicio": 54.4,
+   "fin": 54.73,
+   "corte": false
+  },
+  {
+   "texto": "vas",
+   "inicio": 54.73,
+   "fin": 54.94,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 54.94,
+   "fin": 55.06,
+   "corte": false
+  },
+  {
+   "texto": "gastar",
+   "inicio": 55.06,
+   "fin": 55.52,
    "corte": false
   },
   {
    "texto": "tú",
-   "inicio": 46.94,
-   "fin": 47.3,
+   "inicio": 55.53,
+   "fin": 55.69,
    "corte": false
   },
   {
    "texto": "esta",
-   "inicio": 47.3,
-   "fin": 48.32,
+   "inicio": 55.69,
+   "fin": 55.93,
    "corte": false
   },
   {
    "texto": "Nochevieja?",
-   "inicio": 48.32,
-   "fin": 49.41,
+   "inicio": 55.94,
+   "fin": 56.43,
    "corte": true
   }
  ],
@@ -929,70 +929,70 @@
   {
    "texto": "¿Cuánto cuestan los fuegos artificiales de Año Nuevo en Sídney?",
    "inicio": 0.0,
-   "fin": 5.2
+   "fin": 3.19
   },
   {
    "texto": "Es una de las primeras grandes ciudades en recibir el año, y millones de personas lo ven en todo el mundo.",
-   "inicio": 5.44,
-   "fin": 7.57
+   "inicio": 3.81,
+   "fin": 9.67
   },
   {
    "texto": "La ciudad gasta unos 7 millones de dólares australianos en esa noche: unos 4,5 millones de dólares.",
-   "inicio": 7.8,
-   "fin": 11.59
+   "inicio": 10.33,
+   "fin": 16.75
   },
   {
    "texto": "Si lo repartes en los 12 minutos del show de medianoche, sale a más de 370.000 dólares por minuto.",
-   "inicio": 11.79,
-   "fin": 14.56
+   "inicio": 17.26,
+   "fin": 23.65
   },
   {
    "texto": "Más de 6.000 dólares por segundo.",
-   "inicio": 14.7,
-   "fin": 16.03
+   "inicio": 24.08,
+   "fin": 26.26
   },
   {
    "texto": "¿Vale la pena?",
-   "inicio": 16.54,
-   "fin": 17.14
+   "inicio": 26.81,
+   "fin": 27.53
   },
   {
    "texto": "La alcaldía dice que sí.",
-   "inicio": 17.37,
-   "fin": 19.47
+   "inicio": 28.02,
+   "fin": 29.19
   },
   {
    "texto": "Alrededor de un millón y medio de personas van a verlo en persona.",
-   "inicio": 19.79,
-   "fin": 23.32
+   "inicio": 29.65,
+   "fin": 32.98
   },
   {
    "texto": "Hoteles, restaurantes, barcos y tiendas se llenan esa noche.",
-   "inicio": 23.51,
-   "fin": 26.22
+   "inicio": 33.49,
+   "fin": 37.61
   },
   {
    "texto": "Según la alcaldesa Clover Moore, la fiesta deja unos 130 millones de dólares australianos en la ciudad.",
-   "inicio": 26.49,
-   "fin": 33.49
+   "inicio": 38.19,
+   "fin": 44.21
   },
   {
    "texto": "Es decir, por cada dólar en fuegos vuelven casi 19.",
-   "inicio": 33.83,
-   "fin": 38.26
+   "inicio": 44.62,
+   "fin": 48.55
   },
   {
    "texto": "Y en casa también cuenta: ponle un límite a tu gasto de Año Nuevo antes de empezar.",
-   "inicio": 38.48,
-   "fin": 44.15
+   "inicio": 49.11,
+   "fin": 53.78
   },
   {
    "texto": "¿Cuánto vas a gastar tú esta Nochevieja?",
-   "inicio": 44.49,
-   "fin": 49.41
+   "inicio": 54.4,
+   "fin": 56.43
   }
  ],
- "duracion": 49.55,
+ "duracion": 56.69,
  "voz": "narraciones/fuegos.mp3",
  "escenas": [
   {

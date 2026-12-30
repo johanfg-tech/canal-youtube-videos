@@ -3,853 +3,853 @@
   {
    "texto": "¿Por",
    "inicio": 0.0,
-   "fin": 0.29,
+   "fin": 0.22,
    "corte": false
   },
   {
    "texto": "qué",
-   "inicio": 0.3,
-   "fin": 0.59,
+   "inicio": 0.22,
+   "fin": 0.44,
    "corte": false
   },
   {
    "texto": "una",
-   "inicio": 0.59,
-   "fin": 0.88,
+   "inicio": 0.44,
+   "fin": 0.66,
    "corte": false
   },
   {
    "texto": "camisa",
-   "inicio": 0.88,
-   "fin": 1.35,
+   "inicio": 0.66,
+   "fin": 1.01,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 1.35,
-   "fin": 1.59,
+   "inicio": 1.01,
+   "fin": 1.19,
    "corte": false
   },
   {
    "texto": "100",
-   "inicio": 1.59,
-   "fin": 2.24,
+   "inicio": 1.19,
+   "fin": 1.67,
    "corte": false
   },
   {
    "texto": "dólares",
-   "inicio": 2.24,
-   "fin": 2.77,
+   "inicio": 1.67,
+   "fin": 2.06,
    "corte": false
   },
   {
    "texto": "rebajada",
-   "inicio": 2.77,
-   "fin": 3.35,
+   "inicio": 2.07,
+   "fin": 2.5,
    "corte": false
   },
   {
    "texto": "a",
-   "inicio": 3.36,
-   "fin": 3.8,
+   "inicio": 2.5,
+   "fin": 2.63,
    "corte": false
   },
   {
    "texto": "50",
-   "inicio": 3.8,
-   "fin": 4.39,
+   "inicio": 2.64,
+   "fin": 3.07,
    "corte": false
   },
   {
    "texto": "te",
-   "inicio": 4.39,
-   "fin": 4.62,
+   "inicio": 3.08,
+   "fin": 3.25,
    "corte": false
   },
   {
    "texto": "parece",
-   "inicio": 4.62,
-   "fin": 5.09,
+   "inicio": 3.25,
+   "fin": 3.6,
    "corte": false
   },
   {
    "texto": "una",
-   "inicio": 5.09,
-   "fin": 5.39,
+   "inicio": 3.6,
+   "fin": 3.82,
    "corte": false
   },
   {
    "texto": "ganga?",
-   "inicio": 5.39,
-   "fin": 5.8,
+   "inicio": 3.82,
+   "fin": 4.13,
    "corte": true
   },
   {
    "texto": "Se",
-   "inicio": 6.03,
-   "fin": 6.2,
+   "inicio": 4.39,
+   "fin": 4.67,
    "corte": false
   },
   {
    "texto": "llama",
-   "inicio": 6.2,
-   "fin": 6.48,
+   "inicio": 4.67,
+   "fin": 5.14,
    "corte": false
   },
   {
    "texto": "efecto",
-   "inicio": 6.49,
-   "fin": 6.81,
+   "inicio": 5.14,
+   "fin": 5.68,
    "corte": false
   },
   {
    "texto": "ancla.",
-   "inicio": 6.82,
-   "fin": 7.1,
+   "inicio": 5.68,
+   "fin": 6.16,
    "corte": true
   },
   {
    "texto": "El",
-   "inicio": 7.39,
-   "fin": 7.6,
+   "inicio": 6.5,
+   "fin": 6.68,
    "corte": false
   },
   {
    "texto": "primer",
-   "inicio": 7.6,
-   "fin": 8.02,
+   "inicio": 6.68,
+   "fin": 7.03,
    "corte": false
   },
   {
    "texto": "número",
-   "inicio": 8.02,
-   "fin": 8.44,
+   "inicio": 7.03,
+   "fin": 7.38,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 8.44,
-   "fin": 8.7,
+   "inicio": 7.38,
+   "fin": 7.6,
    "corte": false
   },
   {
    "texto": "ves",
-   "inicio": 8.7,
-   "fin": 8.97,
+   "inicio": 7.6,
+   "fin": 7.82,
    "corte": false
   },
   {
    "texto": "se",
-   "inicio": 8.97,
-   "fin": 9.18,
+   "inicio": 7.82,
+   "fin": 8.0,
    "corte": false
   },
   {
    "texto": "queda",
-   "inicio": 9.18,
-   "fin": 9.55,
+   "inicio": 8.0,
+   "fin": 8.3,
    "corte": false
   },
   {
    "texto": "clavado",
-   "inicio": 9.55,
-   "fin": 10.02,
+   "inicio": 8.31,
+   "fin": 8.7,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 10.02,
-   "fin": 10.42,
+   "inicio": 8.7,
+   "fin": 8.88,
    "corte": false
   },
   {
    "texto": "tu",
-   "inicio": 10.42,
-   "fin": 10.63,
+   "inicio": 8.88,
+   "fin": 9.05,
    "corte": false
   },
   {
    "texto": "cabeza,",
-   "inicio": 10.63,
-   "fin": 11.05,
+   "inicio": 9.05,
+   "fin": 9.57,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 11.05,
-   "fin": 11.21,
+   "inicio": 9.57,
+   "fin": 9.7,
    "corte": false
   },
   {
    "texto": "todo",
-   "inicio": 11.21,
-   "fin": 11.52,
+   "inicio": 9.7,
+   "fin": 9.96,
    "corte": false
   },
   {
    "texto": "lo",
-   "inicio": 11.52,
-   "fin": 11.73,
+   "inicio": 9.96,
+   "fin": 10.14,
    "corte": false
   },
   {
    "texto": "demás",
-   "inicio": 11.73,
-   "fin": 12.1,
+   "inicio": 10.14,
+   "fin": 10.45,
    "corte": false
   },
   {
    "texto": "lo",
-   "inicio": 12.1,
-   "fin": 12.31,
+   "inicio": 10.45,
+   "fin": 10.62,
    "corte": false
   },
   {
    "texto": "comparas",
-   "inicio": 12.31,
-   "fin": 13.2,
+   "inicio": 10.62,
+   "fin": 11.06,
    "corte": false
   },
   {
    "texto": "con",
-   "inicio": 13.2,
-   "fin": 13.47,
+   "inicio": 11.06,
+   "fin": 11.28,
    "corte": false
   },
   {
    "texto": "él.",
-   "inicio": 13.47,
-   "fin": 13.68,
+   "inicio": 11.28,
+   "fin": 11.46,
    "corte": true
   },
   {
    "texto": "Por",
-   "inicio": 13.82,
-   "fin": 14.1,
+   "inicio": 11.86,
+   "fin": 12.05,
    "corte": false
   },
   {
    "texto": "eso",
-   "inicio": 14.11,
-   "fin": 14.39,
+   "inicio": 12.05,
+   "fin": 12.24,
    "corte": false
   },
   {
    "texto": "las",
-   "inicio": 14.39,
-   "fin": 14.68,
+   "inicio": 12.24,
+   "fin": 12.43,
    "corte": false
   },
   {
    "texto": "tiendas",
-   "inicio": 14.68,
-   "fin": 15.2,
+   "inicio": 12.43,
+   "fin": 12.78,
    "corte": false
   },
   {
    "texto": "te",
-   "inicio": 15.2,
-   "fin": 15.43,
+   "inicio": 12.78,
+   "fin": 12.93,
    "corte": false
   },
   {
    "texto": "muestran",
-   "inicio": 15.43,
-   "fin": 16.0,
+   "inicio": 12.93,
+   "fin": 13.31,
    "corte": false
   },
   {
    "texto": "primero",
-   "inicio": 16.01,
-   "fin": 16.52,
+   "inicio": 13.31,
+   "fin": 13.66,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 16.52,
-   "fin": 16.75,
+   "inicio": 13.66,
+   "fin": 13.81,
    "corte": false
   },
   {
    "texto": "precio",
-   "inicio": 16.75,
-   "fin": 17.21,
+   "inicio": 13.81,
+   "fin": 14.11,
    "corte": false
   },
   {
    "texto": "tachado.",
-   "inicio": 17.21,
-   "fin": 17.73,
+   "inicio": 14.12,
+   "fin": 14.46,
    "corte": true
   },
   {
    "texto": "En",
-   "inicio": 17.97,
-   "fin": 18.18,
+   "inicio": 14.89,
+   "fin": 15.08,
    "corte": false
   },
   {
    "texto": "un",
-   "inicio": 18.18,
-   "fin": 18.4,
+   "inicio": 15.08,
+   "fin": 15.26,
    "corte": false
   },
   {
    "texto": "experimento",
-   "inicio": 18.4,
-   "fin": 19.29,
+   "inicio": 15.26,
+   "fin": 15.85,
    "corte": false
   },
   {
    "texto": "famoso,",
-   "inicio": 19.29,
-   "fin": 19.72,
+   "inicio": 15.86,
+   "fin": 16.22,
    "corte": false
   },
   {
    "texto": "Kahneman",
-   "inicio": 19.72,
-   "fin": 20.26,
+   "inicio": 16.22,
+   "fin": 16.97,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 20.26,
-   "fin": 20.42,
+   "inicio": 16.97,
+   "fin": 17.1,
    "corte": false
   },
   {
    "texto": "Tversky",
-   "inicio": 20.42,
-   "fin": 21.2,
+   "inicio": 17.11,
+   "fin": 17.52,
    "corte": false
   },
   {
    "texto": "hacían",
-   "inicio": 21.2,
-   "fin": 21.63,
+   "inicio": 17.52,
+   "fin": 17.88,
    "corte": false
   },
   {
    "texto": "girar",
-   "inicio": 21.63,
-   "fin": 22.01,
+   "inicio": 17.88,
+   "fin": 18.2,
    "corte": false
   },
   {
    "texto": "una",
-   "inicio": 22.01,
-   "fin": 22.27,
+   "inicio": 18.2,
+   "fin": 18.43,
    "corte": false
   },
   {
    "texto": "rueda",
-   "inicio": 22.28,
-   "fin": 22.65,
+   "inicio": 18.43,
+   "fin": 18.75,
    "corte": false
   },
   {
    "texto": "trucada",
-   "inicio": 22.65,
-   "fin": 23.13,
+   "inicio": 18.75,
+   "fin": 19.17,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 23.13,
-   "fin": 23.4,
+   "inicio": 19.17,
+   "fin": 19.39,
    "corte": false
   },
   {
    "texto": "caía",
-   "inicio": 23.4,
-   "fin": 23.73,
+   "inicio": 19.4,
+   "fin": 19.67,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 23.73,
-   "fin": 23.94,
+   "inicio": 19.67,
+   "fin": 19.85,
    "corte": false
   },
   {
    "texto": "10",
-   "inicio": 23.94,
-   "fin": 24.48,
+   "inicio": 19.85,
+   "fin": 20.31,
    "corte": false
   },
   {
    "texto": "o",
-   "inicio": 24.48,
-   "fin": 24.64,
+   "inicio": 20.31,
+   "fin": 20.45,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 24.64,
-   "fin": 24.85,
+   "inicio": 20.45,
+   "fin": 20.63,
    "corte": false
   },
   {
    "texto": "65.",
-   "inicio": 24.85,
-   "fin": 25.39,
+   "inicio": 20.63,
+   "fin": 21.09,
    "corte": true
   },
   {
    "texto": "Luego",
-   "inicio": 25.66,
-   "fin": 26.02,
+   "inicio": 21.37,
+   "fin": 21.7,
    "corte": false
   },
   {
    "texto": "preguntaban",
-   "inicio": 26.02,
-   "fin": 26.67,
+   "inicio": 21.7,
+   "fin": 22.3,
    "corte": false
   },
   {
    "texto": "qué",
-   "inicio": 26.68,
-   "fin": 26.93,
+   "inicio": 22.31,
+   "fin": 22.54,
    "corte": false
   },
   {
    "texto": "porcentaje",
-   "inicio": 26.93,
-   "fin": 27.54,
+   "inicio": 22.54,
+   "fin": 23.1,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 27.54,
-   "fin": 27.74,
+   "inicio": 23.1,
+   "fin": 23.28,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 27.74,
-   "fin": 27.99,
+   "inicio": 23.29,
+   "fin": 23.52,
    "corte": false
   },
   {
    "texto": "países",
-   "inicio": 27.99,
-   "fin": 28.4,
+   "inicio": 23.52,
+   "fin": 23.89,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 28.4,
-   "fin": 28.6,
+   "inicio": 23.89,
+   "fin": 24.08,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 28.6,
-   "fin": 28.8,
+   "inicio": 24.08,
+   "fin": 24.26,
    "corte": false
   },
   {
    "texto": "ONU",
-   "inicio": 28.8,
-   "fin": 29.06,
+   "inicio": 24.26,
+   "fin": 24.5,
    "corte": false
   },
   {
    "texto": "eran",
-   "inicio": 29.06,
-   "fin": 29.36,
+   "inicio": 24.5,
+   "fin": 24.78,
    "corte": false
   },
   {
    "texto": "africanos.",
-   "inicio": 29.36,
-   "fin": 29.92,
+   "inicio": 24.78,
+   "fin": 25.29,
    "corte": true
   },
   {
    "texto": "Los",
-   "inicio": 30.2,
-   "fin": 30.64,
+   "inicio": 25.69,
+   "fin": 25.98,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 30.64,
-   "fin": 30.94,
+   "inicio": 25.98,
+   "fin": 26.27,
    "corte": false
   },
   {
    "texto": "vieron",
-   "inicio": 30.94,
-   "fin": 31.41,
+   "inicio": 26.27,
+   "fin": 26.73,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 31.41,
-   "fin": 31.65,
+   "inicio": 26.73,
+   "fin": 26.96,
    "corte": false
   },
   {
    "texto": "10",
-   "inicio": 31.65,
-   "fin": 32.24,
+   "inicio": 26.96,
+   "fin": 27.54,
    "corte": false
   },
   {
    "texto": "respondieron,",
-   "inicio": 32.25,
-   "fin": 33.47,
+   "inicio": 27.54,
+   "fin": 28.34,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 33.47,
-   "fin": 33.7,
+   "inicio": 28.34,
+   "fin": 28.57,
    "corte": false
   },
   {
    "texto": "media,",
-   "inicio": 33.7,
-   "fin": 34.12,
+   "inicio": 28.57,
+   "fin": 28.98,
    "corte": false
   },
   {
    "texto": "25",
-   "inicio": 34.12,
-   "fin": 34.71,
+   "inicio": 28.98,
+   "fin": 29.85,
    "corte": false
   },
   {
    "texto": "%;",
-   "inicio": 34.71,
-   "fin": 34.83,
+   "inicio": 29.85,
+   "fin": 29.97,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 34.83,
-   "fin": 35.13,
+   "inicio": 29.97,
+   "fin": 30.25,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 35.13,
-   "fin": 35.42,
+   "inicio": 30.26,
+   "fin": 30.54,
    "corte": false
   },
   {
    "texto": "vieron",
-   "inicio": 35.43,
-   "fin": 35.9,
+   "inicio": 30.54,
+   "fin": 31.0,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 35.9,
-   "fin": 36.14,
+   "inicio": 31.0,
+   "fin": 31.39,
    "corte": false
   },
   {
    "texto": "65,",
-   "inicio": 36.14,
-   "fin": 36.85,
+   "inicio": 31.39,
+   "fin": 31.96,
    "corte": false
   },
   {
    "texto": "45",
-   "inicio": 36.85,
-   "fin": 37.45,
+   "inicio": 31.96,
+   "fin": 32.54,
    "corte": false
   },
   {
    "texto": "%.",
-   "inicio": 37.45,
-   "fin": 37.57,
+   "inicio": 32.54,
+   "fin": 32.65,
    "corte": true
   },
   {
    "texto": "Un",
-   "inicio": 38.02,
-   "fin": 38.31,
+   "inicio": 32.95,
+   "fin": 33.15,
    "corte": false
   },
   {
    "texto": "número",
-   "inicio": 38.31,
-   "fin": 38.89,
+   "inicio": 33.15,
+   "fin": 33.55,
    "corte": false
   },
   {
    "texto": "al",
-   "inicio": 38.89,
-   "fin": 39.19,
+   "inicio": 33.55,
+   "fin": 33.75,
    "corte": false
   },
   {
    "texto": "azar",
-   "inicio": 39.19,
-   "fin": 39.62,
+   "inicio": 33.75,
+   "fin": 34.05,
    "corte": false
   },
   {
    "texto": "cambió",
-   "inicio": 39.62,
-   "fin": 40.21,
+   "inicio": 34.05,
+   "fin": 34.45,
    "corte": false
   },
   {
    "texto": "su",
-   "inicio": 40.21,
-   "fin": 40.5,
+   "inicio": 34.45,
+   "fin": 34.65,
    "corte": false
   },
   {
    "texto": "respuesta.",
-   "inicio": 40.5,
-   "fin": 41.3,
+   "inicio": 34.65,
+   "fin": 35.2,
    "corte": true
   },
   {
    "texto": "Los",
-   "inicio": 41.52,
-   "fin": 41.72,
+   "inicio": 35.62,
+   "fin": 35.83,
    "corte": false
   },
   {
    "texto": "restaurantes",
-   "inicio": 41.72,
-   "fin": 42.27,
+   "inicio": 35.83,
+   "fin": 36.42,
    "corte": false
   },
   {
    "texto": "hacen",
-   "inicio": 42.27,
-   "fin": 42.54,
+   "inicio": 36.42,
+   "fin": 36.71,
    "corte": false
   },
   {
    "texto": "lo",
-   "inicio": 42.55,
-   "fin": 42.7,
+   "inicio": 36.72,
+   "fin": 36.88,
    "corte": false
   },
   {
    "texto": "mismo:",
-   "inicio": 42.7,
-   "fin": 42.98,
+   "inicio": 36.88,
+   "fin": 37.41,
    "corte": false
   },
   {
    "texto": "ponen",
-   "inicio": 42.98,
-   "fin": 43.25,
+   "inicio": 37.41,
+   "fin": 37.7,
    "corte": false
   },
   {
    "texto": "un",
-   "inicio": 43.25,
-   "fin": 43.41,
+   "inicio": 37.71,
+   "fin": 37.87,
    "corte": false
   },
   {
    "texto": "plato",
-   "inicio": 43.41,
-   "fin": 43.69,
+   "inicio": 37.87,
+   "fin": 38.17,
    "corte": false
   },
   {
    "texto": "carísimo",
-   "inicio": 43.69,
-   "fin": 44.08,
+   "inicio": 38.17,
+   "fin": 38.59,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 44.08,
-   "fin": 44.24,
+   "inicio": 38.59,
+   "fin": 38.75,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 44.24,
-   "fin": 44.39,
+   "inicio": 38.75,
+   "fin": 38.92,
    "corte": false
   },
   {
    "texto": "carta",
-   "inicio": 44.39,
-   "fin": 44.67,
+   "inicio": 38.92,
+   "fin": 39.22,
    "corte": false
   },
   {
    "texto": "para",
-   "inicio": 44.67,
-   "fin": 44.9,
+   "inicio": 39.22,
+   "fin": 39.47,
    "corte": false
   },
   {
    "texto": "que",
-   "inicio": 44.9,
-   "fin": 45.1,
+   "inicio": 39.47,
+   "fin": 39.68,
    "corte": false
   },
   {
    "texto": "los",
-   "inicio": 45.1,
-   "fin": 45.3,
+   "inicio": 39.68,
+   "fin": 39.89,
    "corte": false
   },
   {
    "texto": "demás",
-   "inicio": 45.3,
-   "fin": 45.57,
+   "inicio": 39.89,
+   "fin": 40.18,
    "corte": false
   },
   {
    "texto": "parezcan",
-   "inicio": 45.57,
-   "fin": 45.97,
+   "inicio": 40.18,
+   "fin": 40.6,
    "corte": false
   },
   {
    "texto": "baratos.",
-   "inicio": 45.97,
-   "fin": 46.32,
+   "inicio": 40.6,
+   "fin": 40.98,
    "corte": true
   },
   {
    "texto": "¿Cómo",
-   "inicio": 46.78,
-   "fin": 46.88,
+   "inicio": 41.49,
+   "fin": 41.76,
    "corte": false
   },
   {
    "texto": "defenderte?",
-   "inicio": 46.88,
-   "fin": 47.09,
+   "inicio": 41.76,
+   "fin": 42.66,
    "corte": true
   },
   {
    "texto": "Antes",
-   "inicio": 47.33,
-   "fin": 47.69,
+   "inicio": 42.78,
+   "fin": 43.09,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 47.69,
-   "fin": 47.9,
+   "inicio": 43.09,
+   "fin": 43.27,
    "corte": false
   },
   {
    "texto": "comprar,",
-   "inicio": 47.9,
-   "fin": 48.36,
+   "inicio": 43.27,
+   "fin": 43.67,
    "corte": false
   },
   {
    "texto": "decide",
-   "inicio": 48.36,
-   "fin": 49.08,
+   "inicio": 43.67,
+   "fin": 44.02,
    "corte": false
   },
   {
    "texto": "cuánto",
-   "inicio": 49.08,
-   "fin": 49.49,
+   "inicio": 44.03,
+   "fin": 44.51,
    "corte": false
   },
   {
    "texto": "vale",
-   "inicio": 49.49,
-   "fin": 49.8,
+   "inicio": 44.51,
+   "fin": 44.78,
    "corte": false
   },
   {
    "texto": "para",
-   "inicio": 49.8,
-   "fin": 50.23,
+   "inicio": 44.78,
+   "fin": 45.04,
    "corte": false
   },
   {
    "texto": "ti,",
-   "inicio": 50.23,
-   "fin": 50.44,
+   "inicio": 45.05,
+   "fin": 45.22,
    "corte": false
   },
   {
    "texto": "sin",
-   "inicio": 50.44,
-   "fin": 50.7,
+   "inicio": 45.22,
+   "fin": 45.61,
    "corte": false
   },
   {
    "texto": "mirar",
-   "inicio": 50.7,
-   "fin": 51.05,
+   "inicio": 45.61,
+   "fin": 45.92,
    "corte": false
   },
   {
    "texto": "el",
-   "inicio": 51.06,
-   "fin": 51.26,
+   "inicio": 45.92,
+   "fin": 46.09,
    "corte": false
   },
   {
    "texto": "precio",
-   "inicio": 51.26,
-   "fin": 51.8,
+   "inicio": 46.1,
+   "fin": 46.45,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 51.8,
-   "fin": 52.01,
+   "inicio": 46.45,
+   "fin": 46.63,
    "corte": false
   },
   {
    "texto": "antes.",
-   "inicio": 52.01,
-   "fin": 52.37,
+   "inicio": 46.63,
+   "fin": 46.94,
    "corte": true
   },
   {
    "texto": "¿Te",
-   "inicio": 52.67,
-   "fin": 53.01,
+   "inicio": 47.25,
+   "fin": 47.41,
    "corte": false
   },
   {
    "texto": "ha",
-   "inicio": 53.01,
-   "fin": 53.22,
+   "inicio": 47.41,
+   "fin": 47.56,
    "corte": false
   },
   {
    "texto": "pasado",
-   "inicio": 53.22,
-   "fin": 53.65,
+   "inicio": 47.56,
+   "fin": 47.87,
    "corte": false
   },
   {
    "texto": "con",
-   "inicio": 53.65,
-   "fin": 53.91,
+   "inicio": 47.87,
+   "fin": 48.06,
    "corte": false
   },
   {
    "texto": "alguna",
-   "inicio": 53.91,
-   "fin": 54.33,
+   "inicio": 48.06,
+   "fin": 48.36,
    "corte": false
   },
   {
    "texto": "rebaja?",
-   "inicio": 54.33,
-   "fin": 54.75,
+   "inicio": 48.37,
+   "fin": 48.67,
    "corte": true
   }
  ],
@@ -857,65 +857,65 @@
   {
    "texto": "¿Por qué una camisa de 100 dólares rebajada a 50 te parece una ganga?",
    "inicio": 0.0,
-   "fin": 5.8
+   "fin": 4.13
   },
   {
    "texto": "Se llama efecto ancla.",
-   "inicio": 6.03,
-   "fin": 7.1
+   "inicio": 4.39,
+   "fin": 6.16
   },
   {
    "texto": "El primer número que ves se queda clavado en tu cabeza, y todo lo demás lo comparas con él.",
-   "inicio": 7.39,
-   "fin": 13.68
+   "inicio": 6.5,
+   "fin": 11.46
   },
   {
    "texto": "Por eso las tiendas te muestran primero el precio tachado.",
-   "inicio": 13.82,
-   "fin": 17.73
+   "inicio": 11.86,
+   "fin": 14.46
   },
   {
    "texto": "En un experimento famoso, Kahneman y Tversky hacían girar una rueda trucada que caía en 10 o en 65.",
-   "inicio": 17.97,
-   "fin": 25.39
+   "inicio": 14.89,
+   "fin": 21.09
   },
   {
    "texto": "Luego preguntaban qué porcentaje de los países de la ONU eran africanos.",
-   "inicio": 25.66,
-   "fin": 29.92
+   "inicio": 21.37,
+   "fin": 25.29
   },
   {
    "texto": "Los que vieron el 10 respondieron, de media, 25 %; los que vieron el 65, 45 %.",
-   "inicio": 30.2,
-   "fin": 37.57
+   "inicio": 25.69,
+   "fin": 32.65
   },
   {
    "texto": "Un número al azar cambió su respuesta.",
-   "inicio": 38.02,
-   "fin": 41.3
+   "inicio": 32.95,
+   "fin": 35.2
   },
   {
    "texto": "Los restaurantes hacen lo mismo: ponen un plato carísimo en la carta para que los demás parezcan baratos.",
-   "inicio": 41.52,
-   "fin": 46.32
+   "inicio": 35.62,
+   "fin": 40.98
   },
   {
    "texto": "¿Cómo defenderte?",
-   "inicio": 46.78,
-   "fin": 47.09
+   "inicio": 41.49,
+   "fin": 42.66
   },
   {
    "texto": "Antes de comprar, decide cuánto vale para ti, sin mirar el precio de antes.",
-   "inicio": 47.33,
-   "fin": 52.37
+   "inicio": 42.78,
+   "fin": 46.94
   },
   {
    "texto": "¿Te ha pasado con alguna rebaja?",
-   "inicio": 52.67,
-   "fin": 54.75
+   "inicio": 47.25,
+   "fin": 48.67
   }
  ],
- "duracion": 54.75,
+ "duracion": 48.85,
  "voz": "narraciones/ancla.mp3",
  "escenas": [
   {

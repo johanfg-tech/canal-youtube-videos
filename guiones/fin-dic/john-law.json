@@ -3,1009 +3,1009 @@
   {
    "texto": "Este",
    "inicio": 0.0,
-   "fin": 0.22,
+   "fin": 0.3,
    "corte": false
   },
   {
    "texto": "hombre",
-   "inicio": 0.22,
-   "fin": 0.51,
+   "inicio": 0.3,
+   "fin": 0.7,
    "corte": false
   },
   {
    "texto": "mató",
-   "inicio": 0.51,
-   "fin": 0.72,
+   "inicio": 0.7,
+   "fin": 1.0,
    "corte": false
   },
   {
    "texto": "a",
-   "inicio": 0.72,
-   "fin": 0.83,
+   "inicio": 1.0,
+   "fin": 1.15,
    "corte": false
   },
   {
    "texto": "otro",
-   "inicio": 0.83,
-   "fin": 1.05,
+   "inicio": 1.15,
+   "fin": 1.45,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 1.05,
-   "fin": 1.19,
+   "inicio": 1.45,
+   "fin": 1.65,
    "corte": false
   },
   {
    "texto": "un",
-   "inicio": 1.2,
-   "fin": 1.34,
+   "inicio": 1.65,
+   "fin": 1.85,
    "corte": false
   },
   {
    "texto": "duelo…",
-   "inicio": 1.34,
-   "fin": 1.59,
+   "inicio": 1.85,
+   "fin": 2.69,
    "corte": false
   },
   {
    "texto": "y",
-   "inicio": 1.59,
-   "fin": 1.7,
+   "inicio": 2.69,
+   "fin": 2.84,
    "corte": false
   },
   {
    "texto": "años",
-   "inicio": 1.7,
-   "fin": 1.92,
+   "inicio": 2.84,
+   "fin": 3.14,
    "corte": false
   },
   {
    "texto": "después",
-   "inicio": 1.92,
-   "fin": 2.24,
+   "inicio": 3.14,
+   "fin": 3.59,
    "corte": false
   },
   {
    "texto": "controló",
-   "inicio": 2.25,
-   "fin": 3.02,
-   "corte": false
-  },
-  {
-   "texto": "el",
-   "inicio": 3.02,
-   "fin": 3.16,
-   "corte": false
-  },
-  {
-   "texto": "dinero",
-   "inicio": 3.16,
-   "fin": 3.45,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 3.45,
-   "fin": 3.87,
-   "corte": false
-  },
-  {
-   "texto": "todo",
-   "inicio": 3.87,
+   "inicio": 3.59,
    "fin": 4.09,
    "corte": false
   },
   {
-   "texto": "un",
-   "inicio": 4.09,
-   "fin": 4.23,
-   "corte": false
-  },
-  {
-   "texto": "país.",
-   "inicio": 4.23,
-   "fin": 4.45,
-   "corte": true
-  },
-  {
-   "texto": "Se",
-   "inicio": 4.93,
-   "fin": 5.08,
-   "corte": false
-  },
-  {
-   "texto": "llamaba",
-   "inicio": 5.08,
-   "fin": 5.43,
-   "corte": false
-  },
-  {
-   "texto": "John",
-   "inicio": 5.43,
-   "fin": 5.67,
-   "corte": false
-  },
-  {
-   "texto": "Law,",
-   "inicio": 5.67,
-   "fin": 5.86,
-   "corte": false
-  },
-  {
-   "texto": "un",
-   "inicio": 5.86,
-   "fin": 6.02,
-   "corte": false
-  },
-  {
-   "texto": "escocés",
-   "inicio": 6.02,
-   "fin": 6.37,
-   "corte": false
-  },
-  {
-   "texto": "condenado",
-   "inicio": 6.37,
-   "fin": 6.8,
-   "corte": false
-  },
-  {
-   "texto": "a",
-   "inicio": 6.8,
-   "fin": 6.91,
-   "corte": false
-  },
-  {
-   "texto": "muerte",
-   "inicio": 6.91,
-   "fin": 7.22,
-   "corte": false
-  },
-  {
-   "texto": "en",
-   "inicio": 7.22,
-   "fin": 7.38,
-   "corte": false
-  },
-  {
-   "texto": "Londres",
-   "inicio": 7.38,
-   "fin": 7.73,
-   "corte": false
-  },
-  {
-   "texto": "que",
-   "inicio": 7.73,
-   "fin": 7.92,
-   "corte": false
-  },
-  {
-   "texto": "escapó",
-   "inicio": 7.92,
-   "fin": 8.24,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 8.24,
-   "fin": 8.39,
-   "corte": false
-  },
-  {
-   "texto": "la",
-   "inicio": 8.39,
-   "fin": 8.55,
-   "corte": false
-  },
-  {
-   "texto": "cárcel.",
-   "inicio": 8.55,
-   "fin": 8.86,
-   "corte": true
-  },
-  {
-   "texto": "En",
-   "inicio": 9.28,
-   "fin": 9.48,
-   "corte": false
-  },
-  {
-   "texto": "1716",
-   "inicio": 9.48,
-   "fin": 10.1,
-   "corte": false
-  },
-  {
-   "texto": "llegó",
-   "inicio": 10.1,
-   "fin": 10.58,
-   "corte": false
-  },
-  {
-   "texto": "a",
-   "inicio": 10.58,
-   "fin": 10.74,
-   "corte": false
-  },
-  {
-   "texto": "Francia,",
-   "inicio": 10.74,
-   "fin": 11.2,
-   "corte": false
-  },
-  {
-   "texto": "arruinada",
-   "inicio": 11.2,
-   "fin": 12.08,
-   "corte": false
-  },
-  {
-   "texto": "tras",
-   "inicio": 12.08,
-   "fin": 12.39,
-   "corte": false
-  },
-  {
-   "texto": "las",
-   "inicio": 12.39,
-   "fin": 12.65,
-   "corte": false
-  },
-  {
-   "texto": "guerras",
-   "inicio": 12.65,
-   "fin": 13.11,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 13.11,
-   "fin": 13.31,
-   "corte": false
-  },
-  {
-   "texto": "Luis",
-   "inicio": 13.31,
-   "fin": 13.62,
-   "corte": false
-  },
-  {
-   "texto": "XIV.",
-   "inicio": 13.62,
-   "fin": 13.87,
-   "corte": true
-  },
-  {
-   "texto": "Y",
-   "inicio": 14.21,
-   "fin": 14.33,
-   "corte": false
-  },
-  {
-   "texto": "le",
-   "inicio": 14.33,
-   "fin": 14.49,
-   "corte": false
-  },
-  {
-   "texto": "propuso",
-   "inicio": 14.49,
-   "fin": 15.05,
-   "corte": false
-  },
-  {
-   "texto": "algo",
-   "inicio": 15.05,
-   "fin": 15.29,
-   "corte": false
-  },
-  {
-   "texto": "nuevo:",
-   "inicio": 15.29,
-   "fin": 15.57,
-   "corte": false
-  },
-  {
-   "texto": "cambiar",
-   "inicio": 15.58,
-   "fin": 16.26,
-   "corte": false
-  },
-  {
-   "texto": "las",
-   "inicio": 16.26,
-   "fin": 16.46,
-   "corte": false
-  },
-  {
-   "texto": "monedas",
-   "inicio": 16.46,
-   "fin": 16.82,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 16.83,
-   "fin": 16.98,
-   "corte": false
-  },
-  {
-   "texto": "oro",
-   "inicio": 16.99,
-   "fin": 17.19,
-   "corte": false
-  },
-  {
-   "texto": "por",
-   "inicio": 17.19,
-   "fin": 17.39,
-   "corte": false
-  },
-  {
-   "texto": "billetes",
-   "inicio": 17.39,
-   "fin": 18.11,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 18.11,
-   "fin": 18.27,
-   "corte": false
-  },
-  {
-   "texto": "papel.",
-   "inicio": 18.27,
-   "fin": 18.55,
-   "corte": true
-  },
-  {
-   "texto": "Fundó",
-   "inicio": 18.74,
-   "fin": 19.07,
-   "corte": false
-  },
-  {
-   "texto": "un",
-   "inicio": 19.08,
-   "fin": 19.27,
-   "corte": false
-  },
-  {
-   "texto": "banco,",
-   "inicio": 19.27,
-   "fin": 19.61,
-   "corte": false
-  },
-  {
-   "texto": "y",
-   "inicio": 19.61,
-   "fin": 19.75,
-   "corte": false
-  },
-  {
    "texto": "el",
-   "inicio": 19.75,
-   "fin": 20.25,
+   "inicio": 4.09,
+   "fin": 4.29,
    "corte": false
   },
   {
-   "texto": "papel",
-   "inicio": 20.25,
-   "fin": 20.59,
+   "texto": "dinero",
+   "inicio": 4.29,
+   "fin": 4.69,
    "corte": false
   },
   {
-   "texto": "empezó",
-   "inicio": 20.59,
-   "fin": 20.98,
-   "corte": false
-  },
-  {
-   "texto": "a",
-   "inicio": 20.98,
-   "fin": 21.12,
-   "corte": false
-  },
-  {
-   "texto": "circular",
-   "inicio": 21.13,
-   "fin": 21.61,
-   "corte": false
-  },
-  {
-   "texto": "por",
-   "inicio": 21.61,
-   "fin": 21.85,
+   "texto": "de",
+   "inicio": 4.69,
+   "fin": 5.1,
    "corte": false
   },
   {
    "texto": "todo",
-   "inicio": 21.85,
-   "fin": 22.43,
+   "inicio": 5.1,
+   "fin": 5.4,
    "corte": false
   },
   {
-   "texto": "París.",
-   "inicio": 22.44,
-   "fin": 22.77,
+   "texto": "un",
+   "inicio": 5.4,
+   "fin": 5.6,
+   "corte": false
+  },
+  {
+   "texto": "país.",
+   "inicio": 5.6,
+   "fin": 5.9,
    "corte": true
   },
   {
-   "texto": "Luego",
-   "inicio": 22.95,
-   "fin": 23.24,
+   "texto": "Se",
+   "inicio": 6.37,
+   "fin": 6.55,
    "corte": false
   },
   {
-   "texto": "creó",
-   "inicio": 23.24,
-   "fin": 23.5,
+   "texto": "llamaba",
+   "inicio": 6.55,
+   "fin": 6.96,
    "corte": false
   },
   {
-   "texto": "la",
-   "inicio": 23.5,
-   "fin": 23.66,
+   "texto": "John",
+   "inicio": 6.97,
+   "fin": 7.24,
    "corte": false
   },
   {
-   "texto": "Compañía",
-   "inicio": 23.67,
-   "fin": 24.38,
+   "texto": "Law,",
+   "inicio": 7.24,
+   "fin": 7.47,
    "corte": false
   },
   {
-   "texto": "del",
-   "inicio": 24.38,
-   "fin": 24.59,
+   "texto": "un",
+   "inicio": 7.47,
+   "fin": 8.02,
    "corte": false
   },
   {
-   "texto": "Misisipi,",
-   "inicio": 24.59,
-   "fin": 25.01,
+   "texto": "escocés",
+   "inicio": 8.02,
+   "fin": 8.43,
    "corte": false
   },
   {
-   "texto": "que",
-   "inicio": 25.02,
-   "fin": 25.23,
-   "corte": false
-  },
-  {
-   "texto": "prometía",
-   "inicio": 25.23,
-   "fin": 25.65,
-   "corte": false
-  },
-  {
-   "texto": "riquezas",
-   "inicio": 25.65,
-   "fin": 26.34,
-   "corte": false
-  },
-  {
-   "texto": "enormes",
-   "inicio": 26.34,
-   "fin": 26.72,
-   "corte": false
-  },
-  {
-   "texto": "en",
-   "inicio": 26.72,
-   "fin": 26.89,
-   "corte": false
-  },
-  {
-   "texto": "América.",
-   "inicio": 26.89,
-   "fin": 27.27,
-   "corte": true
-  },
-  {
-   "texto": "La",
-   "inicio": 27.49,
-   "fin": 27.64,
-   "corte": false
-  },
-  {
-   "texto": "gente",
-   "inicio": 27.64,
-   "fin": 27.9,
-   "corte": false
-  },
-  {
-   "texto": "se",
-   "inicio": 27.9,
-   "fin": 28.04,
-   "corte": false
-  },
-  {
-   "texto": "volvió",
-   "inicio": 28.04,
-   "fin": 28.34,
-   "corte": false
-  },
-  {
-   "texto": "loca:",
-   "inicio": 28.34,
-   "fin": 28.87,
-   "corte": false
-  },
-  {
-   "texto": "las",
-   "inicio": 28.87,
-   "fin": 29.05,
-   "corte": false
-  },
-  {
-   "texto": "acciones",
-   "inicio": 29.06,
-   "fin": 29.42,
-   "corte": false
-  },
-  {
-   "texto": "pasaron",
-   "inicio": 29.42,
-   "fin": 29.76,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 29.76,
-   "fin": 29.9,
-   "corte": false
-  },
-  {
-   "texto": "500",
-   "inicio": 29.91,
-   "fin": 30.31,
-   "corte": false
-  },
-  {
-   "texto": "libras",
-   "inicio": 30.31,
-   "fin": 30.61,
+   "texto": "condenado",
+   "inicio": 8.44,
+   "fin": 8.94,
    "corte": false
   },
   {
    "texto": "a",
-   "inicio": 30.61,
-   "fin": 30.72,
+   "inicio": 8.94,
+   "fin": 9.08,
    "corte": false
   },
   {
-   "texto": "casi",
-   "inicio": 30.72,
-   "fin": 30.94,
-   "corte": false
-  },
-  {
-   "texto": "10.000.",
-   "inicio": 30.94,
-   "fin": 31.42,
-   "corte": true
-  },
-  {
-   "texto": "En",
-   "inicio": 31.86,
-   "fin": 32.02,
-   "corte": false
-  },
-  {
-   "texto": "esas",
-   "inicio": 32.02,
-   "fin": 32.26,
-   "corte": false
-  },
-  {
-   "texto": "calles",
-   "inicio": 32.26,
-   "fin": 32.58,
-   "corte": false
-  },
-  {
-   "texto": "se",
-   "inicio": 32.58,
-   "fin": 32.74,
-   "corte": false
-  },
-  {
-   "texto": "hizo",
-   "inicio": 32.74,
-   "fin": 32.99,
-   "corte": false
-  },
-  {
-   "texto": "famosa",
-   "inicio": 32.99,
-   "fin": 33.31,
-   "corte": false
-  },
-  {
-   "texto": "una",
-   "inicio": 33.31,
-   "fin": 33.51,
-   "corte": false
-  },
-  {
-   "texto": "palabra",
-   "inicio": 33.51,
-   "fin": 33.87,
-   "corte": false
-  },
-  {
-   "texto": "nueva:",
-   "inicio": 33.87,
-   "fin": 34.15,
-   "corte": false
-  },
-  {
-   "texto": "millonario.",
-   "inicio": 34.15,
-   "fin": 34.63,
-   "corte": true
-  },
-  {
-   "texto": "Pero",
-   "inicio": 34.95,
-   "fin": 35.1,
+   "texto": "muerte",
+   "inicio": 9.08,
+   "fin": 9.44,
    "corte": false
   },
   {
    "texto": "en",
-   "inicio": 35.1,
-   "fin": 35.2,
+   "inicio": 9.44,
+   "fin": 9.63,
    "corte": false
   },
   {
-   "texto": "Luisiana",
-   "inicio": 35.21,
-   "fin": 35.46,
+   "texto": "Londres",
+   "inicio": 9.63,
+   "fin": 10.04,
    "corte": false
   },
   {
-   "texto": "no",
-   "inicio": 35.46,
-   "fin": 35.56,
+   "texto": "que",
+   "inicio": 10.04,
+   "fin": 10.27,
    "corte": false
   },
   {
-   "texto": "había",
-   "inicio": 35.57,
-   "fin": 35.74,
-   "corte": false
-  },
-  {
-   "texto": "montañas",
-   "inicio": 35.75,
-   "fin": 36.0,
+   "texto": "escapó",
+   "inicio": 10.27,
+   "fin": 10.64,
    "corte": false
   },
   {
    "texto": "de",
-   "inicio": 36.0,
-   "fin": 36.1,
-   "corte": false
-  },
-  {
-   "texto": "oro,",
-   "inicio": 36.11,
-   "fin": 36.23,
-   "corte": false
-  },
-  {
-   "texto": "solo",
-   "inicio": 36.23,
-   "fin": 36.39,
-   "corte": false
-  },
-  {
-   "texto": "pantanos.",
-   "inicio": 36.39,
-   "fin": 36.64,
-   "corte": true
-  },
-  {
-   "texto": "En",
-   "inicio": 37.01,
-   "fin": 37.15,
-   "corte": false
-  },
-  {
-   "texto": "1720",
-   "inicio": 37.15,
-   "fin": 37.92,
-   "corte": false
-  },
-  {
-   "texto": "todos",
-   "inicio": 37.92,
-   "fin": 38.17,
-   "corte": false
-  },
-  {
-   "texto": "quisieron",
-   "inicio": 38.17,
-   "fin": 38.56,
-   "corte": false
-  },
-  {
-   "texto": "cambiar",
-   "inicio": 38.57,
-   "fin": 38.89,
-   "corte": false
-  },
-  {
-   "texto": "sus",
-   "inicio": 38.89,
-   "fin": 39.07,
-   "corte": false
-  },
-  {
-   "texto": "billetes",
-   "inicio": 39.07,
-   "fin": 39.42,
-   "corte": false
-  },
-  {
-   "texto": "por",
-   "inicio": 39.42,
-   "fin": 39.6,
-   "corte": false
-  },
-  {
-   "texto": "oro…",
-   "inicio": 39.6,
-   "fin": 39.78,
-   "corte": false
-  },
-  {
-   "texto": "y",
-   "inicio": 39.78,
-   "fin": 39.89,
-   "corte": false
-  },
-  {
-   "texto": "no",
-   "inicio": 39.89,
-   "fin": 40.03,
-   "corte": false
-  },
-  {
-   "texto": "había",
-   "inicio": 40.03,
-   "fin": 40.28,
-   "corte": false
-  },
-  {
-   "texto": "suficiente.",
-   "inicio": 40.28,
-   "fin": 40.71,
-   "corte": true
-  },
-  {
-   "texto": "Las",
-   "inicio": 41.06,
-   "fin": 41.2,
-   "corte": false
-  },
-  {
-   "texto": "acciones",
-   "inicio": 41.2,
-   "fin": 41.48,
-   "corte": false
-  },
-  {
-   "texto": "se",
-   "inicio": 41.48,
-   "fin": 41.59,
-   "corte": false
-  },
-  {
-   "texto": "hundieron",
-   "inicio": 41.59,
-   "fin": 41.9,
-   "corte": false
-  },
-  {
-   "texto": "y",
-   "inicio": 41.9,
-   "fin": 41.98,
-   "corte": false
-  },
-  {
-   "texto": "miles",
-   "inicio": 41.98,
-   "fin": 42.18,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 42.18,
-   "fin": 42.29,
-   "corte": false
-  },
-  {
-   "texto": "familias",
-   "inicio": 42.29,
-   "fin": 42.57,
-   "corte": false
-  },
-  {
-   "texto": "lo",
-   "inicio": 42.57,
-   "fin": 42.68,
-   "corte": false
-  },
-  {
-   "texto": "perdieron",
-   "inicio": 42.68,
-   "fin": 42.99,
-   "corte": false
-  },
-  {
-   "texto": "todo.",
-   "inicio": 42.99,
-   "fin": 43.15,
-   "corte": true
-  },
-  {
-   "texto": "John",
-   "inicio": 43.48,
-   "fin": 43.68,
-   "corte": false
-  },
-  {
-   "texto": "Law",
-   "inicio": 43.68,
-   "fin": 43.85,
-   "corte": false
-  },
-  {
-   "texto": "huyó",
-   "inicio": 43.85,
-   "fin": 44.05,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 44.05,
-   "fin": 44.19,
-   "corte": false
-  },
-  {
-   "texto": "Francia",
-   "inicio": 44.19,
-   "fin": 44.49,
-   "corte": false
-  },
-  {
-   "texto": "y",
-   "inicio": 44.49,
-   "fin": 44.59,
-   "corte": false
-  },
-  {
-   "texto": "murió",
-   "inicio": 44.59,
-   "fin": 44.83,
-   "corte": false
-  },
-  {
-   "texto": "pobre",
-   "inicio": 44.83,
-   "fin": 45.06,
-   "corte": false
-  },
-  {
-   "texto": "en",
-   "inicio": 45.06,
-   "fin": 45.2,
-   "corte": false
-  },
-  {
-   "texto": "Venecia.",
-   "inicio": 45.2,
-   "fin": 45.5,
-   "corte": true
-  },
-  {
-   "texto": "Fue",
-   "inicio": 45.74,
-   "fin": 45.86,
-   "corte": false
-  },
-  {
-   "texto": "una",
-   "inicio": 45.86,
-   "fin": 45.98,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 45.98,
-   "fin": 46.08,
-   "corte": false
-  },
-  {
-   "texto": "las",
-   "inicio": 46.08,
-   "fin": 46.2,
-   "corte": false
-  },
-  {
-   "texto": "primeras",
-   "inicio": 46.2,
-   "fin": 46.44,
-   "corte": false
-  },
-  {
-   "texto": "grandes",
-   "inicio": 46.44,
-   "fin": 46.66,
-   "corte": false
-  },
-  {
-   "texto": "burbujas",
-   "inicio": 46.66,
-   "fin": 46.9,
-   "corte": false
-  },
-  {
-   "texto": "de",
-   "inicio": 46.9,
-   "fin": 47.0,
+   "inicio": 10.64,
+   "fin": 10.82,
    "corte": false
   },
   {
    "texto": "la",
-   "inicio": 47.0,
-   "fin": 47.1,
+   "inicio": 10.82,
+   "fin": 11.0,
    "corte": false
   },
   {
-   "texto": "historia.",
-   "inicio": 47.1,
-   "fin": 47.34,
+   "texto": "cárcel.",
+   "inicio": 11.0,
+   "fin": 11.37,
    "corte": true
   },
   {
-   "texto": "¿Tú",
-   "inicio": 47.73,
-   "fin": 47.95,
+   "texto": "En",
+   "inicio": 11.81,
+   "fin": 12.05,
    "corte": false
   },
   {
-   "texto": "habrías",
-   "inicio": 47.96,
-   "fin": 48.47,
+   "texto": "1716",
+   "inicio": 12.05,
+   "fin": 12.75,
    "corte": false
   },
   {
-   "texto": "comprado",
-   "inicio": 48.47,
-   "fin": 49.04,
+   "texto": "llegó",
+   "inicio": 12.75,
+   "fin": 13.16,
    "corte": false
   },
   {
-   "texto": "acciones",
-   "inicio": 49.04,
-   "fin": 49.62,
+   "texto": "a",
+   "inicio": 13.17,
+   "fin": 13.34,
+   "corte": false
+  },
+  {
+   "texto": "Francia,",
+   "inicio": 13.34,
+   "fin": 13.87,
+   "corte": false
+  },
+  {
+   "texto": "arruinada",
+   "inicio": 13.87,
+   "fin": 14.78,
+   "corte": false
+  },
+  {
+   "texto": "tras",
+   "inicio": 14.78,
+   "fin": 15.13,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 15.14,
+   "fin": 15.43,
+   "corte": false
+  },
+  {
+   "texto": "guerras",
+   "inicio": 15.43,
+   "fin": 15.96,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 15.96,
+   "fin": 16.19,
+   "corte": false
+  },
+  {
+   "texto": "Luis",
+   "inicio": 16.2,
+   "fin": 16.55,
+   "corte": false
+  },
+  {
+   "texto": "XIV.",
+   "inicio": 16.55,
+   "fin": 16.84,
+   "corte": true
+  },
+  {
+   "texto": "Y",
+   "inicio": 17.26,
+   "fin": 17.39,
+   "corte": false
+  },
+  {
+   "texto": "le",
+   "inicio": 17.39,
+   "fin": 17.56,
+   "corte": false
+  },
+  {
+   "texto": "propuso",
+   "inicio": 17.56,
+   "fin": 17.95,
+   "corte": false
+  },
+  {
+   "texto": "algo",
+   "inicio": 17.95,
+   "fin": 18.21,
+   "corte": false
+  },
+  {
+   "texto": "nuevo:",
+   "inicio": 18.21,
+   "fin": 18.98,
+   "corte": false
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 18.98,
+   "fin": 19.36,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 19.36,
+   "fin": 19.58,
+   "corte": false
+  },
+  {
+   "texto": "monedas",
+   "inicio": 19.58,
+   "fin": 19.96,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 19.97,
+   "fin": 20.14,
+   "corte": false
+  },
+  {
+   "texto": "oro",
+   "inicio": 20.14,
+   "fin": 20.48,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 20.48,
+   "fin": 20.69,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 20.69,
+   "fin": 21.12,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 21.12,
+   "fin": 21.29,
+   "corte": false
+  },
+  {
+   "texto": "papel.",
+   "inicio": 21.29,
+   "fin": 21.59,
+   "corte": true
+  },
+  {
+   "texto": "Fundó",
+   "inicio": 22.03,
+   "fin": 22.35,
+   "corte": false
+  },
+  {
+   "texto": "un",
+   "inicio": 22.35,
+   "fin": 22.53,
+   "corte": false
+  },
+  {
+   "texto": "banco,",
+   "inicio": 22.53,
+   "fin": 22.84,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 22.84,
+   "fin": 23.25,
+   "corte": false
+  },
+  {
+   "texto": "el",
+   "inicio": 23.25,
+   "fin": 23.43,
+   "corte": false
+  },
+  {
+   "texto": "papel",
+   "inicio": 23.43,
+   "fin": 23.74,
+   "corte": false
+  },
+  {
+   "texto": "empezó",
+   "inicio": 23.74,
+   "fin": 24.1,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 24.1,
+   "fin": 24.24,
+   "corte": false
+  },
+  {
+   "texto": "circular",
+   "inicio": 24.24,
+   "fin": 24.69,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 24.69,
+   "fin": 25.07,
+   "corte": false
+  },
+  {
+   "texto": "todo",
+   "inicio": 25.07,
+   "fin": 25.34,
+   "corte": false
+  },
+  {
+   "texto": "París.",
+   "inicio": 25.34,
+   "fin": 25.66,
+   "corte": true
+  },
+  {
+   "texto": "Luego",
+   "inicio": 26.03,
+   "fin": 26.37,
+   "corte": false
+  },
+  {
+   "texto": "creó",
+   "inicio": 26.37,
+   "fin": 26.67,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 26.67,
+   "fin": 26.86,
+   "corte": false
+  },
+  {
+   "texto": "Compañía",
+   "inicio": 26.86,
+   "fin": 27.35,
    "corte": false
   },
   {
    "texto": "del",
-   "inicio": 49.62,
-   "fin": 49.9,
+   "inicio": 27.35,
+   "fin": 27.6,
+   "corte": false
+  },
+  {
+   "texto": "Misisipi,",
+   "inicio": 27.6,
+   "fin": 28.35,
+   "corte": false
+  },
+  {
+   "texto": "que",
+   "inicio": 28.35,
+   "fin": 28.59,
+   "corte": false
+  },
+  {
+   "texto": "prometía",
+   "inicio": 28.59,
+   "fin": 29.08,
+   "corte": false
+  },
+  {
+   "texto": "riquezas",
+   "inicio": 29.08,
+   "fin": 29.57,
+   "corte": false
+  },
+  {
+   "texto": "enormes",
+   "inicio": 29.57,
+   "fin": 30.02,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 30.02,
+   "fin": 30.21,
+   "corte": false
+  },
+  {
+   "texto": "América.",
+   "inicio": 30.21,
+   "fin": 30.65,
+   "corte": true
+  },
+  {
+   "texto": "La",
+   "inicio": 31.04,
+   "fin": 31.25,
+   "corte": false
+  },
+  {
+   "texto": "gente",
+   "inicio": 31.25,
+   "fin": 31.6,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 31.61,
+   "fin": 31.81,
+   "corte": false
+  },
+  {
+   "texto": "volvió",
+   "inicio": 31.81,
+   "fin": 32.22,
+   "corte": false
+  },
+  {
+   "texto": "loca:",
+   "inicio": 32.22,
+   "fin": 32.53,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 32.53,
+   "fin": 33.09,
+   "corte": false
+  },
+  {
+   "texto": "acciones",
+   "inicio": 33.09,
+   "fin": 33.6,
+   "corte": false
+  },
+  {
+   "texto": "pasaron",
+   "inicio": 33.6,
+   "fin": 34.06,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 34.06,
+   "fin": 34.27,
+   "corte": false
+  },
+  {
+   "texto": "500",
+   "inicio": 34.27,
+   "fin": 34.83,
+   "corte": false
+  },
+  {
+   "texto": "libras",
+   "inicio": 34.83,
+   "fin": 35.24,
+   "corte": false
+  },
+  {
+   "texto": "a",
+   "inicio": 35.24,
+   "fin": 35.4,
+   "corte": false
+  },
+  {
+   "texto": "casi",
+   "inicio": 35.4,
+   "fin": 35.7,
+   "corte": false
+  },
+  {
+   "texto": "10.000.",
+   "inicio": 35.71,
+   "fin": 36.37,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 36.78,
+   "fin": 36.98,
+   "corte": false
+  },
+  {
+   "texto": "esas",
+   "inicio": 36.98,
+   "fin": 37.28,
+   "corte": false
+  },
+  {
+   "texto": "calles",
+   "inicio": 37.28,
+   "fin": 37.68,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 37.68,
+   "fin": 37.87,
+   "corte": false
+  },
+  {
+   "texto": "hizo",
+   "inicio": 37.87,
+   "fin": 38.17,
+   "corte": false
+  },
+  {
+   "texto": "famosa",
+   "inicio": 38.17,
+   "fin": 38.57,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 38.57,
+   "fin": 38.81,
+   "corte": false
+  },
+  {
+   "texto": "palabra",
+   "inicio": 38.82,
+   "fin": 39.26,
+   "corte": false
+  },
+  {
+   "texto": "nueva:",
+   "inicio": 39.26,
+   "fin": 40.05,
+   "corte": false
+  },
+  {
+   "texto": "millonario.",
+   "inicio": 40.05,
+   "fin": 40.64,
+   "corte": true
+  },
+  {
+   "texto": "Pero",
+   "inicio": 41.04,
+   "fin": 41.32,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 41.32,
+   "fin": 41.51,
+   "corte": false
+  },
+  {
+   "texto": "Luisiana",
+   "inicio": 41.51,
+   "fin": 41.97,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 41.97,
+   "fin": 42.16,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 42.16,
+   "fin": 42.48,
+   "corte": false
+  },
+  {
+   "texto": "montañas",
+   "inicio": 42.48,
+   "fin": 42.94,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 42.94,
+   "fin": 43.13,
+   "corte": false
+  },
+  {
+   "texto": "oro,",
+   "inicio": 43.13,
+   "fin": 43.66,
+   "corte": false
+  },
+  {
+   "texto": "solo",
+   "inicio": 43.66,
+   "fin": 43.93,
+   "corte": false
+  },
+  {
+   "texto": "pantanos.",
+   "inicio": 43.94,
+   "fin": 44.4,
+   "corte": true
+  },
+  {
+   "texto": "En",
+   "inicio": 44.75,
+   "fin": 44.95,
+   "corte": false
+  },
+  {
+   "texto": "1720",
+   "inicio": 44.95,
+   "fin": 45.54,
+   "corte": false
+  },
+  {
+   "texto": "todos",
+   "inicio": 45.54,
+   "fin": 45.89,
+   "corte": false
+  },
+  {
+   "texto": "quisieron",
+   "inicio": 45.89,
+   "fin": 46.62,
+   "corte": false
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 46.62,
+   "fin": 47.06,
+   "corte": false
+  },
+  {
+   "texto": "sus",
+   "inicio": 47.06,
+   "fin": 47.31,
+   "corte": false
+  },
+  {
+   "texto": "billetes",
+   "inicio": 47.31,
+   "fin": 47.8,
+   "corte": false
+  },
+  {
+   "texto": "por",
+   "inicio": 47.8,
+   "fin": 48.05,
+   "corte": false
+  },
+  {
+   "texto": "oro…",
+   "inicio": 48.05,
+   "fin": 48.3,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 48.3,
+   "fin": 48.81,
+   "corte": false
+  },
+  {
+   "texto": "no",
+   "inicio": 48.81,
+   "fin": 49.01,
+   "corte": false
+  },
+  {
+   "texto": "había",
+   "inicio": 49.01,
+   "fin": 49.36,
+   "corte": false
+  },
+  {
+   "texto": "suficiente.",
+   "inicio": 49.36,
+   "fin": 49.95,
+   "corte": true
+  },
+  {
+   "texto": "Las",
+   "inicio": 50.34,
+   "fin": 50.57,
+   "corte": false
+  },
+  {
+   "texto": "acciones",
+   "inicio": 50.57,
+   "fin": 51.02,
+   "corte": false
+  },
+  {
+   "texto": "se",
+   "inicio": 51.02,
+   "fin": 51.2,
+   "corte": false
+  },
+  {
+   "texto": "hundieron",
+   "inicio": 51.2,
+   "fin": 51.9,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 51.91,
+   "fin": 52.04,
+   "corte": false
+  },
+  {
+   "texto": "miles",
+   "inicio": 52.04,
+   "fin": 52.36,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 52.36,
+   "fin": 52.54,
+   "corte": false
+  },
+  {
+   "texto": "familias",
+   "inicio": 52.54,
+   "fin": 52.99,
+   "corte": false
+  },
+  {
+   "texto": "lo",
+   "inicio": 52.99,
+   "fin": 53.17,
+   "corte": false
+  },
+  {
+   "texto": "perdieron",
+   "inicio": 53.17,
+   "fin": 53.67,
+   "corte": false
+  },
+  {
+   "texto": "todo.",
+   "inicio": 53.67,
+   "fin": 54.08,
+   "corte": true
+  },
+  {
+   "texto": "John",
+   "inicio": 54.45,
+   "fin": 54.74,
+   "corte": false
+  },
+  {
+   "texto": "Law",
+   "inicio": 54.74,
+   "fin": 54.99,
+   "corte": false
+  },
+  {
+   "texto": "huyó",
+   "inicio": 54.99,
+   "fin": 55.28,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 55.28,
+   "fin": 55.47,
+   "corte": false
+  },
+  {
+   "texto": "Francia",
+   "inicio": 55.47,
+   "fin": 55.9,
+   "corte": false
+  },
+  {
+   "texto": "y",
+   "inicio": 55.91,
+   "fin": 56.05,
+   "corte": false
+  },
+  {
+   "texto": "murió",
+   "inicio": 56.05,
+   "fin": 56.39,
+   "corte": false
+  },
+  {
+   "texto": "pobre",
+   "inicio": 56.39,
+   "fin": 56.86,
+   "corte": false
+  },
+  {
+   "texto": "en",
+   "inicio": 56.86,
+   "fin": 57.05,
+   "corte": false
+  },
+  {
+   "texto": "Venecia.",
+   "inicio": 57.05,
+   "fin": 57.49,
+   "corte": true
+  },
+  {
+   "texto": "Fue",
+   "inicio": 57.86,
+   "fin": 58.07,
+   "corte": false
+  },
+  {
+   "texto": "una",
+   "inicio": 58.07,
+   "fin": 58.29,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 58.29,
+   "fin": 58.46,
+   "corte": false
+  },
+  {
+   "texto": "las",
+   "inicio": 58.46,
+   "fin": 58.68,
+   "corte": false
+  },
+  {
+   "texto": "primeras",
+   "inicio": 58.68,
+   "fin": 59.11,
+   "corte": false
+  },
+  {
+   "texto": "grandes",
+   "inicio": 59.11,
+   "fin": 59.5,
+   "corte": false
+  },
+  {
+   "texto": "burbujas",
+   "inicio": 59.5,
+   "fin": 59.93,
+   "corte": false
+  },
+  {
+   "texto": "de",
+   "inicio": 59.93,
+   "fin": 60.1,
+   "corte": false
+  },
+  {
+   "texto": "la",
+   "inicio": 60.1,
+   "fin": 60.28,
+   "corte": false
+  },
+  {
+   "texto": "historia.",
+   "inicio": 60.28,
+   "fin": 60.71,
+   "corte": true
+  },
+  {
+   "texto": "¿Tú",
+   "inicio": 61.15,
+   "fin": 61.32,
+   "corte": false
+  },
+  {
+   "texto": "habrías",
+   "inicio": 61.32,
+   "fin": 61.71,
+   "corte": false
+  },
+  {
+   "texto": "comprado",
+   "inicio": 61.71,
+   "fin": 62.15,
+   "corte": false
+  },
+  {
+   "texto": "acciones",
+   "inicio": 62.15,
+   "fin": 62.58,
+   "corte": false
+  },
+  {
+   "texto": "del",
+   "inicio": 62.58,
+   "fin": 62.8,
    "corte": false
   },
   {
    "texto": "Misisipi?",
-   "inicio": 49.9,
-   "fin": 50.48,
+   "inicio": 62.8,
+   "fin": 63.24,
    "corte": true
   }
  ],
@@ -1013,73 +1013,73 @@
   {
    "texto": "Este hombre mató a otro en un duelo… y años después controló el dinero de todo un país.",
    "inicio": 0.0,
-   "fin": 4.45
+   "fin": 5.9
   },
   {
    "texto": "Se llamaba John Law, un escocés condenado a muerte en Londres que escapó de la cárcel.",
-   "inicio": 4.93,
-   "fin": 8.86
+   "inicio": 6.37,
+   "fin": 11.37
   },
   {
    "texto": "En 1716 llegó a Francia, arruinada tras las guerras de Luis XIV.",
-   "inicio": 9.28,
-   "fin": 13.87
+   "inicio": 11.81,
+   "fin": 16.84
   },
   {
    "texto": "Y le propuso algo nuevo: cambiar las monedas de oro por billetes de papel.",
-   "inicio": 14.21,
-   "fin": 18.55
+   "inicio": 17.26,
+   "fin": 21.59
   },
   {
    "texto": "Fundó un banco, y el papel empezó a circular por todo París.",
-   "inicio": 18.74,
-   "fin": 22.77
+   "inicio": 22.03,
+   "fin": 25.66
   },
   {
    "texto": "Luego creó la Compañía del Misisipi, que prometía riquezas enormes en América.",
-   "inicio": 22.95,
-   "fin": 27.27
+   "inicio": 26.03,
+   "fin": 30.65
   },
   {
    "texto": "La gente se volvió loca: las acciones pasaron de 500 libras a casi 10.000.",
-   "inicio": 27.49,
-   "fin": 31.42
+   "inicio": 31.04,
+   "fin": 36.37
   },
   {
    "texto": "En esas calles se hizo famosa una palabra nueva: millonario.",
-   "inicio": 31.86,
-   "fin": 34.63
+   "inicio": 36.78,
+   "fin": 40.64
   },
   {
    "texto": "Pero en Luisiana no había montañas de oro, solo pantanos.",
-   "inicio": 34.95,
-   "fin": 36.64
+   "inicio": 41.04,
+   "fin": 44.4
   },
   {
    "texto": "En 1720 todos quisieron cambiar sus billetes por oro… y no había suficiente.",
-   "inicio": 37.01,
-   "fin": 40.71
+   "inicio": 44.75,
+   "fin": 49.95
   },
   {
    "texto": "Las acciones se hundieron y miles de familias lo perdieron todo.",
-   "inicio": 41.06,
-   "fin": 43.15
+   "inicio": 50.34,
+   "fin": 54.08
   },
   {
    "texto": "John Law huyó de Francia y murió pobre en Venecia.",
-   "inicio": 43.48,
-   "fin": 45.5
+   "inicio": 54.45,
+   "fin": 57.49
   },
   {
    "texto": "Fue una de las primeras grandes burbujas de la historia.",
-   "inicio": 45.74,
-   "fin": 47.34
+   "inicio": 57.86,
+   "fin": 60.71
   },
   {
    "texto": "¿Tú habrías comprado acciones del Misisipi?",
-   "inicio": 47.73,
-   "fin": 50.48
+   "inicio": 61.15,
+   "fin": 63.24
   }
  ],
- "duracion": 50.68
+ "duracion": 63.48
 }

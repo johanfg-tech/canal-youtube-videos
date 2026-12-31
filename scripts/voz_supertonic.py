@@ -7,7 +7,7 @@ Uso:
 
 Opcional: --voz M1 (M1-M5, F1-F5), --velocidad 1.0, --pasos 32 (más = mejor calidad).
 Por defecto aplica mezcla de locución (EQ cálida, compresor, de-esser, volumen YouTube); --sin-mezcla la quita.
-IMPORTANTE: escribe los números con palabras en el guion (\"mil novecientos trece\", no 1913). Necesita ffmpeg para el MP3.
+IMPORTANTE: escribe los números con palabras en el guion ("mil novecientos trece", no 1913). Necesita ffmpeg para el MP3.
 Licencia del modelo: OpenRAIL-M (uso comercial permitido).
 """
 import argparse
